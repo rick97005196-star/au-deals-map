@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "items": [
   {
    "id": "grilld-oscar-piastri-burger-1281",
@@ -9631,6 +9631,139 @@
     "unconfirmed_zh": "官網只確認上架日期（11 月 28 日、12 月 2、5、9、12 日），各期商品類別與價格以官網每期頁面為準。"
    },
    "added": "2026-11-28"
+  },
+  {
+   "id": "williams-shoes-black-friday-2026",
+   "type": "deal",
+   "title": "Williams Shoes Black Friday Sale 2026",
+   "title_zh": "Williams Shoes 黑色星期五全店 30%",
+   "category": "shopping",
+   "region": "AU",
+   "city": null,
+   "venue": null,
+   "lat": null,
+   "lng": null,
+   "area_zh": "全澳洲",
+   "start": "2026-11-24",
+   "end": "2026-11-29",
+   "price_zh": "全價與特價商品 30% 折扣（結帳自動套用）",
+   "free": false,
+   "highlight": "黑色星期五・全店 30%",
+   "summary_zh": "Williams Shoes 官網列出 2026 年 11 月 24 日至 29 日的黑色星期五檔期，全價與特價商品享 30% 折扣，門市與線上皆適用，結帳時自動折抵。",
+   "tip_zh": "線上另有 BF5 折扣碼可再折 5%，僅限線上，至 11 月 29 日 23:59 止；實際金額以結帳頁面為準。",
+   "sources": [
+    {
+     "kind": "official",
+     "platform": "官方網站",
+     "label": "Williams Shoes – Promotions",
+     "url": "https://www.williamsshoes.com.au/promotions"
+    }
+   ],
+   "verified": {
+    "status": "verified",
+    "checked": "2026-11-29"
+   },
+   "added": "2026-11-29"
+  },
+  {
+   "id": "christmas-artisan-market-redlands-2026",
+   "type": "event",
+   "title": "Christmas Artisan Market",
+   "title_zh": "雷德蘭海岸聖誕手作市集",
+   "category": "market",
+   "region": "QLD",
+   "city": "Thornlands",
+   "venue": "Faith Lutheran College Redlands Senior Campus",
+   "lat": -27.5777,
+   "lng": 153.2815,
+   "start": "2026-12-06",
+   "end": "2026-12-06",
+   "schedule_zh": "08:00 起（官網未列結束時間）",
+   "price_zh": "免費入場",
+   "free": true,
+   "highlight": "免費・手作市集",
+   "summary_zh": "位於雷德蘭海岸 Thornlands 的聖誕手作市集，販售手作工藝、藝術品、復古二手服飾與家居用品。",
+   "tip_zh": "官網只列出 08:00 開始，未列結束時間，前往前請向主辦單位確認；會場位於 Thornlands 的 15 Beveridge Road。",
+   "sources": [
+    {
+     "kind": "official",
+     "platform": "官網",
+     "label": "Visit Brisbane – Christmas Artisan Market（Redlands Coast）",
+     "url": "https://visit.brisbane.qld.au/whats-on/redlands-coast/eat-and-drink-events/christmas-artisan-market-2eff"
+    }
+   ],
+   "verified": {
+    "status": "verified",
+    "checked": "2026-11-29"
+   },
+   "added": "2026-11-29"
+  },
+  {
+   "id": "caboolture-christmas-carols-2026",
+   "type": "event",
+   "title": "Caboolture Christmas Carols",
+   "title_zh": "卡布爾圖聖誕頌歌音樂會",
+   "category": "music",
+   "region": "QLD",
+   "city": "Caboolture",
+   "venue": "Queensland State Equestrian Centre",
+   "lat": -27.0605,
+   "lng": 152.9449,
+   "start": "2026-12-06",
+   "end": "2026-12-06",
+   "schedule_zh": "16:00 起（官網未列結束時間）",
+   "price_zh": "免費入場",
+   "free": true,
+   "highlight": "免費・聖誕頌歌",
+   "summary_zh": "於昆州騎馬中心舉行的聖誕頌歌音樂會，週日傍晚開始，免費入場。",
+   "tip_zh": "官網未列節目與演出者，前往前請查看主辦單位資訊；地址為 1010 Beerburrum Road, Caboolture。",
+   "sources": [
+    {
+     "kind": "official",
+     "platform": "官網",
+     "label": "Visit Brisbane – Caboolture Christmas Carols（Moreton Bay Region）",
+     "url": "https://visit.brisbane.qld.au/whats-on/moreton-bay-region/eat-and-drink-events/caboolture-christmas-carols-74f8"
+    }
+   ],
+   "verified": {
+    "status": "verified",
+    "checked": "2026-11-29"
+   },
+   "added": "2026-11-29"
+  },
+  {
+   "id": "big-design-market-melbourne-2026",
+   "type": "event",
+   "title": "The Big Design Market",
+   "title_zh": "墨爾本大型設計市集",
+   "category": "market",
+   "region": "VIC",
+   "city": "Carlton",
+   "venue": "Royal Exhibition Building（9 Nicholson St）",
+   "lat": -37.8049,
+   "lng": 144.9712,
+   "start": "2026-12-04",
+   "end": "2026-12-06",
+   "schedule_zh": "12/4 11:00–19:00；12/5 10:00–18:00；12/6 10:00–17:00",
+   "price_zh": "A$8（13 歲以下免費）",
+   "free": false,
+   "highlight": "設計市集・三日",
+   "summary_zh": "於皇家展覽館舉行的三日設計市集，展售設計與手作商品。",
+   "tip_zh": "官方頁面同時標示「無需預約」與線上購票連結，入場前請確認票種是否為單日或三日通用。",
+   "sources": [
+    {
+     "kind": "official",
+     "platform": "官網",
+     "label": "City of Melbourne What's On – The Big Design Market",
+     "url": "https://whatson.melbourne.vic.gov.au/things-to-do/the-big-design-market-2026"
+    }
+   ],
+   "verified": {
+    "status": "partial",
+    "checked": "2026-11-29",
+    "unconfirmed_zh": "官方頁面日期與營業時間未明列年份（網址含 2026、頁尾為 2026 版權、星期與日期對應 2026 年），且未說明 A$8 是否適用於全部三日。"
+   },
+   "added": "2026-11-29"
   }
  ]
 }

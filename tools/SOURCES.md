@@ -332,3 +332,5 @@
 - 2026-11-28｜活動 WA｜City of Mandurah｜https://www.mandurah.wa.gov.au/｜Mandurah 聖誕活動與燈飾步道官方列表（2026 年 12 月 4 日起）
 - 2026-11-28｜活動 SA｜Adelaide Fringe 年度日程｜https://avr.adelaidefringe.com.au/blog/events/key-dates｜2027 年藝穗節日期、早鳥票與票務開賣時間
 - 2026-11-28｜活動 SA｜Barossa Vintage Festival｜https://barossavintagefestival.com.au｜巴羅莎葡萄酒節官網，2027 年 4 月 21 至 25 日日期公告
+- 2026-11-29｜活動 NSW｜Barangaroo – What's On｜https://www.barangaroo.com/whats-on/events/barangaroo-markets｜Barangaroo 官方活動頁，含 Barangaroo Markets（每月第一、三個週五，免費）與聖誕檔期；12 月時段與一般時段頁面不一致，使用前請再確認
+- 2026-11-29｜活動（VIC）｜Rose Street Artists' Market – Lygon Street Market｜https://www.rosestmarket.com.au/lygon-street-market｜卡爾頓 Piazza Italia 的 Lygon Street 市集主辦單位頁，列出下一場 12 月 6 日、10:00–15:00 與攤位費（未列年份）
