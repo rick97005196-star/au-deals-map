@@ -880,56 +880,6 @@
    }
   },
   {
-   "id": "pridefest-2026-parade-perth",
-   "type": "event",
-   "title": "PrideFEST 2026 Parade",
-   "title_zh": "PrideFEST 彩虹大遊行",
-   "category": "festival",
-   "region": "WA",
-   "city": "Perth",
-   "venue": "Northbridge (After Party at Russell Square)",
-   "lat": -31.9453,
-   "lng": 115.8547,
-   "start": "2026-11-28",
-   "end": "2026-11-28",
-   "price_zh": "After Party 免費入場",
-   "free": true,
-   "highlight": "年度盛事・免費 After Party",
-   "summary_zh": "Pride WA 年度 PrideFEST 彩虹大遊行於 11/28 在 Northbridge 舉行，結束後於 Russell Square 舉行免費入場的 After Party。",
-   "tip_zh": "遊行 20:00 開始，After Party 於 21:30 至午夜在 Russell Square 舉行；遊行路線請以 Pride WA 官網公告為準。",
-   "sources": [
-    {
-     "kind": "official",
-     "platform": "官方網站",
-     "label": "Pride WA – PrideFEST 2026",
-     "url": "https://pridewa.com.au/pridefest-2026/"
-    },
-    {
-     "kind": "social",
-     "platform": "Instagram",
-     "label": "@pride_wa on Instagram",
-     "url": "https://www.instagram.com/pride_wa/"
-    },
-    {
-     "kind": "social",
-     "platform": "Facebook",
-     "label": "Pride WA on Facebook",
-     "url": "https://www.facebook.com/PrideWAinc"
-    },
-    {
-     "kind": "news",
-     "platform": "新聞",
-     "label": "Star Observer – Pride WA announces PrideFEST 2026 dates and new location",
-     "url": "https://www.starobserver.com.au/news/pride-wa-announce-dates-and-new-location-for-pridefest-2026/241448"
-    }
-   ],
-   "verified": {
-    "status": "partial",
-    "checked": "2026-11-28",
-    "unconfirmed_zh": "Pride WA 官網未載明 After Party 是否免費，僅搜尋結果轉述官方說明免費。"
-   }
-  },
-  {
    "id": "palace-cinemas-royal-discount-2026",
    "type": "deal",
    "title": "Palace Cinemas Royal Discount",
@@ -4817,39 +4767,6 @@
    "added": "2026-11-06"
   },
   {
-   "id": "south-bank-free-yoga-saturdays-2026",
-   "type": "event",
-   "title": "Yoga at South Bank",
-   "title_zh": "South Bank 週六免費瑜伽",
-   "category": "sport",
-   "region": "QLD",
-   "city": "Brisbane",
-   "venue": "The Arbour, Tribune Street",
-   "lat": -27.4777,
-   "lng": 153.0185,
-   "start": "2026-10-10",
-   "end": "2026-11-28",
-   "schedule_zh": "每週六 7:30",
-   "price_zh": "免費（需報名）",
-   "free": true,
-   "highlight": "免費・週六晨間",
-   "summary_zh": "南岸 The Arbour 的週六晨間免費瑜伽課，官網註明報名免費。",
-   "tip_zh": "需先透過官網連結的 Eventbrite 報名並自備瑜伽墊。",
-   "sources": [
-    {
-     "kind": "official",
-     "platform": "官方網站",
-     "label": "Visit South Bank – Yoga",
-     "url": "https://www.visitsouthbank.com.au/events/yoga"
-    }
-   ],
-   "verified": {
-    "status": "verified",
-    "checked": "2026-11-27"
-   },
-   "added": "2026-11-06"
-  },
-  {
    "id": "south-bank-sunday-social-2026",
    "type": "event",
    "title": "Sunday Social at South Bank",
@@ -6428,38 +6345,6 @@
    "added": "2026-11-13"
   },
   {
-   "id": "gold-coast-movies-under-the-stars-polar-express-2026",
-   "type": "event",
-   "title": "Movies Under the Stars: The Polar Express",
-   "title_zh": "黃金海岸露天電影《北極特快車》",
-   "category": "entertainment",
-   "region": "QLD",
-   "city": "Surfers Paradise",
-   "venue": "Lionel Perry Park",
-   "lat": -28.0108,
-   "lng": 153.43,
-   "start": "2026-11-28",
-   "end": "2026-11-28",
-   "price_zh": "免費",
-   "free": true,
-   "highlight": "免費・露天電影",
-   "summary_zh": "City of Gold Coast 免費露天電影活動，11 月 28 日晚間 7:00 於 Surfers Paradise 的 Lionel Perry Park 放映《北極特快車》。",
-   "tip_zh": "可自備野餐或在附近購買餐點；天候不確定時，請查看官方 Facebook 活動頁的最新資訊。",
-   "sources": [
-    {
-     "kind": "official",
-     "platform": "官方網站",
-     "label": "Movies Under the Stars: The Polar Express – What's On Gold Coast",
-     "url": "https://www.whatsongoldcoast.au/All-events/Movies-Under-the-Stars-The-Polar-Express"
-    }
-   ],
-   "verified": {
-    "status": "verified",
-    "checked": "2026-11-28"
-   },
-   "added": "2026-11-13"
-  },
-  {
    "id": "spilt-milk-gold-coast-2026",
    "type": "event",
    "title": "Spilt Milk Gold Coast 2026",
@@ -6616,39 +6501,6 @@
    "verified": {
     "status": "verified",
     "checked": "2026-11-25"
-   },
-   "added": "2026-11-13"
-  },
-  {
-   "id": "melbourne-taste-of-persia-2026",
-   "type": "event",
-   "title": "Taste of Persia",
-   "title_zh": "波斯文化美食日",
-   "category": "food",
-   "region": "VIC",
-   "city": "Melbourne",
-   "venue": "The Atrium, Flinders St",
-   "lat": -37.8179,
-   "lng": 144.967,
-   "start": "2026-11-28",
-   "end": "2026-11-28",
-   "schedule_zh": "10:00–17:00",
-   "price_zh": "免費入場",
-   "free": true,
-   "highlight": "免費・單日",
-   "summary_zh": "由 Yarra Foundation 主辦的慈善文化活動，設有波斯美食、藝術展示、社區攤位與 DJ 表演，收益用於資助弱勢兒童教育。",
-   "tip_zh": "免費入場，免預約；10:00–17:00。",
-   "sources": [
-    {
-     "kind": "official",
-     "platform": "官方網站",
-     "label": "City of Melbourne – Taste of Persia",
-     "url": "https://whatson.melbourne.vic.gov.au/things-to-do/taste-of-persia"
-    }
-   ],
-   "verified": {
-    "status": "verified",
-    "checked": "2026-11-28"
    },
    "added": "2026-11-13"
   },
@@ -8836,70 +8688,6 @@
    "added": "2026-11-22"
   },
   {
-   "id": "billai-dhagun-circuit-guided-walk-2026",
-   "type": "event",
-   "title": "Billai Dhagun Circuit Guided Walk",
-   "title_zh": "Billai Dhagun 環形步道導覽健行",
-   "category": "outdoors",
-   "region": "QLD",
-   "city": "Brisbane",
-   "venue": "Boondall Wetlands Environment Centre",
-   "lat": -27.3406,
-   "lng": 153.0786,
-   "start": "2026-11-28",
-   "end": "2026-11-28",
-   "price_zh": "免費入場",
-   "free": true,
-   "highlight": "免費・志工導覽",
-   "summary_zh": "布里斯本市議會於 Boondall 濕地舉辦的志工導覽健行，11 月 28 日 9:00 至 10:30 進行，全程約 2 公里，難度低，可參觀觀鳥屋並認識當地動植物。",
-   "tip_zh": "無需預約。園區內沒有餐飲店，建議攜帶水、帽子、防曬用品與野餐食物，並於開始前 10 分鐘抵達。",
-   "sources": [
-    {
-     "kind": "official",
-     "platform": "官方網站",
-     "label": "Brisbane City Council – Billai Dhagun Circuit guided walk",
-     "url": "https://www.brisbane.qld.gov.au/events/billai-dhagun-circuit-guided-walk/211790912"
-    }
-   ],
-   "verified": {
-    "status": "verified",
-    "checked": "2026-11-28"
-   },
-   "added": "2026-11-22"
-  },
-  {
-   "id": "crft-wrk-market-qvm-melbourne-2026",
-   "type": "event",
-   "title": "CRFT*WRK Market",
-   "title_zh": "CRFT*WRK 手作市集（維多利亞女王市場）",
-   "category": "market",
-   "region": "VIC",
-   "city": "Melbourne",
-   "venue": "Queen Victoria Market, Shed C",
-   "lat": -37.8076,
-   "lng": 144.9568,
-   "start": "2026-11-28",
-   "end": "2026-11-28",
-   "price_zh": "免費入場",
-   "free": true,
-   "highlight": "免費・獨立設計師手作市集",
-   "summary_zh": "於維多利亞女王市場 C 棚舉行的手作市集，11 月 28 日 9:00 至 16:00 展售獨立創作者的在地設計與當代工藝作品。",
-   "tip_zh": "無需預約。市集以手作商品為主，官方頁面未列出餐飲攤位。",
-   "sources": [
-    {
-     "kind": "official",
-     "platform": "官方網站",
-     "label": "City of Melbourne What's On – CRFT*WRK Market",
-     "url": "https://whatson.melbourne.vic.gov.au/things-to-do/crft-wrk-market"
-    }
-   ],
-   "verified": {
-    "status": "verified",
-    "checked": "2026-11-28"
-   },
-   "added": "2026-11-22"
-  },
-  {
    "id": "canberra-christmas-market-quokka-2026",
    "type": "event",
    "title": "Canberra Christmas Market",
@@ -8931,38 +8719,6 @@
    ],
    "added": "2026-11-22",
    "schedule_zh": "10:00–15:00"
-  },
-  {
-   "id": "rockhampton-heritage-village-christmas-markets-2026",
-   "type": "event",
-   "title": "Heritage Village Christmas Markets",
-   "title_zh": "Rockhampton 歷史村聖誕市集",
-   "category": "market",
-   "region": "QLD",
-   "city": "Rockhampton",
-   "venue": "Rockhampton Heritage Village",
-   "lat": -23.3084,
-   "lng": 150.5167,
-   "start": "2026-11-28",
-   "end": "2026-11-28",
-   "price_zh": "免費入場",
-   "free": true,
-   "highlight": "免費入場・逾 160 攤",
-   "summary_zh": "於 Rockhampton Heritage Village 舉行的傍晚聖誕市集，11 月 28 日 16:00 至 21:00 進行，逾 160 個攤位，販售中央昆士蘭在地業者的手作與在地商品，並有在地美食與現場音樂。",
-   "tip_zh": "園區位於 Parkhurst（Boundary Road 296 號），需自行前往。官方頁面未註明需要預約；不允許攜帶寵物入場（服務犬除外）。",
-   "sources": [
-    {
-     "kind": "official",
-     "platform": "官方網站",
-     "label": "Rockhampton Regional Council – Heritage Village Christmas Markets",
-     "url": "https://heritagevillage.rockhamptonregion.qld.gov.au/Whats-On/HVMarkets_Christmas2026"
-    }
-   ],
-   "verified": {
-    "status": "verified",
-    "checked": "2026-11-28"
-   },
-   "added": "2026-11-22"
   },
   {
    "id": "martin-place-christmas-markets-2026",
@@ -9434,38 +9190,6 @@
    "added": "2026-11-25"
   },
   {
-   "id": "el-jannah-glenelg-opening-2026",
-   "type": "deal",
-   "title": "El Jannah Glenelg Grand Opening",
-   "title_zh": "El Jannah Glenelg 開幕日 A$5 套餐",
-   "category": "dining",
-   "region": "SA",
-   "city": "Adelaide",
-   "venue": "70–72 Jetty Road, Glenelg",
-   "lat": -34.9803,
-   "lng": 138.5148,
-   "start": "2026-11-28",
-   "end": "2026-11-28",
-   "price_zh": "開幕當日 A$5（¼ 炭烤雞、小薯條、蒜味醬）",
-   "free": false,
-   "highlight": "開幕優惠・A$5",
-   "summary_zh": "El Jannah 於 2026 年 11 月 28 日在 Glenelg 的 Jetty Road 開幕，開幕當日推出 A$5 套餐（¼ 炭烤雞、小薯條與蒜味醬），適合想嘗試炭烤雞餐的旅客。",
-   "tip_zh": "限店內購買，每位顧客數量可能受限；購買前可先查看官網公告。",
-   "sources": [
-    {
-     "kind": "official",
-     "platform": "官方網站",
-     "label": "El Jannah 官網（Glenelg 開幕公告與 A$5 開幕日優惠）",
-     "url": "https://www.eljannah.com.au/"
-    }
-   ],
-   "verified": {
-    "status": "verified",
-    "checked": "2026-11-28"
-   },
-   "added": "2026-11-26"
-  },
-  {
    "id": "iga-black-friday-specials-2026",
    "type": "deal",
    "title": "IGA Black Friday Specials",
@@ -9699,40 +9423,6 @@
     "status": "partial",
     "checked": "2026-11-28",
     "unconfirmed_zh": "官網未標示入場費與攤位內容。"
-   },
-   "added": "2026-11-28"
-  },
-  {
-   "id": "matildas-vs-colombia-canberra-2026",
-   "type": "event",
-   "title": "CommBank Matildas vs Colombia Women (International Friendly)",
-   "title_zh": "CommBank Matildas 對哥倫比亞女子友誼賽",
-   "category": "sport",
-   "region": "ACT",
-   "city": "Canberra",
-   "venue": "GIO Stadium Canberra",
-   "lat": -35.2461,
-   "lng": 149.1003,
-   "start": "2026-11-28",
-   "end": "2026-11-28",
-   "schedule_zh": "11 月 28 日 19:35 開賽",
-   "price_zh": "請見官網",
-   "free": false,
-   "highlight": "國家隊友誼賽",
-   "summary_zh": "澳洲女子國家隊 CommBank Matildas 與哥倫比亞女子國家隊的國際友誼賽，於坎培拉 GIO Stadium 舉行。",
-   "tip_zh": "票務與入場方式請至官方網站確認。",
-   "sources": [
-    {
-     "kind": "official",
-     "platform": "官方網站",
-     "label": "Matildas – 賽事資訊",
-     "url": "https://www.matildas.com.au/"
-    }
-   ],
-   "verified": {
-    "status": "partial",
-    "checked": "2026-11-28",
-    "unconfirmed_zh": "官網未列出票價。"
    },
    "added": "2026-11-28"
   },
