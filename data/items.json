@@ -759,11 +759,11 @@
    "lng": 115.8738,
    "start": "2026-12-10",
    "end": "2026-12-10",
-   "price_zh": "免費入場（個別活動與工作坊須購票）",
-   "free": true,
+   "price_zh": "請見官網（部分活動與工作坊須另行購票）",
+   "free": false,
    "highlight": "每月第二個週四",
-   "summary_zh": "每月第二個週四傍晚，East Perth 的 Perth City Farm 舉辦農場夜，可用餐、逛街、學習與參與活動，入場免費。",
-   "tip_zh": "官網標示為每月第二個週四（冬季 17:00–20:00、夏季 17:00–21:00），依此推算下一場為 12/10，行前請再確認。個別活動與工作坊須購票。",
+   "summary_zh": "每月第二個週四傍晚，East Perth 的 Perth City Farm 舉辦農場夜，可用餐、逛街並參與各項活動。",
+   "tip_zh": "官網標示為每月第二個週四（冬季 17:00–20:00、夏季 17:00–21:00），12/10 為依此推算；部分活動須另行購票，行前請再確認。",
    "sources": [
     {
      "kind": "official",
@@ -786,8 +786,8 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-11-26",
-    "unconfirmed_zh": "官網未載明入場是否免費，且 12/10 為依「每月第二個週四」推算，未見官方單場公告。"
+    "checked": "2026-11-29",
+    "unconfirmed_zh": "官網未載明入場費用，且 12/10 為依「每月第二個週四」推算，未見官方單場公告。"
    },
    "schedule_zh": "每月第二個週四 17:00 起"
   },
@@ -1281,7 +1281,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-11-22"
+    "checked": "2026-11-29"
    },
    "added": "2026-10-12"
   },
@@ -1998,7 +1998,7 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-11-28",
+    "checked": "2026-11-29",
     "unconfirmed_zh": "官方頁面未載明是否免費入場。"
    },
    "added": "2026-10-16"
@@ -2164,7 +2164,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-11-28"
+    "checked": "2026-11-29"
    },
    "added": "2026-10-18"
   },
@@ -2378,7 +2378,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-11-22"
+    "checked": "2026-11-29"
    },
    "added": "2026-10-28"
   },
@@ -2488,7 +2488,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-11-28"
+    "checked": "2026-11-29"
    },
    "added": "2026-10-28"
   },
@@ -3531,7 +3531,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-11-28"
+    "checked": "2026-11-29"
    },
    "added": "2026-10-31"
   },
@@ -3711,40 +3711,6 @@
     "status": "partial",
     "checked": "2026-11-27",
     "unconfirmed_zh": "官網未標示 2026 年具體活動日期，僅確認「最高 70% 折扣」標示。"
-   },
-   "added": "2026-11-03"
-  },
-  {
-   "id": "canberra-outlet-fyshwick",
-   "type": "deal",
-   "title": "Canberra Outlet Centre",
-   "title_zh": "Canberra Outlet 購物中心",
-   "category": "shopping",
-   "region": "ACT",
-   "city": "Canberra",
-   "venue": "Canberra Outlet, 337 Canberra Ave, Fyshwick",
-   "lat": -35.3372,
-   "lng": 149.1792,
-   "start": "2026-11-03",
-   "end": null,
-   "schedule_zh": "官網當日標示 10:00–18:00，各店時間可能不同",
-   "price_zh": "各店折扣不一，以店內標示為準",
-   "free": false,
-   "highlight": "Outlet 常態折扣",
-   "summary_zh": "坎培拉 Fyshwick 的 Outlet 購物中心，官網當日標示營業時間為 10:00–18:00，並預告 2026 年 Black Friday 活動。",
-   "tip_zh": "各店營業時間與折扣不同，出發前可先查看官網優惠頁。",
-   "sources": [
-    {
-     "kind": "official",
-     "platform": "官方網站",
-     "label": "Canberra Outlet – 官網（營業時間與地址）",
-     "url": "https://www.canberraoutlet.com.au/"
-    }
-   ],
-   "verified": {
-    "status": "partial",
-    "checked": "2026-11-26",
-    "unconfirmed_zh": "官網首頁未列出具體折扣內容。"
    },
    "added": "2026-11-03"
   },
@@ -3998,12 +3964,12 @@
    "lng": 144.9517,
    "start": "2026-11-04",
    "end": null,
-   "schedule_zh": "週一至週四 10:00–18:00；週六、週日 9:00–19:00；黑色星期五（11 月 27 日）9:00–21:00",
+   "schedule_zh": "週一至週四 10:00–18:00；週六、週日 9:00–19:00",
    "price_zh": "免費入場；品牌折扣依店家公布",
    "free": true,
    "highlight": "Outlet 購物中心",
-   "summary_zh": "位於墨爾本 South Wharf 的 Outlet，進駐 Calvin Klein、Coach、Nike Factory Outlet、Peter Alexander、Puma、Tommy Hilfiger 等品牌。官網優惠頁列有 House（11 月 12 日至 12 月 30 日，原價 25 至 50% 折扣）、Florsheim（11 月 26 至 30 日，全價品 7 折）及多個品牌的黑色星期五優惠。",
-   "tip_zh": "各店折扣與期間不同，出發前請先看官網優惠頁。",
+   "summary_zh": "位於墨爾本 South Wharf 的 Outlet，進駐 Calvin Klein、Coach、Nike Factory Outlet、Peter Alexander、Puma、Tommy Hilfiger 等品牌。官網優惠頁列有 Howards Storage 全店 8 折（11 月 27 日至 30 日）等店家優惠。",
+   "tip_zh": "各店折扣與期間不同，出發前請先看官網優惠頁與營業時間頁。",
    "sources": [
     {
      "kind": "official",
@@ -4014,8 +3980,8 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-11-26",
-    "unconfirmed_zh": "官網未列出一般週五的營業時間，僅標示黑色星期五（11 月 27 日）為 9:00–21:00。"
+    "checked": "2026-11-29",
+    "unconfirmed_zh": "官網未列出週五的一般營業時間，品牌折扣依各店公告。"
    },
    "added": "2026-11-04"
   },
@@ -4054,7 +4020,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-11-28"
+    "checked": "2026-11-29"
    },
    "added": "2026-11-04"
   },
@@ -4630,7 +4596,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-11-28"
+    "checked": "2026-11-29"
    },
    "added": "2026-11-06"
   },
@@ -5070,7 +5036,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-11-28"
+    "checked": "2026-11-29"
    },
    "added": "2026-11-07"
   },
@@ -5639,7 +5605,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-11-28"
+    "checked": "2026-11-29"
    },
    "added": "2026-11-10"
   },
@@ -6404,7 +6370,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-11-28"
+    "checked": "2026-11-29"
    },
    "added": "2026-11-13"
   },
@@ -6515,7 +6481,7 @@
    "venue": "Southbank Promenade",
    "lat": -37.8205,
    "lng": 144.965,
-   "start": "2026-11-22",
+   "start": "2026-11-29",
    "end": "2027-02-28",
    "schedule_zh": "多數週日 10:00–16:00",
    "price_zh": "免費入場",
@@ -6533,7 +6499,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-11-22"
+    "checked": "2026-11-29"
    },
    "added": "2026-11-13"
   },
@@ -6548,14 +6514,14 @@
    "venue": "Whitehart Bar, 22 Whitehart Ln",
    "lat": -37.8165,
    "lng": 144.9667,
-   "start": "2026-11-22",
+   "start": "2026-11-29",
    "end": "2026-11-29",
    "schedule_zh": "週日 15:00–23:00",
    "price_zh": "免費入場",
    "free": true,
    "highlight": "免費・週日現場",
    "summary_zh": "墨爾本市中心小巷酒吧的週日現場音樂，下午為 Soul Lane 場次，傍晚有客座藝人，晚間由 Taijae 接手演出。",
-   "tip_zh": "官方頁面列出 11 月 22、29 日 15:00–23:00；免費入場，不需預約。",
+   "tip_zh": "官方頁面列出 11 月 29 日 15:00–23:00；免費入場，不需預約。",
    "sources": [
     {
      "kind": "official",
@@ -6566,7 +6532,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-11-22"
+    "checked": "2026-11-29"
    },
    "added": "2026-11-13"
   },
@@ -7287,7 +7253,7 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-11-27",
+    "checked": "2026-11-29",
     "unconfirmed_zh": "官網未列一般入場票價。"
    },
    "added": "2026-11-18"
@@ -7340,7 +7306,7 @@
    "area_zh": null,
    "start": "2026-11-29",
    "end": "2026-12-24",
-   "schedule_zh": "11 月 29 日起共 12 晚，約 18:00–21:00（完整日期請見官網）",
+   "schedule_zh": "11 月 29 日起共 12 日，多數場次 18:00–21:00（完整日期請見官網）",
    "price_zh": "請見官網",
    "free": false,
    "highlight": "海濱聖誕燈光步道",
@@ -7356,8 +7322,8 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-11-28",
-    "unconfirmed_zh": "官網無法直接開啟，逐日開放日期未能確認。"
+    "checked": "2026-11-29",
+    "unconfirmed_zh": "官網無法直接開啟，12 個開放日中僅確認 7 日。"
    },
    "added": "2026-11-18"
   },
@@ -7780,7 +7746,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-11-28"
+    "checked": "2026-11-29"
    },
    "added": "2026-11-19"
   },
@@ -7846,7 +7812,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-11-22"
+    "checked": "2026-11-29"
    },
    "added": "2026-11-19"
   },
@@ -7879,7 +7845,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-11-22"
+    "checked": "2026-11-29"
    },
    "added": "2026-11-19"
   },
@@ -8063,7 +8029,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-11-22"
+    "checked": "2026-11-29"
    },
    "added": "2026-11-19"
   },
@@ -8096,7 +8062,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-11-22"
+    "checked": "2026-11-29"
    },
    "added": "2026-11-19"
   },
@@ -8129,41 +8095,8 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-11-26",
+    "checked": "2026-11-29",
     "unconfirmed_zh": "官網未標示 2026 年日期；一般入場免費、每日 10:00–17:00、聖誕節休館為頁面現行內容。"
-   },
-   "added": "2026-11-20"
-  },
-  {
-   "id": "kathmandu-out-there-member-multiplier-2026",
-   "type": "deal",
-   "title": "Kathmandu Out There Rewards – Member Multiplier",
-   "title_zh": "Kathmandu 會員 Member Multiplier 折抵",
-   "category": "shopping",
-   "region": "AU",
-   "city": null,
-   "venue": null,
-   "lat": null,
-   "lng": null,
-   "start": "2026-11-20",
-   "end": null,
-   "price_zh": "單筆消費滿 A$300 折 A$50；滿 A$500 折 A$100",
-   "free": false,
-   "highlight": "會員折抵",
-   "summary_zh": "Kathmandu 會員（Out There Rewards）登入後，單筆消費達指定金額可於 Offers Tray 兌換折抵，適合添購戶外服飾與背包的會員。",
-   "tip_zh": "每筆交易限用一次；不適用清貨、禮券、備用零件與 XT 系列。官方可能隨時變更或取消。",
-   "sources": [
-    {
-     "kind": "official",
-     "platform": "官方網站",
-     "label": "Kathmandu – Out There Rewards offers",
-     "url": "https://www.kathmandu.com.au/"
-    }
-   ],
-   "verified": {
-    "status": "partial",
-    "checked": "2026-11-26",
-    "unconfirmed_zh": "官網未標示優惠起訖日期，且官方註明可能隨時變更或撤銷。"
    },
    "added": "2026-11-20"
   },
@@ -8232,7 +8165,7 @@
    "hot": true,
    "verified": {
     "status": "partial",
-    "checked": "2026-11-26",
+    "checked": "2026-11-29",
     "unconfirmed_zh": "官方頁面未列出票價，請見 Ticketek 購票頁。"
    },
    "added": "2026-11-20"
@@ -8268,7 +8201,7 @@
    "hot": true,
    "verified": {
     "status": "partial",
-    "checked": "2026-11-26",
+    "checked": "2026-11-29",
     "unconfirmed_zh": "官方尚未公布煙火時間與慶祝區的確切位置。"
    },
    "added": "2026-11-20"
@@ -8370,7 +8303,7 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-11-26",
+    "checked": "2026-11-29",
     "unconfirmed_zh": "官方頁面未標示起始日期；有效期限寫「04/05/27」，依澳洲日期格式解讀為 2027 年 5 月 4 日。"
    },
    "added": "2026-11-20"
@@ -8434,7 +8367,7 @@
    "free": true,
    "highlight": "免費・自然探索",
    "summary_zh": "南澳 Coorong 國家公園 2026 年 11 月的月度公園重點，官方提供免費的 42 Mile Crossing 尋寶與 Coorong 自然探索活動單，可自行前往。適合喜愛戶外與自然景觀的旅客。",
-   "tip_zh": "活動單為官網下載的 PDF，可於出發前列印或存至手機；11 月 26 日另有 Goolwa Barrage 講座、28 日有 Art in the Park，詳見官網。",
+   "tip_zh": "活動單為官網提供的可列印下載檔，可於出發前列印或存至手機；本活動僅至 11 月 30 日，12 月起改為 Encounter Marine Park。",
    "sources": [
     {
      "kind": "official",
@@ -8445,8 +8378,8 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-11-26",
-    "unconfirmed_zh": "活動單 PDF 未實際打開；座標為 Coorong 國家公園概略位置，未能核對在 2 公里內。"
+    "checked": "2026-11-29",
+    "unconfirmed_zh": "活動單 PDF 未實際打開；座標為概略位置。"
    },
    "added": "2026-11-20"
   },
@@ -8789,7 +8722,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-11-28"
+    "checked": "2026-11-29"
    },
    "added": "2026-11-23"
   },
@@ -9072,8 +9005,8 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-11-26",
-    "unconfirmed_zh": "官網未列出票價與各場次節目，免費場次亦未確認。"
+    "checked": "2026-11-29",
+    "unconfirmed_zh": "官網未列出票價與各場次節目，Katoomba 場地座標未能確認。"
    },
    "added": "2026-11-25"
   },
@@ -9249,7 +9182,7 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-11-26",
+    "checked": "2026-11-29",
     "unconfirmed_zh": "各商品的確切售價未在頁面完整列出，請見官網。"
    },
    "added": "2026-11-26"
@@ -9270,8 +9203,8 @@
    "end": null,
    "price_zh": "依商品而異（例：Dyson V8 Advanced A$324、Apple AirPods Pro 3 A$299）",
    "free": false,
-   "highlight": "1,000 項以上商品・分三階段推出",
-   "summary_zh": "BIG W 公布 2026 年黑色星期五特賣，優惠分階段推出（11 月 12 日起早鳥優惠、11 月 19 日起加碼、11 月 26 日再推出新一輪優惠），涵蓋 1,000 項以上商品，包含家居、科技與廚房家電。",
+   "highlight": "分三階段推出・實體門市比價承諾",
+   "summary_zh": "BIG W 公布 2026 年黑色星期五特賣，優惠分階段推出（11 月 12 日起早鳥優惠、11 月 19 日起加碼、11 月 26 日再推出新一輪優惠），包含家居、科技與廚房家電等商品。",
    "tip_zh": "比價承諾僅適用於實體門市，不適用網購，有效期至 12 月 9 日；Everyday Rewards 會員購物可累積點數。",
    "sources": [
     {
@@ -9283,7 +9216,7 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-11-26",
+    "checked": "2026-11-29",
     "unconfirmed_zh": "整體活動的結束日未在官方頁面明確標示，請見官網。"
    },
    "added": "2026-11-26"
@@ -9461,7 +9394,7 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-11-28",
+    "checked": "2026-11-29",
     "unconfirmed_zh": "官網確認日期與開賽時間，但未直接列出 Manuka Oval 場地、票價與販售狀態。"
    },
    "added": "2026-11-28"
