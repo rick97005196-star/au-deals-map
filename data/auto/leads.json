@@ -1,20 +1,19 @@
 {
- "updated": "2026-11-29 08:51",
+ "updated": "2026-11-29 09:52",
  "note": "自動蒐集的線索（RSS），只是線索，每一筆都要到官方頁面查證。",
  "failed": [
   "rd-frugal（HTTP 404）",
   "rd-brisbane（HTTP 404）",
-  "rd-goldcoast（HTTP 404）",
-  "rd-sunshine（HTTP 429）",
-  "rd-cairns（HTTP 404）",
-  "rd-sydney（HTTP 429）",
-  "rd-melbourne（HTTP 404）",
-  "rd-perth（HTTP 429）",
-  "soperth（HTTP 415）",
+  "rd-goldcoast（HTTP 429）",
+  "rd-sunshine（HTTP 404）",
+  "rd-cairns（HTTP 429）",
+  "rd-sydney（HTTP 404）",
+  "rd-melbourne（HTTP 429）",
+  "rd-perth（HTTP 404）",
   "rd-adelaide（HTTP 404）",
   "rd-canberra（HTTP 429）",
   "rd-hobart（HTTP 404）",
-  "rd-darwin（HTTP 404）"
+  "rd-darwin（HTTP 429）"
  ],
  "leads": [
   {
@@ -274,6 +273,66 @@
    "feed": "ozb-deals",
    "region": "AU",
    "topic": "全澳優惠",
+   "title": "Breville Barista Express BES875BSS Stainless Steel $549.99 Delivered @ Costco (Membership Required)",
+   "url": "https://www.ozbargain.com.au/node/986361",
+   "date": "2026-11-29",
+   "snippet": "Old deal from April back on again at the same price https://www.ozbargain.com.au/node/955798 Not as cheap as BES870 version ($518) https://www.ozbargain.com.au/node/986177, but this one does come …",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-11-29"
+  },
+  {
+   "for": "A",
+   "feed": "ozb-deals",
+   "region": "AU",
+   "topic": "全澳優惠",
+   "title": "Flashback 1 ($1.45) and Flashback 2 ($6.65) on GOG",
+   "url": "https://www.ozbargain.com.au/node/986360",
+   "date": "2026-11-29",
+   "snippet": "Hi The classic flashback is on sale again. The sequel released recently is now also on sale. It had mixed reviews however at this price it maybe worth a go for you or cheap enough to add to your …",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-11-29"
+  },
+  {
+   "for": "A",
+   "feed": "ozb-deals",
+   "region": "AU",
+   "topic": "全澳優惠",
+   "title": "Sofar All-In-One Solar Battery, 10kw ESI inverter + 25kwh battery $4999 installed,30kwh battery +$5499 @ dodo solar",
+   "url": "https://www.ozbargain.com.au/node/986359",
+   "date": "2026-11-29",
+   "snippet": "A NEW LEVEL OF DESIGN & INNOVATION FROM SOFAR! ⚡ Introducing the brand-new SOFAR ESI 3-Phase Inverter! We're now offering Sofar battery package 10kw single phase & 3 phase inverter …",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-11-29"
+  },
+  {
+   "for": "A",
+   "feed": "ozb-deals",
+   "region": "AU",
+   "topic": "全澳優惠",
+   "title": "Windows 11 Home 64-Bit USB Retail Box - $143.20 Delivered Using Code Black20",
+   "url": "https://www.ozbargain.com.au/node/986358",
+   "date": "2026-11-29",
+   "snippet": "First time poster. This looks like a good deal for those needing a retail box version of Windows 11. Use code Black20 for an extra 20% off bringing the total to $143.20 delivered.",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-11-29"
+  },
+  {
+   "for": "B",
+   "feed": "news-1",
+   "region": "QLD",
+   "topic": "新聞：Brisbane (\"free event\" OR festival OR \"things to do\")",
+   "title": "Shake-up for Queensland screen industry body eyeing 2027 festival return - SMH.com.au",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOdVpwLTFxN2l2UWxnSUo3N0ZONkZEX2FUWFEwV1JYanhzTFQyb3djaVAwbWxGSksyZjQ1akh3bmJEU3d1ZEhmaGgtYVRnLUxETC1oS1AyZkVOLVo0YVQ4RlpOVzJnaUFwaEh2c3U0UGdMaGZGVnVlX3luT3ZMaXNydjhRVndzMmo4NnRYTjZtMGJGaFpHdGEzRTZ1aW1MeVZ3Rmc4S1UwLU9ZV25aOUpWa1htWlJVcy0wcnJhVG83bllqWDVTUVN6SlU1UHZNaGFKUkE?oc=5",
+   "date": "2026-11-29",
+   "snippet": "Shake-up for Queensland screen industry body eyeing 2027 festival return &nbsp;&nbsp; SMH.com.au",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-11-29"
+  },
+  {
+   "for": "A",
+   "feed": "ozb-deals",
+   "region": "AU",
+   "topic": "全澳優惠",
    "title": "Tefal Emotion+ Uncoated, Stainless Steel 13-Piece Cookware Set $249.99 Delivered (RRP $619.99) @ Amazon AU",
    "url": "https://www.ozbargain.com.au/node/986339",
    "date": "2026-11-28",
@@ -451,9 +510,9 @@
   },
   {
    "for": "A",
-   "feed": "ozb-deals",
+   "feed": "ozb-freebies",
    "region": "AU",
-   "topic": "全澳優惠",
+   "topic": "免費",
    "title": "ChatGPT Business Free for 1 Month (Normally $175 for 5 Seats) + 2x Usage until 31 Dec @ ChatGPT",
    "url": "https://www.ozbargain.com.au/node/986305",
    "date": "2026-11-28",
@@ -618,6 +677,18 @@
    "last_seen": "2026-11-29"
   },
   {
+   "for": "A",
+   "feed": "news-19",
+   "region": "AU",
+   "topic": "新聞：(HOYTS OR \"Event Cinemas\" OR \"Village Cinemas\" OR museum) (cheap OR free OR deal) Australia",
+   "title": "Au Lau Ward provided free health check-ups and medication to 322 Party members. - Vietnam.vn",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxON1JMSTZ3SkV0RzJhUkN2Z01iUkpVamFZQ1MtdG5ZQWhIRnlBekFVeDZCTlZady1SbXJyUUFldmdic0w5S0g2NVNyUENIZzdyVkZPMG5mLXl5MElfQS1aV2FRd0ZUM1ppMjkyUjlPSTZfQVBtNnhmSmxhMnkyZjI1ZXVXY2hkTjR5VDR2WnlDclRqdHd1?oc=5",
+   "date": "2026-11-28",
+   "snippet": "Au Lau Ward provided free health check-ups and medication to 322 Party members. &nbsp;&nbsp; Vietnam.vn",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-11-29"
+  },
+  {
    "for": "B",
    "feed": "news-2",
    "region": "QLD",
@@ -650,6 +721,30 @@
    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPS19yRnFPbFphcmw2ZS1qSTBRcEVUUkVRUmI0c2FibnZpODJxSmVCY1BKX0t5OWpJZ1VvTUVBWElOUGVaVlhYaUxxTzAycFA3LXJLdkM2cjBTdVdrdV9ZZTA2LXpVTk5Vejk2dXVjaDhKZ0dFQldDeGh0eEtrRi1GTFhjQ2dheHRMUG9VVnZHZmhJU211RW9NdTl0Z1AwMUJBWkM5SExfOGZFQUF3VGlfVUhzbk0yY0RFUGZaSFF5SU5oN2hIOHVrMWI5dF8?oc=5",
    "date": "2026-11-27",
    "snippet": "Cost-of-Living Holiday Hack: How to Get Your 2027 Return Flight Completely Free This Weekend &nbsp;&nbsp; 2NM",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-11-29"
+  },
+  {
+   "for": "A",
+   "feed": "news-19",
+   "region": "AU",
+   "topic": "新聞：(HOYTS OR \"Event Cinemas\" OR \"Village Cinemas\" OR museum) (cheap OR free OR deal) Australia",
+   "title": "The Museum of London Gets a New Life at the Heart of a Historic Former Market - Entrevue.fr",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQX1phQXRyUU5XVnhsWHFfR2dxSDNpOFVmVFlESW10RXpjY0gyWlNtNVFYM2d4SXJUOG5zNklmdTJwcHEwNERNbW8xRzB6STI3QllDYUpEbjNDTUdXVUw0cDFXSVBmYlphNzB2el9YcHBYZ3FUWjRfNElOVlRqak1hMkVBcnhZeW9UdTQ0Y0hZazhVQ3F3c25NV2FVcW1DVTZSczRDMQ?oc=5",
+   "date": "2026-11-27",
+   "snippet": "The Museum of London Gets a New Life at the Heart of a Historic Former Market &nbsp;&nbsp; Entrevue.fr",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-11-29"
+  },
+  {
+   "for": "A",
+   "feed": "news-20",
+   "region": "AU",
+   "topic": "新聞：(DFO OR \"Harbour Town\" OR \"brand outlet\" OR Uniqlo OR \"Cotton On\" OR Kathmandu OR Bonds OR \"H&M\") (sale OR outlet OR \"off\" OR members)",
+   "title": "H&M’s up to 40% off Black Friday sale is live – these are the expensive-looking dresses and coats to shop first - Cosmopolitan",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTEtudVRTdnZMYlhpMWJYeGxaYmZ2VXk2TldkT3Nfc1FPRlZld1NMS2NLYTB4VzQ3Tl9PY3J3ZWY0b1BCVEdLSXdtTFd5bmJVcHE1X3Y5eGcwUGI5alFnVDhGLXk4czZGazVSS1NFRXJZRXNnMUxxVDhrcWQxb25naWlia25vcmxaQ3c?oc=5",
+   "date": "2026-11-27",
+   "snippet": "H&M’s up to 40% off Black Friday sale is live – these are the expensive-looking dresses and coats to shop first &nbsp;&nbsp; Cosmopolitan",
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-29"
   },
@@ -1614,10 +1709,10 @@
    "last_seen": "2026-11-29"
   },
   {
-   "for": "A",
-   "feed": "news-19",
+   "for": "E",
+   "feed": "news-17",
    "region": "AU",
-   "topic": "新聞：(HOYTS OR \"Event Cinemas\" OR \"Village Cinemas\" OR museum) (cheap OR free OR deal) Australia",
+   "topic": "新聞：Australia (\"national park\" OR tourism) (free OR deal OR discount)",
    "title": "10 Best South Australia Towns For A Weekend Trip - WorldAtlas",
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVFpmbEZvT2RjejB0NHh1S2N5ZFNTdXoxZHNiNXRUY0dUTXNHR2h5cjV5enBDNzJTeUF3WnZPdzBLYmgtQ3RVNHkyWU82a0NabXZ6YWU2blpuQTdjZUh6QlJpYjMyNGgxTUhuLWwyamVFcUJkSzhBdkhWcnRoNWh3WkFQWms1V2pVWDdudzNkZHo?oc=5",
    "date": "2026-11-28",
@@ -1635,7 +1730,7 @@
    "date": "2026-11-28",
    "snippet": "Charles Angrand exhibition, from shadow to light, at the Rouen Museum of Fine Arts &nbsp;&nbsp; Arts in the City",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-11-28"
+   "last_seen": "2026-11-29"
   },
   {
    "for": "A",
@@ -3099,7 +3194,7 @@
    "date": "2026-11-27",
    "snippet": "Cost-of-Living Holiday Hack: How to Get Your 2027 Return Flight Completely Free This Weekend &nbsp;&nbsp; 4CA",
    "first_seen": "2026-11-27",
-   "last_seen": "2026-11-28"
+   "last_seen": "2026-11-29"
   },
   {
    "for": "E",
@@ -4718,102 +4813,6 @@
    "url": "https://www.ozbargain.com.au/node/985333",
    "date": "2026-11-25",
    "snippet": "Mellow 50% off Store Wide + Free Delivery + Extra 5% With Code - EXTRA5 Prices below are after the 50% off, Stock is limited Memory Foam Mattress 50% Off Includes Pillow + 1 Mattress Protector in …",
-   "first_seen": "2026-11-25",
-   "last_seen": "2026-11-25"
-  },
-  {
-   "for": "A",
-   "feed": "ozb-deals",
-   "region": "AU",
-   "topic": "全澳優惠",
-   "title": "Catan Cities & Knights Board Game Expansion (6th Edition) $34 + Delivery ($0 C&C/In-Store) @ Target",
-   "url": "https://www.ozbargain.com.au/node/985332",
-   "date": "2026-11-25",
-   "snippet": "Catan Cities & Knights Board Game Expansion at possibly an ATL as part of Target’s Black Friday sale. RRP is $69 and doesn’t seem to drop below $50 range.",
-   "first_seen": "2026-11-25",
-   "last_seen": "2026-11-25"
-  },
-  {
-   "for": "A",
-   "feed": "ozb-deals",
-   "region": "AU",
-   "topic": "全澳優惠",
-   "title": "Lexar LD5U08 8GB (1 x 8GB) DDR5 UDIMM 5600MT/s CL46 Desktop RAM $99 + Delivery ($0 VIC C&C) @ Centre Com",
-   "url": "https://www.ozbargain.com.au/node/985331",
-   "date": "2026-11-25",
-   "snippet": "I saw this pop up: Use code KULFDNOK203F and get $10 OFF on orders $90 or above! Figured it was worth a try on these DDR5 ram sticks, works for me, also works on SSDs from what I've seen …",
-   "first_seen": "2026-11-25",
-   "last_seen": "2026-11-25"
-  },
-  {
-   "for": "A",
-   "feed": "ozb-deals",
-   "region": "AU",
-   "topic": "全澳優惠",
-   "title": "9x KrisFlyer Miles on Bunnings, JB Hi-Fi and The Good Guys Gift Cards via The Kris+ App @ Singapore Airlines",
-   "url": "https://www.ozbargain.com.au/node/985329",
-   "date": "2026-11-25",
-   "snippet": "Nice deal here from Kirs+. Remember if you’re new to use the OzB referral system, or the $8 signup bonus: https://www.ozbargain.com.au/node/982552 It’s equivalent to 9x KrisFlyer miles, 5.8x …",
-   "first_seen": "2026-11-25",
-   "last_seen": "2026-11-25"
-  },
-  {
-   "for": "A",
-   "feed": "ozb-deals",
-   "region": "AU",
-   "topic": "全澳優惠",
-   "title": "[PS5] Grand Theft Auto VI (US PSN Digital Code) US$69.99 (~A$106.11) @ Loaded",
-   "url": "https://www.ozbargain.com.au/node/985328",
-   "date": "2026-11-25",
-   "snippet": "With recent confirmation that the Australian/NZ version of Grand Theft Auto VI is indeed censored, you will need to use an international version to experience the full game on Playstation. This …",
-   "first_seen": "2026-11-25",
-   "last_seen": "2026-11-25"
-  },
-  {
-   "for": "A",
-   "feed": "ozb-deals",
-   "region": "AU",
-   "topic": "全澳優惠",
-   "title": "Nokia Portable Wireless Speaker 2 - $15.30 ($13.50 eBay Plus) Delivered @ Sydney Mobiles eBay AU",
-   "url": "https://www.ozbargain.com.au/node/985327",
-   "date": "2026-11-25",
-   "snippet": "New eBay Plus Deal, 25% off with BLKF25 ($13.50). You can use BFSVE15 without eBay Plus for 15% off ($15.30) thanks life is suffering. Previous deals $15.20, $17.50, $15, $18.65 etc. Up to 22 …",
-   "first_seen": "2026-11-25",
-   "last_seen": "2026-11-25"
-  },
-  {
-   "for": "A",
-   "feed": "ozb-deals",
-   "region": "AU",
-   "topic": "全澳優惠",
-   "title": "[eBay Plus] LEGO City Classic Beach Tram 60506 $59.16 Delivered @ Pocket Shop eBay",
-   "url": "https://www.ozbargain.com.au/node/985326",
-   "date": "2026-11-25",
-   "snippet": "Part of eBay Black Friday Deals. Slightly cheaper than previous deal. Unleash endless creativity with the LEGO City Classic Beach Streetcar set, a robust build that promises hours of fun. …",
-   "first_seen": "2026-11-25",
-   "last_seen": "2026-11-25"
-  },
-  {
-   "for": "A",
-   "feed": "ozb-deals",
-   "region": "AU",
-   "topic": "全澳優惠",
-   "title": "[eBay Plus] Dyson V8 Cyclone $280.50 Delivered @ Dyson eBay",
-   "url": "https://www.ozbargain.com.au/node/985325",
-   "date": "2026-11-25",
-   "snippet": "Part of eBay Black Friday Deals. Slightly cheaper/similar price to previous deals. Note: this doesn't come with the Hair Screw Tool attachment. In the box Dyson V8 Cyclone cordless …",
-   "first_seen": "2026-11-25",
-   "last_seen": "2026-11-25"
-  },
-  {
-   "for": "A",
-   "feed": "ozb-deals",
-   "region": "AU",
-   "topic": "全澳優惠",
-   "title": "Air Canada Black Friday Sale to US & Canada (E.g. MEL to NYC from $1390) @ Air Canada",
-   "url": "https://www.ozbargain.com.au/node/985324",
-   "date": "2026-11-25",
-   "snippet": "Air Canada Black Friday Sale to US & Canada. Fares available from Melbourne, Sydney & Brisbane. The MEL-NYC is a fairly good deal from $1390 (checked for some dates in April/May 27) as long …",
    "first_seen": "2026-11-25",
    "last_seen": "2026-11-25"
   }
