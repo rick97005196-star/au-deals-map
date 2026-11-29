@@ -166,6 +166,14 @@ body.no-scroll{overflow:hidden}
 @media (max-width:640px){.lang-hero{top:22px}}
 /* 小手機：選單只留地球圖示；標籤字距縮小，兩者不重疊 */
 @media (max-width:389px){.lang-hero .lang-cur{display:none}.lang-hero summary{padding:0 8px}}
+/* 2026-11-29 各網站語言選單統一：電腦和手機都在頁首、深淺色按鈕左邊，「地球＋目前語言」框線按鈕；手機隱藏地球 */
+.nav .lang-switch,.lang-hero{display:none!important}
+.nav .lang-menu{display:block!important;margin-left:4px}
+.nav .lang-menu::before{content:none}
+.nav .lang-menu summary{height:44px;padding:0 10px;border:1px solid var(--ctl);border-radius:10px;color:var(--ink);font-weight:600}
+.nav .lang-menu summary:hover{background:var(--tint)}
+.nav .lang-menu .lang-chev{display:none}
+@media (max-width:560px){.nav .lang-menu .lang-globe{display:none}.nav .lang-menu summary{padding:0 8px}}
 @media (max-width:350px){.hero .hero-kick{letter-spacing:.04em}}
 @media (max-width:330px){.hero .hero-kick{letter-spacing:0}}
 /* 日文、韓文用各自的字型（Windows 沒有指定時會拿繁中字型顯示日文漢字）；韓文不在詞中間換行 */
