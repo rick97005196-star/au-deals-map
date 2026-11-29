@@ -7,6 +7,18 @@
     document.documentElement.dataset.theme = t;
     if (t === 'dark') document.querySelector('meta[name="theme-color"]').content = '#0E0E10'; })();
 </script>
+<script>
+  // 語言（各網站共用 ozwh-lang）：網址 ?lang= 或記住的語言和這一頁不同時，轉到對應語言的網址（繁中在根目錄，英日韓在 /en/ /ja/ /ko/）
+  (function () { try {
+    var ok = /^(zh|en|ja|ko)$/, cur = (document.documentElement.lang || 'zh').slice(0, 2), q = new URLSearchParams(location.search).get('lang'), want = null;
+    if (!ok.test(cur)) cur = 'zh';
+    document.addEventListener('click', function (e) { var a = e.target.closest && e.target.closest('a[data-lang]'); if (a) try { localStorage.setItem('ozwh-lang', a.dataset.lang); } catch (x) {} }, true);
+    if (ok.test(q)) { localStorage.setItem('ozwh-lang', q); want = q; } else { var s = localStorage.getItem('ozwh-lang'); if (ok.test(s)) want = s; }
+    if (want && want !== cur && /^https?:$/.test(location.protocol)) {
+      var u = new URL(location.href); u.pathname = (want === 'zh' ? '' : '/' + want) + (u.pathname.replace(/^\/(en|ja|ko)(?=\/|$)/, '') || '/'); u.searchParams.delete('lang'); location.replace(u.href);
+    }
+  } catch (e) {} })();
+</script>
 <style>/*__LEAFLET_CSS__*//* 2026-11-22 載入時不跳動：快速瀏覽與分類由 JS 填入，先留好位置 */
 #quick:empty{min-height:267px}
 #tabs:empty{min-height:50px}
