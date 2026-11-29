@@ -906,7 +906,7 @@ html[data-theme="dark"]{--oz-mark:rgba(255,212,92,.38)}
       <p class="fine" id="footFine"></p>
     </div>
     <div class="foot-item"><p>本站為「澳洲打工度假資訊平台」系列網站 · <a href="https://au-working-holiday.pages.dev/">瀏覽其他網站</a></p></div>
-    <div class="foot-item"><p>資料有誤或想要新功能？<a href="https://au-working-holiday.pages.dev/?from=deals#suggest">告訴我們</a>，或來信 <a href="mailto:rick97005109@gmail.com">rick97005109@gmail.com</a></p></div>
+    <div class="foot-item"><p>發現資料有誤或有功能建議？<a href="https://au-working-holiday.pages.dev/?from=deals#suggest">告訴我們</a>，或來信 <a href="mailto:rick97005109@gmail.com">rick97005109@gmail.com</a></p></div>
     <div class="foot-item">
       <h4>免責聲明</h4>
       <p>本站整理公開資訊供參考，與各品牌及主辦單位無隸屬或合作關係。所有項目雖經官方頁面查證，活動與優惠仍可能臨時異動、提前結束或依門市而異，出發或購買前請以官方公告為準。<a class="more js-disclaimer" href="disclaimer/index.html">閱讀完整免責聲明</a></p>
@@ -1126,7 +1126,7 @@ const FLAME = '<svg width="12" height="12" viewBox="0 0 24 24" fill="currentColo
 const QUICK = [
   {k:'hot',     t:TR("熱門"),       d:TR("知名品牌、大型活動與近期瀏覽最多"), set:{flag:'hot'},        test:isHot},
   {k:'weekend', t:TR("本週末"),     d:TR("週六日可參加"),         set:{when:'weekend'},              test:onWeekend},
-  {k:'free',    t:TR("免費"),       d:TR("不花錢也能參加"),   set:{free:true},                   test:it => it.free},
+  {k:'free',    t:TR("免費"),       d:TR("免費即可參加"),   set:{free:true},                   test:it => it.free},
   {k:'grocery', t:TR("超市特價"),   d:TR("每週型錄，自煮省錢"),         set:{group:'eat', cat:'grocery'}, test:it => it.category === 'grocery'},
   {k:'dining',  t:TR("餐飲與外送"), d:TR("速食 App 折扣與外送"),       set:{group:'eat', cat:'dining'},   test:it => it.category === 'dining'},
   {k:'travel',  t:TR("交通與旅遊"), d:TR("換城市、機票與車資"),     set:{group:'travel'},              test:it => it._g === 'travel'},
@@ -1738,7 +1738,7 @@ function locate(cb){
 // 顯示目前位置：只在地圖上畫一個藍點，座標留在裝置裡，不儲存、不上傳
 let hereMark;
 $('hereBtn').addEventListener('click', () => {
-  if (!map) return toast(TR("地圖還在載入，請稍候再按一次"));
+  if (!map) return toast(TR("地圖載入中，請稍候再試"));
   locate(c => {
     if (!c) return;
     const ll = [c.latitude, c.longitude];
