@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "items": [
   {
    "id": "grilld-oscar-piastri-burger-1281",
@@ -135,8 +135,8 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-11-27",
-    "unconfirmed_zh": "官網未公布週三至週五版本的起訖日期。"
+    "checked": "2026-11-30",
+    "unconfirmed_zh": "官網未公布週三至週五版本的起訖日期與年份。"
    },
    "schedule_zh": "每週三至週五",
    "hot": true
@@ -175,7 +175,7 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-11-27",
+    "checked": "2026-11-30",
     "unconfirmed_zh": "官網活動頁未列出門票價格。"
    }
   },
@@ -219,7 +219,7 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-11-27",
+    "checked": "2026-11-30",
     "unconfirmed_zh": "官網頁面無法直接開啟，票價未能確認。"
    }
   },
@@ -257,7 +257,7 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-11-27",
+    "checked": "2026-11-30",
     "unconfirmed_zh": "官方頁面無法直接開啟，2026–27 票價未能確認。"
    }
   },
@@ -311,61 +311,6 @@
    },
    "area_zh": "昆州全境",
    "hot": true
-  },
-  {
-   "id": "sa-bp-adelaide-grand-final-2026",
-   "type": "event",
-   "title": "bp Adelaide Grand Final",
-   "title_zh": "Supercars 阿德雷德總決賽",
-   "category": "sport",
-   "region": "SA",
-   "city": "Adelaide",
-   "venue": "Adelaide Street Circuit（East Parklands／Victoria Park）",
-   "lat": -34.93,
-   "lng": 138.6165,
-   "start": "2026-11-26",
-   "end": "2026-11-29",
-   "price_zh": "成人 GA A$39 起；官網列出週五 A$69、週六 A$89、週日 A$99、4 日 A$185",
-   "free": false,
-   "highlight": "Guns N' Roses 演出",
-   "summary_zh": "Supercars 年度總決賽於市區街道賽道舉行，賽後另有演唱會：11/28（六）Hilltop Hoods、Ball Park Music，11/29（日）Guns N' Roses（特別嘉賓 Airbourne）。",
-   "tip_zh": "官方票務頁表示僅週日與 4 日 GA 票含週日演唱會 GA 區入場，其他票種是否含演唱會請於購票前確認。",
-   "sources": [
-    {
-     "kind": "official",
-     "platform": "官方網站",
-     "label": "bp Adelaide Grand Final – official site",
-     "url": "https://www.adelaidegrandfinal.com.au/"
-    },
-    {
-     "kind": "official",
-     "platform": "官方網站",
-     "label": "bp Adelaide Grand Final – Tickets",
-     "url": "https://adelaidegrandfinal.com.au/tickets"
-    },
-    {
-     "kind": "official",
-     "platform": "官方網站",
-     "label": "Supercars – 2026 Adelaide Grand Final track schedule",
-     "url": "https://www.supercars.com/news/supercars-news-2026-adelaide-grand-final-track-schedule-revealed-times-racing-super2-series-finals-supports"
-    },
-    {
-     "kind": "social",
-     "platform": "Instagram",
-     "label": "@adl.gf on Instagram",
-     "url": "https://www.instagram.com/adl.gf"
-    },
-    {
-     "kind": "social",
-     "platform": "TikTok",
-     "label": "@adlgf on TikTok",
-     "url": "https://www.tiktok.com/@adlgf"
-    }
-   ],
-   "verified": {
-    "status": "verified",
-    "checked": "2026-11-26"
-   }
   },
   {
    "id": "sa-adelaide-metro-free-city-connector-tram",
@@ -429,7 +374,7 @@
    "free": true,
    "highlight": "免費",
    "summary_zh": "大達爾文地區（Darwin、Casuarina、Palmerston）及 Alice Springs 的公營公車目前免費搭乘；NT 政府公告免費期間延長至 2027 年 1 月，之後將恢復收費。",
-   "tip_zh": "免費期間預計至 2027 年 1 月 24 日，之後可能恢復收費，出發前請查閱 nt.gov.au 公告。",
+   "tip_zh": "免費期間至 2027 年 1 月 24 日末班車止，1 月 25 日起恢復收費（單程 3 小時內 A$1）；出發前請查閱 nt.gov.au 公告。",
    "sources": [
     {
      "kind": "official",
@@ -440,7 +385,7 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-11-27",
+    "checked": "2026-11-30",
     "unconfirmed_zh": "官方頁面無法直接開啟，免費期限依搜尋結果摘要，出發前請再確認。"
    },
    "area_zh": "達爾文、Alice Springs",
@@ -662,56 +607,6 @@
     "checked": "2026-11-26"
    },
    "area_zh": "坎培拉全區"
-  },
-  {
-   "id": "queenscliff-music-festival-2026",
-   "type": "event",
-   "title": "Queenscliff Music Festival 2026",
-   "title_zh": "Queenscliff 海濱音樂節",
-   "category": "music",
-   "region": "VIC",
-   "city": "Queenscliff",
-   "venue": "Princess Park, Queenscliff",
-   "lat": -38.269,
-   "lng": 144.6615,
-   "start": "2026-11-27",
-   "end": "2026-11-29",
-   "price_zh": "三日票成人 A$339；單日成人 A$125–175（含手續費與 GST）",
-   "free": false,
-   "highlight": "海濱音樂節",
-   "summary_zh": "Bellarine 半島海濱小鎮 Queenscliff 的年度音樂節，11 月 27 日至 29 日舉行，陣容包括 Baker Boy、Kate Miller-Heidke、Matt Corby 等。",
-   "tip_zh": "售票頁列出的票價已含手續費與 GST，票價與供應情形請見官網售票頁。",
-   "sources": [
-    {
-     "kind": "official",
-     "platform": "官方網站",
-     "label": "Queenscliff Music Festival – official site",
-     "url": "https://www.qmf.net.au/"
-    },
-    {
-     "kind": "official",
-     "platform": "官方網站",
-     "label": "Queenscliff Music Festival – Tickets",
-     "url": "https://www.qmf.net.au/tickets"
-    },
-    {
-     "kind": "social",
-     "platform": "Instagram",
-     "label": "@queenscliff_music_festival on Instagram",
-     "url": "https://www.instagram.com/queenscliff_music_festival/"
-    },
-    {
-     "kind": "news",
-     "platform": "新聞",
-     "label": "Moshtix – Queenscliff Music Festival returns in November 2026",
-     "url": "https://cdn.moshtix.com.au/v2/news/queenscliff-music-festival-returns-in-november-2026/11432"
-    }
-   ],
-   "verified": {
-    "status": "partial",
-    "checked": "2026-11-27",
-    "unconfirmed_zh": "官網售票頁未明列場地與日期，僅見於搜尋結果。"
-   }
   },
   {
    "id": "twilight-food-market-perth-2026",
@@ -953,7 +848,7 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-11-27",
+    "checked": "2026-11-30",
     "unconfirmed_zh": "官網未標示優惠年份與起訖日期，僅寫「限時」。"
    },
    "added": "2026-10-10",
@@ -1098,8 +993,8 @@
    "price_zh": "免費",
    "free": true,
    "highlight": "免費導覽・志工帶領",
-   "summary_zh": "Adelaide Greeters 由志工導覽員帶領市區導覽，約 3 小時、最多 6 人，預約頁列為免費；平日於阿德雷德遊客中心（25 Pirie Street）集合，週末場次於 Rundle Mall 的 Beehive Corner 集合。",
-   "tip_zh": "須透過預約頁事先預約；平日與週末集合地點不同，預約時請確認。",
+   "summary_zh": "Adelaide Greeters 由志工導覽員帶領市區導覽，約 3 小時，預約頁列為免費；平日於阿德雷德遊客中心（25 Pirie Street）集合，另設週末場次。",
+   "tip_zh": "須透過預約頁事先預約；平日與週末場次分開預約，集合地點請於預約時確認。",
    "sources": [
     {
      "kind": "official",
@@ -1128,8 +1023,8 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-11-27",
-    "unconfirmed_zh": "官網未列出 2026 年場次日期，免費與時長未能於官方頁面確認。"
+    "checked": "2026-11-30",
+    "unconfirmed_zh": "官網未列出 2026 年場次日期，週末集合地點與每團人數未能於官方頁面確認。"
    },
    "added": "2026-10-10",
    "schedule_zh": null
@@ -1919,7 +1814,7 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-11-27",
+    "checked": "2026-11-30",
     "unconfirmed_zh": "官方頁面未列營業時間與年底休市日期。"
    },
    "added": "2026-10-15"
@@ -1959,49 +1854,10 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-11-27",
-    "unconfirmed_zh": "Carriageworks 官網未列票價與展期，取自新聞稿與搜尋結果。"
+    "checked": "2026-11-30",
+    "unconfirmed_zh": "Carriageworks 官網常見問題頁未列票價與展期，取自搜尋結果。"
    },
    "added": "2026-10-15"
-  },
-  {
-   "id": "springfest-ballarat-market-sunday-2026",
-   "type": "event",
-   "title": "SpringFest Ballarat Market Sunday",
-   "title_zh": "巴拉瑞特春季市集（週日）",
-   "category": "market",
-   "region": "VIC",
-   "city": "Ballarat",
-   "venue": "Gardens Precinct, Wendouree Parade（Lake Wendouree）",
-   "lat": -37.5585,
-   "lng": 143.844,
-   "start": "2026-11-29",
-   "end": "2026-11-29",
-   "price_zh": "請見官網",
-   "free": false,
-   "highlight": "湖畔市集",
-   "summary_zh": "巴拉瑞特 Lake Wendouree 湖畔的春季市集，2026 年 11 月 29 日上午 10 點至下午 4 點舉辦，適合週末逛市集與散步。",
-   "tip_zh": null,
-   "sources": [
-    {
-     "kind": "official",
-     "platform": "官方網站",
-     "label": "SpringFest Ballarat – Market Sunday",
-     "url": "https://ballaratspringfest.com.au/about/market-sunday/"
-    },
-    {
-     "kind": "official",
-     "platform": "官方網站",
-     "label": "Visit Ballarat – SpringFest Market Sunday",
-     "url": "https://www.visitballarat.com.au/whats-on/springfest-ballarat-market-sunday"
-    }
-   ],
-   "verified": {
-    "status": "partial",
-    "checked": "2026-11-29",
-    "unconfirmed_zh": "官方頁面未載明是否免費入場。"
-   },
-   "added": "2026-10-16"
   },
   {
    "id": "qpac-the-lion-king-2026",
@@ -2131,7 +1987,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-11-27"
+    "checked": "2026-11-30"
    },
    "added": "2026-10-18"
   },
@@ -2164,50 +2020,9 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-11-29"
+    "checked": "2026-11-30"
    },
    "added": "2026-10-18"
-  },
-  {
-   "id": "powerhouse-parramatta-opening-2026",
-   "type": "event",
-   "title": "Powerhouse Parramatta Opening Festival",
-   "title_zh": "Powerhouse Parramatta 開幕節",
-   "category": "arts",
-   "region": "NSW",
-   "city": "Parramatta",
-   "venue": "Powerhouse Parramatta",
-   "lat": -33.8123,
-   "lng": 151.0036,
-   "area_zh": null,
-   "start": "2026-11-07",
-   "end": "2026-11-29",
-   "schedule_zh": "開幕節期間週一至週三 10:00–17:00；週四至週日營業至 21:00",
-   "price_zh": "博物館與多數展覽免費入場；未滿 16 歲免費參觀所有展覽；部分節目需購票，請見官網",
-   "free": false,
-   "highlight": "2026 年 11 月開幕",
-   "summary_zh": "Powerhouse Parramatta 新館已於 2026 年 11 月 7 日開幕，首批開幕展覽共五項，《The Mall》為其中之一。開幕節期間為 11 月 7 日至 29 日，約 65% 的節目為免費活動。",
-   "tip_zh": "開幕節期間每日開放，週四至週日開放至晚間 9 點；節目與購票方式請見官網節目表。",
-   "sources": [
-    {
-     "kind": "official",
-     "platform": "官方網站",
-     "label": "Powerhouse – Powerhouse Parramatta opening date revealed",
-     "url": "https://powerhouse.com.au/about/media/powerhouse-parramatta-opening-date-revealed"
-    },
-    {
-     "kind": "official",
-     "platform": "官方網站",
-     "label": "Powerhouse – Powerhouse Parramatta opening festival program",
-     "url": "https://powerhouse.com.au/about/media/powerhouse-parramatta-opening-festival-program"
-    }
-   ],
-   "verified": {
-    "status": "verified",
-    "checked": "2026-11-28"
-   },
-   "added": "2026-10-22",
-   "lead": "其他"
   },
   {
    "id": "gyg-gomex-rewards-free-medium-fries-2026",
@@ -2345,7 +2160,7 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-11-27",
+    "checked": "2026-11-30",
     "unconfirmed_zh": "官網僅列「From $0」，未明文寫入場免費。"
    },
    "added": "2026-10-24"
@@ -2418,77 +2233,6 @@
    "verified": {
     "status": "verified",
     "checked": "2026-11-26"
-   },
-   "added": "2026-10-28"
-  },
-  {
-   "id": "gold-coast-mayors-christmas-carols-2026",
-   "type": "event",
-   "title": "Mayor's Christmas Carols",
-   "title_zh": "黃金海岸市長聖誕頌歌",
-   "category": "festival",
-   "region": "QLD",
-   "city": "Surfers Paradise",
-   "venue": "HOTA Outdoor Stage and HOTA Parklands",
-   "lat": -28.0017,
-   "lng": 153.4147,
-   "start": "2026-11-28",
-   "end": "2026-11-29",
-   "schedule_zh": "18:00–20:30",
-   "price_zh": "免費",
-   "free": true,
-   "highlight": "免費・2 晚",
-   "summary_zh": "聖誕音樂會，由 Samantha Jade 與 DJ Havana Brown 領銜，結尾有煙火。官方表示戶外舞台門票已售完，HOTA Parklands 於 16:00 起設有大螢幕放映、餐車與免費摩天輪。",
-   "tip_zh": "舞台票已售完，可於 16:00 起前往 HOTA Parklands 觀看大螢幕放映。",
-   "sources": [
-    {
-     "kind": "official",
-     "platform": "官方網站",
-     "label": "What's On Gold Coast – Mayor's Christmas Carols",
-     "url": "https://www.whatsongoldcoast.au/All-events/Mayors-Christmas-Carols"
-    }
-   ],
-   "verified": {
-    "status": "verified",
-    "checked": "2026-11-28"
-   },
-   "added": "2026-10-28"
-  },
-  {
-   "id": "sa-semaphore-street-fair-2026",
-   "type": "event",
-   "title": "Ray White Semaphore Street Fair 2026",
-   "title_zh": "Semaphore 海濱街頭市集",
-   "category": "market",
-   "region": "SA",
-   "city": "Semaphore",
-   "venue": "Semaphore Foreshore & Semaphore Road",
-   "lat": -34.8397,
-   "lng": 138.4813,
-   "start": "2026-11-29",
-   "end": "2026-11-29",
-   "price_zh": "免費入場",
-   "free": true,
-   "highlight": "免費・單日",
-   "summary_zh": "阿德雷德 Semaphore 海濱的街頭市集，於 Semaphore Foreshore 與 Semaphore Road 舉行，時間為上午 10 時至下午 5 時，免費入場。",
-   "tip_zh": "活動細節以官網公告為準。",
-   "sources": [
-    {
-     "kind": "official",
-     "platform": "官方網站",
-     "label": "Semaphore Street Fair 2026",
-     "url": "https://semaphorestreetfair.com.au"
-    },
-    {
-     "kind": "community",
-     "platform": "社群",
-     "label": "Only Adelaide – Semaphore Street Fair 2026",
-     "url": "https://www.onlyoz.com.au/adelaide/semaphore-street-fair"
-    }
-   ],
-   "verified": {
-    "status": "verified",
-    "checked": "2026-11-29"
    },
    "added": "2026-10-28"
   },
@@ -2619,7 +2363,7 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-11-27",
+    "checked": "2026-11-30",
     "unconfirmed_zh": "官網未標示優惠起始日與年份。"
    },
    "added": "2026-10-31"
@@ -2751,7 +2495,7 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-11-27",
+    "checked": "2026-11-30",
     "unconfirmed_zh": "官網未標示優惠年份，票價依季節與需求變動。"
    },
    "added": "2026-10-31"
@@ -2781,39 +2525,6 @@
      "platform": "官方網站",
      "label": "City of Gold Coast What's On – HOTA Farmers and Artisan Market",
      "url": "https://www.whatsongoldcoast.au/All-events/HOTA-Farmers-and-Artisan-Market-60deb811cdcec11c46c40065"
-    }
-   ],
-   "verified": {
-    "status": "verified",
-    "checked": "2026-11-28"
-   },
-   "added": "2026-10-31"
-  },
-  {
-   "id": "perth-lester-prize-portraiture-2026",
-   "type": "event",
-   "title": "The Lester Prize for Portraiture 2026 Main Awards",
-   "title_zh": "Lester 肖像獎 2026 免費展覽",
-   "category": "arts",
-   "region": "WA",
-   "city": "Perth",
-   "venue": "WA Museum Boola Bardip",
-   "lat": -31.949,
-   "lng": 115.8604,
-   "start": "2026-10-10",
-   "end": "2026-11-29",
-   "schedule_zh": "每日 8:30–17:00",
-   "price_zh": "免費入場",
-   "free": true,
-   "highlight": "免費展覽・至 11/29",
-   "summary_zh": "展出 40 位入圍藝術家的當代澳洲肖像作品，獎金總額逾 A$140,000，地點位於伯斯文化中心的 WA Museum Boola Bardip。",
-   "tip_zh": "位於 Northbridge 的 Perth Cultural Centre，免費入場。",
-   "sources": [
-    {
-     "kind": "official",
-     "platform": "官方網站",
-     "label": "Visit Perth – Lester Prize 2026 Main Awards",
-     "url": "https://visitperth.com/events/the-lester-prize-for-portraiture-2026-main-awards/"
     }
    ],
    "verified": {
@@ -2938,39 +2649,6 @@
    "added": "2026-10-31"
   },
   {
-   "id": "npws-south-head-tunnels-tour-2026-11",
-   "type": "event",
-   "title": "South Head tunnels tour",
-   "title_zh": "雪梨 South Head 隧道導覽",
-   "category": "travel",
-   "region": "NSW",
-   "city": "Sydney",
-   "venue": "Hornby Lighthouse, South Head, Sydney Harbour National Park",
-   "lat": -33.8426,
-   "lng": 151.2808,
-   "start": "2026-11-08",
-   "end": "2026-11-29",
-   "schedule_zh": "11 月 8 日與 29 日，10:30、11:30、12:30 三個場次",
-   "price_zh": "成人 A$25／優待 A$21",
-   "free": false,
-   "highlight": "國家公園導覽",
-   "summary_zh": "由 NPWS 帶領參觀 South Head 的歷史軍事隧道，全程步行約 1.8 公里，每場約 45 分鐘，適合 16 歲以上。",
-   "tip_zh": "必須事先訂位，可線上或致電 1300 072 757；請穿著好走的鞋並自備手電筒。",
-   "sources": [
-    {
-     "kind": "official",
-     "platform": "官方網站",
-     "label": "NSW National Parks – South Head tunnels tour",
-     "url": "https://www.nationalparks.nsw.gov.au/things-to-do/guided-tours/south-head-tunnels-tour"
-    }
-   ],
-   "verified": {
-    "status": "verified",
-    "checked": "2026-11-25"
-   },
-   "added": "2026-10-31"
-  },
-  {
    "id": "npws-smoky-cape-lighthouse-tour-2026-11",
    "type": "event",
    "title": "Smoky Cape Lighthouse tour",
@@ -3020,7 +2698,7 @@
    "price_zh": "成人 A$25／優待 A$21",
    "free": false,
    "highlight": "原住民文化導覽",
-   "summary_zh": "在 Sea Acres 國家公園內，由原住民導覽員介紹當地文化，約 1 小時 30 分鐘。",
+   "summary_zh": "Sea Acres Rainforest Centre 舉辦的原住民文化導覽，約 1 小時 30 分鐘，每週五場次，須事先預約。",
    "tip_zh": "需事先訂位，請於 9:45 前抵達集合。",
    "sources": [
     {
@@ -3032,7 +2710,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-11-27"
+    "checked": "2026-11-30"
    },
    "added": "2026-10-31"
   },
@@ -3124,12 +2802,12 @@
    "lat": null,
    "lng": null,
    "start": "2026-11-03",
-   "end": "2026-11-30",
+   "end": "2027-01-06",
    "price_zh": "A$13／28 天（前三次續約）；之後 A$45",
    "free": false,
    "highlight": "首三期 A$13・預付",
-   "summary_zh": "amaysim 官網列出 28 天效期 95GB 預付方案，前三次續約為 A$13，並附免費 Number Link，之後為 A$45。預付制，不需綁約。",
-   "tip_zh": "實際條款與適用對象請以官網方案頁為準。",
+   "summary_zh": "amaysim 官網列出 28 天效期 95GB 預付方案，加贈 30GB（共 125GB），前三次續約為 A$13，之後為 A$45，附 Number Link。官網標示僅限新申辦的線上服務。",
+   "tip_zh": "優惠僅限線上新申辦，官網標示 1 月 6 日截止，實際條款請以官網方案頁為準。",
    "sources": [
     {
      "kind": "official",
@@ -3139,9 +2817,8 @@
     }
    ],
    "verified": {
-    "status": "partial",
-    "checked": "2026-11-27",
-    "unconfirmed_zh": "官網首頁未明確標示此方案的優惠結束日期與僅限線上新啟用。"
+    "status": "verified",
+    "checked": "2026-11-30"
    },
    "added": "2026-11-03"
   },
@@ -3234,11 +2911,11 @@
    "lat": -27.4858,
    "lng": 153.0381,
    "start": "2026-12-15",
-   "end": "2026-12-28",
+   "end": "2027-01-17",
    "price_zh": "成人票 A$29 起（Ticketek 售票）",
    "free": false,
    "highlight": "Gabba 主場賽事",
-   "summary_zh": "Big Bash League 第 16 季，Brisbane Heat 在 The Gabba 的主場賽程包含 12 月 15 日對 Sydney Sixers、12 月 28 日對 Adelaide Strikers。",
+   "summary_zh": "Big Bash League 第 16 季，Brisbane Heat 在 The Gabba 共 5 場主場：12 月 15 日對 Sydney Sixers、12 月 28 日對 Adelaide Strikers、1 月 1 日對 Hobart Hurricanes、1 月 8 日對 Perth Scorchers、1 月 17 日對 Sydney Thunder。",
    "tip_zh": "經 Ticketek 購票；12/15 場次 Gabba 官網列為 16:45 開門、18:15 開賽，可搭火車或巴士到 Woolloongabba。",
    "sources": [
     {
@@ -3262,7 +2939,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-11-23"
+    "checked": "2026-11-30"
    },
    "added": "2026-11-03"
   },
@@ -3425,7 +3102,7 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-11-27",
+    "checked": "2026-11-30",
     "unconfirmed_zh": "官網未明確標示入場是否免費。"
    },
    "added": "2026-10-31"
@@ -3498,7 +3175,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-11-23"
+    "checked": "2026-11-30"
    },
    "added": "2026-10-31"
   },
@@ -3531,7 +3208,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-11-29"
+    "checked": "2026-11-30"
    },
    "added": "2026-10-31"
   },
@@ -3709,7 +3386,7 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-11-27",
+    "checked": "2026-11-30",
     "unconfirmed_zh": "官網未標示 2026 年具體活動日期，僅確認「最高 70% 折扣」標示。"
    },
    "added": "2026-11-03"
@@ -3861,11 +3538,11 @@
    "start": "2026-11-03",
    "end": null,
    "schedule_zh": "限時優惠，品項不定期更換",
-   "price_zh": "指定 Kathmandu 品牌商品 30%–50% 折扣；Out There Rewards 會員單筆滿 A$300 折 A$50、滿 A$500 折 A$100",
+   "price_zh": "指定 Kathmandu 品牌商品 30%–50% 折扣",
    "free": false,
    "highlight": "黑色星期五・戶外裝備",
-   "summary_zh": "戶外用品品牌 Kathmandu 官網標示黑色星期五特賣，指定 Kathmandu 品牌商品 30%–50% 折扣；Out There Rewards 會員登入後，單筆消費滿 A$300 可折 A$50，滿 A$500 可折 A$100。",
-   "tip_zh": "折扣不含 XT Series、清倉商品、禮品卡與備品，庫存售完為止；會員折扣須自 Offers Tray 領取，每筆交易限用一次。",
+   "summary_zh": "戶外用品品牌 Kathmandu 官網標示黑色星期五特賣，指定款式與顏色的 Kathmandu 品牌商品享 30%–50% 折扣，限時供應。",
+   "tip_zh": "折扣不含 XT Series、The Inspired Unemployed 系列、清倉商品、禮品卡與備品，不可與其他優惠併用，售完為止。",
    "sources": [
     {
      "kind": "official",
@@ -3876,7 +3553,7 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-11-27",
+    "checked": "2026-11-30",
     "unconfirmed_zh": "官網只寫「限時」與「售完為止」，未公布特賣結束日期。"
    },
    "added": "2026-11-03"
@@ -3986,45 +3663,6 @@
    "added": "2026-11-04"
   },
   {
-   "id": "flicks-fireworks-surfers-paradise-2026-11",
-   "type": "event",
-   "title": "Flicks & Fireworks, Surfers Paradise",
-   "title_zh": "Surfers 海灘露天電影與煙火",
-   "category": "entertainment",
-   "region": "QLD",
-   "city": "Gold Coast",
-   "venue": "Surfers Paradise 海灘（Surfers Paradise 招牌旁，2 Esplanade）",
-   "lat": -28.0023,
-   "lng": 153.4298,
-   "start": "2026-11-29",
-   "end": "2026-11-29",
-   "schedule_zh": "週日 19:00–21:30（另有 12/27）",
-   "price_zh": "免費入場",
-   "free": true,
-   "highlight": "免費・海灘電影",
-   "summary_zh": "黃金海岸 Surfers Paradise 海灘的露天電影，2026 年於 11 月 29 日與 12 月 27 日舉行，19:00 開演，20:00 在海面上施放煙火，煙火期間短暫中場休息，免費入場。",
-   "tip_zh": "建議自備野餐墊或矮背椅並提早到場；天候與活動異動請見主辦單位公告。",
-   "sources": [
-    {
-     "kind": "official",
-     "platform": "官方網站",
-     "label": "What's On Gold Coast – Flicks & Fireworks, Surfers Paradise",
-     "url": "https://www.whatsongoldcoast.au/All-events/Flicks-and-Fireworks"
-    },
-    {
-     "kind": "community",
-     "platform": "社群",
-     "label": "Brisbane Kids – Flicks & Fireworks Surfers Paradise 29 Nov",
-     "url": "https://brisbanekids.com.au/event/flicks-fireworks-surfers-paradise/2026-11-29/"
-    }
-   ],
-   "verified": {
-    "status": "verified",
-    "checked": "2026-11-29"
-   },
-   "added": "2026-11-04"
-  },
-  {
    "id": "ministry-of-sound-summer-dance-festival-hota-2026",
    "type": "event",
    "title": "Ministry of Sound Summer Dance Festival",
@@ -4053,7 +3691,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-11-25"
+    "checked": "2026-11-30"
    },
    "added": "2026-11-04"
   },
@@ -4082,44 +3720,6 @@
      "platform": "官方網站",
      "label": "Adelaide Carols by Candlelight",
      "url": "https://adelaidecarols.com.au"
-    }
-   ],
-   "verified": {
-    "status": "verified",
-    "checked": "2026-11-26"
-   },
-   "added": "2026-11-04"
-  },
-  {
-   "id": "el-jannah-10-charcoal-chicken-2026",
-   "type": "deal",
-   "title": "El Jannah – $10 Charcoal Chicken with $25 Spend (code FEEDME10)",
-   "title_zh": "El Jannah 消費 A$25 加購炭烤全雞 A$10",
-   "category": "dining",
-   "region": "AU",
-   "city": null,
-   "venue": null,
-   "lat": null,
-   "lng": null,
-   "start": "2026-11-02",
-   "end": "2026-11-29",
-   "price_zh": "A$25 消費加購炭烤全雞與中份 toum 共 A$10",
-   "free": false,
-   "highlight": "加購優惠",
-   "summary_zh": "El Jannah 官網公布，優惠至 11 月 29 日止，消費滿 A$25 可加購一份炭烤全雞與中份 toum 蒜醬，加購價 A$10；官網首頁標示優惠碼 FEEDME10。",
-   "tip_zh": "官網未列出適用分店與完整條款（金額旁有星號），下單前請確認。",
-   "sources": [
-    {
-     "kind": "official",
-     "platform": "官方網站",
-     "label": "El Jannah – homepage offer",
-     "url": "https://www.eljannah.com.au/"
-    },
-    {
-     "kind": "community",
-     "platform": "OzBargain",
-     "label": "$10 Charcoal Chicken with $25 Spend @ El Jannah",
-     "url": "https://www.ozbargain.com.au/node/981345"
     }
    ],
    "verified": {
@@ -4413,47 +4013,8 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-11-27",
+    "checked": "2026-11-30",
     "unconfirmed_zh": "官網未列出票價與 Brisbane 場次專屬陣容。"
-   },
-   "added": "2026-11-05"
-  },
-  {
-   "id": "handmade-market-canberra-summer-2026",
-   "type": "event",
-   "title": "Handmade Market Canberra – Summer",
-   "title_zh": "坎培拉 Handmade 手作市集（夏季）",
-   "category": "market",
-   "region": "ACT",
-   "city": "Canberra",
-   "venue": "Exhibition Park in Canberra (EPIC), Lyneham",
-   "lat": -35.2497,
-   "lng": 149.1403,
-   "start": "2026-11-27",
-   "end": "2026-11-29",
-   "schedule_zh": "週五 17:00–21:00；週六、週日 10:00–16:00",
-   "price_zh": "免費入場",
-   "free": true,
-   "highlight": "免費・3 天",
-   "summary_zh": "在 EPIC 三座展館舉行的手作與設計市集，免費入場，現場有慈善團體接受自由捐款。",
-   "tip_zh": "輕軌 EPIC 站就在入口外，另有免費停車位。",
-   "sources": [
-    {
-     "kind": "official",
-     "platform": "官方網站",
-     "label": "Visit Canberra – Handmade Market Canberra Summer",
-     "url": "https://visitcanberra.com.au/events/65b99f0ef661619412e2d379/handmade-market-canberra-summer"
-    },
-    {
-     "kind": "official",
-     "platform": "官方網站",
-     "label": "Handmade Canberra – Visiting the market",
-     "url": "https://handmadecanberra.com.au/visiting-the-market/"
-    }
-   ],
-   "verified": {
-    "status": "verified",
-    "checked": "2026-11-27"
    },
    "added": "2026-11-05"
   },
@@ -4596,7 +4157,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-11-29"
+    "checked": "2026-11-30"
    },
    "added": "2026-11-06"
   },
@@ -4715,7 +4276,7 @@
    "price_zh": "免費（需預約）",
    "free": true,
    "highlight": "免費・志工導覽",
-   "summary_zh": "由志工導覽員帶領，約 90 分鐘、2.5 公里的南岸公園歷史與地標步行導覽，涵蓋 Expo 88 與 2011 年洪水的故事。",
+   "summary_zh": "由志工導覽員帶領，約 90 分鐘、2.5 公里的南岸公園步行導覽，須事先預約。",
    "tip_zh": "名額有限，需透過官網連結的 Eventbrite 預約；集合點在 Stanley Street Plaza 的遊客資訊中心。",
    "sources": [
     {
@@ -4727,7 +4288,7 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-11-27",
+    "checked": "2026-11-30",
     "unconfirmed_zh": "官網對導覽開放日描述不一致（每日或週一、二、五、六、日）。"
    },
    "added": "2026-11-06"
@@ -4981,12 +4542,12 @@
    "lng": 153.0702,
    "start": "2026-11-27",
    "end": "2027-01-03",
-   "schedule_zh": "每週五、週六 16:00–22:00，週日 16:00–21:00；聖誕活動期間 11/27 起至 1/3，12/26 與 1/1 亦營業，其餘日期請見官網",
+   "schedule_zh": "每週五、六 16:00–22:00，週日 16:00–21:00，至 12/20；12/21 起僅 12/26 與 1/1 營業",
    "price_zh": "入場費 A$6（未滿 13 歲免費），採浮動定價",
    "free": false,
    "highlight": "60 多個美食攤位",
    "summary_zh": "布里斯本河畔的夜間美食園區，官網列出 60 多個微型廚房、酒吧與體驗，以及 4 個現場音樂舞台。",
-   "tip_zh": "票價採浮動定價，出發前請先查官網；12 月 25 日是否營業官網未列，請先確認。",
+   "tip_zh": "票價採浮動定價，出發前請先查官網；12/21 至 1/3 除 12/26 與 1/1 外的營業狀況請先確認。",
    "sources": [
     {
      "kind": "official",
@@ -4997,8 +4558,8 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-11-27",
-    "unconfirmed_zh": "官網未列出完整營業日曆與聖誕節當日是否營業。"
+    "checked": "2026-11-30",
+    "unconfirmed_zh": "官網未列出完整營業日曆。"
    },
    "added": "2026-11-07"
   },
@@ -5036,7 +4597,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-11-29"
+    "checked": "2026-11-30"
    },
    "added": "2026-11-07"
   },
@@ -5130,7 +4691,7 @@
    "free": false,
    "highlight": "週末固定市集",
    "summary_zh": "Rapid Creek Markets 官網與 Top End 觀光局皆列出每週六、日 7:00 至 14:00 營業，地址為 48 Trower Road。",
-   "tip_zh": "官網留有疫情暫停公告，出發前可先電話確認營業，電話 (08) 8948 4866。",
+   "tip_zh": "官網仍留有 2020 年的疫情暫停公告，出發前可電話確認營業，電話 (08) 8948 4866。",
    "sources": [
     {
      "kind": "official",
@@ -5147,8 +4708,8 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-11-27",
-    "unconfirmed_zh": "官網仍留有疫情暫停公告，營業狀況請電話確認。"
+    "checked": "2026-11-30",
+    "unconfirmed_zh": "官網留有 2020 年的疫情公告，未見 2026 年營業聲明，營業狀況請電話確認。"
    },
    "added": "2026-11-07"
   },
@@ -5212,7 +4773,7 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-11-27",
+    "checked": "2026-11-30",
     "unconfirmed_zh": "官方未列結束日期，也未明確標示適用門市或線上。"
    },
    "added": "2026-11-08"
@@ -5345,7 +4906,7 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-11-27",
+    "checked": "2026-11-30",
     "unconfirmed_zh": "官網未列出票價。"
    },
    "added": "2026-11-08"
@@ -5368,7 +4929,7 @@
    "free": true,
    "highlight": "免費・週六音樂會",
    "summary_zh": "City of Melville 主辦的 2026 至 2027 夏季戶外音樂會系列，11 月至隔年 3 月共 10 場，於週六 17:00–19:00 在市內各公園舉行，免費入場，無須報名。",
-   "tip_zh": "每場地點不同，約 16:30 開放入場，出發前請查官網場次表。",
+   "tip_zh": "每場地點不同，官網建議 16:30 前抵達並自備野餐墊，出發前請查官網場次表。",
    "sources": [
     {
      "kind": "official",
@@ -5384,9 +4945,8 @@
     }
    ],
    "verified": {
-    "status": "partial",
-    "checked": "2026-11-27",
-    "unconfirmed_zh": "官網僅列 12 月 5、19 日與 1 月 16 日確切日期，其餘場次日期未列。"
+    "status": "verified",
+    "checked": "2026-11-30"
    },
    "added": "2026-11-08"
   },
@@ -5515,7 +5075,7 @@
    "price_zh": "免費入場",
    "free": true,
    "highlight": "免費・海灘聖誕音樂會",
-   "summary_zh": "陽光海岸 Kings Beach 露天劇場的聖誕頌歌活動，由 Caloundra RSL 主辦，舞台節目延續至傍晚，入場免費。",
+   "summary_zh": "陽光海岸 Kings Beach 露天劇場的聖誕頌歌活動，由 Caloundra RSL 主辦，節目延續至入夜後，入場免費。",
    "tip_zh": "官網未列開始時間，出發前請向主辦單位確認。",
    "sources": [
     {
@@ -5527,8 +5087,8 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-11-27",
-    "unconfirmed_zh": "官網未列開始時間。"
+    "checked": "2026-11-30",
+    "unconfirmed_zh": "官網未列開始與結束時間。"
    },
    "added": "2026-11-10"
   },
@@ -5604,8 +5164,9 @@
     }
    ],
    "verified": {
-    "status": "verified",
-    "checked": "2026-11-29"
+    "status": "partial",
+    "checked": "2026-11-30",
+    "unconfirmed_zh": "官網未列各場次票價。"
    },
    "added": "2026-11-10"
   },
@@ -5671,7 +5232,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-11-25"
+    "checked": "2026-11-30"
    },
    "added": "2026-11-10"
   },
@@ -6177,70 +5738,6 @@
    "added": "2026-11-13"
   },
   {
-   "id": "macpac-bendigo-opening-sale-2026",
-   "type": "deal",
-   "title": "Macpac Bendigo Opening Offers",
-   "title_zh": "Macpac Bendigo 新店開幕特價",
-   "category": "shopping",
-   "region": "VIC",
-   "city": "Bendigo",
-   "venue": "Macpac Bendigo",
-   "lat": -36.757,
-   "lng": 144.2794,
-   "start": "2026-11-13",
-   "end": "2026-11-29",
-   "price_zh": "Macpac 商品最高 5 折",
-   "free": false,
-   "highlight": "開幕特價",
-   "summary_zh": "Macpac Bendigo 新店開幕優惠至 2026 年 11 月 29 日：自有品牌服飾與裝備最高 5 折、鞋類最高 7 折，非自有品牌 8 折。11 月 21 日另有限量贈品。",
-   "tip_zh": "僅限該門市；官方頁面未列開始日，贈品數量有限。",
-   "sources": [
-    {
-     "kind": "official",
-     "platform": "官方網站",
-     "label": "Macpac – Promotions Terms and Conditions",
-     "url": "https://www.macpac.com.au/promotions-terms-and-conditions.html"
-    }
-   ],
-   "verified": {
-    "status": "verified",
-    "checked": "2026-11-27"
-   },
-   "added": "2026-11-13"
-  },
-  {
-   "id": "macpac-noarlunga-opening-sale-2026",
-   "type": "deal",
-   "title": "Macpac Noarlunga Opening Offers",
-   "title_zh": "Macpac Noarlunga 新店開幕特價",
-   "category": "shopping",
-   "region": "SA",
-   "city": "Adelaide",
-   "venue": "Macpac Noarlunga",
-   "lat": -35.1396,
-   "lng": 138.496,
-   "start": "2026-11-13",
-   "end": "2026-11-29",
-   "price_zh": "Macpac 商品最高 5 折",
-   "free": false,
-   "highlight": "開幕特價",
-   "summary_zh": "Macpac Noarlunga 新店開幕優惠至 2026 年 11 月 29 日：自有品牌服飾與裝備最高 5 折、鞋類最高 7 折，非自有品牌 8 折（YETI、Zempire、ACR 及清倉品除外）。11 月 21 日於門市另有限量贈品（A$25 禮物卡或帽子，每位顧客限一份，送完為止）。",
-   "tip_zh": "僅限該門市現場購買，不可與其他優惠併用，位於阿德雷德南郊。",
-   "sources": [
-    {
-     "kind": "official",
-     "platform": "官方網站",
-     "label": "Macpac – Promotions Terms and Conditions",
-     "url": "https://www.macpac.com.au/promotions-terms-and-conditions.html"
-    }
-   ],
-   "verified": {
-    "status": "verified",
-    "checked": "2026-11-27"
-   },
-   "added": "2026-11-13"
-  },
-  {
    "id": "brisbane-city-hall-lights-2026",
    "type": "event",
    "title": "City Hall Lights",
@@ -6253,9 +5750,9 @@
    "lng": 153.0237,
    "start": "2026-12-04",
    "end": "2026-12-24",
-   "price_zh": "免費入場",
+   "price_zh": "請見官網（過往年度為免費入場）",
    "free": true,
-   "highlight": "免費・聖誕燈光秀",
+   "highlight": "聖誕燈光秀",
    "summary_zh": "市政廳外牆於 12 月 4 日至 24 日每晚 7:30 至午夜，每 15 分鐘播放一場聖誕燈光投影，在 King George Square 觀賞。",
    "tip_zh": "市議會頁面未列票價，Visit Brisbane 頁面標示免費入場，但該頁顯示的是舊年份日期，出發前再確認。",
    "sources": [
@@ -6273,8 +5770,9 @@
     }
    ],
    "verified": {
-    "status": "verified",
-    "checked": "2026-11-27"
+    "status": "partial",
+    "checked": "2026-11-30",
+    "unconfirmed_zh": "2026 年是否免費入場官方未載明；官網未明列年份，僅星期與日期相符。"
    },
    "added": "2026-11-13"
   },
@@ -6370,7 +5868,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-11-29"
+    "checked": "2026-11-30"
    },
    "added": "2026-11-13"
   },
@@ -6495,39 +5993,6 @@
      "platform": "官方網站",
      "label": "City of Melbourne – Southbank Makers Market",
      "url": "https://whatson.melbourne.vic.gov.au/things-to-do/southbank-makers-market"
-    }
-   ],
-   "verified": {
-    "status": "verified",
-    "checked": "2026-11-29"
-   },
-   "added": "2026-11-13"
-  },
-  {
-   "id": "hartbeats-live-jazz-whitehart-bar-2026",
-   "type": "event",
-   "title": "Hartbeats Live Jazz",
-   "title_zh": "Whitehart Bar 週日免費爵士",
-   "category": "music",
-   "region": "VIC",
-   "city": "Melbourne",
-   "venue": "Whitehart Bar, 22 Whitehart Ln",
-   "lat": -37.8165,
-   "lng": 144.9667,
-   "start": "2026-11-29",
-   "end": "2026-11-29",
-   "schedule_zh": "週日 15:00–23:00",
-   "price_zh": "免費入場",
-   "free": true,
-   "highlight": "免費・週日現場",
-   "summary_zh": "墨爾本市中心小巷酒吧的週日現場音樂，下午為 Soul Lane 場次，傍晚有客座藝人，晚間由 Taijae 接手演出。",
-   "tip_zh": "官方頁面列出 11 月 29 日 15:00–23:00；免費入場，不需預約。",
-   "sources": [
-    {
-     "kind": "official",
-     "platform": "官方網站",
-     "label": "City of Melbourne – Hartbeats Live Jazz",
-     "url": "https://whatson.melbourne.vic.gov.au/things-to-do/hartbeats-live-jazz"
     }
    ],
    "verified": {
@@ -6707,8 +6172,8 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-11-27",
-    "unconfirmed_zh": "官網未列出本期指定電影與適用日期。"
+    "checked": "2026-11-30",
+    "unconfirmed_zh": "官方未列優惠起訖日期，每週指定電影不同。"
    },
    "added": "2026-11-14"
   },
@@ -6779,39 +6244,6 @@
    "schedule_zh": "12/19 16:00–21:00（12/20 時段請見官網）"
   },
   {
-   "id": "brisbane-powerhouse-banksia-prize-2026",
-   "type": "event",
-   "title": "Banksia Prize 2026",
-   "title_zh": "Brisbane Powerhouse Banksia 繪畫獎展",
-   "category": "arts",
-   "region": "QLD",
-   "city": "Brisbane",
-   "venue": "Fairfax Studio, Brisbane Powerhouse",
-   "lat": -27.4687,
-   "lng": 153.0529,
-   "start": "2026-11-13",
-   "end": "2026-11-29",
-   "schedule_zh": "每日 9:00–17:00",
-   "price_zh": "免費入場",
-   "free": true,
-   "highlight": "免費・藝術展",
-   "summary_zh": "Brisbane Powerhouse 展出以澳洲人物、風景與日常生活為主題的收購型繪畫獎入選作品，每日開放。",
-   "tip_zh": null,
-   "sources": [
-    {
-     "kind": "official",
-     "platform": "官方網站",
-     "label": "Brisbane Powerhouse – Banksia Prize 2026",
-     "url": "https://brisbanepowerhouse.org/events/banksia-prize-2026/"
-    }
-   ],
-   "verified": {
-    "status": "verified",
-    "checked": "2026-11-28"
-   },
-   "added": "2026-11-14"
-  },
-  {
    "id": "sunshine-coast-nye-fireworks-2026",
    "type": "event",
    "title": "Sunshine Coast New Year's Eve 2026",
@@ -6839,8 +6271,8 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-11-27",
-    "unconfirmed_zh": "官方頁面日期欄顯示 30 Dec，31 日確切日期尚待官方確認。"
+    "checked": "2026-11-30",
+    "unconfirmed_zh": "官方活動頁日期欄寫「30 Dec」，與 12 月 31 日跨年不一致。"
    },
    "added": "2026-11-14"
   },
@@ -7015,8 +6447,8 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-11-27",
-    "unconfirmed_zh": "官網未列入場費用。"
+    "checked": "2026-11-30",
+    "unconfirmed_zh": "官方頁面未列入場費用。"
    },
    "added": "2026-11-14",
    "schedule_zh": "17:00–23:59"
@@ -7253,8 +6685,8 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-11-29",
-    "unconfirmed_zh": "官網未列一般入場票價。"
+    "checked": "2026-11-30",
+    "unconfirmed_zh": "官方頁面未列主活動入場費用。"
    },
    "added": "2026-11-18"
   },
@@ -7431,8 +6863,8 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-11-27",
-    "unconfirmed_zh": "列表頁未明載年份（頁尾為 2026），遊樂設施是否另收費未列。"
+    "checked": "2026-11-30",
+    "unconfirmed_zh": "官網未明列年份，也未說明遊樂設施是否另行收費。"
    },
    "added": "2026-11-18"
   },
@@ -7537,8 +6969,8 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-11-27",
-    "unconfirmed_zh": "官方未明列起訖日期與金額。"
+    "checked": "2026-11-30",
+    "unconfirmed_zh": "官方新聞稿未列確切起訖日。"
    },
    "added": "2026-11-18"
   },
@@ -7746,7 +7178,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-11-29"
+    "checked": "2026-11-30"
    },
    "added": "2026-11-19"
   },
@@ -8309,46 +7741,6 @@
    "added": "2026-11-20"
   },
   {
-   "id": "gyg-hervey-bay-maryborough-5-brekkie-2026-11",
-   "type": "deal",
-   "title": "GYG $5 Brekkie at Hervey Bay and Maryborough",
-   "title_zh": "GYG 早餐 A$5（昆州兩處門市）",
-   "category": "dining",
-   "region": "QLD",
-   "city": "Hervey Bay",
-   "venue": "GYG Hervey Bay（Pialba）；另有 GYG Maryborough 同期優惠",
-   "lat": -25.2875,
-   "lng": 152.85,
-   "area_zh": null,
-   "start": "2026-11-23",
-   "end": "2026-11-29",
-   "price_zh": "Brekkie 捲餅或碗 A$5（不含 Big Brekkie Burrito）",
-   "free": false,
-   "highlight": "早餐 A$5・僅限店內",
-   "summary_zh": "Guzman y Gomez 於昆士蘭 Hervey Bay（179-203 Boat Harbour Drive, Pialba）與 Maryborough（306 Alice St）門市，於 2026 年 11 月 23 至 29 日每日 7:00–10:30 供應 A$5 Brekkie 捲餅與碗。",
-   "tip_zh": "僅限店內點購，不適用 App、網站訂購或外送，不可與其他優惠併用；Big Brekkie Burrito 不適用，數量有限售完為止。地圖標示 Hervey Bay 門市，Maryborough 門市距離約 35 公里。",
-   "sources": [
-    {
-     "kind": "official",
-     "platform": "官方網站",
-     "label": "GYG Hervey Bay – $5 Brekkie",
-     "url": "https://www.guzmanygomez.com.au/5-brekkie-burritos-and-bowls-at-gyg-hervey-bay-nov-26/"
-    },
-    {
-     "kind": "official",
-     "platform": "官方網站",
-     "label": "GYG Maryborough – $5 Brekkie",
-     "url": "https://www.guzmanygomez.com.au/5-brekkie-burritos-and-bowls-at-gyg-maryborough-nov-26/"
-    }
-   ],
-   "verified": {
-    "status": "verified",
-    "checked": "2026-11-23"
-   },
-   "added": "2026-11-20",
-   "schedule_zh": "每日 7:00–10:30"
-  },
-  {
    "id": "sa-coorong-park-of-the-month-nature-hunt-2026-11",
    "type": "deal",
    "title": "Coorong National Park – Park of the Month free nature activities",
@@ -8480,7 +7872,7 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-11-27",
+    "checked": "2026-11-30",
     "unconfirmed_zh": "官網未列入場費用。"
    },
    "added": "2026-11-21"
@@ -8499,7 +7891,7 @@
    "area_zh": "澳洲出發（官網可選墨爾本、雪梨等城市）",
    "start": "2026-11-21",
    "end": "2026-11-30",
-   "price_zh": "曼谷來回 A$720 起（官網標示，以出發日實際價格為準）",
+   "price_zh": "曼谷來回 A$717 起（官網標示，以出發日實際價格為準）",
    "free": false,
    "highlight": "航空特價",
    "summary_zh": "芬蘭航空公布澳洲出發至曼谷的來回特價，訂票截止日為 11 月 30 日。適合規劃東南亞行程的打工度假者參考。",
@@ -8514,8 +7906,8 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-11-27",
-    "unconfirmed_zh": "官網未標明訂票截止日的年份，也未列曼谷專屬旅行期間。"
+    "checked": "2026-11-30",
+    "unconfirmed_zh": "官網未標示年份，優惠訂票截止日為 11 月 30 日，今日截止。"
    },
    "added": "2026-11-21"
   },
@@ -8548,8 +7940,9 @@
     }
    ],
    "verified": {
-    "status": "verified",
-    "checked": "2026-11-25"
+    "status": "partial",
+    "checked": "2026-11-30",
+    "unconfirmed_zh": "官網未列票價。"
    },
    "added": "2026-11-22"
   },
@@ -8621,39 +8014,6 @@
    "added": "2026-11-22"
   },
   {
-   "id": "canberra-christmas-market-quokka-2026",
-   "type": "event",
-   "title": "Canberra Christmas Market",
-   "title_zh": "坎培拉聖誕市集（Quokka Building）",
-   "category": "market",
-   "region": "ACT",
-   "city": "Canberra",
-   "venue": "Quokka Building, Exhibition Park",
-   "lat": -35.248,
-   "lng": 149.14,
-   "start": "2026-11-28",
-   "end": "2026-11-29",
-   "price_zh": "免費入場（停車亦免費）",
-   "free": true,
-   "highlight": "免費・週末兩日市集",
-   "summary_zh": "於 Exhibition Park 的 Quokka Building 舉行的室內聖誕市集，11 月 28 至 29 日舉行，免費入場，停車亦免費。官方頁面列出的開放時間為 10:00 至 15:00。",
-   "tip_zh": "園區提供免費停車。",
-   "verified": {
-    "status": "verified",
-    "checked": "2026-11-28"
-   },
-   "sources": [
-    {
-     "kind": "official",
-     "platform": "官方網站",
-     "label": "VisitCanberra – Canberra Christmas Market",
-     "url": "https://visitcanberra.com.au/events/5822a8815ac8210f333a55f0/canberra-christmas-market"
-    }
-   ],
-   "added": "2026-11-22",
-   "schedule_zh": "10:00–15:00"
-  },
-  {
    "id": "martin-place-christmas-markets-2026",
    "type": "event",
    "title": "Martin Place Christmas Markets",
@@ -8722,7 +8082,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-11-29"
+    "checked": "2026-11-30"
    },
    "added": "2026-11-23"
   },
@@ -8762,7 +8122,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-11-23"
+    "checked": "2026-11-30"
    },
    "added": "2026-11-23"
   },
@@ -8782,8 +8142,8 @@
    "end": "2027-01-10",
    "price_zh": "請見官網",
    "free": false,
-   "highlight": "全店折扣・門市與線上",
-   "summary_zh": "Myer 於 2026 年 12 月 26 日（週六）起舉辦 Boxing Day 特賣，官方頁面標示全店折扣，涵蓋服飾、美妝、家居、旅行與科技等品類，門市與線上皆可購買，特賣期間至 2027 年 1 月 10 日。參加不需 MYER one 會員。",
+   "highlight": "Boxing Day 特賣・門市與線上",
+   "summary_zh": "Myer 於 2026 年 12 月 26 日（週六）起舉辦 Boxing Day 特賣，涵蓋服飾、玩具、廚房電器、家居、旅行與科技等品類，門市與線上皆可購買，特賣期間至 2027 年 1 月 10 日。參加不需 MYER one 會員。",
    "tip_zh": "特賣優惠不可與其他折扣或促銷併用；訂單滿 A$99 可享標準免運費，大型及笨重商品除外。",
    "sources": [
     {
@@ -8794,8 +8154,9 @@
     }
    ],
    "verified": {
-    "status": "verified",
-    "checked": "2026-11-23"
+    "status": "partial",
+    "checked": "2026-11-30",
+    "unconfirmed_zh": "官網未列折扣幅度。"
    },
    "added": "2026-11-23"
   },
@@ -8828,7 +8189,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-11-23"
+    "checked": "2026-11-30"
    },
    "added": "2026-11-23"
   },
@@ -8861,8 +8222,8 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-11-27",
-    "unconfirmed_zh": "官網列出的開放日從 11 月 27 日起，24 日起訖未確認。"
+    "checked": "2026-11-30",
+    "unconfirmed_zh": "官網未列起始日與年份（僅標示 Until 31 Dec）。"
    },
    "added": "2026-11-24"
   },
@@ -8927,8 +8288,8 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-11-27",
-    "unconfirmed_zh": "頁面未明載年份（頁尾為 2026）。"
+    "checked": "2026-11-30",
+    "unconfirmed_zh": "官網未列起始日與年份（僅標示 Until 25 Dec）。"
    },
    "added": "2026-11-24"
   },
@@ -8968,45 +8329,6 @@
     "status": "partial",
     "checked": "2026-11-28",
     "unconfirmed_zh": "官方頁面未列票價。"
-   },
-   "added": "2026-11-25"
-  },
-  {
-   "id": "superposition-festival-2026",
-   "type": "event",
-   "title": "Superposition Festival",
-   "title_zh": "Superposition 藝文節",
-   "category": "arts",
-   "region": "NSW",
-   "city": "Katoomba",
-   "venue": "多處場地（官網列出地址：30 Parke St, Katoomba）",
-   "lat": -33.7124,
-   "lng": 150.3119,
-   "start": "2026-11-26",
-   "end": "2026-11-29",
-   "price_zh": "請見官網",
-   "free": false,
-   "highlight": "四日藝文節",
-   "summary_zh": "2026 年 11 月 26 至 29 日於藍山與 Penrith 一帶舉行的藝文節，內容涵蓋表演、音樂、視覺藝術與裝置。",
-   "tip_zh": "節目分布於多處，行前請先查閱官網節目頁；票券於官網連結的售票頁購買。",
-   "sources": [
-    {
-     "kind": "official",
-     "platform": "官方網站",
-     "label": "Visit NSW – Superposition Festival 活動頁",
-     "url": "https://www.visitnsw.com/destinations/blue-mountains/katoomba-area/katoomba/events/superposition-festival"
-    },
-    {
-     "kind": "official",
-     "platform": "官方網站",
-     "label": "Superposition Festival 官網",
-     "url": "https://superpositionfestival.com"
-    }
-   ],
-   "verified": {
-    "status": "partial",
-    "checked": "2026-11-29",
-    "unconfirmed_zh": "官網未列出票價與各場次節目，Katoomba 場地座標未能確認。"
    },
    "added": "2026-11-25"
   },
@@ -9148,8 +8470,8 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-11-27",
-    "unconfirmed_zh": "來源為型錄彙整站 Salefinder，IGA 官網未能確認。"
+    "checked": "2026-11-30",
+    "unconfirmed_zh": "頁面未標示僅限門市或線上。"
    },
    "added": "2026-11-26"
   },
@@ -9320,8 +8642,8 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-11-27",
-    "unconfirmed_zh": "官網未載明一般入場費用，是否免費尚未確認。"
+    "checked": "2026-11-30",
+    "unconfirmed_zh": "官網未載明入場費用。"
    },
    "added": "2026-11-27"
   },
@@ -9394,8 +8716,8 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-11-29",
-    "unconfirmed_zh": "官網確認日期與開賽時間，但未直接列出 Manuka Oval 場地、票價與販售狀態。"
+    "checked": "2026-11-30",
+    "unconfirmed_zh": "官方頁面未列票價與餘票。"
    },
    "added": "2026-11-28"
   },
@@ -9592,9 +8914,8 @@
     }
    ],
    "verified": {
-    "status": "partial",
-    "checked": "2026-11-28",
-    "unconfirmed_zh": "官網只列出 12 月 4 日起的開放時段（18:00–22:00），未明列結束日期（資料中的 2027 年 1 月 3 日無法確認）。"
+    "status": "verified",
+    "checked": "2026-11-30"
    },
    "added": "2026-11-28"
   },
@@ -9631,39 +8952,6 @@
     "unconfirmed_zh": "官網只確認上架日期（11 月 28 日、12 月 2、5、9、12 日），各期商品類別與價格以官網每期頁面為準。"
    },
    "added": "2026-11-28"
-  },
-  {
-   "id": "williams-shoes-black-friday-2026",
-   "type": "deal",
-   "title": "Williams Shoes Black Friday Sale 2026",
-   "title_zh": "Williams Shoes 黑色星期五全店 30%",
-   "category": "shopping",
-   "region": "AU",
-   "city": null,
-   "venue": null,
-   "lat": null,
-   "lng": null,
-   "area_zh": "全澳洲",
-   "start": "2026-11-24",
-   "end": "2026-11-29",
-   "price_zh": "全價與特價商品 30% 折扣（結帳自動套用）",
-   "free": false,
-   "highlight": "黑色星期五・全店 30%",
-   "summary_zh": "Williams Shoes 官網列出 2026 年 11 月 24 日至 29 日的黑色星期五檔期，全價與特價商品享 30% 折扣，門市與線上皆適用，結帳時自動折抵。",
-   "tip_zh": "線上另有 BF5 折扣碼可再折 5%，僅限線上，至 11 月 29 日 23:59 止；實際金額以結帳頁面為準。",
-   "sources": [
-    {
-     "kind": "official",
-     "platform": "官方網站",
-     "label": "Williams Shoes – Promotions",
-     "url": "https://www.williamsshoes.com.au/promotions"
-    }
-   ],
-   "verified": {
-    "status": "verified",
-    "checked": "2026-11-29"
-   },
-   "added": "2026-11-29"
   },
   {
    "id": "christmas-artisan-market-redlands-2026",
@@ -9745,7 +9033,7 @@
    "start": "2026-12-04",
    "end": "2026-12-06",
    "schedule_zh": "12/4 11:00–19:00；12/5 10:00–18:00；12/6 10:00–17:00",
-   "price_zh": "A$8（13 歲以下免費）",
+   "price_zh": "A$8（12 歲以下免費）",
    "free": false,
    "highlight": "設計市集・三日",
    "summary_zh": "於皇家展覽館舉行的三日設計市集，展售設計與手作商品。",
@@ -9759,11 +9047,228 @@
     }
    ],
    "verified": {
-    "status": "partial",
-    "checked": "2026-11-29",
-    "unconfirmed_zh": "官方頁面日期與營業時間未明列年份（網址含 2026、頁尾為 2026 版權、星期與日期對應 2026 年），且未說明 A$8 是否適用於全部三日。"
+    "status": "verified",
+    "checked": "2026-11-30"
    },
    "added": "2026-11-29"
+  },
+  {
+   "id": "barangaroo-markets-2026-12",
+   "type": "event",
+   "title": "Barangaroo Markets",
+   "title_zh": "Barangaroo 週五市集",
+   "category": "market",
+   "region": "NSW",
+   "city": "Sydney",
+   "venue": "Watermans Cove, Barangaroo South",
+   "lat": -33.8614,
+   "lng": 151.2006,
+   "area_zh": null,
+   "start": "2026-12-04",
+   "end": "2026-12-18",
+   "price_zh": "免費入場",
+   "free": true,
+   "highlight": "免費入場・週五市集",
+   "summary_zh": "雪梨 Barangaroo South 的 Watermans Cove 週五市集，2026 年 12 月 4 日與 18 日 11:00 至 20:00 舉行，入場免費，適合在雪梨港區散步逛市集的旅客。",
+   "tip_zh": "免費入場，市集節目與攤位以現場為準。",
+   "sources": [
+    {
+     "kind": "official",
+     "platform": "官方網站",
+     "label": "Barangaroo – Barangaroo Markets",
+     "url": "https://www.barangaroo.com/whats-on/events/barangaroo-markets"
+    }
+   ],
+   "verified": {
+    "status": "partial",
+    "checked": "2026-11-30",
+    "unconfirmed_zh": "官網未標註年份，日期依星期推算為 2026 年（12 月 4 日與 18 日皆為週五）。"
+   },
+   "added": "2026-11-30"
+  },
+  {
+   "id": "gyg-manor-lakes-burrito-bowls-2026-12-08",
+   "type": "deal",
+   "title": "GYG Manor Lakes Opening: $5 Burritos & Burrito Bowls",
+   "title_zh": "GYG Manor Lakes 開幕 A$5 捲餅與碗餐",
+   "category": "dining",
+   "region": "VIC",
+   "city": "Manor Lakes",
+   "venue": "GYG Manor Lakes（Pad site 01, 1 Hirata Blvd）",
+   "lat": -37.8905,
+   "lng": 144.595,
+   "area_zh": null,
+   "start": "2026-12-08",
+   "end": "2026-12-08",
+   "schedule_zh": "12 月 8 日 07:00–22:00",
+   "price_zh": "A$5（限一般款捲餅與碗餐）",
+   "free": false,
+   "highlight": "門市開幕・A$5 起",
+   "summary_zh": "Guzman y Gomez 於 Manor Lakes 新店開幕當日，一般款捲餅與碗餐以 A$5 供應，僅限實體門市。",
+   "tip_zh": "僅限門市購買，官網提示每位顧客可能有數量限制。",
+   "sources": [
+    {
+     "kind": "official",
+     "platform": "官方網站",
+     "label": "GYG Manor Lakes 開幕優惠公告",
+     "url": "https://www.guzmanygomez.com.au/welcome-gyg-manor-lakes-2/"
+    },
+    {
+     "kind": "official",
+     "platform": "官方網站",
+     "label": "GYG Newsroom（門市優惠公告列表）",
+     "url": "https://www.guzmanygomez.com.au/blog/"
+    }
+   ],
+   "verified": {
+    "status": "verified",
+    "checked": "2026-11-30"
+   },
+   "added": "2026-11-30"
+  },
+  {
+   "id": "matildas-v-colombia-geelong-2026",
+   "type": "event",
+   "title": "CommBank Matildas v Colombia Women",
+   "title_zh": "Matildas 對哥倫比亞女子國家隊友誼賽",
+   "category": "sport",
+   "region": "VIC",
+   "city": "Geelong",
+   "venue": "GMHBA Stadium",
+   "lat": -38.158,
+   "lng": 144.3544,
+   "area_zh": null,
+   "start": "2026-12-02",
+   "end": "2026-12-02",
+   "schedule_zh": "12 月 2 日（週三）19:35 開踢（AEDT）",
+   "price_zh": "請見官網",
+   "free": false,
+   "highlight": "國家代表隊友誼賽",
+   "summary_zh": "澳洲女子足球代表隊 Matildas 於 12 月 2 日在吉朗 GMHBA Stadium 與哥倫比亞女子國家隊進行國際友誼賽。適合喜愛足球賽事的旅客。",
+   "tip_zh": "購票請至官網購票頁確認票價與售票時間。",
+   "sources": [
+    {
+     "kind": "official",
+     "platform": "官方網站",
+     "label": "Matildas 官網（賽程頁）",
+     "url": "https://www.matildas.com.au/"
+    },
+    {
+     "kind": "official",
+     "platform": "官方網站",
+     "label": "Matildas 購票頁",
+     "url": "https://matildas.com.au/tickets"
+    }
+   ],
+   "verified": {
+    "status": "partial",
+    "checked": "2026-11-30",
+    "unconfirmed_zh": "官網未列出票價與一般售票日期。"
+   },
+   "added": "2026-11-30"
+  },
+  {
+   "id": "acmi-lifelike-2026-2027",
+   "type": "event",
+   "title": "Lifelike",
+   "title_zh": "ACMI 木偶電影展《Lifelike》",
+   "category": "arts",
+   "region": "VIC",
+   "city": "Melbourne",
+   "venue": "ACMI（Fed Square）",
+   "lat": -37.818,
+   "lng": 144.9691,
+   "area_zh": null,
+   "start": "2026-11-20",
+   "end": "2027-04-18",
+   "schedule_zh": "每日 10:00–17:00",
+   "price_zh": "全票 A$27；優待票 A$20",
+   "free": false,
+   "highlight": "世界首展・電影木偶",
+   "summary_zh": "ACMI 於 Fed Square 舉辦的世界首展，展出電影木偶的原始道具、概念設計與幕後資料，包括《木偶奇遇記》《侏羅紀公園》《黑水晶》等作品，並提供動手體驗木偶的活動。",
+   "tip_zh": "線上購票需加收 A$1 手續費。",
+   "sources": [
+    {
+     "kind": "official",
+     "platform": "官方網站",
+     "label": "ACMI Lifelike 展覽頁",
+     "url": "https://www.acmi.net.au/whats-on/lifelike/"
+    }
+   ],
+   "verified": {
+    "status": "verified",
+    "checked": "2026-11-30"
+   },
+   "added": "2026-11-30"
+  },
+  {
+   "id": "curious-artisan-makers-market-2026",
+   "type": "event",
+   "title": "Curious? Artisan Makers Market",
+   "title_zh": "Curious? 手作藝術市集",
+   "category": "market",
+   "region": "QLD",
+   "city": "Brisbane",
+   "venue": "Botanic Gardens Auditorium, Brisbane Botanic Gardens Mt Coot-tha",
+   "lat": -27.4745,
+   "lng": 152.9735,
+   "area_zh": null,
+   "start": "2026-12-12",
+   "end": "2026-12-12",
+   "schedule_zh": "12 月 12 日（六）9:00–16:00",
+   "price_zh": "免費入場",
+   "free": true,
+   "highlight": "免費・手作市集",
+   "summary_zh": "布里斯本在地藝術家與工藝師的手作市集，展出陶藝、玻璃、織品、版畫等原創作品，現場可與創作者交流，並有藝術家講座與示範。適合一般成人與旅客參觀。",
+   "tip_zh": "免預約，現場入場；地址為 152 Mt Coot-tha Road, Toowong。",
+   "sources": [
+    {
+     "kind": "official",
+     "platform": "官方網站",
+     "label": "Brisbane City Council – Curious? Artisan makers market（Sat 12 Dec 2026）",
+     "url": "https://www.brisbane.qld.gov.au/events/curious-artisan-makers-market/212733273"
+    }
+   ],
+   "verified": {
+    "status": "partial",
+    "checked": "2026-11-30",
+    "unconfirmed_zh": "官方頁面未明確標註年份，依星期與網站資訊判定為 2026 年 12 月 12 日。"
+   },
+   "added": "2026-11-30"
+  },
+  {
+   "id": "north-burleigh-carols-by-the-sea-2026",
+   "type": "event",
+   "title": "North Burleigh Carols by the Sea",
+   "title_zh": "北伯利海濱聖誕頌歌音樂會",
+   "category": "festival",
+   "region": "QLD",
+   "city": "Gold Coast",
+   "venue": "Ed Hardy Park, The Esplanade, Miami",
+   "lat": -28.07,
+   "lng": 153.4435,
+   "area_zh": null,
+   "start": "2026-12-03",
+   "end": "2026-12-03",
+   "schedule_zh": "12 月 3 日（四）16:00–20:00",
+   "price_zh": "免費入場",
+   "free": true,
+   "highlight": "免費・海濱聖誕頌歌",
+   "summary_zh": "黃金海岸 Miami 海濱公園的戶外聖誕頌歌音樂會，節目包括頌歌演出、現場音樂，並有美食餐車與市集。適合一般民眾參加。",
+   "tip_zh": null,
+   "sources": [
+    {
+     "kind": "official",
+     "platform": "官方網站",
+     "label": "What's On Gold Coast – North Burleigh Carols by the Sea（Thu 03 Dec 2026）",
+     "url": "https://www.whatsongoldcoast.au/All-events/North-Burleigh-Carols-by-the-Sea"
+    }
+   ],
+   "verified": {
+    "status": "verified",
+    "checked": "2026-11-30"
+   },
+   "added": "2026-11-30"
   }
  ]
 }
