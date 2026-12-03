@@ -336,3 +336,4 @@
 - 2026-11-29｜活動（VIC）｜Rose Street Artists' Market – Lygon Street Market｜https://www.rosestmarket.com.au/lygon-street-market｜卡爾頓 Piazza Italia 的 Lygon Street 市集主辦單位頁，列出下一場 12 月 6 日、10:00–15:00 與攤位費（未列年份）
 - 2026-11-30｜活動 NT｜Mindil Beach Sunset Market（官方網站）｜https://mindil.com.au/getting-here/｜達爾文 Mindil Beach 日落市集官網，週四與週日 16:00–21:00，季節制（約 4 月至 10 月）
 - 2026-12-03｜活動 NSW｜Matsuri Japan Festival（官網）｜https://matsurisydney.com｜雪梨 Matsuri 日本文化節官網，2026 年 12 月 6 日日期、票價與 Humanitix 購票說明
+- 2026-12-04｜吃喝 VIC｜Prahran Market 營業時間｜https://prahranmarket.com.au/market-hours｜墨爾本 Prahran Market 一般營業時間與聖誕假期公告；頁面內時間標示有不一致處，使用前請核對
