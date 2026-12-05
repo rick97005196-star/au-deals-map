@@ -93,7 +93,7 @@
    "id": "ikea-family-5-dollar-fridays",
    "type": "deal",
    "title": "IKEA Family Faves",
-   "title_zh": "IKEA 週三至週五 A$5 餐點",
+   "title_zh": "IKEA 週五 A$5 餐點",
    "category": "dining",
    "region": "AU",
    "city": null,
@@ -101,12 +101,12 @@
    "lat": null,
    "lng": null,
    "start": "2026-09-04",
-   "end": null,
+   "end": "2026-12-18",
    "price_zh": "A$5",
    "free": false,
-   "highlight": "週三至週五",
-   "summary_zh": "IKEA Family 會員（可免費加入）於 IKEA 瑞典餐廳可以 A$5 購買指定餐點，包括瑞典肉丸、植物肉丸、魚丸、Falafel 佐庫斯庫斯、早餐（含素食早餐）、Daim 蛋糕，以及肉桂捲（4 個），每週三至週五供應，官網稱為限時優惠。",
-   "tip_zh": "結帳時須出示 IKEA Family 會員資格；參與門市請於官網門市選單確認。",
+   "highlight": "週五 A$5",
+   "summary_zh": "IKEA Family 會員（可免費加入）於參與門市的 IKEA 瑞典餐廳，可以 A$5 購買指定餐點，包括瑞典肉丸、植物肉丸、Falafel 肉丸、魚丸、早餐（含素食早餐）、Daim 蛋糕與肉桂捲（4 個）；條款列出的優惠日期為 2026 年 9 月 4 日至 12 月 18 日的每個週五。",
+   "tip_zh": "須出示 IKEA Family 實體或電子會員卡，僅限實體門市；參與門市為 Rhodes、Tempe、Marsden Park、Logan、North Lakes、Springvale、Richmond、Canberra、Perth、Adelaide，肉丸類餐點 11:00 後供應、早餐至 11:00 止。",
    "sources": [
     {
      "kind": "official",
@@ -135,10 +135,10 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-12-03",
-    "unconfirmed_zh": "官網未公布週三至週五版本的起訖日期與年份。"
+    "checked": "2026-12-06",
+    "unconfirmed_zh": "活動頁寫週三至週五，但官方條款僅列週五（至 12/18）；以條款為準。"
    },
-   "schedule_zh": "每週三至週五",
+   "schedule_zh": "每週五（至 12/18）",
    "hot": true
   },
   {
@@ -174,9 +174,8 @@
     }
    ],
    "verified": {
-    "status": "partial",
-    "checked": "2026-12-03",
-    "unconfirmed_zh": "官網活動頁未列出門票價格。"
+    "status": "verified",
+    "checked": "2026-12-06"
    }
   },
   {
@@ -218,9 +217,8 @@
     }
    ],
    "verified": {
-    "status": "partial",
-    "checked": "2026-12-03",
-    "unconfirmed_zh": "官網頁面無法直接開啟，票價未能確認。"
+    "status": "verified",
+    "checked": "2026-12-06"
    }
   },
   {
@@ -256,9 +254,8 @@
     }
    ],
    "verified": {
-    "status": "partial",
-    "checked": "2026-12-03",
-    "unconfirmed_zh": "官方訂位頁無法直接開啟，2026–27 票價未能確認。"
+    "status": "verified",
+    "checked": "2026-12-06"
    }
   },
   {
@@ -384,9 +381,8 @@
     }
    ],
    "verified": {
-    "status": "partial",
-    "checked": "2026-12-03",
-    "unconfirmed_zh": "官方頁面無法直接開啟，免費期限依 NT 政府公告的搜尋摘要，出發前請再確認。"
+    "status": "verified",
+    "checked": "2026-12-06"
    },
    "area_zh": "達爾文、Alice Springs",
    "hot": true
@@ -482,8 +478,8 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-12-03",
-    "unconfirmed_zh": "官方頁面未列入場費，免費與否未能確認。"
+    "checked": "2026-12-06",
+    "unconfirmed_zh": "官網未列 2026 年具體日期與入場費。"
    },
    "schedule_zh": "每週六 8:30–12:30"
   },
@@ -572,7 +568,7 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-12-03",
+    "checked": "2026-12-06",
     "unconfirmed_zh": "官網未列入場費。"
    },
    "schedule_zh": "每週日 9:30–14:30",
@@ -605,9 +601,8 @@
     }
    ],
    "verified": {
-    "status": "partial",
-    "checked": "2026-12-03",
-    "unconfirmed_zh": "官方票價頁無法開啟，封頂金額依 ACT 政府 2026 年 1 月票價公告摘要確認。"
+    "status": "verified",
+    "checked": "2026-12-06"
    },
    "area_zh": "坎培拉全區"
   },
@@ -683,9 +678,8 @@
     }
    ],
    "verified": {
-    "status": "partial",
-    "checked": "2026-12-05",
-    "unconfirmed_zh": "官網只寫每月第二個週四，未列出 12 月 10 日的確切場次，也未公布入場費用。"
+    "status": "verified",
+    "checked": "2026-12-06"
    },
    "schedule_zh": "每月第二個週四 17:00 起"
   },
@@ -850,9 +844,8 @@
     }
    ],
    "verified": {
-    "status": "partial",
-    "checked": "2026-12-03",
-    "unconfirmed_zh": "官網未標示優惠年份與起訖日期，僅寫「限時」。"
+    "status": "verified",
+    "checked": "2026-12-06"
    },
    "added": "2026-10-10",
    "hot": true
@@ -918,7 +911,7 @@
    "price_zh": "平均較原價低 16.4%",
    "free": false,
    "highlight": "長期降價",
-   "summary_zh": "Woolworths 自 2026 年 8 月 26 日起新增 105 項 Lower Shelf Price 長期降價品項，總數達 1,035 項，官方稱平均較原標準價低 16.4%，門市與線上皆可購買。",
+   "summary_zh": "Woolworths 自 2026 年 8 月 26 日起新增 105 項 Lower Shelf Price 長期降價品項，總數達 1,035 項，官方稱平均較原標準價低 16.4%。",
    "tip_zh": "此為長期價格而非限時特價；品項及價格請見官網。",
    "sources": [
     {
@@ -929,9 +922,8 @@
     }
    ],
    "verified": {
-    "status": "partial",
-    "checked": "2026-12-03",
-    "unconfirmed_zh": "官方新聞稿頁面無法直接開啟（403），內容依搜尋結果摘要確認。"
+    "status": "verified",
+    "checked": "2026-12-06"
    },
    "added": "2026-10-10",
    "hot": true
@@ -1107,10 +1099,10 @@
    "start": "2026-10-12",
    "end": null,
    "schedule_zh": "每週二",
-   "price_zh": "一般場次 A$12；IMAX 成人 A$19.50",
+   "price_zh": "一般場次 A$12；IMAX 成人 A$20.50",
    "free": false,
-   "highlight": "週二 A$12・IMAX A$19.50",
-   "summary_zh": "坎培拉市中心 Canberra Centre 的 Dendy 影城每週二推出優惠：一般場次 A$12、Premium Lounge A$20；IMAX 場次成人 A$19.50，學生、優待票與兒童 A$17.50。",
+   "highlight": "週二 A$12・IMAX A$20.50",
+   "summary_zh": "坎培拉市中心 Canberra Centre 的 Dendy 影城每週二推出優惠：一般場次 A$12、Premium Lounge A$20；IMAX 場次成人 A$20.50、優待票 A$18.50。",
    "tip_zh": "優惠不適用國定假日、特別活動、Dendy Arts、團體訂票、預映場與首映（IMAX 場次另不適用聖誕夜與跨年夜），也不能與其他優惠併用；線上訂票另收手續費。",
    "sources": [
     {
@@ -1128,7 +1120,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-11-29"
+    "checked": "2026-12-06"
    },
    "added": "2026-10-12"
   },
@@ -1713,7 +1705,7 @@
    "price_zh": "免費入場",
    "free": true,
    "highlight": "免費入場・海濱市集",
-   "summary_zh": "Palm Cove 海濱市集於 12 月 6 日（週日）沿 Williams Esplanade 舉行，議會頁面列有 130 個以上攤位，並有街頭藝人表演。",
+   "summary_zh": "Palm Cove 海濱市集於 12 月 6 日（週日）沿 Williams Esplanade 舉行，為社區團體 Rotary Club of Cairns Sunrise 營運的月度市集。",
    "tip_zh": null,
    "sources": [
     {
@@ -1725,7 +1717,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-05"
+    "checked": "2026-12-06"
    },
    "added": "2026-10-18"
   },
@@ -1923,7 +1915,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-11-29"
+    "checked": "2026-12-06"
    },
    "added": "2026-10-28"
   },
@@ -1961,9 +1953,8 @@
     }
    ],
    "verified": {
-    "status": "partial",
-    "checked": "2026-12-03",
-    "unconfirmed_zh": "官網未標示入場費用。"
+    "status": "verified",
+    "checked": "2026-12-06"
    },
    "added": "2026-10-28"
   },
@@ -2304,7 +2295,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-05"
+    "checked": "2026-12-06"
    },
    "added": "2026-10-31"
   },
@@ -2591,9 +2582,8 @@
     }
    ],
    "verified": {
-    "status": "partial",
-    "checked": "2026-12-03",
-    "unconfirmed_zh": "官網未標示優惠起訖日期。"
+    "status": "verified",
+    "checked": "2026-12-06"
    },
    "added": "2026-11-03"
   },
@@ -2658,9 +2648,8 @@
     }
    ],
    "verified": {
-    "status": "partial",
-    "checked": "2026-12-03",
-    "unconfirmed_zh": "官網未標示入場是否免費。"
+    "status": "verified",
+    "checked": "2026-12-06"
    },
    "added": "2026-10-31"
   },
@@ -2831,7 +2820,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-05"
+    "checked": "2026-12-06"
    },
    "added": "2026-10-31"
   },
@@ -2942,9 +2931,8 @@
     }
    ],
    "verified": {
-    "status": "partial",
-    "checked": "2026-12-03",
-    "unconfirmed_zh": "官網僅顯示「最高 70% 折扣」橫幅，適用品牌、條件與營業時間未能確認。"
+    "status": "verified",
+    "checked": "2026-12-06"
    },
    "added": "2026-11-03"
   },
@@ -3099,7 +3087,7 @@
    "free": false,
    "highlight": "會員 7 折・戶外裝備",
    "summary_zh": "戶外用品品牌 Kathmandu 官網標示 Member Summer Sale，Out There Rewards 會員登入後，指定款式的 Kathmandu 品牌商品享 30% 折扣。",
-   "tip_zh": "折扣不含 XT Series、Core Range、清倉商品、禮品卡、運費與備品；須登入會員帳號，售完為止。",
+   "tip_zh": "折扣不含清倉商品、禮品卡、運費與備品，不得與其他優惠併用；須登入 Out There Rewards 會員帳號（免費加入），售完為止。",
    "sources": [
     {
      "kind": "official",
@@ -3109,9 +3097,8 @@
     }
    ],
    "verified": {
-    "status": "partial",
-    "checked": "2026-12-03",
-    "unconfirmed_zh": "官網未標示特賣起訖日期。"
+    "status": "verified",
+    "checked": "2026-12-06"
    },
    "added": "2026-11-03"
   },
@@ -3444,7 +3431,7 @@
    "price_zh": "請見官網（Oztix 售票）",
    "free": false,
    "highlight": "一日音樂節・16 歲以上",
-   "summary_zh": "單日搖滾音樂節，12 月 6 日（週日）中午 12:00 於 Brisbane Showgrounds 舉行，限 16 歲以上入場；官網公布的巡演陣容包括 Limp Bizkit、Simple Plan、Spiritbox 等。",
+   "summary_zh": "單日搖滾音樂節，12 月 6 日（週日）中午 12:00 於 Brisbane Showgrounds 舉行，限 16 歲以上入場；官網公布的巡演陣容包括 Limp Bizkit、Spiritbox、Bad Religion 等。",
    "tip_zh": "票價與購票請見 Oztix 頁面。",
    "sources": [
     {
@@ -3462,7 +3449,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-05"
+    "checked": "2026-12-06"
    },
    "added": "2026-11-05"
   },
@@ -3527,7 +3514,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-04"
+    "checked": "2026-12-06"
    },
    "added": "2026-11-05",
    "schedule_zh": "12/10 8:00–22:00"
@@ -3697,9 +3684,8 @@
     }
    ],
    "verified": {
-    "status": "partial",
-    "checked": "2026-12-03",
-    "unconfirmed_zh": "官網對導覽開放日描述不一致（每日或週一、二、五、六、日）。"
+    "status": "verified",
+    "checked": "2026-12-06"
    },
    "added": "2026-11-06"
   },
@@ -3830,9 +3816,8 @@
     }
    ],
    "verified": {
-    "status": "partial",
-    "checked": "2026-12-03",
-    "unconfirmed_zh": "官網未標示優惠起訖日期。"
+    "status": "verified",
+    "checked": "2026-12-06"
    },
    "added": "2026-11-06"
   },
@@ -3921,12 +3906,12 @@
    "lng": 153.0702,
    "start": "2026-11-27",
    "end": "2027-01-03",
-   "schedule_zh": "每週五、六 16:00–22:00，週日 16:00–21:00，至 12/20；12/21 起僅 12/26 與 1/1 營業",
+   "schedule_zh": "每週五、六 16:00–22:00，週日 16:00–21:00；12/26 與 1/1 另有營業",
    "price_zh": "入場費 A$6（未滿 13 歲免費），採浮動定價",
    "free": false,
    "highlight": "60 多個美食攤位",
    "summary_zh": "布里斯本河畔的夜間美食園區，官網列出 60 多個微型廚房、酒吧與體驗，以及 4 個現場音樂舞台。",
-   "tip_zh": "票價採浮動定價，出發前請先查官網；12/21 至 1/3 除 12/26 與 1/1 外的營業狀況請先確認。",
+   "tip_zh": "票價採浮動定價，出發前請先查官網；12/20 之後除 12/26 與 1/1 外的營業日官網未明列，請先確認。",
    "sources": [
     {
      "kind": "official",
@@ -3937,8 +3922,8 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-12-03",
-    "unconfirmed_zh": "官網未列出完整營業日曆。"
+    "checked": "2026-12-06",
+    "unconfirmed_zh": "官網未明列 12/21 至 1/3 的完整營業日。"
    },
    "added": "2026-11-07"
   },
@@ -4140,7 +4125,7 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-12-03",
+    "checked": "2026-12-06",
     "unconfirmed_zh": "官網未列票價。"
    },
    "added": "2026-11-08"
@@ -4285,7 +4270,7 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-12-03",
+    "checked": "2026-12-06",
     "unconfirmed_zh": "官網未列開始與結束時間。"
    },
    "added": "2026-11-10"
@@ -4529,8 +4514,8 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-12-03",
-    "unconfirmed_zh": "官網未標示起始年份，且有媒體報導展期至 2026 年 10 月 11 日，與官網的 2027 年 2 月 28 日不一致，前往前請再確認。"
+    "checked": "2026-12-06",
+    "unconfirmed_zh": "官網未標示起始年份，展期寫「15 May - 28 Feb 2027」，前往前請再確認。"
    },
    "added": "2026-11-12"
   },
@@ -4790,7 +4775,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-05"
+    "checked": "2026-12-06"
    },
    "added": "2026-11-12"
   },
@@ -5084,14 +5069,14 @@
    "venue": "Southbank Promenade",
    "lat": -37.8205,
    "lng": 144.965,
-   "start": "2026-11-29",
+   "start": "2026-12-06",
    "end": "2027-02-28",
-   "schedule_zh": "多數週日 10:00–16:00",
+   "schedule_zh": "每週日；12 月 6、13、20 日 10:00–18:00，12 月 27 日起 10:00–16:00",
    "price_zh": "免費入場",
    "free": true,
    "highlight": "免費・週日市集",
-   "summary_zh": "沿 Yarra 河畔 Southbank Promenade 搭設帳篷的手作市集，多數週日舉行。",
-   "tip_zh": "多數週日 10:00–16:00；12 月 6、13、20 日延長至 18:00。",
+   "summary_zh": "沿 Yarra 河畔 Southbank Promenade 搭設帳篷的手作市集，每週日舉行，入場免費、無需預約。",
+   "tip_zh": "12 月 6、13、20 日營業至 18:00，12 月 27 日起至 2 月 28 日每週日 10:00–16:00。",
    "sources": [
     {
      "kind": "official",
@@ -5102,7 +5087,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-11-29"
+    "checked": "2026-12-06"
    },
    "added": "2026-11-13"
   },
@@ -5277,7 +5262,7 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-12-03",
+    "checked": "2026-12-06",
     "unconfirmed_zh": "官方未列優惠起訖日期，每週指定電影不同。"
    },
    "added": "2026-11-14"
@@ -5365,8 +5350,8 @@
    "price_zh": "免費觀賞",
    "free": true,
    "highlight": "免費・跨年煙火",
-   "summary_zh": "陽光海岸議會支持的跨年活動：Mooloolaba 離岸煙火 20:30 與午夜、Caloundra 21:30、Coolum 20:30，另有餐車與表演。現場禁止玻璃容器與酒精。",
-   "tip_zh": "官方活動頁日期欄寫「30 Dec」，Mooloolaba 詳細資訊將於近期公布，出發前請再確認。",
+   "summary_zh": "陽光海岸議會支持的跨年煙火：Mooloolaba 離岸施放，20:30 與午夜各一場；Caloundra 21:30；Coolum 20:30，免費觀賞，現場禁止玻璃容器與酒精。",
+   "tip_zh": "官方活動頁日期欄寫「30 Dec」，與跨年日期不一致，出發前請再向議會確認；Mooloolaba 若遇極端天候，當晚才會決定是否施放。",
    "sources": [
     {
      "kind": "official",
@@ -5377,7 +5362,7 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-12-03",
+    "checked": "2026-12-06",
     "unconfirmed_zh": "官方活動頁日期欄寫「30 Dec」，與 12 月 31 日跨年不一致。"
    },
    "added": "2026-11-14"
@@ -5416,7 +5401,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-05"
+    "checked": "2026-12-06"
    },
    "added": "2026-11-14"
   },
@@ -5555,7 +5540,7 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-12-03",
+    "checked": "2026-12-06",
     "unconfirmed_zh": "官方頁面未列入場費用。"
    },
    "added": "2026-11-14",
@@ -5621,7 +5606,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-05"
+    "checked": "2026-12-06"
    },
    "added": "2026-11-14"
   },
@@ -5980,7 +5965,7 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-12-03",
+    "checked": "2026-12-06",
     "unconfirmed_zh": "官方新聞稿未列確切起訖日。"
    },
    "added": "2026-11-18"
@@ -6188,7 +6173,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-11-29"
+    "checked": "2026-12-06"
    },
    "added": "2026-11-19"
   },
@@ -6221,7 +6206,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-11-29"
+    "checked": "2026-12-06"
    },
    "added": "2026-11-19"
   },
@@ -6640,7 +6625,7 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-12-03",
+    "checked": "2026-12-06",
     "unconfirmed_zh": "官網未載明入場費。"
    },
    "added": "2026-11-21"
@@ -6856,7 +6841,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-11-30"
+    "checked": "2026-12-06"
    },
    "added": "2026-11-23"
   },
@@ -6987,7 +6972,7 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-12-03",
+    "checked": "2026-12-06",
     "unconfirmed_zh": "官網僅標示 Until 25 Dec，未列起始日與年份。"
    },
    "added": "2026-11-24"
@@ -7171,7 +7156,7 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-12-03",
+    "checked": "2026-12-06",
     "unconfirmed_zh": "官網未載明入場費用。"
    },
    "added": "2026-11-27"
@@ -7392,7 +7377,7 @@
    "price_zh": "免費入場",
    "free": true,
    "highlight": "免費・手作市集",
-   "summary_zh": "位於雷德蘭海岸 Thornlands 的聖誕手作市集，販售手作工藝、藝術品、復古二手服飾與家居用品。",
+   "summary_zh": "位於雷德蘭海岸 Thornlands 的聖誕手作市集，販售手作節慶禮品、精品服飾、藝術設計與二手服飾，現場另有餐飲與咖啡。",
    "tip_zh": "官網只列出 08:00 開始，未列結束時間，前往前請向主辦單位確認；會場位於 Thornlands 的 15 Beveridge Road。",
    "sources": [
     {
@@ -7404,7 +7389,7 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-12-05",
+    "checked": "2026-12-06",
     "unconfirmed_zh": "官網未列出結束時間。"
    },
    "added": "2026-11-29"
@@ -7438,7 +7423,7 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-12-05",
+    "checked": "2026-12-06",
     "unconfirmed_zh": "官網未列出結束時間與節目。"
    },
    "added": "2026-11-29"
@@ -7545,7 +7530,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-05"
+    "checked": "2026-12-06"
    },
    "added": "2026-11-30"
   },
@@ -7601,7 +7586,7 @@
    "price_zh": "免費入場",
    "free": true,
    "highlight": "免費・手作市集",
-   "summary_zh": "布里斯本在地藝術家與工藝師的手作市集，展出陶藝、玻璃、織品、版畫等原創作品，現場可與創作者交流，並有藝術家講座與示範。適合一般成人與旅客參觀。",
+   "summary_zh": "布里斯本在地藝術家與工藝師的手作市集，展售陶藝、玻璃、繪畫、木作、織品等原創作品，現場有藝術家講座、示範與工作坊。",
    "tip_zh": "免預約，現場入場；地址為 152 Mt Coot-tha Road, Toowong。",
    "sources": [
     {
@@ -7612,9 +7597,8 @@
     }
    ],
    "verified": {
-    "status": "partial",
-    "checked": "2026-12-03",
-    "unconfirmed_zh": "官方頁面未明確標註年份，依星期判定為 2026 年 12 月 12 日。"
+    "status": "verified",
+    "checked": "2026-12-06"
    },
    "added": "2026-11-30"
   },
@@ -7646,7 +7630,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-01"
+    "checked": "2026-12-06"
    },
    "added": "2026-12-01"
   },
@@ -7951,9 +7935,8 @@
     }
    ],
    "verified": {
-    "status": "partial",
-    "checked": "2026-12-03",
-    "unconfirmed_zh": "官方條款未列出具體折扣與適用商品，請見官網。"
+    "status": "verified",
+    "checked": "2026-12-06"
    },
    "added": "2026-12-03"
   },
@@ -7974,7 +7957,7 @@
    "free": false,
    "highlight": "聖誕特價・預付方案",
    "summary_zh": "Telstra 聖誕檔期特價，新啟用的預付行動或數據方案原價 A$44，特價 A$14，優惠至 12 月 28 日。",
-   "tip_zh": "限新啟用，後續加值以正常價格計算；適用 Telstra FairPlay 政策，12 月 16 日前下單可於聖誕節前收到。",
+   "tip_zh": "限新啟用，後續加值以正常價格計算。",
    "sources": [
     {
      "kind": "official",
@@ -7985,8 +7968,8 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-12-03",
-    "unconfirmed_zh": "官網未列優惠開始日期，也未列數據量與有效天數。"
+    "checked": "2026-12-06",
+    "unconfirmed_zh": "官方頁面未列優惠起始日。"
    },
    "added": "2026-12-03"
   },
@@ -8006,8 +7989,8 @@
    "price_zh": "A$27.50 起（另有懶骨頭座位）",
    "free": false,
    "highlight": "夏夜露天電影",
-   "summary_zh": "墨爾本皇家植物園夏季露天電影院，2026 年 12 月 2 日至 2027 年 4 月 11 日放映，設有一般入場與懶骨頭座位。",
-   "tip_zh": "建議事先線上購票，場次與片單請見官網。",
+   "summary_zh": "墨爾本皇家植物園夏季露天電影院，2026 年 12 月 2 日至 2027 年 4 月 11 日放映，另提供升級的豪華懶骨頭座位。",
+   "tip_zh": "場次與片單請見 Moonlight Cinema 官網。",
    "sources": [
     {
      "kind": "official",
@@ -8017,9 +8000,8 @@
     }
    ],
    "verified": {
-    "status": "partial",
-    "checked": "2026-12-03",
-    "unconfirmed_zh": "官方頁面僅列起價 A$27.50，片單、開放時間與各座位價格未確認。"
+    "status": "verified",
+    "checked": "2026-12-06"
    },
    "added": "2026-12-03"
   },
@@ -8041,7 +8023,7 @@
    "free": false,
    "highlight": "雪梨大型日本文化節",
    "summary_zh": "以日本文化為主題的戶外節慶，2026 年 12 月 6 日於雪梨 Wentworth Park 舉行，穿著日本服飾或 cosplay 者可免費入場。",
-   "tip_zh": "門票透過 Humanitix 線上購買，另加手續費；穿著和服或扮裝可免費入場。",
+   "tip_zh": "門票透過 Humanitix 線上購買；穿著日本服飾或扮裝可免費入場。",
    "sources": [
     {
      "kind": "official",
@@ -8058,7 +8040,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-05"
+    "checked": "2026-12-06"
    },
    "hot": true,
    "added": "2026-12-03"
@@ -8091,9 +8073,8 @@
     }
    ],
    "verified": {
-    "status": "partial",
-    "checked": "2026-12-03",
-    "unconfirmed_zh": "官網未列票價與開售時間。"
+    "status": "verified",
+    "checked": "2026-12-06"
    },
    "added": "2026-12-03"
   },
@@ -8125,9 +8106,8 @@
     }
    ],
    "verified": {
-    "status": "partial",
-    "checked": "2026-12-03",
-    "unconfirmed_zh": "官網未列票價與開售時間。"
+    "status": "verified",
+    "checked": "2026-12-06"
    },
    "added": "2026-12-03"
   },
@@ -8191,9 +8171,8 @@
     }
    ],
    "verified": {
-    "status": "partial",
-    "checked": "2026-12-03",
-    "unconfirmed_zh": "官網未列票價與單日票開賣日期，請以 summernats.com.au 公告為準。"
+    "status": "verified",
+    "checked": "2026-12-06"
    },
    "added": "2026-12-03"
   },
