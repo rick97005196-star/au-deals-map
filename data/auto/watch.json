@@ -1,18 +1,632 @@
 {
- "updated": "2026-12-04 04:58",
+ "updated": "2026-12-05 10:03",
  "note": "官方活動頁最近 3 天新出現的文字，只是線索，要打開網址確認。",
- "blocked_count": 58,
+ "blocked_count": 62,
  "changes": [
+  {
+   "url": "https://www.rbg.vic.gov.au/melbourne-gardens/whats-on-melbourne/free-guided-walk/",
+   "cat": "travel",
+   "name": "Royal Botanic Gardens Victoria",
+   "found": "2026-12-05",
+   "new_lines": [
+    "05 December 2026 - 30 January 2027",
+    "Every Friday & Saturday except Christmas Day and Boxing Day",
+    "The Arborist Gin pop-up",
+    "05 December 2026 - 27 February 2027",
+    "Cranbourne Birdwatching Tour"
+   ],
+   "more": 0
+  },
+  {
+   "url": "https://www.supanova.com.au/",
+   "cat": "活動 全國",
+   "name": "Supanova Comic Con & Gaming",
+   "found": "2026-12-05",
+   "new_lines": [
+    "PANEL RECAP: ‘There Can Only Be One’ With Christopher Lambert At Brisnova",
+    "Sometimes it’s difficult, but that’s the most important part.”",
+    "Friday, December 4th, 2026"
+   ],
+   "more": 0
+  },
   {
    "url": "https://www.guzmanygomez.com.au/blog/",
    "cat": "吃喝",
    "name": "GYG Newsroom（各門市優惠公告）",
-   "found": "2026-12-04",
+   "found": "2026-12-05",
    "new_lines": [
-    "WELCOME GYG GEELONG CENTRAL",
-    "Geelong, the wait is nearly over 🙌"
+    "WELCOME GYG M1 NORTHBOUND",
+    "Cooranbong, the wait is nearly over 🙌",
+    "Score x2 GOMEX Points on Cali Burritos every Monday on the GYG App!!!",
+    "Get x2 GOMEX Points only on Cali Burritos every Monday in December! GOMEX Rewards members only!"
    ],
    "more": 0
+  },
+  {
+   "url": "https://experiencegoldcoast.com/events",
+   "cat": "活動 QLD",
+   "name": "Experience Gold Coast",
+   "found": "2026-12-05",
+   "new_lines": [
+    "04 Dec 2026 - 24 Dec 2026",
+    "04 Dec 2026 - 15 Jan 2027",
+    "04 Dec 2026 - 08 Dec 2026",
+    "04 Dec 2026 - 07 Mar 2027",
+    "20 Oct 2026 - 12 Mar 2027",
+    "04 Dec 2026 - 09 Dec 2026",
+    "04 Dec 2026 - 12 Dec 2026",
+    "Christmas Carol Goes Wrong",
+    "02 Dec 2026 - 12 Mar 2027",
+    "HOTA Collects: Alchemy"
+   ],
+   "more": 0
+  },
+  {
+   "url": "https://www.supercars.com/",
+   "cat": "運動 全國",
+   "name": "Supercars",
+   "found": "2026-12-05",
+   "new_lines": [
+    "Penrite Racing",
+    "Penrite Racing extends Ford partnership",
+    "Garry Rogers Motorsport",
+    "GRM rookie buzzing after under the radar charge",
+    "Battery World extends Supercars partnerships through to 2030",
+    "Brown&#x27;s surprising take on controversial Payne clash",
+    "Jones Toyota set for scrapheap after crash",
+    "Walkinshaw proud despite Grand Final heartache",
+    "Tickford &#x27;finished behind where we wanted&#x27; in 2026"
+   ],
+   "more": 0
+  },
+  {
+   "url": "https://www.rebelsport.com.au/help-centre/promotions",
+   "cat": "購物",
+   "name": "rebel Promotions（條款 PDF 索引）",
+   "found": "2026-12-05",
+   "new_lines": [
+    "Christmas Deals - 03/12/26"
+   ],
+   "more": 0
+  },
+  {
+   "url": "https://www.macpac.com.au/promotions-terms-and-conditions.html",
+   "cat": "購物",
+   "name": "Macpac Promotions T&Cs",
+   "found": "2026-12-05",
+   "new_lines": [
+    "Bonus Gift Card Promotion Terms & Conditions",
+    "These Terms & Conditions (“Promotion Terms & Conditions”) are applicable to the Bonus $10 Gift Card offer on the Macpac website.",
+    "Promotion Period",
+    "Starts at 12:01am AEST on 4 December 2026 and ends at 11:59pm AEST on 6 December 2026, unless otherwise stated or ended earlier. All times are AEST.",
+    "Offer applies only to Macpac AU gift cards purchased online at https://giftcards.macpac.com.au/ during the Promotion Period.",
+    "How to Get a Bonus $10 Gift Card",
+    "Purchase a Macpac Gift Card valued at $100 or more (up to $500) during the Promotion Period from https://giftcards.macpac.com.au/",
+    "The Bonus $10 Macpac eGift Card will automatically be added to the cart for eligible transactions",
+    "Once payment is completed, the Bonus $10 eGift Card will be emailed to the email address provided at checkout",
+    "Macpac/YETI BE IN TO WIN",
+    "Entry is only open to Australian residents who are Macpac Club members, including existing members and those who sign up as a new member during the Promotional Period (a new member must sign up before",
+    "Entrants must continue to be a Macpac Club member for the duration of the Promotion until 18/01/27 to be eligible for the prize."
+   ],
+   "more": 8
+  },
+  {
+   "url": "https://hota.com.au/whats-on",
+   "cat": "活動 QLD",
+   "name": "HOTA, Home of the Arts",
+   "found": "2026-12-05",
+   "new_lines": [
+    "Showing 1 – 10 of 90 event s"
+   ],
+   "more": 0
+  },
+  {
+   "url": "https://www.visitmacedonranges.com/events/duneira-estate-bluebell-festival/",
+   "cat": "活動（VIC）",
+   "name": "Visit Macedon Ranges – Events",
+   "found": "2026-12-05",
+   "new_lines": [
+    "Woodend Community Farmers' Market",
+    "Sat, 5 Dec 2026 9:00am - 01:00pm",
+    "1st Saturday of every month",
+    "Saturday Night Live Music - Katy & Kylie",
+    "Sat, 5 Dec 2026 6:00pm - 09:00pm",
+    "HIGHLANDER Mt Macedon 1DAY Hiking Adventure",
+    "Sat, 5 Dec 2026 7:00am - 07:00pm",
+    "Saturday 5 December 2026",
+    "Sat, 5 Dec 2026 Open 7 days a week, 10am-5pm, Now until May 2026",
+    "The Phoenix Macedon Ranges Art and Craft Group Exhibition and Sale December 2026",
+    "Sat, 5 Dec 2026 10:00am - 04:00pm",
+    "Sat, 5 Dec 2026 11:00am - 11:30am"
+   ],
+   "more": 1
+  },
+  {
+   "url": "https://www.paramountplus.com/au/",
+   "cat": "娛樂",
+   "name": "Paramount+ Australia",
+   "found": "2026-12-05",
+   "new_lines": [
+    "‡ Plans include promotions for Paramount+ and for products/services from Skydance and its affiliates, as well as sponsorship (or similar). Live TV has ads.",
+    "Stream the NFL on CBS, UFC, UEFA Champions League, and Zuffa Boxing. Don&#x27;t miss Bills vs. Patriots live December 6 at 4:25PM ET."
+   ],
+   "more": 0
+  },
+  {
+   "url": "https://www.ngv.vic.gov.au/exhibitons/triennial-2026/",
+   "cat": "活動（VIC）",
+   "name": "NGV Triennial 2026",
+   "found": "2026-12-05",
+   "new_lines": [
+    "Shilpa Gupta",
+    "Kent Monkman",
+    "Rineke Dijkstra",
+    "Pamela Rosenkranz",
+    "Noemie Goudal"
+   ],
+   "more": 0
+  },
+  {
+   "url": "https://www.qpac.com.au/whats-on/2026/the-lion-king",
+   "cat": "活動 QLD",
+   "name": "QPAC（Queensland Performing Arts Centre）",
+   "found": "2026-12-05",
+   "new_lines": [
+    "Disney's THE LION KING Relaxed Performance on",
+    "Saturday, 20 February 2027 at 1:30pm",
+    "is now on sale!",
+    "Relaxed Performances are for anyone who would benefit from a more relaxed environment – this can include but is not limited to people with autism, sensory sensitivities, learning disabilities, dementi",
+    "Audience members can prepare for their Relaxed Performance of Disney’s THE LION KING by viewing the visual story",
+    "Visual Story",
+    "guides to familiarise yourself with our venue before your show and find out more about",
+    "Accessibility at QPAC here",
+    "Sat 20 Feb 2027, 1:30 PM"
+   ],
+   "more": 0
+  },
+  {
+   "url": "https://www.hoyts.com.au/offers",
+   "cat": "entertainment AU",
+   "name": "HOYTS – Offers & Promotions",
+   "found": "2026-12-05",
+   "new_lines": [
+    "See the epic conclusion with Uber One. Be among the first to see Dune: Part Three at an Uber One exclusive preview screening, December 15."
+   ],
+   "more": 0
+  },
+  {
+   "url": "https://www.starbucks.com.au/starbucks-rewards/starbucks-rewards-terms-and-conditions/",
+   "cat": "吃喝",
+   "name": "Starbucks Australia – Rewards 條款（Matcha Monday）",
+   "found": "2026-12-05",
+   "new_lines": [
+    "7 December $7 Lunch Faves",
+    "Starbucks Rewards members only. Scan your Starbucks Rewards card at checkout to purchase a panini, deli roll or toastie for $7 with the purchase of any handcrafted beverage. Valid 07/12/26 only, in-st"
+   ],
+   "more": 0
+  },
+  {
+   "url": "https://www.museumofbrisbane.com.au/whats-on/",
+   "cat": "娛樂 QLD",
+   "name": "Museum of Brisbane",
+   "found": "2026-12-05",
+   "new_lines": [
+    "u u o i ba e.com",
+    "in o m eu o bri ba a"
+   ],
+   "more": 0
+  },
+  {
+   "url": "https://www.penguins.org.au/attractions/penguin-parade/",
+   "cat": "travel",
+   "name": "Phillip Island Nature Parks",
+   "found": "2026-12-05",
+   "new_lines": [
+    "Christmas Day open 2 pm"
+   ],
+   "more": 0
+  },
+  {
+   "url": "https://www.cruisewhitsundays.com/special-offers/",
+   "cat": "travel",
+   "name": "Cruise Whitsundays – Special offers",
+   "found": "2026-12-05",
+   "new_lines": [
+    "20% off Reefsleep",
+    "Reefsleep Sale",
+    "Take 20% off!"
+   ],
+   "more": 0
+  },
+  {
+   "url": "https://www.acmi.net.au/whats-on/",
+   "cat": "娛樂 VIC",
+   "name": "ACMI（Fed Square）",
+   "found": "2026-12-05",
+   "new_lines": [
+    "Sat 5 Dec – Sat 12 Dec 2026",
+    "Sun 31 Jan 2027",
+    "Fri 20 Nov 2026 – Sun 18 Apr 2027",
+    "Mon 11 Jan – Sun 11 Apr 2027"
+   ],
+   "more": 0
+  },
+  {
+   "url": "https://www.perthmakersmarket.com/",
+   "cat": "活動 WA",
+   "name": "Perth Makers Market",
+   "found": "2026-12-05",
+   "new_lines": [
+    "Makeitmamastudio",
+    "Frank&#x27;s Barkery",
+    "The Coffee Cowgirl",
+    "Scentedsoapswa",
+    "Fairground Curated Crafts",
+    "Lola&#x27;s Biggest Handmade Spring Rolls",
+    "Little Lovebird",
+    "Sen Kitchen - Modern Japanese Street Kitchen",
+    "MoonRaeJewellery",
+    "Happy J Corn Dogs",
+    "Swan River Distilling",
+    "PIXI Collections"
+   ],
+   "more": 5
+  },
+  {
+   "url": "https://www.ozbargain.com.au/cat/dining-takeaway/deals",
+   "cat": "吃喝 全國",
+   "name": "OzBargain 餐飲外帶分類",
+   "found": "2026-12-05",
+   "new_lines": [
+    "$6 Whopper via Hungry Jack s app (until Mon 7 Dec 2026, pickup only, single-use)",
+    "hungryjacksmenu",
+    "hungryjacksmenus.com",
+    "$6 classic Whopper via the Hungry Jack s app until Mon 7 Dec 2026, pickup only, single-use. Also: SAVE20 — 20% off app pickup orders $20+ with code SAVE20, 1–14 Dec 2026, pickup only …",
+    "[SA] Smash Burgers $5 ea (First 100 People) @ Munch & Crunch (Para Hills)",
+    "From IG: $5 smash burgers in Para Hills this Saturday 🍔 Who’s coming? Munch & Crunch is turning 2 🎉 and we’re firing up the grill for their birthday. Get down early for the …",
+    "5 Dec 1:30pm-5 Dec 5:30pm",
+    "[NSW] Free Summer Bowl With Proof of LimePrime Membership (First 50 Customers Per Store) @ THISBOWL",
+    "First 50 summer bowls free for LimePrime members at every NSW store, next Thursday, 10th Dec. ☀️🚲 T&Cs: Valid at NSW THISBOWL stores only, on presentation of a LimePrime membership …",
+    "[NSW] 100 Free Sunday Christmas Scrolls from 12pm Saturday (5/12) @ GetSashimi (Westfield Bondi Junction)",
+    "FIRST 100 customers score a FREE @sundaysbondi Christmas Scroll! 📍 GRAND OPENING: This Saturday 5 December | 12PM. Westfield Bondi Junction, Shop 3025, 500 Oxford St. via FREEBIES with …",
+    "5 Dec 12:00pm-5 Dec 8:00pm"
+   ],
+   "more": 18
+  },
+  {
+   "url": "https://wfac.org.au/",
+   "cat": "活動 WA",
+   "name": "Walyalup Fremantle Arts Centre",
+   "found": "2026-12-05",
+   "new_lines": [
+    "Sunday Music: Veronikka + Cruz + Feel Estate",
+    "Sienna Spiro: My House Tour [SOLD OUT]",
+    "Ida Lawrence: A Bigger Misha",
+    "Wheel Work Open Studio - Intermediate & Advanced"
+   ],
+   "more": 0
+  },
+  {
+   "url": "https://www.eventfinda.com.au/feed/events/perth/whatson/upcoming.rss",
+   "cat": "活動 WA",
+   "name": "Eventfinda Perth / Fremantle RSS",
+   "found": "2026-12-05",
+   "new_lines": [
+    "Hindley Street Country Club",
+    "https://www.eventfinda.com.au/2026/hindley-street-country-club/perth/mount-lawley?utm_medium=rss",
+    "p Hindley Street Country Club bring their acclaimed live show to Perth, celebrating some of the biggest songs of the 1970s and 1980s.",
+    "Created by Adelaide musician Constantine Delo, HSCC brings together a collective of ... /p p Perth | Friday, 4 December 2026 - Saturday, 5 December 2026 /p",
+    "Ceramic Painting & Japanese Matcha Workshop",
+    "https://www.eventfinda.com.au/2026/ceramic-painting-japanese-matcha-workshop-willagee/perth?utm_medium=rss",
+    "p Paint your own ceramic piece and learn to whisk Japanese matcha in a relaxed two-hour creative workshop at the Willagee Community Centre, a short drive from Fremantle and the Perth CBD.",
+    "A friendly host shows you how to ... /p p Perth | Sunday, 11 October 2026 - Sunday, 20 December 2026 /p",
+    "A Very Filthy Xmas XII",
+    "https://www.eventfinda.com.au/2026/a-very-filthy-xmas-xii/perth/northbridge?utm_medium=rss",
+    "p A Very Filthy Xmas returns for it's 12th season! Now a firmly established fixture on Perth's heavy music calendar, this years filthy event will showcase another solid lineup of bands as well as the ",
+    "https://www.eventfinda.com.au/2026/joost-klein/perth/mount-lawley?utm_medium=rss"
+   ],
+   "more": 14
+  },
+  {
+   "url": "https://soperth.com.au/feed",
+   "cat": "活動 WA",
+   "name": "So Perth",
+   "found": "2026-12-05",
+   "new_lines": [
+    "Fri, 04 Dec 2026 00:57:30 +0000",
+    "WA Property Owners Can Get Up To $10,000 To Turn A Granny Flat, Short-Stay, Or Empty Home Into A Long-Term Rental",
+    "https://soperth.com.au/perthnews/wa-granny-flat-rental-incentive-10000-139212",
+    "Fri, 04 Dec 2026 00:57:28 +0000",
+    "https://soperth.com.au/?p=139212",
+    "You can get $10,000 to build a granny flat and rent it out for at least 12 months, or $5,000 for an existing granny flat.",
+    "Owners can also get $10,000 to move an un-hosted short-stay, such as an Airbnb, onto a long-term lease, or $5,000 to rent out a home that s been sitting empty.",
+    "Builds that started before December 3rd aren t eligible for the $10,000.",
+    "Applications for all three open on January 18th, and you can register your interest now.",
+    "This new Granny Flat Incentive builds on these measures, making it easier to provide a greater choice of housing and deliver more rentals, sooner.",
+    "The reopened schemes pay $10,000 to owners who move an unhosted short-stay property, such as an Airbnb, onto a long-term lease, and $5,000 to owners who rent out a home that s been sitting empty.",
+    "Now, we are delivering more homes through our new Granny Flat Incentive, as well as by reopening our existing incentives for short-term rentals and vacant properties, said Premier Roger Cook."
+   ],
+   "more": 34
+  },
+  {
+   "url": "https://flights.rex.com.au/en/special-fares",
+   "cat": "行程交通 AU",
+   "name": "Rex Special Fares",
+   "found": "2026-12-05",
+   "new_lines": [
+    "Seen: 9 hrs ago",
+    "Seen: 10 hrs ago",
+    "Depart: 20/12/2026",
+    "Depart: 07/01/2027",
+    "Depart: 14/01/2027",
+    "Seen: 14 hrs ago",
+    "Seen: 21 hrs ago",
+    "Seen: 16 hrs ago",
+    "Depart: 02/07/2027",
+    "Depart: 03/01/2027",
+    "Seen: 12 hrs ago",
+    "Depart: 31/12/2026"
+   ],
+   "more": 10
+  },
+  {
+   "url": "https://www.visitsouthbank.com.au/whats-on",
+   "cat": "活動 QLD",
+   "name": "Visit South Bank",
+   "found": "2026-12-05",
+   "new_lines": [
+    "Bluey’s Big Play The Stage Show",
+    "13 To 24 Jan, 2027",
+    "Magic Elf Candy",
+    "Bangarra Dance Theatre’s Generations",
+    "7 To 10 July, 2027"
+   ],
+   "more": 0
+  },
+  {
+   "url": "https://www.eljannah.com.au/",
+   "cat": "吃喝 AU",
+   "name": "El Jannah",
+   "found": "2026-12-05",
+   "new_lines": [
+    "Best Feed After Maroubra Beach",
+    "Heading to Maroubra Beach? Here is what to know about patrols, parking and facilities, plus where to eat when you are done.",
+    "$10 for a whole charcoal chicken? Transcending the game.",
+    "Limited time only, habibi.",
+    "T&Cs apply, link in bio.",
+    "Open post by el__jannah with ID 18114786536628028",
+    "The look on their faces when we said $10. 👀",
+    "A whole charcoal chicken and medium toum only until December 6th. You know what to do.",
+    "Open post by el__jannah with ID 18216512434367284"
+   ],
+   "more": 0
+  },
+  {
+   "url": "https://www.eatstreetnorthshore.com.au/",
+   "cat": "活動 QLD",
+   "name": "Eat Street Northshore",
+   "found": "2026-12-05",
+   "new_lines": [
+    "SLIGHT DETOUR.",
+    "Main access via Theodore St.",
+    "Groove Street Trio",
+    "Violinist Liz Young",
+    "Felicity Kircher Trio",
+    "Natasha Rose",
+    "Electro Swiggety"
+   ],
+   "more": 0
+  },
+  {
+   "url": "https://www.lebara.com.au",
+   "cat": "購物 AU",
+   "name": "Lebara",
+   "found": "2026-12-05",
+   "new_lines": [
+    "GET THE $30 SIM PLAN FOR $9",
+    "Get the $30 SIM Plan for $9 for the first 28 days. Then standard price for each recharge thereafter. Online only for new customers. Offer ends 11/01/27 T C apply.",
+    "GET THE $200 SIM PLAN FOR $159",
+    "Get the $200 SIM Plan for $159 for the first 365 days. Then standard price for each recharge thereafter. Online only for new customers. Offer ends 11/01/27 T C apply."
+   ],
+   "more": 0
+  },
+  {
+   "url": "https://rashays.com/",
+   "cat": "吃喝 AU",
+   "name": "RASHAYS",
+   "found": "2026-12-05",
+   "new_lines": [
+    "We locked IN! 🤩 Biscoff Crunch is our staff s FAVE"
+   ],
+   "more": 0
+  },
+  {
+   "url": "https://www.discovercentralaustralia.com/things-to-do/activities/events",
+   "cat": "活動 NT",
+   "name": "Discover Central Australia",
+   "found": "2026-12-05",
+   "new_lines": [
+    "Didgeridoo Playing Workshops",
+    "A hands-on introduction to didgeridoo taught through Gamarrang's own experience and relationship with the instrumen..."
+   ],
+   "more": 0
+  },
+  {
+   "url": "https://events.canberra.com.au/whats-on",
+   "cat": "活動 ACT",
+   "name": "Visit Canberra 活動資料庫",
+   "found": "2026-12-05",
+   "new_lines": [
+    "5-6 Dec 2026",
+    "Museum Market 2026",
+    "National Museum of Australia, Acton",
+    "Next on today from 9:00am to 5:00pm",
+    "Introduction to Black and White Darkroom Weekend Workshop",
+    "PhotoAccess, Griffith",
+    "The Zoo celebrates International Cheetah Day",
+    "The National Zoo and Aquarium, Weston",
+    "5-13 Dec 2026",
+    "Heated Rivalry - Season One Marathon with Encore Sessions",
+    "Next on today from 9:00am to 12:00pm",
+    "3-21 Dec 2026"
+   ],
+   "more": 5
+  },
+  {
+   "url": "https://www.darlingharbour.com/whats-on/campaigns/christmas",
+   "cat": "活動 NSW",
+   "name": "Darling Harbour – What's on",
+   "found": "2026-12-05",
+   "new_lines": [
+    "Sun 13 Dec, 3.30pm"
+   ],
+   "more": 0
+  },
+  {
+   "url": "https://www.nbl.com.au/news/how-to-get-free-hungry-jacks-cheeseburgers-by-watching-nbl27-games",
+   "cat": "吃喝",
+   "name": "NBL（Hungry Jack's 免費起司漢堡說明）",
+   "found": "2026-12-05",
+   "new_lines": [
+    "Big-man battle looms key in Saturday showdown",
+    "Derek Rucker explains why Adelaide&#x27;s Ignite Cup win could give the 36ers the edge over ladder-leading Tasmania."
+   ],
+   "more": 0
+  },
+  {
+   "url": "https://thegabba.com.au/events/",
+   "cat": "活動 QLD",
+   "name": "The Gabba",
+   "found": "2026-12-05",
+   "new_lines": [
+    "Fame Follies End of Year Performance"
+   ],
+   "more": 0
+  },
+  {
+   "url": "https://www.officeworks.com.au/shop/officeworks/c/black-friday",
+   "cat": "購物",
+   "name": "Officeworks Black Friday",
+   "found": "2026-12-05",
+   "new_lines": [
+    "Build your next masterpiece",
+    "Piece together intricate 3D puzzles that bring famous landmarks, vehicles and unique designs to life. A fun challenge to build and display, with great options for hobbyists, collectors and curious min"
+   ],
+   "more": 0
+  },
+  {
+   "url": "https://www.darwin.nt.gov.au/community/things-to-do/whats-on",
+   "cat": "活動 NT",
+   "name": "City of Darwin What's On",
+   "found": "2026-12-05",
+   "new_lines": [
+    "Mums & Kids Fitness - 2026-27 Wet Season Weekly Activity",
+    "Holiday Closure: Last class for 2026 - 21 Dec First class for 2027 - 04 Jan Grab your child, friend",
+    "Fun Bus @ Darrandirra Child & Family Centre",
+    "** Monday sessions at this venue are for the families from the local area (Malak and Karama)** We",
+    "Darrandirra Child & Family Centre",
+    "Shop 27/16 Malak Shops, Malak Crescent"
+   ],
+   "more": 0
+  },
+  {
+   "url": "https://rottnestexpress.com.au/offers/telethon-saver-deals/",
+   "cat": "tickets",
+   "name": "Rottnest Express 官方訂票與優惠",
+   "found": "2026-12-05",
+   "new_lines": [
+    "Based on 1848 reviews"
+   ],
+   "more": 0
+  },
+  {
+   "url": "https://palmerston.nt.gov.au/events",
+   "cat": "活動 NT",
+   "name": "Palmerston 市政府活動頁",
+   "found": "2026-12-05",
+   "new_lines": [
+    "Hidden Disability Sunflower"
+   ],
+   "more": 0
+  },
+  {
+   "url": "https://www.wwe.com/shows/wrestlepalooza/2026",
+   "cat": "活動 WA",
+   "name": "WWE 官方賽事頁（Wrestlepalooza 2026）",
+   "found": "2026-12-05",
+   "new_lines": [
+    "Tickets for WWE Elimination Chamber on sale now"
+   ],
+   "more": 0
+  },
+  {
+   "url": "https://www.matildas.com.au/",
+   "cat": "運動 全國",
+   "name": "CommBank Matildas（Matildas 官網）",
+   "found": "2026-12-05",
+   "new_lines": [
+    "4 December 2026",
+    "Sayer: We can be confident in our playing style heading into the World Cup",
+    "Cadbury extends partnership with CommBank Matildas through to 2030",
+    "What facing Colombia taught Wini Heatley ahead of the World Cup | Post-Match Interview"
+   ],
+   "more": 0
+  },
+  {
+   "url": "https://www.sydneyfestival.org.au/",
+   "cat": "活動 NSW",
+   "name": "Sydney Festival 官網",
+   "found": "2026-12-05",
+   "new_lines": [
+    "Behind the scenes",
+    "Jazz Money x Marrugeku on Ngurragabu",
+    "A good yarn and an original poem inspired by Ngurragabu.",
+    "Eunice Andrada x Leeroy New on Future Fiestas",
+    "'How we celebrate is a hopeful act'"
+   ],
+   "more": 0
+  },
+  {
+   "url": "https://www.mandurah.wa.gov.au/",
+   "cat": "活動 WA",
+   "name": "City of Mandurah",
+   "found": "2026-12-05",
+   "new_lines": [
+    "Little Elves Christmas Party",
+    "Join Santa and Mrs Claus for festive crafts, games and Christmas fun for children under 7.",
+    "Botanical Wreaths Workshop",
+    "A series of workshops led by local Mandurah artist for ages 18 &#x2B;",
+    "Junior Futsal",
+    "Fast-paced, fun and social indoor soccer for under&#x2011;14s!",
+    "Connect, Nourish and Connect Christmas",
+    "Festive Christmas and healthy summer salads workshop",
+    "Dawesville Community Centre",
+    "Keith Holmes OAM Memorial",
+    "A life dedicated to community deserves to be remembered.",
+    "Keith Holmes Reserve"
+   ],
+   "more": 4
+  },
+  {
+   "url": "https://midsumma.org.au/",
+   "cat": "活動 VIC",
+   "name": "Midsumma Festival 官網",
+   "found": "2026-12-05",
+   "new_lines": [
+    "Unmasking Desire: A Sounding & Electro Journey",
+    "The Joocee Details",
+    "Small Talk 日常對話",
+    "26 Jan, 2 Feb",
+    "Rainbow Families Storytime",
+    "Once Upon a Different Time",
+    "Love Love Love Love Love Love",
+    "a Love Letter to the 90s",
+    "How to Keep Safe",
+    "6-7 Feb 2027",
+    "Furocious @ Wet",
+    "Deep-Heat Rivalry"
+   ],
+   "more": 2
   },
   {
    "url": "https://brisbanepowerhouse.org/",
@@ -23,66 +637,6 @@
     "Brisbane Comedy Festival",
     "Burst at the seams with a hand-picked selection of the",
     "funniest folk in the country."
-   ],
-   "more": 0
-  },
-  {
-   "url": "https://www.supanova.com.au/",
-   "cat": "活動 全國",
-   "name": "Supanova Comic Con & Gaming",
-   "found": "2026-12-04",
-   "new_lines": [
-    "INTERVIEW: Alan Tudyk On Firefly’s Return, Disney More",
-    "It can’t happen soon enough. I love that show so much."
-   ],
-   "more": 0
-  },
-  {
-   "url": "https://experiencegoldcoast.com/events",
-   "cat": "活動 QLD",
-   "name": "Experience Gold Coast",
-   "found": "2026-12-04",
-   "new_lines": [
-    "03 Dec 2026 - 08 Dec 2026",
-    "03 Dec 2026 - 24 Dec 2026",
-    "Thursday (Weekly)",
-    "Gold Coast Comedy Club",
-    "03 Dec 2026 - 15 Jan 2027",
-    "03 Dec 2026 - 07 Mar 2027",
-    "20 Oct 2026 - 11 Mar 2027",
-    "03 Dec 2026 - 09 Dec 2026",
-    "The Uprising",
-    "08 Aug 2024 - 22 May 2027",
-    "Grazy Arvo with Koalas at Currumbin Wildlife Sanctuary"
-   ],
-   "more": 0
-  },
-  {
-   "url": "https://www.supercars.com/",
-   "cat": "運動 全國",
-   "name": "Supercars",
-   "found": "2026-12-04",
-   "new_lines": [
-    "Blanchard Racing Team",
-    "BRT regroups after &#x27;horror&#x27; Adelaide damage toll",
-    "Anton De Pasquale",
-    "De Pasquale not letting crash dampen positive season",
-    "Dane: I didn&#x27;t join PremiAir to stand still",
-    "Van Gisbergen would &#x27;love&#x27; to do Bathurst with McLaughlin",
-    "Wood: &#x27;Benchmark&#x27; Feeney deserves championship",
-    "Why Brown remains upbeat after miserable end to 2026"
-   ],
-   "more": 0
-  },
-  {
-   "url": "https://hota.com.au/whats-on",
-   "cat": "活動 QLD",
-   "name": "HOTA, Home of the Arts",
-   "found": "2026-12-04",
-   "new_lines": [
-    "Thu, 3 Dec 2026 – Wed, 9 Dec 2026",
-    "The Uprising",
-    "Showing 1 – 10 of 88 event s"
    ],
    "more": 0
   },
@@ -108,27 +662,6 @@
    "more": 5
   },
   {
-   "url": "https://www.visitmacedonranges.com/events/duneira-estate-bluebell-festival/",
-   "cat": "活動（VIC）",
-   "name": "Visit Macedon Ranges – Events",
-   "found": "2026-12-04",
-   "new_lines": [
-    "Fri, 4 Dec 2026 Dates TBC Nov 2026 to early Dec 2026",
-    "Fri, 4 Dec 2026 Open 7 days a week, 10am-5pm, Now until May 2026",
-    "Fri, 4 Dec 2026 11:00am - 11:30am",
-    "The Man Behind the Legend Live entertainment with Issi Dye",
-    "Fri, 4 Dec 2026 7:30pm - 09:00pm",
-    "One night only, Friday 4th December",
-    "Pub Trivia Night",
-    "Fri, 4 Dec 2026 7:00pm - 09:00pm",
-    "The Victoria Hotel, Woodend",
-    "Fri, 4 Dec 2026 10:00am - 04:00pm",
-    "Explore Kyneton’s festive town centre for an exclu",
-    "Woodend Visitor Information Centre is spreading lo"
-   ],
-   "more": 3
-  },
-  {
    "url": "https://www.innerwest.nsw.gov.au/beyond-studio/sydney-street-fair-2026",
    "cat": "活動 NSW",
    "name": "Inner West Council – Beyond Studio",
@@ -148,33 +681,6 @@
     "Emma Anthony",
     "3 December 2026",
     "Our family really enjoyed the trip. Josie and Wayne were fabulous. Highly recommend for all ages!!"
-   ],
-   "more": 0
-  },
-  {
-   "url": "https://www.ngv.vic.gov.au/exhibitons/triennial-2026/",
-   "cat": "活動（VIC）",
-   "name": "NGV Triennial 2026",
-   "found": "2026-12-04",
-   "new_lines": [
-    "Christian Thompson",
-    "Louise Paramor",
-    "Zanele Muholi",
-    "Angelina Karadada Boona",
-    "Gabriel Chaile",
-    "Martine Syms"
-   ],
-   "more": 0
-  },
-  {
-   "url": "https://www.qpac.com.au/whats-on/2026/the-lion-king",
-   "cat": "活動 QLD",
-   "name": "QPAC（Queensland Performing Arts Centre）",
-   "found": "2026-12-04",
-   "new_lines": [
-    "Class of 2027 Musical Theatre Showcase",
-    "9 - 18 Sep 2027",
-    "Witness the future of musical theatre with the graduating class of 2027 from Queensland Academy of Excellence in Musical Theatre at Griffith University."
    ],
    "more": 0
   },
@@ -211,38 +717,6 @@
    "more": 0
   },
   {
-   "url": "https://www.museumofbrisbane.com.au/whats-on/",
-   "cat": "娛樂 QLD",
-   "name": "Museum of Brisbane",
-   "found": "2026-12-04",
-   "new_lines": [
-    "fo muse f i a e o",
-    "30 APRIL, 28 MAY, 25 JUNE & 30 JULY 2027",
-    "Precious Tactile Presentation",
-    "o mu eum br . .a",
-    "in o mu eumo b isba e.co a"
-   ],
-   "more": 0
-  },
-  {
-   "url": "https://www.acmi.net.au/whats-on/",
-   "cat": "娛樂 VIC",
-   "name": "ACMI（Fed Square）",
-   "found": "2026-12-04",
-   "new_lines": [
-    "Fri 4 Dec – Sat 12 Dec 2026",
-    "Exhibitions and displays (9)",
-    "Fri 4 Dec 2026 – Sun 31 Jan 2027",
-    "Fri 4 Dec 2026 – Sun 18 Apr 2027",
-    "Australian Premiere",
-    "Bhenji Ra: Dance in Flames",
-    "Fri 4 Dec 2026 – Sun 11 Apr 2027",
-    "Frog Detective Live",
-    "9-10 April 2027"
-   ],
-   "more": 0
-  },
-  {
    "url": "https://www.melvillecity.com.au/things-to-do/events/whats-on/perth-makers-market",
    "cat": "活動 WA",
    "name": "City of Melville – What's on",
@@ -253,27 +727,6 @@
     "We’re currently receiving a high volume of ePathway requests and responses are taking longer than usual. Our team is working through requests as quickly as possible. Thank you for your patience and un"
    ],
    "more": 0
-  },
-  {
-   "url": "https://www.perthmakersmarket.com/",
-   "cat": "活動 WA",
-   "name": "Perth Makers Market",
-   "found": "2026-12-04",
-   "new_lines": [
-    "Satay Syah Baba",
-    "Core Cider House",
-    "Wildflower Glass",
-    "Bow Street Creations",
-    "Swan Pearl Jewelry",
-    "East African coffee",
-    "The O&P Shack trading as Satisfried Food Truck",
-    "Sakura Candle Australia",
-    "Daniel(ink.)",
-    "SubZero Gelato",
-    "Whipper Snapper Distillery",
-    "Lorraine Angelina Designs"
-   ],
-   "more": 4
   },
   {
    "url": "https://www.visittopend.com.au/events",
@@ -287,71 +740,6 @@
     "Wednesday 24 March 2027"
    ],
    "more": 0
-  },
-  {
-   "url": "https://www.ozbargain.com.au/cat/dining-takeaway/deals",
-   "cat": "吃喝 全國",
-   "name": "OzBargain 餐飲外帶分類",
-   "found": "2026-12-04",
-   "new_lines": [
-    "[VIC] Free Iced Lattes & Cold Foam Coffees from 8-10am Friday (4/12) @ ChewChewCafe (Moonee Ponds)",
-    "The weather has other plans, so we’re moving our free coffee morning at @chewchewcafe to Friday 4 December 8am - 10am We’ll still be slinging iced lattes and cold foam coffees on tap. The …",
-    "4 Dec 8:00am-4 Dec 10:00am",
-    "[NSW] Free Coffee from 8am–4pm Friday (4/12) @ Brooklyn Donuts (Westfield Liverpool)",
-    "HEY LIVERPOOL! YOUR FRIDAY COFFEE IS ON US! ☕🧡 Join us for FREE COFFEE DAY this Friday, 4 December, from 8am–4pm! Enjoy one FREE small hot specialty coffee per person. No minimum …",
-    "4 Dec 8:00am-4 Dec 4:00pm",
-    "Kris+: Earn up to 3,500 Bonus KrisFlyer Miles with Cumulative Dining Spend ( $60 / $120 / $250 ) + up to 9 Miles/ $1 @ Kris+ App",
-    "krisplus.com",
-    "Kris+ is running a Festive Feasting challenge: rack up cumulative spend across Kris+ dining partners between now and 8 Jan and earn up to 3,500 bonus KrisFlyer miles, on top of the usual Kris+ earn …",
-    "8 Jan 2027 11:59pm",
-    "35 days left",
-    "[NSW] Free NYC Choc Chip Cookies from 9am-3pm Friday (4/12) @ Luke Avenue (Newtown)"
-   ],
-   "more": 9
-  },
-  {
-   "url": "https://wfac.org.au/",
-   "cat": "活動 WA",
-   "name": "Walyalup Fremantle Arts Centre",
-   "found": "2026-12-04",
-   "new_lines": [
-    "Pasar Malam/Night Market: Contemporary printmaking from Indonesia and Australia",
-    "Dog Portraits in a Day"
-   ],
-   "more": 0
-  },
-  {
-   "url": "https://www.eventfinda.com.au/feed/events/perth/whatson/upcoming.rss",
-   "cat": "活動 WA",
-   "name": "Eventfinda Perth / Fremantle RSS",
-   "found": "2026-12-04",
-   "new_lines": [
-    "Xmas Tatts Folk and Roots with Greg Dear and Ram Shackle Blues",
-    "https://www.eventfinda.com.au/2026/xmas-tatts-folk-and-roots-with-ram-shackle-blues-and-greg-dear/perth?utm_medium=rss",
-    "p Perth Folk and Roots Club is back in central Perth with a special Xmas Tatts Folk and Roots show at the Perth Bowling and Recreation Club on Thursday 17th December 2026 with the support from City of"
-   ],
-   "more": 0
-  },
-  {
-   "url": "https://soperth.com.au/feed",
-   "cat": "活動 WA",
-   "name": "So Perth",
-   "found": "2026-12-04",
-   "new_lines": [
-    "Thu, 03 Dec 2026 05:39:52 +0000",
-    "What s On In Perth This Week: The Faire And Plantagenet s Sundowner Christmas Market",
-    "https://soperth.com.au/whats-on/whats-on-in-perth-december-3-12-2026-139144",
-    "Thu, 03 Dec 2026 05:39:50 +0000",
-    "https://soperth.com.au/?p=139144",
-    "Deadbeat Bottomless",
-    "at Deadbeat Bar in the Perth CBD pours 90 minutes of sparkling cocktails, house wine, and Pirate Life tap beer with share plates, from 6:00 pm on December 5th and 12th. Once the Hot Keys live piano st",
-    "On the Mat Against Violence",
-    "Women and kids can try a beginner-friendly jiu-jitsu class with West Coast Jiu Jitsu at",
-    ", and every ticket sale goes to the Patricia Giles Centre for Non-Violence. It s at The Lookout Bar in Scarborough on December 6th, with classes at 8:30 am and 10:00 am, breakfast and coffee at the ba",
-    "ABC Crime Series Pilli Sisters P.I. Is Filming Around Fremantle, Including At Chicho Gelato",
-    "https://soperth.com.au/perthnews/pilli-sisters-pi-filming-fremantle-139180"
-   ],
-   "more": 9
   },
   {
    "url": "https://www.south-wharf.dfo.com.au/",
@@ -369,27 +757,6 @@
    "more": 0
   },
   {
-   "url": "https://flights.rex.com.au/en/special-fares",
-   "cat": "行程交通 AU",
-   "name": "Rex Special Fares",
-   "found": "2026-12-04",
-   "new_lines": [
-    "Depart: 12/12/2026",
-    "Seen: 1 hour ago",
-    "Depart: 16/12/2026",
-    "Seen: 6 hrs ago",
-    "Depart: 07/03/2027",
-    "Depart: 19/01/2027",
-    "Depart: 18/12/2026",
-    "Depart: 02/02/2027",
-    "Depart: 06/12/2026",
-    "Seen: 5 hrs ago",
-    "Birdsville (BVI)",
-    "Depart: 11/12/2026"
-   ],
-   "more": 11
-  },
-  {
    "url": "https://thefinderskeepers.com",
    "cat": "活動 NSW",
    "name": "The Finders Keepers",
@@ -397,16 +764,6 @@
    "new_lines": [
     "Upcoming markets",
     "Watch & Read Stories"
-   ],
-   "more": 0
-  },
-  {
-   "url": "https://www.visitsouthbank.com.au/whats-on",
-   "cat": "活動 QLD",
-   "name": "Visit South Bank",
-   "found": "2026-12-04",
-   "new_lines": [
-    "Micky Dolenz: 60 Years of The Monkees - Brisbane"
    ],
    "more": 0
   },
@@ -426,44 +783,6 @@
    "more": 0
   },
   {
-   "url": "https://www.eljannah.com.au/",
-   "cat": "吃喝 AU",
-   "name": "El Jannah",
-   "found": "2026-12-04",
-   "new_lines": [
-    "Hosting this holiday season? We’ve got you, habibi. 🎄",
-    "Use the code EJXMAS50 and get $50 off catering! Less time in the kitchen, more time at the table.",
-    "T&Cs: offer subject to minimum spend of $300. Must apply valid promo code at checkout. El Jannah website & app catering orders only. Not valid with other offers or discounts. Pickup and delivery optio",
-    "Open post by el__jannah with ID 18006571634808585"
-   ],
-   "more": 0
-  },
-  {
-   "url": "https://www.eatstreetnorthshore.com.au/",
-   "cat": "活動 QLD",
-   "name": "Eat Street Northshore",
-   "found": "2026-12-04",
-   "new_lines": [
-    "Buy a gift card",
-    "See more about the night",
-    "Felicity Kircher Band",
-    "Slips & The F.W.'s",
-    "Mystic Caravan - Tarot Parlour",
-    "Discover a different kind of night out at Eat Street Northshore, where tarot, intuition, entertainment and personal discovery come together."
-   ],
-   "more": 0
-  },
-  {
-   "url": "https://rashays.com/",
-   "cat": "吃喝 AU",
-   "name": "RASHAYS",
-   "found": "2026-12-04",
-   "new_lines": [
-    "Beat the heat, one sip at a time! 🍹☀️ Cool down wi"
-   ],
-   "more": 0
-  },
-  {
    "url": "https://www.therocks.com/whats-on",
    "cat": "活動 NSW",
    "name": "The Rocks – What's on",
@@ -478,49 +797,6 @@
    "more": 0
   },
   {
-   "url": "https://www.nbl.com.au/news/how-to-get-free-hungry-jacks-cheeseburgers-by-watching-nbl27-games",
-   "cat": "吃喝",
-   "name": "NBL（Hungry Jack's 免費起司漢堡說明）",
-   "found": "2026-12-04",
-   "new_lines": [
-    "Wildcats open road account for NBL27",
-    "The Perth Wildcats shook off a career-best night for Tyrell Harrison to beat the Brisbane Bullets by 16 points."
-   ],
-   "more": 0
-  },
-  {
-   "url": "https://events.canberra.com.au/whats-on",
-   "cat": "活動 ACT",
-   "name": "Visit Canberra 活動資料庫",
-   "found": "2026-12-04",
-   "new_lines": [
-    "3-9 Dec 2026",
-    "Dune and Dune: Part Two - Re-issue Screenings at Dendy Cinemas Canberra",
-    "Dendy Cinemas Canberra, Canberra",
-    "4-13 Dec 2026",
-    "Clay Christmas - A curated retail experience",
-    "Canberra Potters Gallery, Watson Arts Centre, Watson",
-    "3-13 Dec 2026",
-    "Filigree: The poetics of architecture",
-    "The Old Barn Gallery, Pialligo",
-    "4-19 Dec 2026",
-    "ACT Hub, Kingston",
-    "Next on today from 7:30pm to 10:00pm"
-   ],
-   "more": 11
-  },
-  {
-   "url": "https://www.officeworks.com.au/shop/officeworks/c/black-friday",
-   "cat": "購物",
-   "name": "Officeworks Black Friday",
-   "found": "2026-12-04",
-   "new_lines": [
-    "Squishies you'll love",
-    "Free metro delivery on eligible items, 5x Flybuys point in-store or Click & Collect, + more!"
-   ],
-   "more": 0
-  },
-  {
    "url": "https://www.thegoodguys.com.au/black-friday",
    "cat": "購物",
    "name": "The Good Guys",
@@ -531,27 +807,6 @@
     "Updated 3 December 2026 · 3 mins read"
    ],
    "more": 0
-  },
-  {
-   "url": "https://www.darwin.nt.gov.au/community/things-to-do/whats-on",
-   "cat": "活動 NT",
-   "name": "City of Darwin What's On",
-   "found": "2026-12-04",
-   "new_lines": [
-    "Stronger Together - 2026-27 Wet Season Healthy Lifestyle Workshops",
-    "Stronger Together is a series of engaging workshops designed to support adults and families in",
-    "Family Story Time @ Casuarina Library",
-    "The Christmas Apothecary | Scent, Sip & Gift",
-    "A festive afternoon of scent, creativity and thoughtful gifting. Anyone else a little over buying",
-    "book here https://www.eventbrite.com.au/e/2005562799321?aff=oddtdtcreator",
-    "To be announced",
-    "Darwin Symphony Orchestra - Songs of the Season",
-    "Celebrate the magic of the Northern Territory’s seasons with the Darwin Symphony Orchestra’s joyful",
-    "A Reserve Concession: $65.00 B Reserve Concession: $55.00 A Reserve Child (2 - 17 Years): $30.00 A Reserve Family (2 Adults & 2 Children): $180.00 B Reserve Child (2 - 17 Years): $20.00 B Reserve Fami",
-    "93 Mitchell Street, Darwin NT 0800",
-    "Vitality Pilates - 2026-27 Healthy Darwin Wet Season Weekly Activity"
-   ],
-   "more": 17
   },
   {
    "url": "https://www.fremantle.wa.gov.au/arts-and-culture/whats-on/",
@@ -593,121 +848,12 @@
    "more": 0
   },
   {
-   "url": "https://www.matildas.com.au/",
-   "cat": "運動 全國",
-   "name": "CommBank Matildas（Matildas 官網）",
-   "found": "2026-12-04",
-   "new_lines": [
-    "3 December 2026",
-    "Micah: It means so much to wear this jersey",
-    "Montemurro: The depth is growing, and it was a very positive series",
-    "How Amy Sayer broke the deadlock against Colombia | Post-Match Interview",
-    "Teagan Micah’s CommBank Matildas return, 365 days on | Post-Match Interview",
-    "Save after save after save 🧤✨"
-   ],
-   "more": 0
-  },
-  {
-   "url": "https://palmerston.nt.gov.au/events",
-   "cat": "活動 NT",
-   "name": "Palmerston 市政府活動頁",
-   "found": "2026-12-04",
-   "new_lines": [
-    "Inclusion and Accessibility"
-   ],
-   "more": 0
-  },
-  {
-   "url": "https://www.wwe.com/shows/wrestlepalooza/2026",
-   "cat": "活動 WA",
-   "name": "WWE 官方賽事頁（Wrestlepalooza 2026）",
-   "found": "2026-12-04",
-   "new_lines": [
-    "Get Elimination Chamber presale tickets with code DOTCOM",
-    "Chamber Tickets",
-    "Ethan Page battles Chad Gable in an Intercontinental Title Match"
-   ],
-   "more": 0
-  },
-  {
-   "url": "https://www.mandurah.wa.gov.au/",
-   "cat": "活動 WA",
-   "name": "City of Mandurah",
-   "found": "2026-12-04",
-   "new_lines": [
-    "Christmas card making workshop",
-    "A series of workshops led by local Mandurah artists for children aged 5 to 15 years",
-    "Junior Pickleball",
-    "Serve, rally and have fun with Junior Pickleball at the MARC",
-    "Junior netball",
-    "For ages 6 to 13 years",
-    "NeuFriends (Lakelands) Neurological Support Group",
-    "The Neurological Council of WA invites people with neurological conditions or symptoms, to join the NeuFriends Neurological Support Group in Lakelands.",
-    "Fri, 11 December 2026",
-    "Request for Tender: Arboricultural Consulting",
-    "Request for Tender: T30-2026",
-    "2 December 2026"
-   ],
-   "more": 2
-  },
-  {
-   "url": "https://www.rbg.vic.gov.au/melbourne-gardens/whats-on-melbourne/free-guided-walk/",
-   "cat": "travel",
-   "name": "Royal Botanic Gardens Victoria",
-   "found": "2026-12-03",
-   "new_lines": [
-    "Arts & Culture",
-    "02 December 2026 - 11 April 2027",
-    "Moonlight Cinema",
-    "Summer evenings under the stars return to Royal Botanic Gardens Melbourne when Moonlight Cinema opens.",
-    "Spend your summer nights with cult classics, box office blockbusters and family favourites at Australia's favourite outdoor cinema.",
-    "Bring your friends, your family, a date or even your pup. You can BYO food and drinks (including alcohol) or purchase them on site, all part of this quintessential summer tradition.",
-    "Gates open 90 minutes before the film, so arrive for golden hour, settle in with your favourite people and a great movie to match. Choose General Admission or upgrade to a premium bean bed experience.",
-    "03 December 2026",
-    "Drylands Walk with Jane Edmanson and Daniel Monge",
-    "Gain expert insights into drought-tolerant plants, learn about the collection’s pioneering work, and experience the new education hub while celebrating the diversity, adaptability and beauty of Austra",
-    "Presented by the Melbourne Friends."
-   ],
-   "more": 0
-  },
-  {
    "url": "https://www.colesgroup.com.au/news/",
    "cat": "吃喝",
    "name": "Coles Group 新聞室",
    "found": "2026-12-03",
    "new_lines": [
     "Media releases archive | Coles Group"
-   ],
-   "more": 0
-  },
-  {
-   "url": "https://www.macpac.com.au/promotions-terms-and-conditions.html",
-   "cat": "購物",
-   "name": "Macpac Promotions T&Cs",
-   "found": "2026-12-03",
-   "new_lines": [
-    "CHRISTMAS DEALS NOW ON",
-    "CHRISTMAS DELIVERY CUT-OFF DATES",
-    "Check the details",
-    "FREE SHIPPING OVER $100* ACROSS AUSTRALIA",
-    "*Exclusions apply",
-    "CHRISTMAS DELIVERY CUT OFF DATES",
-    "Order by 11th December for bulky items, 15th December for remote/rural areas, 18th December for regional areas, and 22nd December for all other orders, or use Click & Collect right up to Christmas Eve",
-    "Macpac Christmas Deals",
-    "Starts on Wednesday 2nd December 2026. Ends on Sunday 13th December 2026 unless otherwise stated or ended earlier by Macpac.",
-    "Offers may change or be added during the promotion period and may not be available for the full duration.",
-    "Mix and Match offers require 2 or more of the stated qualifying items to be purchased in one transaction, excludes clearance colours.",
-    "Excludes, clearance, Everyday Members Pricing (EMP), Fund for Good products, delivery, repairs and Gift Cards."
-   ],
-   "more": 0
-  },
-  {
-   "url": "https://www.rebelsport.com.au/help-centre/promotions",
-   "cat": "購物",
-   "name": "rebel Promotions（條款 PDF 索引）",
-   "found": "2026-12-03",
-   "new_lines": [
-    "Want it by Christmas? Delivery options"
    ],
    "more": 0
   },
@@ -738,24 +884,6 @@
     "1 and 5 October",
     "Tour times: 11am to 12.30pm. Arrive at 10.45am.",
     "Bradleys Head – Booraghee Amphitheatre"
-   ],
-   "more": 0
-  },
-  {
-   "url": "https://www.paramountplus.com/au/",
-   "cat": "娛樂",
-   "name": "Paramount+ Australia",
-   "found": "2026-12-03",
-   "new_lines": [
-    "YELLOWJACKETS NEW SEASON",
-    "STREAMING ON THE PREMIUM PLAN",
-    "A MOUNTAIN OF ENTERTAINMENT™",
-    "Plans start at $8.99/month",
-    "Watch hit originals, movies and all of SHOWTIME® ad free* for $13.99/month. *Plans include trailers & sponsorship or similar. Live TV has ads.",
-    "Save with an annual plan!ᐩ",
-    "ᐩWith an annual plan charged at its regular annual price compared to paying 12 months of the regular monthly plan price.",
-    "Catch every numbered event and Fight Night live and on demand with your subscription. No more Pay-Per-View!",
-    "Access SHOWTIME® originals when you sign up for the Premium plan."
    ],
    "more": 0
   },
@@ -824,20 +952,6 @@
    "found": "2026-12-03",
    "new_lines": [
     "SIGN UP FOR 2027 NEWS"
-   ],
-   "more": 0
-  },
-  {
-   "url": "https://www.hoyts.com.au/offers",
-   "cat": "entertainment AU",
-   "name": "HOYTS – Offers & Promotions",
-   "found": "2026-12-03",
-   "new_lines": [
-    "See Above The Below for $12.50*.",
-    "See the Epic Conclusion with Uber One",
-    "Be among the first in world to see Dune: Part Three at an Uber One exclusive preview screening, Tuesday, December 15.",
-    "Dune: Part Three Uber One Preview Screening",
-    "See the epic conclusion with Uber One. Be among the first in world to see Dune: Part Three at an Uber One exclusive preview screening, Tuesday, December 15"
    ],
    "more": 0
   },
@@ -916,17 +1030,6 @@
    "more": 0
   },
   {
-   "url": "https://thegabba.com.au/events/",
-   "cat": "活動 QLD",
-   "name": "The Gabba",
-   "found": "2026-12-03",
-   "new_lines": [
-    "Infinity Athletics Cheer and Dance Showcase 2026",
-    "Sunday 6 December, 2026"
-   ],
-   "more": 0
-  },
-  {
    "url": "https://www.flixbus.com.au/",
    "cat": "tickets",
    "name": "FlixBus Australia",
@@ -996,37 +1099,6 @@
    "more": 0
   },
   {
-   "url": "https://rottnestexpress.com.au/offers/telethon-saver-deals/",
-   "cat": "tickets",
-   "name": "Rottnest Express 官方訂票與優惠",
-   "found": "2026-12-03",
-   "new_lines": [
-    "Based on 1846 reviews"
-   ],
-   "more": 0
-  },
-  {
-   "url": "https://midsumma.org.au/",
-   "cat": "活動 VIC",
-   "name": "Midsumma Festival 官網",
-   "found": "2026-12-03",
-   "new_lines": [
-    "Under 30s @ Wet",
-    "The Inaugural Jamie Gardiner OAM Oration",
-    "Sketchy Behaviour",
-    "Rainbow Families Extravaganza",
-    "Priscilla Queen of the Desert – Film Screening plus shadow cast",
-    "Oceanside Pride: Building the Wave",
-    "20-22 Jan 2027",
-    "Little Squirt",
-    "How I met her, by Karyn Sassella.",
-    "Fruit Salooon - Queer As!",
-    "Deep Fried Disco",
-    "Bel Ami 漂亮朋友"
-   ],
-   "more": 3
-  },
-  {
    "url": "https://www.barangaroo.com/whats-on/events/barangaroo-markets",
    "cat": "活動 NSW",
    "name": "Barangaroo – What's On",
@@ -1036,360 +1108,6 @@
     "Barangaroo Markets will take a break this Friday 4 December due to extreme weather forecast.",
     "We’ll be back Friday 18 December.",
     "every weekend from 10-5pm."
-   ],
-   "more": 0
-  },
-  {
-   "url": "https://goodfoodshow.com.au/",
-   "cat": "吃喝",
-   "name": "Good Food & Wine Show",
-   "found": "2026-12-01",
-   "new_lines": [
-    "28th – 30th May 2027",
-    "See what drives over 115,000 Aussies through our doors each year and whet your appetite for the ultimate foodie day out.",
-    "“It’s like walking into Disneyland.”",
-    "“I think getting the 3-day pass is what I'll do next time because one day isn't enough!”",
-    "“There’s so much on offer it’s almost overwhelming.”",
-    "\"There's everything to try, from peanut butter to the best wines in Australia.\"",
-    "“I think one of the things that keep us coming back is that there always seems to be something different”",
-    "“The variety of stalls here is fantastic. We've loved discovering new wines and chatting with producers who take the time to guide you through what they make. There's so much to explore, taste, and sh",
-    "What are the dates for the Good Food & Wine Show?",
-    "Melbourne Show: 28th - 30th May 2027",
-    "Sydney Show: 25th - 27th June 2027",
-    "Perth Show : 20th - 22nd August 2027"
-   ],
-   "more": 1
-  },
-  {
-   "url": "https://www.madametussauds.com/sydney/tickets-passes/annual-passes",
-   "cat": "娛樂",
-   "name": "Madame Tussauds Sydney Annual Passes",
-   "found": "2026-12-01",
-   "new_lines": [
-    "Visit for 12 Months",
-    "WIN a family trip to LEGOLAND&#xAE; Japan!",
-    "Every Annual Pass visit this summer automatically enters you into our biggest prize draw yet for a chance to win a dream holiday to LEGOLAND® Resort Japan, worth over $12,000! The more you visit, the ",
-    "Find out more",
-    "Renewal pass"
-   ],
-   "more": 0
-  },
-  {
-   "url": "https://britishfilmfestival.com.au/events?city=Sydney",
-   "cat": "娛樂",
-   "name": "Russell Hobbs British Film Festival",
-   "found": "2026-12-01",
-   "new_lines": [
-    "Russell Hobbs British Film Festival is now showing!"
-   ],
-   "more": 0
-  },
-  {
-   "url": "https://visitsealife.com/melbourne/tickets-passes/tickets/annual-pass-hub",
-   "cat": "娛樂",
-   "name": "SEA LIFE Melbourne Annual Pass Hub",
-   "found": "2026-12-01",
-   "new_lines": [
-    "Visit for 12 Months",
-    "WIN a family trip to LEGOLAND&#xAE; Japan!",
-    "Every Annual Pass visit this summer automatically enters you into our biggest prize draw yet for a chance to win a dream holiday to LEGOLAND® Resort Japan, worth over $12,000! The more you visit, the ",
-    "Find out more"
-   ],
-   "more": 0
-  },
-  {
-   "url": "https://www.ballaratspringfest.com.au/",
-   "cat": "活動（VIC）",
-   "name": "SpringFest Ballarat",
-   "found": "2026-12-01",
-   "new_lines": [
-    "Sunday 28th November 2027",
-    "2027 stall holder expression of interest",
-    "2027 Performer - Busking - expression of interest",
-    "Returning 2027"
-   ],
-   "more": 0
-  },
-  {
-   "url": "https://www.sydneytowereye.com.au/",
-   "cat": "娛樂",
-   "name": "Sydney Tower Eye",
-   "found": "2026-12-01",
-   "new_lines": [
-    "Combine Sydney Attractions and save over 60%",
-    "Combine with other top Sydney Attractions and save over 60%",
-    "Sydney&#x27;s Highest Outdoor Adventure - from $84",
-    "Visit More Attractions And Save over 60%",
-    "Colour Your Summer",
-    "This summer, leave the everyday behind and make time for more of the good stuff. Laughing together. Discovering something new. And making colourful memories you’ll be talking about long after summer i",
-    "There are plenty of ways to do just that at Sydney’s top attractions these school holidays.",
-    "Go BIG and save money by combining your Sydney Tower Eye ticket with more top attractions including SEA LIFE Sydney Aquarium, WILD LIFE Sydney Zoo and Madame Tussauds with a Sydney Big Ticket multi-pa",
-    "Visit more attractions and save over 60%",
-    "Multi-pass tickets are valid for up to 60 days from your first visit"
-   ],
-   "more": 0
-  },
-  {
-   "url": "https://whatson.melbourne.vic.gov.au/things-to-do/whats-on-october",
-   "cat": "活動（VIC）",
-   "name": "City of Melbourne What's On（10 月活動）",
-   "found": "2026-12-01",
-   "new_lines": [
-    "Music Matinee",
-    "Enjoy live and free music concerts at Scots Church on select Tuesdays throughout the year.",
-    "data-favourites-favourite-id-param=\"538be165-666f-4a18-b0ff-d16f79873d66\"",
-    "data-gtm-variable-favourite-name=\"Music Matinee\">"
-   ],
-   "more": 0
-  },
-  {
-   "url": "https://www.salefinder.com.au/coles-catalogue",
-   "cat": "吃喝",
-   "name": "SaleFinder – Coles 官方型錄",
-   "found": "2026-12-01",
-   "new_lines": [
-    "Offer valid Wed 2 Dec 2026 - Tue 8 Dec 2026"
-   ],
-   "more": 0
-  },
-  {
-   "url": "https://southaustralia.com/destinations/adelaide/deals",
-   "cat": "旅遊",
-   "name": "SA 旅遊優惠（southaustralia.com 阿德雷德優惠頁）",
-   "found": "2026-12-01",
-   "new_lines": [
-    "Book a vehicle on the ferry and the driver goes free*",
-    "On sale until 13 Dec 2026 unless sold out prior. ...Show more",
-    "*Terms & Conditions apply. Offer available until 13/12/26, unless sold out prior. Offer limited to the first 400 vehicle bookings. Travel period 01/06/27 to 31/07/2027. See",
-    "for further details."
-   ],
-   "more": 0
-  },
-  {
-   "url": "https://www.agricultured.com.au/full-program/",
-   "cat": "吃喝 TAS",
-   "name": "agriCULTURED 節目表",
-   "found": "2026-12-01",
-   "new_lines": [
-    "Gallery 2026"
-   ],
-   "more": 0
-  },
-  {
-   "url": "https://boost.com.au/shop/boost-mobile-28-day-sims",
-   "cat": "shopping AU",
-   "name": "Boost Mobile – 28 Day Prepaid SIMs",
-   "found": "2026-12-01",
-   "new_lines": [
-    "Sale ends 28 Dec.",
-    "Ongoing recharges full price.",
-    "On new activations.",
-    "Online only.",
-    "All for use in Aus.",
-    "CHOOSE $15 SIM DEAL",
-    "CHOOSE $39 SIM",
-    "Sale ends 28 Dec. Ongoing recharges full price. Online only.",
-    "CHOOSE $59 SIM",
-    "CHOOSE $74 SIM"
-   ],
-   "more": 0
-  },
-  {
-   "url": "https://www.sydney.com/tw/events",
-   "cat": "活動 NSW",
-   "name": "sydney.com 雪梨活動列表（繁中）",
-   "found": "2026-12-01",
-   "new_lines": [
-    "Credit: Takashi Murakami",
-    "Credit: NRMA Insurance Pink Test Australia vs New Zealand",
-    "NRMA保險粉紅測試澳洲對紐西蘭"
-   ],
-   "more": 0
-  },
-  {
-   "url": "https://www.starbucks.com.au/starbucks-rewards/starbucks-rewards-terms-and-conditions/",
-   "cat": "吃喝",
-   "name": "Starbucks Australia – Rewards 條款（Matcha Monday）",
-   "found": "2026-12-01",
-   "new_lines": [
-    "Black Friday: Spend & Save",
-    "starbucks.com.au"
-   ],
-   "more": 0
-  },
-  {
-   "url": "https://www.janpowersfarmersmarkets.com.au/powerhouse-farmers-markets",
-   "cat": "吃喝 QLD",
-   "name": "Jan Powers Farmers Markets – Powerhouse",
-   "found": "2026-12-01",
-   "new_lines": [
-    "Next Market SAT 5 dec 2026"
-   ],
-   "more": 0
-  },
-  {
-   "url": "https://www.cruisewhitsundays.com/special-offers/",
-   "cat": "travel",
-   "name": "Cruise Whitsundays – Special offers",
-   "found": "2026-12-01",
-   "new_lines": [
-    "Save 20% on Purely Whitehaven",
-    "Explore Hamilton Island",
-    "20% off Chill & Grill",
-    "Whitehaven Beach and Hill Inlet",
-    "Sink your toes in",
-    "for 20% less",
-    "Set sail with",
-    "20% off Camira Sailing Adventure"
-   ],
-   "more": 0
-  },
-  {
-   "url": "https://www.skybus.com.au/launceston-express",
-   "cat": "交通 TAS",
-   "name": "SkyBus Launceston Express",
-   "found": "2026-12-01",
-   "new_lines": [
-    "You can purchase your SkyBus Launceston Express tickets online, in the SkyBus App or onboard the bus."
-   ],
-   "more": 0
-  },
-  {
-   "url": "https://www.perthfestival.com.au/",
-   "cat": "活動 WA",
-   "name": "Perth Festival",
-   "found": "2026-12-01",
-   "new_lines": [
-    "Now showing: La Bola Negra",
-    "One of the year’s most raved about films. A 20-minute standing ovation at Cannes. Hotly tipped to be a frontrunner for the Best International Feature Oscar. This romantic, sweeping epic of love, memor",
-    "Monday 30 Nov – Sunday 6 Dec.",
-    "On next week: Guided by Horses",
-    "This film also features Q&A sessions on selected dates. click on 'Dive Deeper' below to find out more.",
-    "7 – Sunday 13 Dec."
-   ],
-   "more": 0
-  },
-  {
-   "url": "https://www.birkenheadpoint.com.au/",
-   "cat": "購物 NSW",
-   "name": "Birkenhead Point Brand Outlet",
-   "found": "2026-12-01",
-   "new_lines": [
-    "Loading component..."
-   ],
-   "more": 0
-  },
-  {
-   "url": "https://www.canberraoutlet.com.au/",
-   "cat": "購物 ACT",
-   "name": "Canberra Outlet",
-   "found": "2026-12-01",
-   "new_lines": [
-    "BIG GIFTING BIG SAVINGS",
-    "Open today: 10am - 6pm"
-   ],
-   "more": 0
-  },
-  {
-   "url": "https://www.watertownbrandoutlet.com.au/",
-   "cat": "購物 WA",
-   "name": "Watertown Brand Outlet",
-   "found": "2026-12-01",
-   "new_lines": [
-    "WIN an Unforgettable Experience valued up to $5,000!"
-   ],
-   "more": 0
-  },
-  {
-   "url": "https://www.bonds.com.au/",
-   "cat": "購物 AU",
-   "name": "Bonds Rewards",
-   "found": "2026-12-01",
-   "new_lines": [
-    "$25 OFF HOODIES, PULLOVERS & TRACKIES **",
-    "BONDS REWARDS EXCLUSIVE",
-    "Shop Bonds online from 01.12 to 15.12 to win 1 of 5 Bonds x July Holiday Packs!",
-    "Bonds x July Giveaway &sup1; See full giveaway Terms & Conditions",
-    "** $ off applies to RRP. Selected styles and colours only. Prices as marked. Not available in conjunction with any other offers. While stocks last.",
-    "* Selected styles and colours only. Prices as marked. Not available in conjunction with any other offers. While stocks last. Limited time only."
-   ],
-   "more": 0
-  },
-  {
-   "url": "https://handmadecanberra.com.au",
-   "cat": "活動 ACT",
-   "name": "Handmade Canberra",
-   "found": "2026-12-01",
-   "new_lines": [
-    ". Our next market is being held on 17 & 18 April 2027. We also have one of the largest"
-   ],
-   "more": 0
-  },
-  {
-   "url": "https://www.lebara.com.au",
-   "cat": "購物 AU",
-   "name": "Lebara",
-   "found": "2026-12-01",
-   "new_lines": [
-    "GET THE $25 SIM PLAN FOR $9"
-   ],
-   "more": 0
-  },
-  {
-   "url": "https://www.queenslandcountrytourism.com.au/events",
-   "cat": "活動 QLD",
-   "name": "Queensland Country Tourism – Events",
-   "found": "2026-12-01",
-   "new_lines": [
-    "18 Feb - 21 Feb",
-    "2027 Chinchilla Melon Festival"
-   ],
-   "more": 0
-  },
-  {
-   "url": "https://www.darlingharbour.com/whats-on/campaigns/christmas",
-   "cat": "活動 NSW",
-   "name": "Darling Harbour – What's on",
-   "found": "2026-12-01",
-   "new_lines": [
-    "Gingerbread Lane",
-    "Darling Quarter transforms into Gingerbread Lane, bringing free family-friendly activities, Santa photos, interactive adventures and seasonal surprises, to the heart of Sydney."
-   ],
-   "more": 0
-  },
-  {
-   "url": "https://www.brc.com.au/?p=25121",
-   "cat": "活動 QLD",
-   "name": "Brisbane Racing Club（Members Mile Day、Eagle Farm）",
-   "found": "2026-12-01",
-   "new_lines": [
-    "View Brochure"
-   ],
-   "more": 0
-  },
-  {
-   "url": "https://www.bgpa.wa.gov.au/kings-park/events/water-views-and-bushland",
-   "cat": "travel WA",
-   "name": "Kings Park and Botanic Garden – Water Views and Bushland walk",
-   "found": "2026-12-01",
-   "new_lines": [
-    "1 - 31 December 2026",
-    "Jingling Jarrahs",
-    "Twelve bushland friends are celebrating Christmas in Rio Tinto Naturescape Kings Park. Can you find them all?",
-    "2 - 31 January 2027",
-    "Stay Wild Nature Journal",
-    "Slow down, explore and discover the wonders of Kings Park’s bushland through this self-guided nature journalling activity.",
-    "Next: 24 February 2027"
-   ],
-   "more": 0
-  },
-  {
-   "url": "https://www.merri-bek.vic.gov.au/coburg-night-market/",
-   "cat": "活動 VIC",
-   "name": "Coburg Night Market（Merri-bek City Council）",
-   "found": "2026-12-01",
-   "new_lines": [
-    "Coburg Night Market is back, bringing Bridges Reserve to life with epic street food, local makers, live music, DJs, a pop-up bar and all the feel-good energy of a summer night in Melbourne's north."
    ],
    "more": 0
   }
