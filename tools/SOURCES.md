@@ -339,3 +339,6 @@
 - 2026-12-04｜吃喝 VIC｜Prahran Market 營業時間｜https://prahranmarket.com.au/market-hours｜墨爾本 Prahran Market 一般營業時間與聖誕假期公告；頁面內時間標示有不一致處，使用前請核對
 - 2026-12-05｜sport｜Adelaide Strikers｜https://www.adelaidestrikers.com.au/news/4534455/christmas-wonderland-and-new-years-eve-blockbuster-headline-adelaide-strikers-action-packed-bbl16-season｜BBL|16 主場賽程（Adelaide Oval）與除夕對 Melbourne Stars 的官方公告
 - 2026-12-05｜sport｜Perth Scorchers｜https://www.perthscorchers.com.au/news/4563047/bbl16-tickets-on-sale｜BBL|16 Optus Stadium 主場賽程與購票公告
+- 2026-12-06｜活動 QLD｜Broadwater Pavilion Markets（Twilight Christmas Market）｜https://bwpmarkets.com.au/twilight-xmas-market｜Broadwater Parklands 黃昏聖誕市集主辦頁，12 月 12 日 15:00–21:00 場次與攤位資訊
+- 2026-12-06｜活動 SA｜Adelady Christmas Village｜https://adelady.com.au/｜阿德雷德 Victoria Square 聖誕村官網，場次與活動公告
+- 2026-12-06｜活動 QLD｜Nolimit Boxing｜https://nolimitboxing.com.au/events/tim-tszyu-vs-erislandy-lara｜拳擊推廣官網，Cbus Super Stadium 賽事日期、開場時間與售票資訊
