@@ -1166,45 +1166,6 @@
    "added": "2026-10-12"
   },
   {
-   "id": "nan-tien-market-wollongong-2026",
-   "type": "event",
-   "title": "Nan Tien Market",
-   "title_zh": "臥龍崗南天寺市集",
-   "category": "market",
-   "region": "NSW",
-   "city": "Wollongong",
-   "venue": "Nan Tien Institute, 180 Berkeley Road, Berkeley",
-   "lat": -34.4641,
-   "lng": 150.8467,
-   "start": "2026-11-07",
-   "end": "2026-12-05",
-   "schedule_zh": "每月第一個週六 9:00–14:00",
-   "price_zh": "請見官網（太極、冥想等活動免費）",
-   "free": false,
-   "highlight": "每月一次",
-   "summary_zh": "南天大學每月第一個週六舉辦的市集，同日提供免費太極、冥想、賞鳥導覽與藝廊參觀。",
-   "tip_zh": "現場有免費停車場與公車站；市集為每月第一個週六，2026 年最後一場在 12 月 5 日。",
-   "sources": [
-    {
-     "kind": "official",
-     "platform": "官方網站",
-     "label": "Nan Tien Temple – Nan Tien Market",
-     "url": "https://www.nantien.org.au/en/upcoming-events/nan-tien-market"
-    },
-    {
-     "kind": "official",
-     "platform": "官方網站",
-     "label": "Destination Wollongong – The Nan Tien Market",
-     "url": "https://www.visitwollongong.com.au/event/nan-tien-health-wellbeing-market/"
-    }
-   ],
-   "verified": {
-    "status": "verified",
-    "checked": "2026-12-05"
-   },
-   "added": "2026-10-12"
-  },
-  {
    "id": "vic-public-transport-half-price-2026",
    "type": "deal",
    "title": "Public transport now half price for everyone",
@@ -1585,41 +1546,6 @@
    "added": "2026-10-13"
   },
   {
-   "id": "sydney-street-fair-2026",
-   "type": "event",
-   "title": "Sydney Street Fair 2026",
-   "title_zh": "雪梨街頭市集 2026",
-   "category": "market",
-   "region": "NSW",
-   "city": "Sydney",
-   "venue": "Sydney Street, Marrickville",
-   "lat": -33.9106,
-   "lng": 151.156,
-   "area_zh": null,
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "schedule_zh": "11:00–17:00（Afters 17:00–23:00）",
-   "price_zh": "請見官網",
-   "free": false,
-   "highlight": "街頭市集",
-   "summary_zh": "由 Marrickville Makers 主辦的街頭市集，2026 年 12 月 5 日於 Marrickville 舉行，包含數百位創作者攤位、多個音樂舞台與兒童手作區。",
-   "tip_zh": "官網未載明入場費用與售票方式，出發前請向主辦單位 Marrickville Makers 或 Inner West Council 確認。",
-   "sources": [
-    {
-     "kind": "official",
-     "platform": "官方網站",
-     "label": "Inner West Council – Sydney Street Fair 2026",
-     "url": "https://www.innerwest.nsw.gov.au/beyond-studio/sydney-street-fair-2026"
-    }
-   ],
-   "verified": {
-    "status": "partial",
-    "checked": "2026-12-05",
-    "unconfirmed_zh": "官網未載明入場費用與售票方式。"
-   },
-   "added": "2026-10-15"
-  },
-  {
    "id": "aquaduck-sunshine-coast-earlybird-2026",
    "type": "deal",
    "title": "Aquaduck Sunshine Coast earlybird special",
@@ -1762,39 +1688,6 @@
      "platform": "官方網站",
      "label": "QPAC – Disney's The Lion King 2026 season page",
      "url": "https://www.qpac.com.au/whats-on/2026/the-lion-king"
-    }
-   ],
-   "verified": {
-    "status": "verified",
-    "checked": "2026-12-05"
-   },
-   "added": "2026-10-18"
-  },
-  {
-   "id": "brisbane-lord-mayors-christmas-carols-2026",
-   "type": "event",
-   "title": "Lord Mayor's Christmas Carols",
-   "title_zh": "布里斯本市長聖誕頌歌音樂會",
-   "category": "music",
-   "region": "QLD",
-   "city": "Brisbane",
-   "venue": "Riverstage, City Botanic Gardens",
-   "lat": -27.4745,
-   "lng": 153.0303,
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "schedule_zh": "16:00 開放入場，19:00–21:00 正式演出",
-   "price_zh": "Riverstage 門票 13 歲以上 A$8.50、6–12 歲 A$5，5 歲以下免費但仍須持票；Roma Street Parkland 免費直播",
-   "free": false,
-   "highlight": "年度聖誕音樂會",
-   "summary_zh": "布里斯本市政府主辦的年度聖誕頌歌音樂會，於 City Botanic Gardens 的 Riverstage 舉行，並於 Roma Street Parkland 設免費直播場地。",
-   "tip_zh": "Riverstage 門票目前已售完，轉售請見 Ticketmaster。Roma Street Parkland 免費直播不需登記，18:00 開放入場，從 Wickham Terrace 進入。",
-   "sources": [
-    {
-     "kind": "official",
-     "platform": "官方網站",
-     "label": "Brisbane City Council – Lord Mayor's Christmas Carols",
-     "url": "https://www.brisbane.qld.gov.au/events-arts-and-culture/what-s-on-in-brisbane/lord-mayor-s-christmas-carols"
     }
    ],
    "verified": {
@@ -2444,39 +2337,6 @@
      "platform": "官方網站",
      "label": "Transwa – News",
      "url": "https://transwa.wa.gov.au/about-transwa/news/category/news"
-    }
-   ],
-   "verified": {
-    "status": "verified",
-    "checked": "2026-12-05"
-   },
-   "added": "2026-10-31"
-  },
-  {
-   "id": "npws-smoky-cape-lighthouse-tour-2026-11",
-   "type": "event",
-   "title": "Smoky Cape Lighthouse tour",
-   "title_zh": "Smoky Cape 燈塔導覽（Hat Head）",
-   "category": "travel",
-   "region": "NSW",
-   "city": "South West Rocks",
-   "venue": "Smoky Cape Lighthouse, Hat Head National Park",
-   "lat": -30.9216,
-   "lng": 153.0678,
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "schedule_zh": "12 月 5 日，10:00、11:00、12:00 場次（11 月 7 日場次已結束）",
-   "price_zh": "成人 A$20／優待 A$17",
-   "free": false,
-   "highlight": "國家公園導覽",
-   "summary_zh": "由 NPWS 巡守員帶領登上 Smoky Cape 燈塔，每場約 45 分鐘；2026 年僅剩 12 月 5 日場次。",
-   "tip_zh": "須事先訂位（網路或電話 1300 072 757），請至少提早 10 分鐘抵達；上燈塔的步道陡峭，需穿包鞋，另須支付公園入園費每車每日 A$8。",
-   "sources": [
-    {
-     "kind": "official",
-     "platform": "官方網站",
-     "label": "NSW National Parks – Smoky Cape Lighthouse tour",
-     "url": "https://www.nationalparks.nsw.gov.au/things-to-do/guided-tours/smoky-cape-lighthouse-tour"
     }
    ],
    "verified": {
@@ -5149,38 +5009,6 @@
    "added": "2026-11-13"
   },
   {
-   "id": "carreras-and-friends-gabba-2026",
-   "type": "event",
-   "title": "Carreras & Friends",
-   "title_zh": "Carreras & Friends 聯合演唱會（Gabba）",
-   "category": "music",
-   "region": "QLD",
-   "city": "Brisbane",
-   "venue": "The Gabba",
-   "lat": -27.4858,
-   "lng": 153.0381,
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "price_zh": "請見官網",
-   "free": false,
-   "highlight": "體育場演唱會",
-   "summary_zh": "12 月 5 日於 Gabba 舉行，José Carreras 主持，演出者包括 Robbie Williams、The Corrs、Ronan Keating、Ann Wilson 等，活動標題註明另有其他演出者。大門 17:00 開放，19:00 開演，預計約 22:00 結束。",
-   "tip_zh": "票務僅經 Ticketmaster，每筆限購 10 張。",
-   "sources": [
-    {
-     "kind": "official",
-     "platform": "官方網站",
-     "label": "Carreras & Friends – The Gabba",
-     "url": "https://thegabba.com.au/events/carreras---friends---jose-carreras--robbie-williams--the-corrs--0"
-    }
-   ],
-   "verified": {
-    "status": "verified",
-    "checked": "2026-12-05"
-   },
-   "added": "2026-11-13"
-  },
-  {
    "id": "melbourne-christmas-square-fed-square-2026",
    "type": "event",
    "title": "Christmas Square",
@@ -5902,41 +5730,6 @@
    "added": "2026-11-18"
   },
   {
-   "id": "townsville-stable-in-the-city-2026",
-   "type": "event",
-   "title": "Stable in the City",
-   "title_zh": "湯斯維爾 Stable in the City 聖誕活動",
-   "category": "festival",
-   "region": "QLD",
-   "city": "Townsville",
-   "venue": "Townsville CBD（四個活動據點）",
-   "lat": -19.259,
-   "lng": 146.8169,
-   "area_zh": null,
-   "start": "2026-12-03",
-   "end": "2026-12-05",
-   "schedule_zh": "週四至週六 17:30–21:00",
-   "price_zh": "請見官網",
-   "free": false,
-   "highlight": "市中心聖誕燈光活動",
-   "summary_zh": "Stable NQ 主辦的湯斯維爾市中心聖誕活動，於四個據點舉辦燈光裝置、現場演出與商店櫥窗展示，並設有免費接駁巴士。",
-   "tip_zh": "據點之間設有免費接駁巴士，約 40 分鐘一輪，自 Dean Street 停車場出發。",
-   "sources": [
-    {
-     "kind": "official",
-     "platform": "官方網站",
-     "label": "Stable NQ – Stable in the City (Stable 2026)",
-     "url": "https://stablenq.com.au/stable-2026"
-    }
-   ],
-   "verified": {
-    "status": "partial",
-    "checked": "2026-12-03",
-    "unconfirmed_zh": "官網未載明整體入場費用。"
-   },
-   "added": "2026-11-18"
-  },
-  {
    "id": "cairns-new-years-eve-fireworks-2026",
    "type": "event",
    "title": "Cairns New Year's Eve Fireworks",
@@ -6267,40 +6060,6 @@
    "added": "2026-11-18"
   },
   {
-   "id": "adelaide-central-market-festive-fridays-2026",
-   "type": "event",
-   "title": "Adelaide Central Market Christmas 2026 Friday live music",
-   "title_zh": "阿德雷德中央市場聖誕季週五音樂",
-   "category": "market",
-   "region": "SA",
-   "city": "Adelaide",
-   "venue": "Adelaide Central Market",
-   "lat": -34.9286,
-   "lng": 138.5956,
-   "area_zh": null,
-   "start": "2026-11-27",
-   "end": "2026-12-05",
-   "price_zh": "免費入場",
-   "free": true,
-   "highlight": "週五免費現場音樂",
-   "summary_zh": "阿德雷德中央市場每週五 18:00 至 20:00 有免費現場音樂（與 Music SA 合作）；12 月 5 日（週六）11:00 至 12:00 另有學校與社區合唱團聖誕演出。",
-   "tip_zh": "演出時段與聖誕季節目以官網公告為準。",
-   "sources": [
-    {
-     "kind": "official",
-     "platform": "官方網站",
-     "label": "Adelaide Central Market – What's On (Christmas 2026 program)",
-     "url": "https://adelaidecentralmarket.com.au/whats-on"
-    }
-   ],
-   "verified": {
-    "status": "verified",
-    "checked": "2026-12-04"
-   },
-   "added": "2026-11-18",
-   "schedule_zh": "每週五 18:00–20:00；12/5（週六）11:00–12:00 合唱團演出"
-  },
-  {
    "id": "bruny-island-ferry-walk-on-free-2026",
    "type": "deal",
    "title": "SeaLink Bruny Island Ferry – walk-on passengers",
@@ -6464,45 +6223,6 @@
     "status": "verified",
     "checked": "2026-11-29"
    },
-   "added": "2026-11-19"
-  },
-  {
-   "id": "little-burley-market-canberra-2026-12-05",
-   "type": "event",
-   "title": "The Little Burley Market",
-   "title_zh": "坎培拉 Little Burley 湖畔市集",
-   "category": "market",
-   "region": "ACT",
-   "city": "Canberra",
-   "venue": "Queen Elizabeth Terrace, Parkes（Lake Burley Griffin 湖畔）",
-   "lat": -35.2955,
-   "lng": 149.136,
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "price_zh": "免費入場",
-   "free": true,
-   "highlight": "免費入場・湖畔市集",
-   "summary_zh": "位於 Lake Burley Griffin 湖畔的市集，2026 年場次至 12 月 5 日為止；最後一場為 12 月 5 日上午 9 時至下午 2 時，免費入場，適合週末在市區外走走的短期停留者。",
-   "tip_zh": "市集位於湖畔露天場地，建議穿著舒適的鞋子並留意天氣；出發前可再次確認官網的場次資訊。",
-   "sources": [
-    {
-     "kind": "official",
-     "platform": "官方網站",
-     "label": "Visit Canberra – The Little Burley Market",
-     "url": "https://visitcanberra.com.au/attractions/62fa232d5e4ba3fa4f05340d/the-little-burley-market"
-    },
-    {
-     "kind": "official",
-     "platform": "官方網站",
-     "label": "ACT 活動平台 – The Little Burley Market（2026-12-05 場次）",
-     "url": "https://events.canberra.com.au/whats-on/630717c1f26f049e5b6b23bb/the-little-burley-market"
-    }
-   ],
-   "verified": {
-    "status": "verified",
-    "checked": "2026-12-05"
-   },
-   "schedule_zh": "12 月 5 日 9:00–14:00",
    "added": "2026-11-19"
   },
   {
@@ -7424,45 +7144,6 @@
    "added": "2026-11-26"
   },
   {
-   "id": "vegan-festival-adelaide-2026",
-   "type": "event",
-   "title": "Vegan Festival Adelaide",
-   "title_zh": "阿德雷德純素美食節",
-   "category": "food",
-   "region": "SA",
-   "city": "Adelaide",
-   "venue": "Rundle Park (Park 13)",
-   "lat": -34.9226,
-   "lng": 138.6131,
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "price_zh": "全日入場 A$5（另加售票費）；Friend of the Festival A$10；12 歲以下及持 companion card 免費",
-   "free": false,
-   "highlight": "全日入場 A$5",
-   "summary_zh": "阿德雷德純素節於單日舉行，設有純素商家攤位、現場音樂、工作坊與烹飪示範及講者演講，適合想認識純素飲食的旅客。",
-   "tip_zh": "門票需於 Humanitix 購票頁預先購買，另加訂票費；活動時間為 12:00 至 20:00。",
-   "sources": [
-    {
-     "kind": "official",
-     "platform": "官方網站",
-     "label": "Vegan Festival Adelaide – 官方網站（2026 年 12 月 5 日 12–8pm、$5 全日入場）",
-     "url": "https://www.veganfestival.info/welcome"
-    },
-    {
-     "kind": "official",
-     "platform": "Humanitix",
-     "label": "Vegan Festival Adelaide – 主辦單位購票頁（Rundle Park 地址、票價）",
-     "url": "https://events.humanitix.com/2026-vegan-festival-adelaide"
-    }
-   ],
-   "verified": {
-    "status": "verified",
-    "checked": "2026-12-05"
-   },
-   "added": "2026-11-27",
-   "schedule_zh": "12:00–20:00"
-  },
-  {
    "id": "coburg-night-market-2026",
    "type": "event",
    "title": "Coburg Night Market",
@@ -7494,40 +7175,6 @@
     "unconfirmed_zh": "官網未載明入場費用。"
    },
    "added": "2026-11-27"
-  },
-  {
-   "id": "gasworks-plaza-christmas-market-2026",
-   "type": "event",
-   "title": "Gasworks Plaza Christmas Market",
-   "title_zh": "Gasworks Plaza 聖誕市集",
-   "category": "market",
-   "region": "QLD",
-   "city": "Brisbane",
-   "venue": "Gasworks Plaza（76 Skyring Terrace, Newstead）",
-   "lat": -27.4502,
-   "lng": 153.0438,
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "schedule_zh": "12 月 5 日 9:00–13:00",
-   "price_zh": "請見官網",
-   "free": false,
-   "highlight": "週六聖誕市集",
-   "summary_zh": "The Market Folk 於 Newstead Gasworks Plaza 舉辦的聖誕市集，2026 年 12 月 5 日（週六）9:00 至 13:00 開放。",
-   "tip_zh": "入場費與攤位內容官網未列出，出發前請至主辦單位網站確認。",
-   "sources": [
-    {
-     "kind": "official",
-     "platform": "官方網站",
-     "label": "The Market Folk – 布里斯本市集場次",
-     "url": "https://themarketfolk.com.au"
-    }
-   ],
-   "verified": {
-    "status": "partial",
-    "checked": "2026-12-05",
-    "unconfirmed_zh": "官網未列出入場費用。"
-   },
-   "added": "2026-11-28"
   },
   {
    "id": "spilt-milk-canberra-2026",
@@ -7970,39 +7617,6 @@
     "unconfirmed_zh": "官方頁面未明確標註年份，依星期判定為 2026 年 12 月 12 日。"
    },
    "added": "2026-11-30"
-  },
-  {
-   "id": "carols-in-soundy-park-hobart-2026",
-   "type": "event",
-   "title": "Carols in Soundy Park",
-   "title_zh": "北荷伯特 Soundy Park 免費聖誕頌歌",
-   "category": "festival",
-   "region": "TAS",
-   "city": "Hobart",
-   "venue": "Soundy Park（Burnett 街與 Argyle 街交角，North Hobart）",
-   "lat": -42.8665,
-   "lng": 147.3135,
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "price_zh": "免費入場",
-   "free": true,
-   "highlight": "免費・社區聖誕活動",
-   "summary_zh": "霍巴特市政府列出的社區聖誕頌歌活動，於北荷伯特 Soundy Park 舉行，官方頁面標示免費，歡迎全家參加。",
-   "tip_zh": "官方頁面未列出開始時間，建議出發前至霍巴特市政府網站確認。",
-   "sources": [
-    {
-     "kind": "official",
-     "platform": "官方網站",
-     "label": "City of Hobart – Christmas carols",
-     "url": "https://www.hobartcity.com.au/Things-To-Do/Christmas/Christmas-carols"
-    }
-   ],
-   "verified": {
-    "status": "partial",
-    "checked": "2026-12-05",
-    "unconfirmed_zh": "官網未列出開始時間。"
-   },
-   "added": "2026-12-01"
   },
   {
    "id": "sanctuary-cove-carols-christmas-market-2026",
@@ -8687,39 +8301,6 @@
     "status": "partial",
     "checked": "2026-12-04",
     "unconfirmed_zh": "官網頁面未印出年份，僅 12 月 12 日為週六與 2026 年相符。"
-   },
-   "added": "2026-12-04"
-  },
-  {
-   "id": "nundah-christmas-twilight-markets-2026",
-   "type": "event",
-   "title": "Nundah Christmas Twilight Markets",
-   "title_zh": "努達聖誕黃昏市集（布里斯本）",
-   "category": "market",
-   "region": "QLD",
-   "city": "Brisbane",
-   "venue": "Station Street, Nundah",
-   "lat": -27.401,
-   "lng": 153.06,
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "price_zh": "入場票 A$4.00",
-   "free": false,
-   "highlight": "140+ 手作攤位・夜間市集",
-   "summary_zh": "布里斯本 Nundah 於 2026 年 12 月 5 日 16 時起舉辦聖誕黃昏市集，設有 140 個以上手作與美食攤位。",
-   "tip_zh": "官網列示票價為 A$4.00，請於官網確認票券內容與入場方式。",
-   "sources": [
-    {
-     "kind": "official",
-     "platform": "官方網站",
-     "label": "Visit Brisbane – Nundah Christmas Twilight Markets",
-     "url": "https://visit.brisbane.qld.au/whats-on/northern-suburbs/eat-and-drink-events/nundah-christmas-twilight-markets-168a"
-    }
-   ],
-   "verified": {
-    "status": "partial",
-    "checked": "2026-12-05",
-    "unconfirmed_zh": "官網列出的結束時間不一致（21 時與 22 時），且未說明 A$4.00 票券包含的內容。"
    },
    "added": "2026-12-04"
   },
