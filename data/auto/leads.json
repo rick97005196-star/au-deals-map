@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-06 09:18",
+ "updated": "2026-12-06 10:22",
  "note": "自動蒐集的線索（RSS），只是線索，每一筆都要到官方頁面查證。",
  "failed": [
   "rd-frugal（HTTP 404）",
-  "rd-brisbane（HTTP 429）",
-  "rd-goldcoast（HTTP 404）",
-  "rd-sunshine（HTTP 429）",
+  "rd-brisbane（HTTP 404）",
+  "rd-goldcoast（HTTP 429）",
+  "rd-sunshine（HTTP 404）",
   "rd-cairns（HTTP 404）",
-  "rd-sydney（HTTP 404）",
-  "rd-melbourne（HTTP 429）",
-  "rd-perth（HTTP 404）",
-  "rd-adelaide（HTTP 429）",
-  "rd-canberra（HTTP 404）",
-  "rd-hobart（HTTP 429）",
-  "rd-darwin（HTTP 404）"
+  "rd-sydney（HTTP 429）",
+  "rd-melbourne（HTTP 404）",
+  "rd-perth（HTTP 429）",
+  "rd-adelaide（HTTP 404）",
+  "rd-canberra（HTTP 429）",
+  "rd-hobart（HTTP 404）",
+  "rd-darwin（HTTP 429）"
  ],
  "leads": [
   {
@@ -270,9 +270,9 @@
   },
   {
    "for": "C",
-   "feed": "news-5",
-   "region": "VIC",
-   "topic": "新聞：Melbourne (\"free event\" OR festival OR \"things to do\")",
+   "feed": "news-4",
+   "region": "NSW",
+   "topic": "新聞：Sydney (\"free event\" OR festival OR \"things to do\")",
    "title": "Polaris premiere unreleased song “Nest of Vultures” at Good Things festival - Chaoszine",
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOenVtYmhSUUZITDlQQ0tTUmkxaTFnRWZQbFZWQVF0SngxNG1tbURDR0dFckNycVZlUnVXZ3p5MllCUFVwcXBOUTJvUkZjRVlRYVhMallYdDA4TWJUWTYwVUVJME9SYm9wY2MzdDNaeEZBS29oVlFCdWxLRTJSWnVRbEFSZVRqaWh5YWNJV0pKSjVTMlg0R0o0elVYTC0?oc=5",
    "date": "2026-12-06",
@@ -349,6 +349,30 @@
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdnpFNUJSZ0dWNWhCT2IzeGpJTW9hLU9FajVleVpQSE9zU05FUWx0ODVTbGdMTEFlblQwaHVMYU9HdUdJcFZTdGNEWll5eXdua0tCVUgxSjhvajZRQndBc3Z2ZzdUaHlLcHYwSFFSanFkVGt0UGNCOTJCRDlhdnNTZDF4Z1lmQ3RpYmluWWVvcXhQem04SVdwQg?oc=5",
    "date": "2026-12-06",
    "snippet": "Port Authority Sells $1.1 Billion in Municipal Bonds &nbsp;&nbsp; Wisevoter",
+   "first_seen": "2026-12-06",
+   "last_seen": "2026-12-06"
+  },
+  {
+   "for": "A",
+   "feed": "ozb-deals",
+   "region": "AU",
+   "topic": "全澳優惠",
+   "title": "Zamberlan 968 Target GTX RR Comfort Fit Men's Hunting Boots – Dark Brown/Orange $199 (Delivered) @SEC",
+   "url": "https://www.ozbargain.com.au/node/987624",
+   "date": "2026-12-06",
+   "snippet": "Zamberlan 968 Target GTX RR Comfort Fit Hiking Boots - Mens - DK Brown/Orange Highlights The Zamberlan 968 Target GTX men's hiking boots feature durable Perwanger leather, a lightweight EVA …",
+   "first_seen": "2026-12-06",
+   "last_seen": "2026-12-06"
+  },
+  {
+   "for": "A",
+   "feed": "ozb-deals",
+   "region": "AU",
+   "topic": "全澳優惠",
+   "title": "Smith's, Thins & Sunbites Grain Waves Chips from $2.50 + Delivery ($0 Prime/$59 Spend) @ Amazon AU",
+   "url": "https://www.ozbargain.com.au/node/987622",
+   "date": "2026-12-06",
+   "snippet": "A range of Smith's, Thins, and Sunbites snacks are on sale, highlighted by half-price 170g–175g share packs at $2.50 each (down from $5.00, 50% off)—including Grain Waves (Caramelised Onion …",
    "first_seen": "2026-12-06",
    "last_seen": "2026-12-06"
   },
@@ -605,6 +629,30 @@
    "last_seen": "2026-12-06"
   },
   {
+   "for": "C",
+   "feed": "news-10",
+   "region": "ACT",
+   "topic": "新聞：Canberra (festival OR event OR \"things to do\")",
+   "title": "Things to do in Canberra this week (4 - 10 December) - Region Canberra",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOaG1lWlpTRk5HNEZ0X0xmTlJwM0F4d1NEQ1hXRUVBQ2RpenlGcHRNQTVCbFlLMnI1S2laR2tzWXdpOXhFRDBFTFZlV01FN2VfN3ZHUW1ZMHZoSVNxSXBaWVJDVk50d3B3aVNyZWg2cTZ4NnoxdXk1dFdObWpjWXd2NWt3N3VJZw?oc=5",
+   "date": "2026-12-05",
+   "snippet": "Things to do in Canberra this week (4 - 10 December) &nbsp;&nbsp; Region Canberra",
+   "first_seen": "2026-12-06",
+   "last_seen": "2026-12-06"
+  },
+  {
+   "for": "A",
+   "feed": "news-19",
+   "region": "AU",
+   "topic": "新聞：(HOYTS OR \"Event Cinemas\" OR \"Village Cinemas\" OR museum) (cheap OR free OR deal) Australia",
+   "title": "This Weekend: Free Tickets for Bank of America Cardholders With Museums on Us - Upgraded Points",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8xMS1yeHU5Wkd5dVZ6NFZ2VVRnMUFHbGhYUzA3N1NIeFNwOUlXc2JqMnJFazFjMWs3ZlNKUmtyX0xadGZWUldmbkliTXpDblBIcXNfd295aTFZUFozc2NjLVFta2g1X0R5X0ZtNUpyVQ?oc=5",
+   "date": "2026-12-05",
+   "snippet": "This Weekend: Free Tickets for Bank of America Cardholders With Museums on Us &nbsp;&nbsp; Upgraded Points",
+   "first_seen": "2026-12-06",
+   "last_seen": "2026-12-06"
+  },
+  {
    "for": "A",
    "feed": "news-18",
    "region": "AU",
@@ -613,6 +661,18 @@
    "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPZGN2cWpJaEdlV1RYWG1YRjFxcUNuNTk0M2w3Z1BEZmE5VHd6RmRXNnFYam5STjQzYUUwUk5sVm5LNnNpM1g1OUY5aU5WYzVrdll4OVZ2NlNSeGtOV0xLMHhJclR3aDlsV0g1SHpSR3poX0xWZHVCZHFIYWJLQmI0X3YtS0RIQ0FraXdUTThTamx2aGI5WFVNZHFsUjhLTnVoV3UwbUppd2VzQzRHa08tWWVLd2U0ZEJUcnRhbFpFN3RIUVBTaGFNU3ZNUVh5dDc5SDloUURYdHZKM190Z3RNei1nMDRVcU5hTzZwU0RzRjVPYlJSaTNieklR0gH_AUFVX3lxTFBzUzVtalVleWgxQTlha2hyaTFVQW1xT2Y1QjFpenQwdlU1NHBVS3lCZ3k4Sm5YZzRkM3JiT0xURk1OaEZoa0x2Wk8xajBvemtxT2pycGduekRZZ3dkb3J6aEdOSTJTeWFmSU80UlgwaVhEX1BYQkhfR19mOWZqOFBsNGlsSDBQVUl2TFUxdjVLMXFiT2g5VndZcjlLWW1TbDlNcTRrRGxmVFNYTWt0UGtGSE9GYVRnRElPLUQ0bE5VVUM0S1daaV85dlgtVjY4WlgzOXVRbkVXVURKX3kxaGprWkh0MHhDcDFVczNpZHA2V25TVVlRY3ZoWXRoQzlMaw?oc=5",
    "date": "2026-12-04",
    "snippet": "Massive 71% off ‘astonishing’ robovac &nbsp;&nbsp; News.com.au",
+   "first_seen": "2026-12-06",
+   "last_seen": "2026-12-06"
+  },
+  {
+   "for": "A",
+   "feed": "news-18",
+   "region": "AU",
+   "topic": "新聞：(Kmart OR \"Big W\" OR \"Target Australia\" OR \"JB Hi-Fi\" OR Myer) sale",
+   "title": "Huge $1k off ‘next-level’ Google phone - News.com.au",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOWFBjV1lvWmtrTzA5MFRJZFpyeWp5Y0htQXlWblFFMS1SckJqbWJBaENUZU1XYXBYS1I3WVczd3FmLUg2OXBQa3QwTC0xa1B6X0lzV0tZdjE0cjdUZU9hSjRhaTY5dXJJd2tCdVd2a2FjbnpTaTVfcjVsZXVIQlEwb3NCcHlsNUdoUUdGRnY3TnR0cUdZUEhIZnppNHpKQXM5ZHN5RV9QMk9jUUVlQTV5MFJaQXdZT0VUUC1YOEhZZnIzREpiQ1J3T0VweWgyemlzVVAtN2VhazJ3T2Q0NFBONldCMFZLc21iQzJUZ3ZtLXfSAfYBQVVfeXFMTzE4SGdKcW41cldRNlZhVzBKVThHaWlreHp0QzcwbDJ5ZU1oLWxwRThBQm5xVTBmMzFVdmJwQl9hQzVOSThQczd2Rlo1Mk1QYzJaNXo5YVlCcXpJSXBJUVI0UU42YnJGd3d4VFZUeXVwaUQ5LUptVVVhWDlxNE5ydTBSVW1NMjNCMXN6RXpZNFpWWlZpTW54QVVRa3FpaERkWTZWT0R5YkRNc3pzTGVianBRZU9obVVTbzdWS2c4RXlnWlJJY1pRMlhTZk5OQzNhS0ZkZzNnNTJUc0JSckp4TDFiZmNBRjVTNlh2dkczaXRpRUxvRmpB?oc=5",
+   "date": "2026-12-04",
+   "snippet": "Huge $1k off ‘next-level’ Google phone &nbsp;&nbsp; News.com.au",
    "first_seen": "2026-12-06",
    "last_seen": "2026-12-06"
   },
@@ -4755,66 +4815,6 @@
    "snippet": "Huge $1k off ‘next-level’ Google phone &nbsp;&nbsp; News.com.au",
    "first_seen": "2026-12-04",
    "last_seen": "2026-12-04"
-  },
-  {
-   "for": "C",
-   "feed": "news-10",
-   "region": "ACT",
-   "topic": "新聞：Canberra (festival OR event OR \"things to do\")",
-   "title": "What’s On in Canberra This Weekend: 4 to 6 December - OutInCanberra",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVGNNQ29jeTJnVm5tcXVOci1INGQyNkp3Y1VwaVprWHBGaVp2bVVSbFRqWDFDeFdkS1ViR2tXcDJON05idVpieC1MOTB3aE4yZ3pfMFZjMFEtMzNmMDBabU5hUXFSV2R4M0NpTDRYX1pDMFhJclVWaWtRb2NzS2xOYW9UQktqb1lwY2tR?oc=5",
-   "date": "2026-12-03",
-   "snippet": "What’s On in Canberra This Weekend: 4 to 6 December &nbsp;&nbsp; OutInCanberra",
-   "first_seen": "2026-12-04",
-   "last_seen": "2026-12-04"
-  },
-  {
-   "for": "A",
-   "feed": "news-19",
-   "region": "AU",
-   "topic": "新聞：(HOYTS OR \"Event Cinemas\" OR \"Village Cinemas\" OR museum) (cheap OR free OR deal) Australia",
-   "title": "GTA 6: Dive into Leonida with an exhibition at MK2 Bibliothèque in partnership with the BNF - Sortir à Paris",
-   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOTzlraTFReHIxdTdQbHY4c0Z2N1JGZ2txcWVJUFc5WGVTempuNk5ya1MwVnpCc3M3bWlKMmRlek5jb0gzOVVLU3ZEejV4VldWbEh1c2FiRVI1bEdJV1ExU3ZGbHg5bEhSWFY0eGdZY3RTai12MGJjSzU4aW15X2pPajVvUmFGX0huSWhZbW9oSTZpdDd2b1BiOGxXTDlZbk9JX0cxbVZGU0paZU5BUkRIdE43Y0xtUlJCenFFZk1oYmN4V1NYc3N3MFRSaE91U3czeUZWY2gzcktBek1oM2hOcVJycXBNU29RWVhBM0RLczcybjUtMERUb0NFU244aXRON3JRNnBfdw?oc=5",
-   "date": "2026-12-03",
-   "snippet": "GTA 6: Dive into Leonida with an exhibition at MK2 Bibliothèque in partnership with the BNF &nbsp;&nbsp; Sortir à Paris",
-   "first_seen": "2026-12-04",
-   "last_seen": "2026-12-05"
-  },
-  {
-   "for": "B",
-   "feed": "news-2",
-   "region": "QLD",
-   "topic": "新聞：(\"Gold Coast\" OR \"Sunshine Coast\") (festival OR event OR \"things to do\")",
-   "title": "Australian Business Events Awards winners revealed in Adelaide - CIM Business Events",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNlhiOExBWVhUVUd5cThHVnp3cWpmQVpYRW1yUnoxOTJ0VkRlMXFXeDZIemRqUlppUS10eXFlbWlRa0VOUGVXYVBCeTU5dDVPczQ1aWEwVUZ5NU5DT3Y4QTNLWFZNQXc3bUozRzI0NVMxNXBRdEt5b0YwaS1vNXJLaDJJWkNMQkVXSjYwcG8xaDYwZGJiRC1tOVl3eGs1ZFZaVXc?oc=5",
-   "date": "2026-12-03",
-   "snippet": "Australian Business Events Awards winners revealed in Adelaide &nbsp;&nbsp; CIM Business Events",
-   "first_seen": "2026-12-04",
-   "last_seen": "2026-12-04"
-  },
-  {
-   "for": "C",
-   "feed": "news-8",
-   "region": "SA",
-   "topic": "新聞：Adelaide (\"free event\" OR festival OR \"things to do\")",
-   "title": "Adelaide communities to share in $1.1 million greening grants - Glam Adelaide",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOQUJYR2tIdWliYUFxRkF5OTlmMmNtNUk4T0lIQi1mbGE1dFhORlNiTHdHcHN6QkVqWTdNRlJvMTUzRDd6Y1hJUXlPRFRRNTdXMjNGcUQ0SGpiempzZUtQZF9VRlVWMU4tZWFqd3cyOXkxcVhDZlRCVUVub2dMZDNudUw4MDRUc1hLVWNfRHNWUHZyY2s?oc=5",
-   "date": "2026-12-03",
-   "snippet": "Adelaide communities to share in $1.1 million greening grants &nbsp;&nbsp; Glam Adelaide",
-   "first_seen": "2026-12-04",
-   "last_seen": "2026-12-04"
-  },
-  {
-   "for": "C",
-   "feed": "news-9",
-   "region": "TAS",
-   "topic": "新聞：(Hobart OR Launceston) (festival OR event)",
-   "title": "‘Common sense’: $10k to build granny flat - The Weekly Times",
-   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNbzRjajd1d3hlR25Da0UzdGl1WUc0SHBJTnE5MFJxNjhEcXhWN2ZodG5IT3NOZzhWeTZlLVhvYmhxLTlmZ202N3ppUXZfUENydm5VMXVXM0pmVU55YlRYZ2xNM2pJekNOMWx6dy1QakRkOEJfMk1TV0FUSC1zZDRCeGp1V3hkMjFTLWN5dkpIOWtLMDdMRGFSaE1Sdkxwb0FWbTlOQzhRQVZuNFNYMXRrTTBLZkllNkJzbVVielVFX0lxcEwycUJ6M1BteURvenluUEJKa3BnN3JOUWczREdNa0xhWk4zVFNzVjE5bnZhaDFvQUEzdVE?oc=5",
-   "date": "2026-12-03",
-   "snippet": "‘Common sense’: $10k to build granny flat &nbsp;&nbsp; The Weekly Times",
-   "first_seen": "2026-12-04",
-   "last_seen": "2026-12-05"
   }
  ]
 }
