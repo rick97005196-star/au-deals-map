@@ -809,6 +809,23 @@ html[data-theme="dark"] .nav .lang-menu summary .lang-globe{color:#FFD45C!import
 /* 手機語言按鈕加了地球，「查證方式」改成只顯示勾勾圖示，避免和站名重疊 */
 @media (max-width:430px){.nav svg[data-ok]{display:inline-block}#howBtn .nav-label{display:none}}
 @media (max-width:430px){.nav .lang-menu .lang-chev{display:none!important}.nav .lang-menu summary{padding:0 8px!important;gap:5px!important}}
+/* 語言選單展開後的樣式（2026-12-06）：和其他網站的語言選單一樣（標題、語言代號小框、目前語言黃底打勾） */
+.lang-menu .lang-pop{--lp-i:#2A2F36;--lp-p:#fff;--lp-m:#5C636B;--lp-h:#F6F5F1;--lp-on:#FFF4CC;--lp-ck:#A86B00;--lp-bd:#E4E2DC;min-width:200px!important;padding:6px!important;border:1px solid var(--lp-bd)!important;border-radius:12px!important;background:var(--lp-p)!important;color:var(--lp-i);box-shadow:0 14px 34px -14px rgba(42,47,54,.4),0 2px 6px rgba(42,47,54,.08)!important}
+html[data-theme="dark"] .lang-menu .lang-pop{--lp-i:#ECEAE4;--lp-p:#1E1E21;--lp-m:#BFC3C9;--lp-h:#2A2A2F;--lp-on:rgba(255,212,92,.16);--lp-ck:#FFD45C;--lp-bd:#3A3A40}
+.lang-menu .lang-pop::before{content:"選擇語言";display:block;padding:6px 10px 8px;font-size:12px;font-weight:800;letter-spacing:.08em;color:var(--lp-m)}
+html:lang(en) .lang-menu .lang-pop::before{content:"Language"}
+html:lang(ja) .lang-menu .lang-pop::before{content:"言語を選択"}
+html:lang(ko) .lang-menu .lang-pop::before{content:"언어 선택"}
+.lang-menu .lang-pop a{justify-content:flex-start!important;gap:10px;height:auto!important;min-height:44px;padding:0 10px!important;border-radius:8px!important;color:var(--lp-i)!important;font-weight:600;letter-spacing:.02em}
+.lang-menu .lang-pop a:hover{background:var(--lp-h)!important}
+.lang-menu .lang-pop a[aria-current]{background:var(--lp-on)!important;font-weight:800}
+.lang-menu .lang-pop a::before{display:grid;place-items:center;flex:none;width:30px;height:24px;border:1.5px solid currentColor;border-radius:6px;font-size:11.5px;font-weight:800;letter-spacing:0;opacity:.7}
+.lang-menu .lang-pop a[data-lang="zh"]::before{content:"中"}
+.lang-menu .lang-pop a[data-lang="en"]::before{content:"EN"}
+.lang-menu .lang-pop a[data-lang="ja"]::before{content:"日"}
+.lang-menu .lang-pop a[data-lang="ko"]::before{content:"한"}
+.lang-menu .lang-pop a[aria-current]::before{opacity:1;color:var(--lp-ck)}
+.lang-menu .lang-pop a[aria-current]::after{content:"";flex:none;width:6px;height:11px;margin:-3px 4px 0 auto;border-right:2.4px solid var(--lp-ck);border-bottom:2.4px solid var(--lp-ck);transform:rotate(45deg)}
 </style>
 
 <div class="notice" role="note" aria-label="免責聲明">
