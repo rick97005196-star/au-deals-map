@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "items": [
   {
    "id": "hoyts-cheap-tuesday-uber-one",
@@ -63,12 +63,12 @@
    "lat": null,
    "lng": null,
    "start": "2026-09-04",
-   "end": "2026-12-18",
-   "price_zh": "A$5",
+   "end": null,
+   "price_zh": "A$5（指定餐點）",
    "free": false,
-   "highlight": "週五 A$5",
-   "summary_zh": "IKEA Family 會員（可免費加入）於參與門市的 IKEA 瑞典餐廳，可以 A$5 購買指定餐點，包括瑞典肉丸、植物肉丸、Falafel 肉丸、魚丸、早餐（含素食早餐）、Daim 蛋糕與肉桂捲（4 個）；條款列出的優惠日期為 2026 年 9 月 4 日至 12 月 18 日的每個週五。",
-   "tip_zh": "須出示 IKEA Family 實體或電子會員卡，僅限實體門市；參與門市為 Rhodes、Tempe、Marsden Park、Logan、North Lakes、Springvale、Richmond、Canberra、Perth、Adelaide，肉丸類餐點 11:00 後供應、早餐至 11:00 止。",
+   "highlight": "$5 精選餐點",
+   "summary_zh": "IKEA Family 會員（可免費加入）於 IKEA 瑞典餐廳，可以 A$5 購買指定餐點；官網目前標示為每週三至週五、限期供應。",
+   "tip_zh": "須為 IKEA Family 會員，僅限實體門市；供應的餐點與參與門市請以官網及店內公告為準。",
    "sources": [
     {
      "kind": "official",
@@ -97,10 +97,10 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-12-06",
-    "unconfirmed_zh": "活動頁寫週三至週五，但官方條款僅列週五（至 12/18）；以條款為準。"
+    "checked": "2026-12-09",
+    "unconfirmed_zh": "新活動頁未公布結束日、可用餐點與參與門市。"
    },
-   "schedule_zh": "每週五（至 12/18）",
+   "schedule_zh": "每週三至週五",
    "hot": true
   },
   {
@@ -524,7 +524,7 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-12-06",
+    "checked": "2026-12-09",
     "unconfirmed_zh": "官網未列入場費。"
    },
    "schedule_zh": "每週日 9:30–14:30",
@@ -634,8 +634,9 @@
     }
    ],
    "verified": {
-    "status": "verified",
-    "checked": "2026-12-08"
+    "status": "partial",
+    "checked": "2026-12-09",
+    "unconfirmed_zh": "官方頁面無法開啟，12 月場次未見官方列出。"
    },
    "schedule_zh": "每月第二個週四 17:00 起"
   },
@@ -724,7 +725,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-02"
+    "checked": "2026-12-09"
    }
   },
   {
@@ -1529,7 +1530,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-05"
+    "checked": "2026-12-09"
    },
    "added": "2026-10-15"
   },
@@ -1666,7 +1667,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-02"
+    "checked": "2026-12-09"
    },
    "added": "2026-10-18"
   },
@@ -2280,7 +2281,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-02"
+    "checked": "2026-12-09"
    },
    "added": "2026-11-03"
   },
@@ -2301,7 +2302,7 @@
    "free": true,
    "highlight": "免費展覽",
    "summary_zh": "AGNSW 以館藏探討藝術家如何回應自然，分四個空間，含 teamLab 互動動畫《Flowers and people – gold》與 Grayson Perry 木刻作品。位於 Naala Nura 館 Lower level 2，免費入場。",
-   "tip_zh": "美術館週三開放至晚間 10 點，可安排下班後參觀。",
+   "tip_zh": "位於 The Domain 的 Naala Nura 館 Lower level 2，免費入場。",
    "sources": [
     {
      "kind": "official",
@@ -2318,7 +2319,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-02"
+    "checked": "2026-12-09"
    },
    "added": "2026-11-03"
   },
@@ -2395,7 +2396,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-02"
+    "checked": "2026-12-09"
    },
    "added": "2026-11-03"
   },
@@ -2776,7 +2777,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-02"
+    "checked": "2026-12-09"
    },
    "added": "2026-11-03"
   },
@@ -2809,7 +2810,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-02"
+    "checked": "2026-12-09"
    },
    "added": "2026-11-03"
   },
@@ -2842,7 +2843,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-02"
+    "checked": "2026-12-09"
    },
    "added": "2026-11-03"
   },
@@ -2875,7 +2876,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-02"
+    "checked": "2026-12-09"
    },
    "added": "2026-11-03"
   },
@@ -2962,7 +2963,7 @@
    "price_zh": "免費入場；品牌折扣依店家公布",
    "free": true,
    "highlight": "Outlet 購物中心",
-   "summary_zh": "位於墨爾本 South Wharf 的 Outlet，進駐 Calvin Klein、Coach、Nike Factory Outlet、Peter Alexander、Puma、Tommy Hilfiger 等品牌。官網優惠頁列有 Hairhouse 優惠（12 月 1 日至 24 日）等店家優惠。",
+   "summary_zh": "位於墨爾本 South Wharf 的 Outlet，進駐 Calvin Klein、Coach、Nike Factory Outlet、Peter Alexander、Puma、Tommy Hilfiger 等品牌。官網優惠頁列有 Lorna Jane 倉庫特賣（最高 5 折，12 月 8 日至 2027 年 1 月 11 日）等店家優惠。",
    "tip_zh": "各店折扣與期間不同，出發前請先看官網優惠頁與營業時間頁。",
    "sources": [
     {
@@ -2974,7 +2975,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-02"
+    "checked": "2026-12-09"
    },
    "added": "2026-11-04"
   },
@@ -3007,7 +3008,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-08"
+    "checked": "2026-12-09"
    },
    "added": "2026-11-04"
   },
@@ -3023,10 +3024,10 @@
    "area_zh": "全澳區域航線",
    "start": "2026-11-03",
    "end": null,
-   "price_zh": "單程 A$129 起（依航線與出發日）",
+   "price_zh": "單程 A$149 起（依航線與出發日）",
    "free": false,
    "highlight": "區域航線特價",
-   "summary_zh": "Rex 官網列出多條區域航線的單程特價，例如 Coffs Harbour 至雪梨 A$129（2027 年 1 月 12 日出發）、Townsville 至 Cairns A$129（2027 年 2 月 4 日出發）、Albany 至伯斯 A$187（2027 年 1 月 19 日出發）。每條航線僅列一個固定出發日。",
+   "summary_zh": "Rex 官網列出多條區域航線的單程特價，例如 Coffs Harbour 至雪梨 A$149（2027 年 1 月 12 日出發）、Esperance 至伯斯 A$187（2026 年 12 月 9 日出發）、Townsville 至 Cairns A$189（2026 年 12 月 15 日出發）。每條航線僅列一個固定出發日。",
    "tip_zh": "票價為單程，另有付款手續費與訂位費；每條航線僅列一個出發日，票價隨時變動，請在官網確認。",
    "sources": [
     {
@@ -3038,7 +3039,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-02"
+    "checked": "2026-12-09"
    },
    "added": "2026-11-04"
   },
@@ -3068,7 +3069,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-02"
+    "checked": "2026-12-09"
    },
    "added": "2026-11-05"
   },
@@ -3106,7 +3107,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-02"
+    "checked": "2026-12-09"
    },
    "added": "2026-11-05"
   },
@@ -3203,7 +3204,7 @@
    "price_zh": "門票 A$25–745（依票種），車輛通行證 A$10–80",
    "free": false,
    "highlight": "年度盛事・跨年",
-   "summary_zh": "逾 450 組演出，涵蓋音樂、街頭劇場與電影，另有工作坊與論壇，園區提供多種露營選擇。",
+   "summary_zh": "逾 450 組演出，涵蓋音樂、舞蹈、歌舞秀、馬戲、喜劇、劇場與視覺藝術，另有工作坊與論壇，園區提供多種露營選擇。",
    "tip_zh": "園區可露營；各票種與車輛通行證請至官網確認。",
    "sources": [
     {
@@ -3220,8 +3221,9 @@
     }
    ],
    "verified": {
-    "status": "verified",
-    "checked": "2026-12-02"
+    "status": "partial",
+    "checked": "2026-12-09",
+    "unconfirmed_zh": "工作坊、論壇與露營選項未在該頁確認。"
    },
    "hot": true,
    "added": "2026-11-05"
@@ -3287,7 +3289,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-08"
+    "checked": "2026-12-09"
    },
    "added": "2026-11-05",
    "schedule_zh": "12/10 8:00–22:00"
@@ -3578,7 +3580,7 @@
    "price_zh": "East Coast 7 天 A$319 起；National 15 天 A$465 起",
    "free": false,
    "highlight": "長途通行券",
-   "summary_zh": "Greyhound 官網提供 East Coast 與 National 通行券，7 天 East Coast 通行券 A$319 起、15 天 National 通行券 A$465 起；訂購來回車票可享 5% 折扣。適合預算有限、需長途移動的背包客。",
+   "summary_zh": "Greyhound 官網提供 East Coast 與 National 通行券，7 天 East Coast 通行券 A$319 起、15 天 National 通行券 A$465 起，適合預算有限、需長途移動的背包客。",
    "tip_zh": "官網標示為「起」價，實際價格與供票情況以訂票頁為準。",
    "sources": [
     {
@@ -3596,7 +3598,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-02"
+    "checked": "2026-12-09"
    },
    "added": "2026-11-06"
   },
@@ -3650,7 +3652,7 @@
    "price_zh": "入場費 A$6（未滿 13 歲免費），採浮動定價",
    "free": false,
    "highlight": "60 多個美食攤位",
-   "summary_zh": "布里斯本河畔的夜間美食園區，官網列出 60 多個微型廚房、酒吧與體驗，以及 4 個現場音樂舞台。",
+   "summary_zh": "布里斯本河畔的夜間美食園區，官網列出 60 多個微型廚房、酒吧與體驗。",
    "tip_zh": "票價採浮動定價，出發前請先查官網；12/20 之後除 12/26 與 1/1 外的營業日官網未明列，請先確認。",
    "sources": [
     {
@@ -3661,9 +3663,8 @@
     }
    ],
    "verified": {
-    "status": "partial",
-    "checked": "2026-12-06",
-    "unconfirmed_zh": "官網未明列 12/21 至 1/3 的完整營業日。"
+    "status": "verified",
+    "checked": "2026-12-09"
    },
    "added": "2026-11-07"
   },
@@ -3800,7 +3801,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-02"
+    "checked": "2026-12-09"
    },
    "added": "2026-11-08"
   },
@@ -3833,7 +3834,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-02"
+    "checked": "2026-12-09"
    },
    "added": "2026-11-08"
   },
@@ -3864,9 +3865,8 @@
     }
    ],
    "verified": {
-    "status": "partial",
-    "checked": "2026-12-06",
-    "unconfirmed_zh": "官網未列票價。"
+    "status": "verified",
+    "checked": "2026-12-09"
    },
    "added": "2026-11-08"
   },
@@ -4008,7 +4008,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-08"
+    "checked": "2026-12-09"
    },
    "added": "2026-11-10"
   },
@@ -4211,9 +4211,8 @@
     }
    ],
    "verified": {
-    "status": "partial",
-    "checked": "2026-12-06",
-    "unconfirmed_zh": "官網未標示起始年份，展期寫「15 May - 28 Feb 2027」，前往前請再確認。"
+    "status": "verified",
+    "checked": "2026-12-09"
    },
    "added": "2026-11-12"
   },
@@ -4318,7 +4317,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-05"
+    "checked": "2026-12-09"
    },
    "added": "2026-11-12"
   },
@@ -4654,7 +4653,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-08"
+    "checked": "2026-12-09"
    },
    "added": "2026-11-13"
   },
@@ -4686,7 +4685,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-08"
+    "checked": "2026-12-09"
    },
    "added": "2026-11-13"
   },
@@ -4733,13 +4732,13 @@
    "venue": "Myer Melbourne, 336 Bourke St",
    "lat": -37.8142,
    "lng": 144.9631,
-   "start": "2026-12-02",
+   "start": "2026-12-09",
    "end": "2027-01-05",
    "price_zh": "免費參觀",
    "free": true,
    "highlight": "免費・長期展出",
-   "summary_zh": "Myer 第 71 屆聖誕櫥窗，以迪士尼與皮克斯的《Toy Story》故事繪本打造六個主題櫥窗。",
-   "tip_zh": "免費且不需預約；每日 10:00–20:00。",
+   "summary_zh": "Myer 第 71 屆聖誕櫥窗，以迪士尼與皮克斯《Toy Story》的《Merry Christmas Woody》繪本打造六個主題櫥窗。",
+   "tip_zh": "免費且不需預約。",
    "sources": [
     {
      "kind": "official",
@@ -4749,11 +4748,12 @@
     }
    ],
    "verified": {
-    "status": "verified",
-    "checked": "2026-12-02"
+    "status": "partial",
+    "checked": "2026-12-09",
+    "unconfirmed_zh": "官網列示的開始日與時段與 Myer 官方可能不同。"
    },
    "added": "2026-11-13",
-   "schedule_zh": "每日 10:00–20:00"
+   "schedule_zh": "每日 7:00–次日 1:00（官網列示）"
   },
   {
    "id": "southbank-makers-market-2026",
@@ -4944,11 +4944,11 @@
    "lng": null,
    "start": "2026-11-14",
    "end": null,
-   "price_zh": "A$12.50（官網標示需符合條款，HOYTS Rewards 會員適用指定電影）",
+   "price_zh": "A$12.50（需符合條款）",
    "free": false,
    "highlight": "會員優惠票",
-   "summary_zh": "HOYTS 官網優惠頁標示 Movie of the Week 票價 A$12.50，並註明 HOYTS Rewards 會員可在指定電影享 A$12.50 票價，詳細條款請見官網。",
-   "tip_zh": "須為 HOYTS Rewards 會員，且場次需具 Movie of the Week 標示；不適用 LUX 與 IMAX，線上訂票手續費另計。",
+   "summary_zh": "HOYTS 官網優惠頁標示 Movie of the Week 票價 A$12.50，並註明需符合條款，詳細條款請見官網。",
+   "tip_zh": "實際適用對象、場次與費用請見官網條款；線上訂票手續費另計。",
    "sources": [
     {
      "kind": "official",
@@ -4959,8 +4959,8 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-12-06",
-    "unconfirmed_zh": "官方未列優惠起訖日期，每週指定電影不同。"
+    "checked": "2026-12-09",
+    "unconfirmed_zh": "適用條件（是否限會員、排除場次）官網優惠頁未明確寫出。"
    },
    "added": "2026-11-14"
   },
@@ -4993,8 +4993,8 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-12-08",
-    "unconfirmed_zh": "官網季節日期標示為 7 月 4 日至 9 月 26 日，12 月場次僅列 12 日與 19 日，請以售票頁為準。"
+    "checked": "2026-12-09",
+    "unconfirmed_zh": "頁面標題日期範圍為 7 月至 9 月，12 月場次是否照常需於售票頁確認。"
    },
    "added": "2026-11-14"
   },
@@ -5059,8 +5059,8 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-12-06",
-    "unconfirmed_zh": "官方活動頁日期欄寫「30 Dec」，與 12 月 31 日跨年不一致。"
+    "checked": "2026-12-09",
+    "unconfirmed_zh": "官方頁面日期欄寫 30 Dec。"
    },
    "added": "2026-11-14"
   },
@@ -5098,7 +5098,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-08"
+    "checked": "2026-12-09"
    },
    "added": "2026-11-14"
   },
@@ -5131,7 +5131,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-08"
+    "checked": "2026-12-09"
    },
    "added": "2026-11-14"
   },
@@ -5236,7 +5236,7 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-12-06",
+    "checked": "2026-12-09",
     "unconfirmed_zh": "官方頁面未列入場費用。"
    },
    "added": "2026-11-14",
@@ -5271,38 +5271,6 @@
    "verified": {
     "status": "verified",
     "checked": "2026-12-05"
-   },
-   "added": "2026-11-14"
-  },
-  {
-   "id": "adelaide-carols-in-the-pub-maylands-2026",
-   "type": "event",
-   "title": "Carols in the Pub 2026 – Maylands Hotel",
-   "title_zh": "Maylands 酒館免費聖誕頌歌夜",
-   "category": "music",
-   "region": "SA",
-   "city": "Adelaide",
-   "venue": "Maylands Hotel",
-   "lat": -34.9054,
-   "lng": 138.6379,
-   "start": "2026-12-08",
-   "end": "2026-12-08",
-   "price_zh": "免費入場",
-   "free": true,
-   "highlight": "免費・頌歌夜",
-   "summary_zh": "South Australia 官方旅遊頁面：Maylands Hotel 於 18:30–21:00 舉辦免費聖誕頌歌夜，活動收益捐給 Wellness Sisters，該慈善機構協助受癌症影響的女性與家庭。",
-   "tip_zh": "可預訂晚餐桌位，建議事先訂位。",
-   "sources": [
-    {
-     "kind": "official",
-     "platform": "South Australia 官方旅遊",
-     "label": "Carols in the Pub 2026 – Maylands Hotel",
-     "url": "https://southaustralia.com/products/adelaide/event/carols-in-the-pub-2026-maylands-hotel"
-    }
-   ],
-   "verified": {
-    "status": "verified",
-    "checked": "2026-12-08"
    },
    "added": "2026-11-14"
   },
@@ -5370,7 +5338,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-02"
+    "checked": "2026-12-09"
    },
    "hot": true,
    "added": "2026-11-18"
@@ -5405,7 +5373,7 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-12-07",
+    "checked": "2026-12-09",
     "unconfirmed_zh": "官網無法直接開啟，內容由搜尋結果中的官方頁面摘要確認。"
    },
    "added": "2026-11-18"
@@ -5523,7 +5491,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-02"
+    "checked": "2026-12-09"
    },
    "added": "2026-11-18"
   },
@@ -5555,7 +5523,7 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-12-08",
+    "checked": "2026-12-09",
     "unconfirmed_zh": "官網未列遊樂設施是否另外收費及每日開放時間。"
    },
    "added": "2026-11-18",
@@ -5629,7 +5597,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-02"
+    "checked": "2026-12-09"
    },
    "added": "2026-11-18"
   },
@@ -5662,7 +5630,7 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-12-06",
+    "checked": "2026-12-09",
     "unconfirmed_zh": "官方新聞稿未列確切起訖日。"
    },
    "added": "2026-11-18"
@@ -5737,7 +5705,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-08"
+    "checked": "2026-12-09"
    },
    "added": "2026-11-18"
   },
@@ -5935,7 +5903,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-03"
+    "checked": "2026-12-09"
    },
    "schedule_zh": "12 月 13 日（星期日）9:00–13:00",
    "added": "2026-11-19"
@@ -5975,7 +5943,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-08"
+    "checked": "2026-12-09"
    },
    "added": "2026-11-19"
   },
@@ -6322,7 +6290,7 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-12-08",
+    "checked": "2026-12-09",
     "unconfirmed_zh": "官網未載明入場費。"
    },
    "added": "2026-11-21"
@@ -6425,7 +6393,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-02"
+    "checked": "2026-12-09"
    },
    "added": "2026-11-22"
   },
@@ -6538,7 +6506,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-08"
+    "checked": "2026-12-09"
    },
    "added": "2026-11-23"
   },
@@ -6669,7 +6637,7 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-12-06",
+    "checked": "2026-12-09",
     "unconfirmed_zh": "官網僅標示 Until 25 Dec，未列起始日與年份。"
    },
    "added": "2026-11-24"
@@ -6747,7 +6715,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-02"
+    "checked": "2026-12-09"
    },
    "added": "2026-11-25"
   },
@@ -6786,7 +6754,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-08"
+    "checked": "2026-12-09"
    },
    "added": "2026-11-25",
    "schedule_zh": "10:00–21:00"
@@ -6852,7 +6820,7 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-12-06",
+    "checked": "2026-12-09",
     "unconfirmed_zh": "官網未載明入場費用。"
    },
    "added": "2026-11-27"
@@ -6886,7 +6854,7 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-12-08",
+    "checked": "2026-12-09",
     "unconfirmed_zh": "官方首頁未列出場地名稱、開放時段與坎培拉場確切陣容；場地取自搜尋結果。"
    },
    "added": "2026-11-28"
@@ -6968,12 +6936,12 @@
    "venue": "RAC Arena",
    "lat": -31.948,
    "lng": 115.8575,
-   "start": "2026-12-11",
-   "end": "2026-12-14",
+   "start": "2026-12-12",
+   "end": "2026-12-12",
    "price_zh": "請見官網",
    "free": false,
-   "highlight": "12 月・三場大型賽事",
-   "summary_zh": "WWE 於 2026 年 12 月 11 日（SmackDown）、12 日（Wrestlepalooza: Perth）與 14 日（Raw）在伯斯 RAC Arena 舉辦賽事，另有套裝行程可選。",
+   "highlight": "職業摔角大型賽事",
+   "summary_zh": "WWE Wrestlepalooza: Perth 於 2026 年 12 月 12 日（週六）在伯斯 RAC Arena 舉行，另有套裝行程可選。",
    "tip_zh": "門票透過 Ticketek 販售，請至官方網站確認販售狀態。",
    "sources": [
     {
@@ -6985,8 +6953,8 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-12-08",
-    "unconfirmed_zh": "官網未列出票價與目前票務狀態。"
+    "checked": "2026-12-09",
+    "unconfirmed_zh": "官網僅確認 12 月 12 日場次與票務通路，票價未列。"
    },
    "added": "2026-11-28"
   },
@@ -7090,46 +7058,6 @@
    "added": "2026-11-30"
   },
   {
-   "id": "gyg-manor-lakes-burrito-bowls-2026-12-08",
-   "type": "deal",
-   "title": "GYG Manor Lakes Opening: $5 Burritos & Burrito Bowls",
-   "title_zh": "GYG Manor Lakes 開幕 A$5 捲餅與碗餐",
-   "category": "dining",
-   "region": "VIC",
-   "city": "Manor Lakes",
-   "venue": "GYG Manor Lakes（Pad site 01, 1 Hirata Blvd）",
-   "lat": -37.8905,
-   "lng": 144.595,
-   "area_zh": null,
-   "start": "2026-12-08",
-   "end": "2026-12-08",
-   "schedule_zh": "12 月 8 日 07:00–22:00",
-   "price_zh": "A$5（限一般款捲餅與碗餐）",
-   "free": false,
-   "highlight": "門市開幕・A$5 起",
-   "summary_zh": "Guzman y Gomez 於 Manor Lakes 新店開幕當日，一般款捲餅與碗餐以 A$5 供應，僅限實體門市。",
-   "tip_zh": "僅限門市購買，官網提示每位顧客可能有數量限制。",
-   "sources": [
-    {
-     "kind": "official",
-     "platform": "官方網站",
-     "label": "GYG Manor Lakes 開幕優惠公告",
-     "url": "https://www.guzmanygomez.com.au/welcome-gyg-manor-lakes-2/"
-    },
-    {
-     "kind": "official",
-     "platform": "官方網站",
-     "label": "GYG Newsroom（門市優惠公告列表）",
-     "url": "https://www.guzmanygomez.com.au/blog/"
-    }
-   ],
-   "verified": {
-    "status": "verified",
-    "checked": "2026-12-08"
-   },
-   "added": "2026-11-30"
-  },
-  {
    "id": "acmi-lifelike-2026-2027",
    "type": "event",
    "title": "Lifelike",
@@ -7193,7 +7121,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-08"
+    "checked": "2026-12-09"
    },
    "added": "2026-11-30"
   },
@@ -7225,7 +7153,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-08"
+    "checked": "2026-12-09"
    },
    "added": "2026-12-01"
   },
@@ -7292,40 +7220,6 @@
     "checked": "2026-12-08"
    },
    "added": "2026-12-01"
-  },
-  {
-   "id": "palmerston-christmas-wonderland-2026",
-   "type": "event",
-   "title": "Christmas Wonderland 2026",
-   "title_zh": "Palmerston 聖誕奇境 2026",
-   "category": "festival",
-   "region": "NT",
-   "city": "Palmerston",
-   "venue": "Palmerston Recreation Centre",
-   "lat": -12.4827,
-   "lng": 130.9825,
-   "area_zh": null,
-   "start": "2026-12-16",
-   "end": "2026-12-23",
-   "schedule_zh": "每晚 17:00–21:00",
-   "price_zh": "免費入場",
-   "free": true,
-   "highlight": "免費入場・北領地",
-   "summary_zh": "帕默斯頓市政府主辦的聖誕季活動，12 月 16 日至 23 日於 Palmerston Recreation Centre 每晚 17:00 至 21:00 舉行，免費入場。適合在達爾文一帶停留、想體驗北領地聖誕氣氛的旅客。",
-   "tip_zh": "官網列出的一般場次為免費入場；交通與園區安排請先查看市政府活動頁。",
-   "sources": [
-    {
-     "kind": "official",
-     "platform": "官方網站",
-     "label": "Palmerston 市政府活動頁（Christmas Wonderland 2026）",
-     "url": "https://palmerston.nt.gov.au/events"
-    }
-   ],
-   "verified": {
-    "status": "verified",
-    "checked": "2026-12-02"
-   },
-   "added": "2026-12-02"
   },
   {
    "id": "agnsw-takashi-murakami-mountain-moon-2026",
@@ -7460,7 +7354,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-02"
+    "checked": "2026-12-09"
    },
    "added": "2026-12-02"
   },
@@ -7524,7 +7418,7 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-12-06",
+    "checked": "2026-12-09",
     "unconfirmed_zh": "官方頁面未列優惠起始日。"
    },
    "added": "2026-12-03"
@@ -7793,9 +7687,8 @@
     }
    ],
    "verified": {
-    "status": "partial",
-    "checked": "2026-12-08",
-    "unconfirmed_zh": "官網頁面未印出年份，僅 12 月 12 日為週六與 2026 年相符。"
+    "status": "verified",
+    "checked": "2026-12-09"
    },
    "added": "2026-12-04"
   },
@@ -7990,9 +7883,8 @@
     }
    ],
    "verified": {
-    "status": "partial",
-    "checked": "2026-12-06",
-    "unconfirmed_zh": "官網未列展期結束日與展覽說明。"
+    "status": "verified",
+    "checked": "2026-12-09"
    },
    "added": "2026-12-06"
   },
@@ -8024,7 +7916,7 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-12-08",
+    "checked": "2026-12-09",
     "unconfirmed_zh": "官網未列本展的內容說明；免費入場為博物館整體標示。"
    },
    "added": "2026-12-06"
@@ -8057,7 +7949,7 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-12-06",
+    "checked": "2026-12-09",
     "unconfirmed_zh": "官網未列優惠開始日與方案數據量，開始日此處以查證日為準。"
    },
    "added": "2026-12-06"
@@ -8078,8 +7970,8 @@
    "price_zh": "A$49 SIM 限時 A$15（原 A$49）",
    "free": false,
    "highlight": "限時 A$15・預付",
-   "summary_zh": "Boost 官網 28 天預付 SIM 限時方案，首三次續約享 110GB，之後為 45GB。限線上新申辦，後續續約依原價計算。",
-   "tip_zh": "優惠需於 2027 年 2 月 15 日前啟用；官網限時價至 12 月 28 日，請以官網為準。",
+   "summary_zh": "Boost 官網 28 天預付 SIM 限時方案，原價 A$49，限時 A$15。限線上新啟用，後續續約依原價計算。",
+   "tip_zh": "官網標示限時價至 12 月 28 日（未註明年份），每位顧客限購一件優惠品項，請以官網為準。",
    "sources": [
     {
      "kind": "official",
@@ -8090,8 +7982,8 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-12-06",
-    "unconfirmed_zh": "官網標示的截止日「28 Dec」未註明年份，此處以 2026 年理解，請再確認。"
+    "checked": "2026-12-09",
+    "unconfirmed_zh": "官網未註明年份，優惠截止日以官網為準。"
    },
    "added": "2026-12-06"
   },
@@ -8130,7 +8022,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-08"
+    "checked": "2026-12-09"
    },
    "added": "2026-12-06"
   },
@@ -8162,9 +8054,8 @@
     }
    ],
    "verified": {
-    "status": "partial",
-    "checked": "2026-12-08",
-    "unconfirmed_zh": "官方頁面未直接標示年份，日期依星期推定，出發前請再確認。"
+    "status": "verified",
+    "checked": "2026-12-09"
    },
    "added": "2026-12-06"
   },
@@ -8196,9 +8087,8 @@
     }
    ],
    "verified": {
-    "status": "partial",
-    "checked": "2026-12-06",
-    "unconfirmed_zh": "官方頁面只標示 Sun 13 Dec，未寫年份，日期依星期推定，出發前請再確認。"
+    "status": "verified",
+    "checked": "2026-12-09"
    },
    "added": "2026-12-06"
   },
@@ -8237,7 +8127,7 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-12-06",
+    "checked": "2026-12-09",
     "unconfirmed_zh": "官方未列出票價。"
    },
    "added": "2026-12-06"
@@ -8277,7 +8167,7 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-12-08",
+    "checked": "2026-12-09",
     "unconfirmed_zh": "兩個官方頁面均未印出年份；日期與星期與 2026 年相符。"
    },
    "added": "2026-12-06"
@@ -8312,7 +8202,7 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-12-08",
+    "checked": "2026-12-09",
     "unconfirmed_zh": "官網未列入場費與售票資訊。"
    },
    "added": "2026-12-07"
@@ -8380,7 +8270,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-08"
+    "checked": "2026-12-09"
    },
    "added": "2026-12-08"
   },
@@ -8450,6 +8340,109 @@
     "checked": "2026-12-08"
    },
    "added": "2026-12-08"
+  },
+  {
+   "id": "canberra-nye-fireworks-2026",
+   "type": "event",
+   "title": "New Year's Eve Fireworks at Lake Burley Griffin",
+   "title_zh": "坎培拉跨年煙火",
+   "category": "festival",
+   "region": "ACT",
+   "city": "Canberra",
+   "venue": "Lake Burley Griffin",
+   "lat": -35.293,
+   "lng": 149.129,
+   "start": "2026-12-31",
+   "end": "2026-12-31",
+   "price_zh": "請見官網",
+   "free": false,
+   "highlight": "跨年煙火",
+   "summary_zh": "坎培拉於 2026 年 12 月 31 日在 Lake Burley Griffin 沿岸舉辦跨年煙火，列於官方活動行事曆。適合在當地跨年的遊客與打工度假者。",
+   "tip_zh": "開始時間與入場方式請見官網，前往湖岸前建議先查看交通安排。",
+   "sources": [
+    {
+     "kind": "official",
+     "platform": "官方網站",
+     "label": "Visit Canberra – 2026 Major Events（New Year's Eve）",
+     "url": "https://events.canberra.com.au/whats-on/major-events-2026"
+    }
+   ],
+   "verified": {
+    "status": "partial",
+    "checked": "2026-12-09",
+    "unconfirmed_zh": "官網僅列出 2026 年 12 月 31 日於 Lake Burley Griffin 湖岸舉辦跨年煙火，未列開始時間，也未說明是否免費入場；free 欄位暫為 false，屬未確認。"
+   },
+   "added": "2026-12-09"
+  },
+  {
+   "id": "adelaide-central-market-festive-fridays-2026",
+   "type": "event",
+   "title": "Adelaide Central Market – A Taste of Christmas (Festive Fridays)",
+   "title_zh": "阿德雷德中央市場聖誕週五夜間活動",
+   "category": "food",
+   "region": "SA",
+   "city": "Adelaide",
+   "venue": "Adelaide Central Market",
+   "lat": -34.9286,
+   "lng": 138.595,
+   "area_zh": null,
+   "start": "2026-12-11",
+   "end": "2026-12-18",
+   "schedule_zh": "每週五 17:00–21:00（12 月 11 日、18 日）",
+   "price_zh": "請見官網",
+   "free": false,
+   "highlight": "聖誕美食週五",
+   "summary_zh": "阿德雷德中央市場於聖誕檔期舉辦的週五美食活動，場次列於官方聖誕頁面。適合想體驗當地市場美食與節慶氣氛的旅客。",
+   "tip_zh": "活動為 12 月 11 日與 18 日傍晚 5 點至 9 點；市場週五營業至 21:00，週六營業至 15:00，週日休市。",
+   "sources": [
+    {
+     "kind": "official",
+     "platform": "官方網站",
+     "label": "Adelaide Central Market – Christmas 活動與營業時間",
+     "url": "https://adelaidecentralmarket.com.au/christmas/"
+    }
+   ],
+   "verified": {
+    "status": "partial",
+    "checked": "2026-12-09",
+    "unconfirmed_zh": "官網未列出活動票價與入場費用。"
+   },
+   "added": "2026-12-09"
+  },
+  {
+   "id": "adelaide-central-market-free-grocery-storage-2026",
+   "type": "deal",
+   "title": "Adelaide Central Market – Free Grocery Storage",
+   "title_zh": "阿德雷德中央市場免費寄存生鮮 3 小時",
+   "category": "market",
+   "region": "SA",
+   "city": "Adelaide",
+   "venue": "Adelaide Central Market",
+   "lat": -34.9286,
+   "lng": 138.595,
+   "area_zh": null,
+   "start": "2026-12-01",
+   "end": "2027-01-31",
+   "schedule_zh": null,
+   "price_zh": "免費",
+   "free": true,
+   "highlight": "免費寄存・3 小時",
+   "summary_zh": "聖誕檔期期間，阿德雷德中央市場提供購物者免費寄存生鮮食材三小時的服務，方便在市場內續逛。",
+   "tip_zh": "寄存期間與使用規定請以市場現場公告為準。",
+   "sources": [
+    {
+     "kind": "official",
+     "platform": "官方網站",
+     "label": "Adelaide Central Market – Christmas 活動與營業時間",
+     "url": "https://adelaidecentralmarket.com.au/christmas/"
+    }
+   ],
+   "verified": {
+    "status": "partial",
+    "checked": "2026-12-09",
+    "unconfirmed_zh": "寄存服務的細部規定未在官網完整列出。"
+   },
+   "added": "2026-12-09"
   }
  ]
 }
