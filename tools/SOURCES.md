@@ -343,3 +343,4 @@
 - 2026-12-06｜活動 SA｜Adelady Christmas Village｜https://adelady.com.au/｜阿德雷德 Victoria Square 聖誕村官網，場次與活動公告
 - 2026-12-06｜活動 QLD｜Nolimit Boxing｜https://nolimitboxing.com.au/events/tim-tszyu-vs-erislandy-lara｜拳擊推廣官網，Cbus Super Stadium 賽事日期、開場時間與售票資訊
 - 2026-12-09｜活動 SA｜Adelaide Central Market – Christmas 活動頁｜https://adelaidecentralmarket.com.au/christmas/｜阿德雷德中央市場聖誕檔期營業時間、週五夜間活動與聖誕期間的現場音樂表演日程
+- 2026-12-12｜活動 NSW｜Australian National Maritime Museum（ANMM）｜https://www.sea.museum/｜雪梨海事博物館官網，展覽與館內開放時間、票價資訊（Who We Are / What We Carry 展覽頁未列年份，需另行確認）
