@@ -344,3 +344,9 @@
 - 2026-12-06｜活動 QLD｜Nolimit Boxing｜https://nolimitboxing.com.au/events/tim-tszyu-vs-erislandy-lara｜拳擊推廣官網，Cbus Super Stadium 賽事日期、開場時間與售票資訊
 - 2026-12-09｜活動 SA｜Adelaide Central Market – Christmas 活動頁｜https://adelaidecentralmarket.com.au/christmas/｜阿德雷德中央市場聖誕檔期營業時間、週五夜間活動與聖誕期間的現場音樂表演日程
 - 2026-12-12｜活動 NSW｜Australian National Maritime Museum（ANMM）｜https://www.sea.museum/｜雪梨海事博物館官網，展覽與館內開放時間、票價資訊（Who We Are / What We Carry 展覽頁未列年份，需另行確認）
+- 2026-12-13｜活動 ACT｜Visit Canberra 活動資料庫（events.canberra.com.au）｜https://events.canberra.com.au/whats-on｜坎培拉官方活動資料庫，列出 2026 年 12 月至 2027 年 1 月的聖誕市集與展覽日期（頁面內容過長，僅讀取前段）
+- 2026-12-13｜活動 QLD｜Experience Gold Coast – Events｜https://experiencegoldcoast.com/events｜黃金海岸官方活動列表，含 2026 年 12 月起的日期範圍；票價與免費與否需進各活動頁確認
+- 2026-12-13｜活動 QLD｜Brisbane Powerhouse｜https://www.brisbanepowerhouse.org/｜布里斯本 Powerhouse 官網，列出 2026 年底至 2027 年初的展覽、市集與表演日期（多數未列票價）
+- 2026-12-13｜活動 VIC｜Good Food & Wine Show 官網｜https://goodfoodshow.com.au/｜美食與葡萄酒展官網，目前列出 2027 年墨爾本、雪梨、伯斯、布里斯本場次日期，票務尚未開放
+- 2026-12-13｜購物 VIC｜Chadstone – Boxing Day Sales 2026｜https://www.chadstone.com.au/boxing-day｜Chadstone 購物中心節禮日特賣頁，列出 2026 年 12 月 26 日起延長營業時間與各品牌促銷
+- 2026-12-13｜行程交通 QLD｜Queensland Public Holidays（qld.gov.au）｜https://www.qld.gov.au/recreation/travel/holidays/public｜昆州 2026 年公共假日表，含 12 月 25 日、26 日及 28 日替代假日
