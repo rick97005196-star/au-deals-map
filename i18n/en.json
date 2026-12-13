@@ -1371,5 +1371,14 @@
  "，": ", ",
  "，刊登與否亦未收取任何費用。": " with any of the brands, organisers or government agencies listed, and receives no payment for any listing.",
  "，或來信": ", or email ",
- "，請自行判斷其可信度，並留意假冒品牌的詐騙貼文或釣魚連結。": ". Please judge their reliability for yourself, and watch out for scam posts or phishing links impersonating brands."
+ "，請自行判斷其可信度，並留意假冒品牌的詐騙貼文或釣魚連結。": ". Please judge their reliability for yourself, and watch out for scam posts or phishing links impersonating brands.",
+ "按下「定位自己的位置」或選擇「離我最近」排序時，瀏覽器會詢問是否允許定位；您的位置只在您的裝置上用來計算距離與判斷所在的州及城市，座標不會傳送到本站或任何伺服器，也不會儲存，匿名統計也不記錄定位結果；偵測出的州別會和手動選擇一樣，只記在這台裝置的瀏覽器裡。在地圖上按「顯示目前位置」時，地圖會移到您附近，並和平常拖曳地圖一樣，向 OpenStreetMap 下載該處的地圖圖片。": "When you press “Use my location” or sort by “Nearest to me”, your browser will ask for permission to use your location. Your location is used only on your device to calculate distances and work out which state and city you are in. Your coordinates are never sent to this site or any server, they are not stored, and the anonymous statistics do not record the result. The detected state is saved only in this device's browser, just like a manual choice. When you press “Show my location” on the map, the map moves to your area and, as with ordinary map panning, downloads the map images for that area from OpenStreetMap.",
+ "透過裝置定位自動選擇您所在的州與城市，並由近到遠排序": "Automatically select your state and city using your device's location, and sort by distance",
+ "您未允許本網站取得位置。如需使用，請在瀏覽器網址列左側的網站設定中允許「位置」後再試一次，或直接手動選擇地區。": "Location access for this site has not been allowed. To use this feature, allow “Location” in the site settings to the left of your browser's address bar and try again, or select your region manually.",
+ "取得位置的時間過長，請稍後再試一次，或直接手動選擇地區。": "Getting your location took too long. Please try again later, or select your region manually.",
+ "目前無法取得您的位置，請確認裝置的定位服務已開啟後再試一次，或直接手動選擇地區。": "Your location is currently unavailable. Please make sure location services are turned on for your device and try again, or select your region manually.",
+ "您目前的位置可能不在澳洲境內，已改為顯示全澳洲。": "Your current location appears to be outside Australia, so all of Australia is shown.",
+ "已定位：<b>{0}</b>。定位精準度約 {1} 公里，無法確定所在城市，請在下方自行選擇城市。": "Located: <b>{0}</b>. Location accuracy is about {1} km, so your city could not be determined. Please select your city below.",
+ "已定位：<b>{0}</b>（{1}），已依距離由近到遠排序": "Located: <b>{0}</b> ({1}). Sorted by distance.",
+ "已定位：<b>{0}</b>，已依距離由近到遠排序": "Located: <b>{0}</b>. Sorted by distance."
 }
