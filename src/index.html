@@ -236,6 +236,11 @@ html:not(:lang(zh)) .brand-name{white-space:normal;line-height:1.2;text-wrap:bal
 .regions-head{display:flex;align-items:center;justify-content:space-between;gap:8px 12px;flex-wrap:wrap;margin:22px 0 8px}
 .regions-label{margin:0;font-size:12.5px;color:var(--muted);letter-spacing:.06em}
 .regions{display:flex;flex-wrap:wrap;gap:6px}
+.geo-status{display:flex;align-items:flex-start;gap:8px;margin:10px 0 0;padding:9px 12px;border:1px solid var(--line);border-radius:8px;background:var(--bg);font-size:13.5px;line-height:1.6;color:var(--ink-2)}
+.geo-status svg{flex:none;margin-top:3px;color:var(--amber-ink)}
+.geo-status b{color:var(--ink);font-weight:700}
+.geo-status.warn{border-color:var(--line-strong);background:var(--tint)}
+.geo-status[hidden]{display:none}
 .rg{display:inline-flex;align-items:center;gap:8px;height:36px;padding:0 14px;border:1px solid var(--line);border-radius:10px;background:var(--bg);cursor:pointer;font-size:14px;white-space:nowrap;transition:border-color .15s,background .15s}
 .rg:hover{border-color:var(--line-strong)}
 .rg .n{font-family:var(--f-mono);font-size:12px;color:var(--faint)}
@@ -892,9 +897,10 @@ html:lang(ko) .lang-menu .lang-pop::before{content:"언어 선택"}
       <input id="q" type="search" autocomplete="off" enterkeyhint="search" placeholder="搜尋品牌、活動或城市，例如 ALDI、Brisbane、市集" aria-label="搜尋">
       <button class="clear" id="qClear" type="button" aria-label="清除搜尋" hidden><svg class="i" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
     </div>
-    <div class="regions-head"><p class="regions-label">選擇所在地區（全澳適用的優惠會一併顯示）</p><button type="button" class="btn" id="geoBtn" title="透過 GPS 自動偵測您所在的州，並由近到遠排序"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg><span>定位自己的位置</span></button></div>
+    <div class="regions-head"><p class="regions-label">選擇所在地區（全澳適用的優惠會一併顯示）</p><button type="button" class="btn" id="geoBtn" title="透過裝置定位自動選擇您所在的州與城市，並由近到遠排序"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg><span>定位自己的位置</span></button></div>
     <div class="regions" id="regions" role="group" aria-label="地區"></div>
     <div class="areas" id="areas" role="group" aria-label="城市" hidden></div>
+    <p class="geo-status" id="geoStatus" role="status" aria-live="polite" hidden></p>
   </div>
 </section>
 
@@ -1786,14 +1792,20 @@ function km(lat1, lng1, lat2, lng2){
   return 12742 * Math.asin(Math.sqrt(h));
 }
 function kmText(d){ return d < 1 ? TR("約 {0} 公尺", Math.max(1, Math.round(d * 10)) * 100) : TR("約 {0} 公里", d < 10 ? d.toFixed(1) : Math.round(d)); }
-function locate(cb){
-  if (!navigator.geolocation) { toast(TR("此瀏覽器不支援定位，可改為手動選擇地區")); return cb(null); }
-  toast(TR("正在取得您的位置…"));
+function locate(cb, quiet){
+  // quiet：結果改顯示在定位狀態方框裡，不另跳提示
+  const fail = msg => { if (!quiet) toast(msg); cb(null, msg); };
+  if (!navigator.geolocation) return fail(TR("此瀏覽器不支援定位，可改為手動選擇地區"));
+  if (!quiet) toast(TR("正在取得您的位置…"));
   navigator.geolocation.getCurrentPosition(p => {
     const {latitude: lat, longitude: lng} = p.coords;
     ITEMS.forEach(it => { it._d = (it.lat != null && it.lng != null && !it.area_zh) ? km(lat, lng, it.lat, it.lng) : undefined; });
     cb(p.coords);
-  }, err => { toast(err.code === 1 ? TR("您未允許瀏覽器取得位置，可改為手動選擇地區") : TR("無法取得您的位置，可改為手動選擇地區")); cb(null); }, {maximumAge:300000, timeout:10000});
+  }, err => fail(
+    err.code === 1 ? TR("您未允許本網站取得位置。如需使用，請在瀏覽器網址列左側的網站設定中允許「位置」後再試一次，或直接手動選擇地區。")
+    : err.code === 3 ? TR("取得位置的時間過長，請稍後再試一次，或直接手動選擇地區。")
+    : TR("目前無法取得您的位置，請確認裝置的定位服務已開啟後再試一次，或直接手動選擇地區。")
+  ), {enableHighAccuracy:true, maximumAge:300000, timeout:15000});
 }
 // 顯示目前位置：只在地圖上畫一個藍點，座標留在裝置裡，不儲存、不上傳
 let hereMark;
@@ -1824,13 +1836,29 @@ function stateAt(lat, lng){
   GEO.features.forEach(f => polys(f).forEach(p => p[0].forEach(([x, y]) => { const d = Math.hypot(x - lng, y - lat); if (d < bd) { bd = d; best = f.properties.code; } })));
   return best;
 }
+// 依座標找所在城市：在某城市圈半徑內就選最近的城市，州內其他地方是「其他地區」；沒有城市分類的州（例如坎培拉）回傳空字串
+function areaAt(code, lat, lng){
+  const list = AREAS[code];
+  if (!list) return '';
+  let best = '', bd = Infinity;
+  list.forEach(a => { const d = km(lat, lng, a.lat, a.lng); if (d <= a.r && d < bd){ bd = d; best = a.k; } });
+  return best || 'other';
+}
+const GEO_ICON = '<svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>';
+function geoStatus(html, warn){
+  const el = $('geoStatus');
+  if (!html){ el.hidden = true; el.innerHTML = ''; return; }
+  el.className = 'geo-status' + (warn ? ' warn' : '');
+  el.innerHTML = GEO_ICON + '<span>' + html + '</span>';
+  el.hidden = false;
+}
 
 document.addEventListener('click', e => {
   const t = e.target.closest('button, a');
   if (!t) return;
   if (t.hasAttribute('data-close')){ sheet.close(); return; }
-  if (t.dataset.region){ setRegion(t.dataset.region); return; }
-  if (t.dataset.area){ manual(); S.area = t.dataset.area === 'all' ? '' : t.dataset.area; track('region', S.region + ':' + (S.area || 'all')); render(); fitArea(); return; }
+  if (t.dataset.region){ geoStatus(''); setRegion(t.dataset.region); return; }
+  if (t.dataset.area){ geoStatus(''); manual(); S.area = t.dataset.area === 'all' ? '' : t.dataset.area; track('region', S.region + ':' + (S.area || 'all')); render(); fitArea(); return; }
   if (t.dataset.quick){ applyQuick(S.quick === t.dataset.quick ? '' : t.dataset.quick); return; }
   if (t.dataset.group){ manual(); S.group = t.dataset.group; S.cat = 'all'; track('cat', S.group); render(); scrollToResults(); return; }
   if (t.dataset.cat){ manual(); S.cat = t.dataset.cat; track('cat', S.cat); render(); return; }
@@ -1898,16 +1926,32 @@ $('sort').addEventListener('change', e => { const prev = S.sort; S.sort = e.targ
 $('geoBtn').addEventListener('click', () => {
   const btn = $('geoBtn'), label = btn.querySelector('span'), orig = label.textContent;
   btn.disabled = true; label.textContent = TR("定位中…");
-  locate(c => {
+  geoStatus('');
+  // 座標只在這個函式裡用來判斷州與城市、計算距離；不儲存、不送出（統計也不記錄定位結果）
+  locate((c, err) => {
     btn.disabled = false; label.textContent = orig;
-    if (!c) return;
-    const {latitude: lat, longitude: lng} = c;
-    if (lat > 0 || lat < -45 || lng < 110 || lng > 155) { toast(TR("偵測到您目前的位置可能不在澳洲境內，已改為顯示全澳洲")); return setRegion('AU', true); }
-    const code = stateAt(lat, lng);
+    if (!c) return geoStatus(esc(err), true);
+    const {latitude: lat, longitude: lng, accuracy} = c;
+    if (lat > 0 || lat < -45 || lng < 110 || lng > 155) {
+      setRegion('AU', true);
+      return geoStatus(TR("您目前的位置可能不在澳洲境內，已改為顯示全澳洲。"), true);
+    }
+    const code = stateAt(lat, lng), R = RBY[code];
     S.sort = 'near'; syncControls();
     setRegion(code, true);
-    toast(TR("已定位到{0}，由近到遠排序", RBY[code].zh));
-  });
+    // 精準度太低（例如只靠網路位置，誤差超過 10 公里）時不猜城市，只選到州
+    if (!(accuracy <= 10000)) {
+      const acc = accuracy ? Math.round(accuracy / 1000) : 0;
+      geoStatus(TR("已定位：<b>{0}</b>。定位精準度約 {1} 公里，無法確定所在城市，請在下方自行選擇城市。", R.zh, acc), true);
+      return;
+    }
+    const k = areaAt(code, lat, lng);
+    if (k){ S.area = k; render(); fitArea(); }
+    geoStatus(k ? TR("已定位：<b>{0}</b>（{1}），已依距離由近到遠排序", k === 'other' ? TR("其他地區") : AREA_BY[k].zh, R.zh)
+      : TR("已定位：<b>{0}</b>，已依距離由近到遠排序", R.zh));
+    // 手機上地區按鈕是橫向捲動：把選到的州和城市捲進畫面
+    document.querySelectorAll('#regions [aria-pressed="true"], #areas [aria-pressed="true"]').forEach(el => el.scrollIntoView({block:'nearest', inline:'center'}));
+  }, true);
 });
 let qTimer, qTrack;
 $('q').addEventListener('input', e => {
