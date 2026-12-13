@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "items": [
   {
    "id": "hoyts-cheap-tuesday-uber-one",
@@ -428,7 +428,7 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-12-11",
+    "checked": "2026-12-14",
     "unconfirmed_zh": "官網未列 2026 年具體日期與入場費。"
    },
    "schedule_zh": "每週六 8:30–12:30"
@@ -1584,7 +1584,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-11"
+    "checked": "2026-12-14"
    },
    "added": "2026-10-18"
   },
@@ -2127,7 +2127,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-11"
+    "checked": "2026-12-14"
    },
    "added": "2026-10-31"
   },
@@ -2158,8 +2158,9 @@
     }
    ],
    "verified": {
-    "status": "verified",
-    "checked": "2026-12-07"
+    "status": "partial",
+    "checked": "2026-12-14",
+    "unconfirmed_zh": "官網未標示 1 月 6 日截止的年份，僅列啟用期限 2027 年 1 月 30 日。"
    },
    "added": "2026-11-03"
   },
@@ -2279,9 +2280,8 @@
     }
    ],
    "verified": {
-    "status": "partial",
-    "checked": "2026-12-13",
-    "unconfirmed_zh": "官方頁面未列出票價（A$29 起無法確認）；僅確認 12/15 場次時間。"
+    "status": "verified",
+    "checked": "2026-12-14"
    },
    "added": "2026-11-03"
   },
@@ -2485,7 +2485,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-07"
+    "checked": "2026-12-14"
    },
    "added": "2026-10-31"
   },
@@ -2584,7 +2584,7 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-12-11",
+    "checked": "2026-12-14",
     "unconfirmed_zh": "官網未列入場費用。"
    },
    "added": "2026-10-31"
@@ -3590,8 +3590,8 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-12-11",
-    "unconfirmed_zh": "官方頁面未列入場費。"
+    "checked": "2026-12-14",
+    "unconfirmed_zh": "官方頁面未標明 2026 年份、地址與入場費，僅寫全年每週六 8:00–14:00。"
    },
    "added": "2026-11-07"
   },
@@ -3800,7 +3800,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-07"
+    "checked": "2026-12-14"
    },
    "added": "2026-11-08"
   },
@@ -3943,39 +3943,6 @@
    "added": "2026-11-10"
   },
   {
-   "id": "hobart-community-bake-days-2026",
-   "type": "event",
-   "title": "Community Bake Days",
-   "title_zh": "荷伯特 Legacy Park 柴燒烤爐日",
-   "category": "food",
-   "region": "TAS",
-   "city": "Hobart",
-   "venue": "Legacy Park, Upper Domain Road, Queens Domain",
-   "lat": -42.8647,
-   "lng": 147.3128,
-   "start": "2026-11-15",
-   "end": "2026-12-13",
-   "schedule_zh": "每兩週週日 11:00–16:00（2026 年最後一場為 12 月 13 日）",
-   "price_zh": "免費使用，需自備食材",
-   "free": true,
-   "highlight": "免費・柴燒烤爐",
-   "summary_zh": "荷伯特市政府於 Legacy Park 開放柴燒烤爐，民眾自備已備好的食材，由烤爐協調員協助烘烤披薩、麵包、烘焙點心等。",
-   "tip_zh": "披薩請自備麵團與配料，烤肉請使用可拋棄式錫箔烤盤；官網未提及需預約。",
-   "sources": [
-    {
-     "kind": "official",
-     "platform": "官方網站",
-     "label": "City of Hobart – Community Bake Days",
-     "url": "https://www.hobartcity.com.au/Things-To-Do/Upcoming-events/Community-Bake-Days"
-    }
-   ],
-   "verified": {
-    "status": "verified",
-    "checked": "2026-12-12"
-   },
-   "added": "2026-11-10"
-  },
-  {
    "id": "aldi-mobile-double-data-2026-11",
    "type": "deal",
    "title": "ALDI Mobile Double Data",
@@ -4109,39 +4076,6 @@
    "verified": {
     "status": "verified",
     "checked": "2026-12-12"
-   },
-   "added": "2026-11-12"
-  },
-  {
-   "id": "cooly-carols-2026",
-   "type": "event",
-   "title": "Cooly Carols",
-   "title_zh": "Coolangatta 海灘聖誕頌歌 Cooly Carols",
-   "category": "music",
-   "region": "QLD",
-   "city": "Coolangatta",
-   "venue": "Queen Elizabeth Park",
-   "lat": -28.1672,
-   "lng": 153.537,
-   "start": "2026-12-13",
-   "end": "2026-12-13",
-   "schedule_zh": "17:30–19:30",
-   "price_zh": "免費入場",
-   "free": true,
-   "highlight": "免費・海灘聖誕音樂會",
-   "summary_zh": "黃金海岸市政府主辦的海灘聖誕頌歌活動，於 Coolangatta 的 Queen Elizabeth Park 舉行，由 Budjerah 擔任壓軸，並有 Beckah Amani 等本地藝人演出、餐車、海灘大螢幕與煙火。",
-   "tip_zh": "官方建議搭乘大眾運輸、步行或騎車前往，現場停車位可能有限。",
-   "sources": [
-    {
-     "kind": "official",
-     "platform": "官方網站",
-     "label": "What's On Gold Coast – Cooly Carols",
-     "url": "https://www.whatsongoldcoast.au/All-events/Cooly-Carols"
-    }
-   ],
-   "verified": {
-    "status": "verified",
-    "checked": "2026-12-13"
    },
    "added": "2026-11-12"
   },
@@ -4427,8 +4361,8 @@
    "price_zh": "免費入場",
    "free": true,
    "highlight": "聖誕燈光秀",
-   "summary_zh": "市政廳於 12 月 4 日至 24 日每晚 19:30 至午夜，每 15 分鐘呈現一場結合影像與聲音的聖誕燈光秀，可在 King George Square 一帶觀賞。",
-   "tip_zh": "免費入場，無須預約；每晚 19:30 至午夜每 15 分鐘一場。",
+   "summary_zh": "市政廳於 12 月 4 日至 24 日每晚 19:30 至午夜，每 15 分鐘開始一場聖誕燈光秀，以市政廳為投影畫布，可在 King George Square 一帶觀賞。",
+   "tip_zh": "免費入場；每晚 19:30 至午夜每 15 分鐘開始一場。",
    "sources": [
     {
      "kind": "official",
@@ -4445,7 +4379,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-07"
+    "checked": "2026-12-14"
    },
    "added": "2026-11-13"
   },
@@ -4478,38 +4412,6 @@
    "verified": {
     "status": "verified",
     "checked": "2026-12-11"
-   },
-   "added": "2026-11-13"
-  },
-  {
-   "id": "spilt-milk-gold-coast-2026",
-   "type": "event",
-   "title": "Spilt Milk Gold Coast 2026",
-   "title_zh": "Spilt Milk 黃金海岸音樂節",
-   "category": "music",
-   "region": "QLD",
-   "city": "Carrara",
-   "venue": "Gold Coast Sports Precinct",
-   "lat": -28.0033,
-   "lng": 153.3677,
-   "start": "2026-12-13",
-   "end": "2026-12-13",
-   "price_zh": "A$224.95–274.95",
-   "free": false,
-   "highlight": "音樂節・一日",
-   "summary_zh": "12 月 13 日 11:30 至 22:30 於 Carrara 的 Gold Coast Sports Precinct 舉行，陣容含 RAYE、Lewis Capaldi、Kettama 與 Maisie Peters。",
-   "tip_zh": "官網未載明年齡限制，購票前請先確認。",
-   "sources": [
-    {
-     "kind": "official",
-     "platform": "官方網站",
-     "label": "Spilt Milk – What's On Gold Coast",
-     "url": "https://www.whatsongoldcoast.au/All-events/Spilt-Milk-Gold-Coast-64af491340162b92310ccd61"
-    }
-   ],
-   "verified": {
-    "status": "verified",
-    "checked": "2026-12-13"
    },
    "added": "2026-11-13"
   },
@@ -4848,8 +4750,8 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-12-11",
-    "unconfirmed_zh": "12/20 的開放時段官網未列出。"
+    "checked": "2026-12-14",
+    "unconfirmed_zh": "12 月 20 日場次的時段官方未列出。"
    },
    "added": "2026-11-14",
    "schedule_zh": "12/19 16:00–21:00（12/20 時段請見官網）"
@@ -4895,7 +4797,7 @@
    "category": "festival",
    "region": "WA",
    "city": "Fremantle",
-   "venue": "Walyalup Koort（部分資料標示為 Esplanade Reserve）",
+   "venue": "Esplanade Park",
    "lat": -32.0553,
    "lng": 115.7463,
    "start": "2026-12-18",
@@ -4915,7 +4817,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-08"
+    "checked": "2026-12-14"
    },
    "schedule_zh": "週五 16:00–19:30、週六 16:00–20:00、週日 19:30–22:00",
    "added": "2026-11-14"
@@ -4955,8 +4857,8 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-12-11",
-    "unconfirmed_zh": "官方頁面未列入場費。"
+    "checked": "2026-12-14",
+    "unconfirmed_zh": "官網未列入場費用。"
    },
    "added": "2026-11-14"
   },
@@ -5093,40 +4995,6 @@
     "checked": "2026-12-09"
    },
    "hot": true,
-   "added": "2026-11-18"
-  },
-  {
-   "id": "cairns-carols-in-the-park-2026",
-   "type": "event",
-   "title": "Carols in the Park",
-   "title_zh": "凱恩斯公園聖誕頌歌音樂會",
-   "category": "music",
-   "region": "QLD",
-   "city": "Cairns",
-   "venue": "Munro Martin Parklands",
-   "lat": -16.9253,
-   "lng": 145.7716,
-   "area_zh": null,
-   "start": "2026-12-13",
-   "end": "2026-12-13",
-   "schedule_zh": "12 月 13 日（週日）16:00 開放入場，18:30–20:30 正式演出",
-   "price_zh": "免費入場",
-   "free": true,
-   "highlight": "免費・社區聖誕音樂會",
-   "summary_zh": "凱恩斯市議會主辦的免費社區聖誕頌歌音樂會，設有舞台演出，並同步直播至凱恩斯表演藝術中心。適合想體驗澳洲聖誕氣氛的訪客。",
-   "tip_zh": "當日 Florence Street 於 11:00 至 22:00 封路，建議搭乘大眾運輸或步行前往；現場也同步直播至凱恩斯表演藝術中心。",
-   "sources": [
-    {
-     "kind": "official",
-     "platform": "官方網站",
-     "label": "Cairns Regional Council – Carols in the Park",
-     "url": "https://www.cairns.qld.gov.au/experience-cairns/events/annual-events/carols-in-the-park"
-    }
-   ],
-   "verified": {
-    "status": "verified",
-    "checked": "2026-12-13"
-   },
    "added": "2026-11-18"
   },
   {
@@ -5273,8 +5141,8 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-12-11",
-    "unconfirmed_zh": "遊樂設施是否收費與每日開放時間官網未列。"
+    "checked": "2026-12-14",
+    "unconfirmed_zh": "官方列表未列出遊樂設施費用、每日時間與開始日期。"
    },
    "added": "2026-11-18",
    "schedule_zh": null
@@ -5415,7 +5283,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-12"
+    "checked": "2026-12-14"
    },
    "added": "2026-11-18"
   },
@@ -5522,7 +5390,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-10"
+    "checked": "2026-12-14"
    },
    "added": "2026-11-19"
   },
@@ -5626,39 +5494,6 @@
    "added": "2026-11-19"
   },
   {
-   "id": "harmonie-german-christmas-markets-canberra-2026",
-   "type": "event",
-   "title": "Harmonie German Club Christmas German Markets",
-   "title_zh": "坎培拉 Harmonie 德國俱樂部聖誕德式市集",
-   "category": "market",
-   "region": "ACT",
-   "city": "Canberra",
-   "venue": "Harmonie German Club（Zeppelin Room 與 Keller）",
-   "lat": -35.3391,
-   "lng": 149.1515,
-   "start": "2026-12-13",
-   "end": "2026-12-13",
-   "price_zh": "免費入場",
-   "free": true,
-   "highlight": "免費入場・德式聖誕市集",
-   "summary_zh": "德國文化社團 Harmonie German Club 於 Narrabundah 舉辦的聖誕市集，設有市集攤位、德式街頭小吃與德國食品雜貨，現場有德國啤酒與烈酒吧台及現場表演，入場與停車免費。",
-   "tip_zh": "入場與停車均免費；德式街頭小吃由 IMBISS 餐車供應，德國食品雜貨在 Keller 區，地址為 49 Jerrabomberra Avenue, Narrabundah。",
-   "sources": [
-    {
-     "kind": "official",
-     "platform": "官方網站",
-     "label": "Harmonie German Club – German Christmas Markets",
-     "url": "https://harmonieclub.com.au/events/german-christmas-markets/"
-    }
-   ],
-   "verified": {
-    "status": "verified",
-    "checked": "2026-12-13"
-   },
-   "schedule_zh": "12 月 13 日（星期日）9:00–13:00",
-   "added": "2026-11-19"
-  },
-  {
    "id": "scg-pink-test-nz-2027-01",
    "type": "event",
    "title": "NRMA Insurance Men's Test Series v New Zealand – Pink Test, SCG",
@@ -5727,40 +5562,6 @@
    "verified": {
     "status": "verified",
     "checked": "2026-12-12"
-   },
-   "added": "2026-11-20"
-  },
-  {
-   "id": "brisbane-portrait-prize-2026",
-   "type": "event",
-   "title": "Brisbane Portrait Prize – Salon des Refusés",
-   "title_zh": "布里斯本肖像獎落選作品展",
-   "category": "arts",
-   "region": "QLD",
-   "city": "Brisbane",
-   "venue": "Brisbane Powerhouse（Turbine Platform）",
-   "lat": -27.4648,
-   "lng": 153.047,
-   "area_zh": null,
-   "start": "2026-11-19",
-   "end": "2026-12-13",
-   "schedule_zh": "每日 9:00–17:00（有演出時延長）",
-   "price_zh": "免費入場",
-   "free": true,
-   "highlight": "免費・肖像藝術展",
-   "summary_zh": "Brisbane Powerhouse 的 Turbine Platform 展出 Brisbane Portrait Prize 相關肖像作品，免費入場。適合對藝術展覽有興趣、預算有限的旅客。",
-   "tip_zh": "位於 New Farm 的 Brisbane Powerhouse，可搭乘公車或步行前往。",
-   "sources": [
-    {
-     "kind": "official",
-     "platform": "官方網站",
-     "label": "Brisbane Powerhouse – Brisbane Portrait Prize",
-     "url": "https://brisbanepowerhouse.org/events/brisbane-portrait-prize-2/"
-    }
-   ],
-   "verified": {
-    "status": "verified",
-    "checked": "2026-12-11"
    },
    "added": "2026-11-20"
   },
@@ -5869,40 +5670,6 @@
    "added": "2026-11-20"
   },
   {
-   "id": "ampol-foodary-5th-coffee-free-2027",
-   "type": "deal",
-   "title": "Ampol Foodary – Your 5th Coffee is on us",
-   "title_zh": "Ampol Foodary 第 5 杯熱飲免費",
-   "category": "dining",
-   "region": "AU",
-   "city": null,
-   "venue": null,
-   "lat": null,
-   "lng": null,
-   "area_zh": "全澳洲 Ampol Foodary 門市",
-   "start": "2026-11-20",
-   "end": "2027-05-04",
-   "price_zh": "第 5 杯常規熱飲免費",
-   "free": false,
-   "highlight": "集點免費熱飲",
-   "summary_zh": "Ampol Foodary 便利商店的咖啡集點優惠，購買四杯常規熱飲並集滿四點後，第五杯常規熱飲免費，適合在加油途中順路購買咖啡的旅客。",
-   "tip_zh": "需領取實體集點卡，每購買一杯熱飲蓋一點；兌換時須出示卡片，卡片不可兌換現金，僅限常規尺寸熱飲。",
-   "sources": [
-    {
-     "kind": "official",
-     "platform": "官方網站",
-     "label": "Ampol Foodary – Coffee",
-     "url": "https://www.ampol.com.au/convenience/foodary/coffee"
-    }
-   ],
-   "verified": {
-    "status": "partial",
-    "checked": "2026-12-11",
-    "unconfirmed_zh": "官網僅標示優惠至 2027 年 5 月 4 日，未列出開始日期。"
-   },
-   "added": "2026-11-20"
-  },
-  {
    "id": "rottnest-late-return-ferry-summer-2026-27",
    "type": "deal",
    "title": "Rottnest Island late-night return ferry 2026-27",
@@ -6001,39 +5768,6 @@
    "verified": {
     "status": "verified",
     "checked": "2026-12-10"
-   },
-   "added": "2026-11-22"
-  },
-  {
-   "id": "nandos-launceston-quarter-chicken-chips-2026",
-   "type": "deal",
-   "title": "Nando's Australia – Launceston ¼ Chicken & Chips A$10 local offer",
-   "title_zh": "Nando's 朗瑟斯頓 ¼ 雞與薯條 A$10",
-   "category": "dining",
-   "region": "TAS",
-   "city": "Launceston",
-   "venue": null,
-   "lat": -41.4332,
-   "lng": 147.1438,
-   "area_zh": null,
-   "start": "2026-11-16",
-   "end": "2026-12-13",
-   "price_zh": "A$10（¼ 雞與薯條，內用與外帶）",
-   "free": false,
-   "highlight": "地區限定優惠",
-   "summary_zh": "Nando's 官網公告朗瑟斯頓門市限定的 ¼ 雞與薯條優惠，售價 A$10（含 GST），僅限內用與外帶，不適用外送。適合在朗瑟斯頓停留、預算有限的旅客。",
-   "tip_zh": "本優惠僅限 Nando's Launceston 門市，不適用外送。",
-   "sources": [
-    {
-     "kind": "official",
-     "platform": "官方網站",
-     "label": "Nando's Australia – Offers Terms and Conditions（Local Offers）",
-     "url": "https://www.nandos.com.au/offers-terms"
-    }
-   ],
-   "verified": {
-    "status": "verified",
-    "checked": "2026-12-09"
    },
    "added": "2026-11-22"
   },
@@ -6212,7 +5946,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-07"
+    "checked": "2026-12-14"
    },
    "added": "2026-11-23"
   },
@@ -6416,8 +6150,8 @@
    "price_zh": "請見官網",
    "free": false,
    "highlight": "美食夜市・3 天",
-   "summary_zh": "為期三晚的戶外夜市，位於 Merri-bek 的 Bridges Reserve，約有 25 個餐飲攤位，包括 gözleme、披薩、包子與義式冰淇淋，另有本地手作攤位。適合想在墨爾本北郊體驗多元飲食文化的旅客。",
-   "tip_zh": "12 月 17、18 日為 17:00–22:00，12 月 19 日為 14:00–22:00；入場費用官網未載明，前往前請先確認。",
+   "summary_zh": "為期三晚的戶外夜市，位於 Merri-bek 的 Bridges Reserve，官方列出 25 個餐飲攤位與約 40 個市集攤位，料理涵蓋土耳其、義大利、越南、墨西哥、日本、馬來西亞等多國風味，另設有酒吧。適合想體驗墨爾本北郊多元飲食文化的旅客。",
+   "tip_zh": "12 月 17、18 日為 17:00–22:00，12 月 19 日為 14:00–22:00；官網未載明入場費，前往前請先向主辦單位確認。",
    "sources": [
     {
      "kind": "official",
@@ -6427,8 +6161,9 @@
     }
    ],
    "verified": {
-    "status": "verified",
-    "checked": "2026-12-13"
+    "status": "partial",
+    "checked": "2026-12-14",
+    "unconfirmed_zh": "官網未載明入場費用。"
    },
    "added": "2026-11-27"
   },
@@ -6512,20 +6247,20 @@
    "price_zh": "請見官網",
    "free": false,
    "highlight": "聖誕燈飾步道・約一個月",
-   "summary_zh": "Mandurah 市政府舉辦的聖誕燈飾步道，於市中心與 Mandurah Ocean Marina 設有多處燈飾裝置，展期自 2026 年 12 月 4 日至 2027 年 1 月 3 日。",
+   "summary_zh": "Mandurah 市政府舉辦的聖誕燈飾步道，於市中心與 Mandurah Ocean Marina 設有數十組燈飾裝置，展期自 2026 年 12 月 4 日至 2027 年 1 月 3 日。",
    "tip_zh": "開放期間為 2026 年 12 月 4 日至 2027 年 1 月 3 日；每日開放時段與入場費請查市政府官網。",
    "sources": [
     {
      "kind": "official",
      "platform": "官方網站",
-     "label": "City of Mandurah 首頁（2026 Christmas Lights Trail 活動列表）",
-     "url": "https://www.mandurah.wa.gov.au/"
+     "label": "City of Mandurah – Mandurah Christmas（Christmas Lights Trail）",
+     "url": "https://www.mandurah.wa.gov.au/explore/whats-on/mandurah-christmas"
     }
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-12-11",
-    "unconfirmed_zh": "官方頁面未載明入場費、燈飾數量與每日開放時段。"
+    "checked": "2026-12-14",
+    "unconfirmed_zh": "官方頁面未載明入場費與每日開放時段。"
    },
    "added": "2026-11-28"
   },
@@ -6591,7 +6326,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
    },
    "added": "2026-11-30"
   },
@@ -6609,12 +6344,12 @@
    "area_zh": null,
    "start": "2026-11-20",
    "end": "2027-04-18",
-   "schedule_zh": "每日 10:00–17:00",
+   "schedule_zh": "每日 10:00–17:00（12 月 25 日休館）",
    "price_zh": "全票 A$27；優待票 A$20",
    "free": false,
    "highlight": "世界首展・電影木偶",
    "summary_zh": "ACMI 於 Fed Square 舉辦的世界首展，展出電影木偶的原始道具、概念設計與幕後資料，包括《木偶奇遇記》《侏羅紀公園》《黑水晶》等作品，並提供動手體驗木偶的活動。",
-   "tip_zh": "線上購票需加收 A$1 手續費。",
+   "tip_zh": "線上購票每筆訂單加收 A$1 手續費；12 月 25 日休館。",
    "sources": [
     {
      "kind": "official",
@@ -6625,7 +6360,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-07"
+    "checked": "2026-12-14"
    },
    "added": "2026-11-30"
   },
@@ -6793,8 +6528,8 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-12-11",
-    "unconfirmed_zh": "官網列表頁未印出展覽年份與展廳。"
+    "checked": "2026-12-14",
+    "unconfirmed_zh": "官網列表頁未印出展覽起始年份。"
    },
    "added": "2026-12-02"
   },
@@ -6829,38 +6564,6 @@
     "checked": "2026-12-09"
    },
    "added": "2026-12-02"
-  },
-  {
-   "id": "macpac-christmas-deals-2026",
-   "type": "deal",
-   "title": "Macpac Christmas Deals",
-   "title_zh": "Macpac 聖誕檔期優惠",
-   "category": "shopping",
-   "region": "AU",
-   "city": null,
-   "venue": null,
-   "lat": null,
-   "lng": null,
-   "start": "2026-12-02",
-   "end": "2026-12-13",
-   "price_zh": "請見官網（混搭優惠折扣幅度未列）",
-   "free": false,
-   "highlight": "聖誕檔期・混搭優惠",
-   "summary_zh": "Macpac 聖誕檔期優惠，2026 年 12 月 2 日至 13 日，門市與線上皆適用，含指定商品混搭優惠。清貨品、會員定價、禮品卡與配送費等不適用。",
-   "tip_zh": "混搭優惠須一次購買兩件以上指定商品，不可與其他優惠併用；活動期間內優惠可能調整。",
-   "sources": [
-    {
-     "kind": "official",
-     "platform": "官方網站",
-     "label": "Macpac Promotions T&Cs（Christmas Deals）",
-     "url": "https://www.macpac.com.au/promotions-terms-and-conditions.html"
-    }
-   ],
-   "verified": {
-    "status": "verified",
-    "checked": "2026-12-13"
-   },
-   "added": "2026-12-03"
   },
   {
    "id": "telstra-christmas-prepaid-14-2026",
@@ -6956,7 +6659,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
    },
    "added": "2026-12-03"
   },
@@ -7022,7 +6725,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
    },
    "added": "2026-12-03"
   },
@@ -7152,7 +6855,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
    },
    "added": "2026-12-05"
   },
@@ -7173,7 +6876,7 @@
    "free": false,
    "highlight": "除夕主場賽",
    "summary_zh": "Adelaide Strikers 在 BBL|16 賽季於阿德雷德橢圓球場的五場主場，包括 12 月 23 日對 Sydney Thunder，以及 12 月 31 日除夕對 Melbourne Stars。官方公告除夕賽後有煙火表演。",
-   "tip_zh": "官網公告之預售與一般售票時間已於 2026 年 8 月開放，剩餘票券請於官網查詢。",
+   "tip_zh": "各場次剩餘票券與票價請至官網查詢。",
    "sources": [
     {
      "kind": "official",
@@ -7184,7 +6887,7 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-12-11",
+    "checked": "2026-12-14",
     "unconfirmed_zh": "官網未列票價。"
    },
    "added": "2026-12-05"
@@ -7217,7 +6920,7 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-12-11",
+    "checked": "2026-12-14",
     "unconfirmed_zh": "官網未列票價。"
    },
    "added": "2026-12-05"
@@ -7386,78 +7089,6 @@
    "added": "2026-12-06"
   },
   {
-   "id": "boho-luxe-market-christmas-2026",
-   "type": "event",
-   "title": "Boho Luxe Market: Christmas Edition",
-   "title_zh": "Boho Luxe 聖誕手作市集",
-   "category": "market",
-   "region": "VIC",
-   "city": "Melbourne",
-   "venue": "Federation Square（The Atrium）",
-   "lat": -37.818,
-   "lng": 144.9691,
-   "start": "2026-12-13",
-   "end": "2026-12-13",
-   "schedule_zh": "12 月 13 日 10:00–16:00",
-   "price_zh": "免費入場",
-   "free": true,
-   "highlight": "免費・本地手作",
-   "summary_zh": "Federation Square 的聖誕手作市集，由本地設計師與藝術家販售服飾、珠寶、陶瓷、藝術品與素食調味品，另有選擇性參加的手作工作坊。",
-   "tip_zh": "工作坊的費用與報名方式請以官網為準。",
-   "sources": [
-    {
-     "kind": "official",
-     "platform": "City of Melbourne What's On",
-     "label": "Boho Luxe Market: Christmas Edition（免費活動）",
-     "url": "https://whatson.melbourne.vic.gov.au/things-to-do/boho-luxe-market-christmas-edition"
-    }
-   ],
-   "verified": {
-    "status": "verified",
-    "checked": "2026-12-13"
-   },
-   "added": "2026-12-06"
-  },
-  {
-   "id": "tim-tszyu-vs-lara-gold-coast-2026",
-   "type": "event",
-   "title": "Tim Tszyu vs Erislandy Lara – WBA Middleweight World Title",
-   "title_zh": "Tszyu 對 Lara 拳賽 WBA 中量級世界賽",
-   "category": "sport",
-   "region": "QLD",
-   "city": "Gold Coast",
-   "venue": "Cbus Super Stadium（Robina）",
-   "lat": -28.0737,
-   "lng": 153.3879,
-   "start": "2026-12-13",
-   "end": "2026-12-13",
-   "schedule_zh": "12 月 13 日 09:30 開場",
-   "price_zh": "請見官網",
-   "free": false,
-   "highlight": "拳擊大賽",
-   "summary_zh": "於 Gold Coast 的 Cbus Super Stadium 舉行的拳擊賽事，Tim Tszyu 迎戰 Erislandy Lara。",
-   "tip_zh": "官網已開放購票，票價與座位區請於售票頁確認。",
-   "sources": [
-    {
-     "kind": "official",
-     "platform": "Nolimit Boxing",
-     "label": "Tim Tszyu vs Erislandy Lara（2026 年 12 月 13 日，售票中）",
-     "url": "https://nolimitboxing.com.au/events/tim-tszyu-vs-erislandy-lara"
-    },
-    {
-     "kind": "official",
-     "platform": "Ticketmaster",
-     "label": "Tim Tszyu vs Erislandy Lara 售票頁",
-     "url": "https://www.ticketmaster.com.au/event/2500655396F827A0"
-    }
-   ],
-   "verified": {
-    "status": "verified",
-    "checked": "2026-12-13"
-   },
-   "added": "2026-12-06"
-  },
-  {
    "id": "coles-own-brand-christmas-range-2026",
    "type": "deal",
    "title": "Coles Own Brand Christmas Range",
@@ -7603,14 +7234,14 @@
    "lat": -34.9286,
    "lng": 138.595,
    "area_zh": null,
-   "start": "2026-12-11",
+   "start": "2026-12-18",
    "end": "2026-12-18",
-   "schedule_zh": "每週五 17:00–21:00（12 月 11 日、18 日）",
+   "schedule_zh": "12 月 18 日（週五）17:00–21:00",
    "price_zh": "請見官網",
    "free": false,
-   "highlight": "聖誕美食週五",
-   "summary_zh": "阿德雷德中央市場於聖誕檔期舉辦的週五美食活動，場次列於官方聖誕頁面。適合想體驗當地市場美食與節慶氣氛的旅客。",
-   "tip_zh": "活動為 12 月 11 日與 18 日傍晚 5 點至 9 點；11 日 18:00 起有現場音樂演出。",
+   "highlight": "聖誕美食夜間活動",
+   "summary_zh": "阿德雷德中央市場「Festive Fridays」聖誕系列的週五夜間美食活動，2026 年 12 月 18 日傍晚舉行。適合想體驗當地市場美食與節慶氣氛的旅客。",
+   "tip_zh": "活動時間為 12 月 18 日 17:00 至 21:00，入場費與節目內容請查官方頁面。",
    "sources": [
     {
      "kind": "official",
@@ -7621,8 +7252,8 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-12-11",
-    "unconfirmed_zh": "官網未列入場費。"
+    "checked": "2026-12-14",
+    "unconfirmed_zh": "官網未列入場費與節目內容。"
    },
    "added": "2026-12-09"
   },
@@ -7662,39 +7293,6 @@
    "added": "2026-12-09"
   },
   {
-   "id": "iga-3-day-specials-2026-12-11",
-   "type": "deal",
-   "title": "IGA 3 Day Specials (11–13 December 2026)",
-   "title_zh": "IGA 三日特價（12 月 11 至 13 日）",
-   "category": "grocery",
-   "region": "AU",
-   "city": null,
-   "venue": null,
-   "lat": null,
-   "lng": null,
-   "start": "2026-12-11",
-   "end": "2026-12-13",
-   "price_zh": "部分商品半價或限時特價，例如 McCain 薯條 750g A$2.90、Streets 雪糕 4 支裝 A$6.00，數量有限",
-   "free": false,
-   "highlight": "三日限時特價",
-   "summary_zh": "IGA 官方型錄列出 12 月 11 日至 13 日的三日特價，內容包括冷凍食品、冰品與家用日用品，依商品標示售完為止。",
-   "tip_zh": "適用州別與門市依型錄標示，請先到 IGA 官網或門市確認是否有您所在地區的型錄。",
-   "sources": [
-    {
-     "kind": "official",
-     "platform": "官方網站",
-     "label": "IGA 3 Day Special 型錄（SaleFinder 官方型錄頁）",
-     "url": "https://www.salefinder.com.au/iga-catalogue"
-    }
-   ],
-   "verified": {
-    "status": "partial",
-    "checked": "2026-12-11",
-    "unconfirmed_zh": "型錄未列明適用州別與門市。"
-   },
-   "added": "2026-12-10"
-  },
-  {
    "id": "woolworths-nsw-weekly-catalogue-2026-12-09",
    "type": "deal",
    "title": "Woolworths Weekly Catalogue NSW (9–15 December 2026)",
@@ -7731,7 +7329,7 @@
    "id": "williams-shoes-boxing-day-sale-2026",
    "type": "deal",
    "title": "Williams Shoes Boxing Day Sale 2026",
-   "title_zh": "Williams 鞋店聖誕節後特賣（全館 7 折）",
+   "title_zh": "Williams 鞋店聖誕節後特賣（7 折）",
    "category": "shopping",
    "region": "AU",
    "city": null,
@@ -7743,7 +7341,7 @@
    "price_zh": "原價及降價款鞋款 7 折，售完為止；禮品卡不適用",
    "free": false,
    "highlight": "Boxing Day 鞋款 7 折",
-   "summary_zh": "Williams 鞋店官網公告 2026 年 12 月 17 日至 24 日的全館折扣，適用原價與降價款鞋款，依條款自動折抵。",
+   "summary_zh": "Williams 鞋店官網公告 2026 年 12 月 17 日至 24 日的特賣，原價與降價款鞋款享 7 折，結帳時自動折抵。",
    "tip_zh": "條款標示為線上限定，但亦可在門市依顧客要求適用；網站標題寫 30–70%，條款僅寫 30%，請以結帳時的實際折扣為準。",
    "sources": [
     {
@@ -7755,7 +7353,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
    },
    "added": "2026-12-10"
   },
@@ -7844,7 +7442,7 @@
    "price_zh": "平日（週日至週四）住宿 8 折，僅限線上預訂",
    "free": false,
    "highlight": "平日住宿 8 折",
-   "summary_zh": "南澳旅遊局優惠頁列出之 Discovery Parks 平日住宿 8 折優惠，限線上預訂。預訂期限為 2026 年 12 月 16 日，平日（週日至週四）住宿需於 12 月 18 日前入住。",
+   "summary_zh": "南澳旅遊局優惠頁列出之 Discovery Parks 平日住宿 8 折優惠，限線上預訂。預訂期限為 2026 年 12 月 16 日，平日（週日至週四）住宿需於 12 月 18 日前完成。",
    "tip_zh": "適用營地與日期因營地而異，完整條款請至 Discovery Parks 官網確認。",
    "sources": [
     {
@@ -7856,7 +7454,7 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-12-11",
+    "checked": "2026-12-14",
     "unconfirmed_zh": "頁面未列出適用營地、房價與完整條款，須以 Discovery Parks 官網為準。"
    },
    "added": "2026-12-11"
@@ -7931,7 +7529,7 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-12-11",
+    "checked": "2026-12-14",
     "unconfirmed_zh": "完整節目表官方預告 2027 年初才公布，目前僅確認日期、時段與預計內容。"
    },
    "added": "2026-12-11"
@@ -8234,6 +7832,139 @@
     "unconfirmed_zh": "官網未公布整體折扣範圍，部分品牌優惠至 12 月 28 日結束；結束日暫以延長營業至 1 月 1 日推定。"
    },
    "added": "2026-12-13"
+  },
+  {
+   "id": "iga-nsw-weekly-catalogue-2026-12-09",
+   "type": "deal",
+   "title": "IGA NSW Weekly Catalogue",
+   "title_zh": "IGA 新南威爾斯每週型錄",
+   "category": "grocery",
+   "region": "NSW",
+   "city": null,
+   "venue": null,
+   "lat": null,
+   "lng": null,
+   "area_zh": "新南威爾斯州（依各門市型錄版本）",
+   "start": "2026-12-09",
+   "end": "2026-12-15",
+   "price_zh": "請見官網",
+   "free": false,
+   "highlight": "每週型錄・半價商品",
+   "summary_zh": "IGA 新南威爾斯每週型錄，2026 年 12 月 9 日至 15 日有效，列出多項半價商品，包括 Thins 洋芋片、Streets Golden Gaytime 冰淇淋與 Cadbury 巧克力。特價以門市實際陳列為準。",
+   "tip_zh": "型錄依門市版本而有不同，購買前可於 IGA 官方型錄平台確認所在地區的版本。",
+   "sources": [
+    {
+     "kind": "official",
+     "platform": "官網",
+     "label": "IGA 官方型錄平台（SaleFinder）— IGA NSW Medium 型錄 2026 年 12 月 9 至 15 日",
+     "url": "https://www.salefinder.com.au/iga-catalogue"
+    }
+   ],
+   "verified": {
+    "status": "verified",
+    "checked": "2026-12-14"
+   },
+   "added": "2026-12-14"
+  },
+  {
+   "id": "macpac-christmas-deals-2026",
+   "type": "deal",
+   "title": "Macpac Christmas Deals",
+   "title_zh": "Macpac 聖誕特惠 買二件享 6 折",
+   "category": "shopping",
+   "region": "AU",
+   "city": null,
+   "venue": null,
+   "lat": null,
+   "lng": null,
+   "area_zh": "全澳洲（線上與門市）",
+   "start": "2026-12-14",
+   "end": "2026-12-21",
+   "price_zh": "Macpac 自有品牌商品同一筆交易買 2 件以上享 6 折（折扣 40%）",
+   "free": false,
+   "highlight": "聖誕限時・買二件以上",
+   "summary_zh": "Macpac 聖誕特惠，活動期間為 2026 年 12 月 14 日至 21 日，同一筆交易購買兩件以上 Macpac 自有品牌商品享 40% 折扣。適合需要登山、露營或戶外裝備的旅客。",
+   "tip_zh": "不適用於清倉商品、Everyday Members Pricing 商品、Fund for Good 商品、運送、維修與禮品卡，且不可與其他優惠併用；主辦單位可提前結束或變更活動。",
+   "sources": [
+    {
+     "kind": "official",
+     "platform": "官網",
+     "label": "Macpac Promotions Terms and Conditions（Christmas Deals）",
+     "url": "https://www.macpac.com.au/promotions-terms-and-conditions.html"
+    }
+   ],
+   "verified": {
+    "status": "verified",
+    "checked": "2026-12-14"
+   },
+   "added": "2026-12-14"
+  },
+  {
+   "id": "chinatown-market-haymarket-2027",
+   "type": "event",
+   "title": "Chinatown Market",
+   "title_zh": "Haymarket 中國城夜市（2027）",
+   "category": "food",
+   "region": "NSW",
+   "city": "Sydney",
+   "venue": "Dixon Street and Little Hay Street, Haymarket",
+   "lat": -33.8794,
+   "lng": 151.2045,
+   "start": "2027-01-01",
+   "end": "2027-04-23",
+   "schedule_zh": "每週五 16:00–23:00（2027 年 1 月 1 日至 4 月 23 日）",
+   "price_zh": "免費入場",
+   "free": true,
+   "highlight": "免費入場・每週五夜市",
+   "summary_zh": "2027 年 1 月 1 日至 4 月 23 日每週五傍晚在雪梨 Haymarket 的 Dixon Street 與 Little Hay Street 舉行的夜市，免費入場。適合想以低預算逛夜市的人。",
+   "tip_zh": "美食攤位需自費購買；出發前請至官方頁面確認當日時段，主辦單位表示時間可能異動。",
+   "sources": [
+    {
+     "kind": "official",
+     "platform": "官方網站",
+     "label": "NSW Government – Chinatown Market（2027 年日期與主辦單位 Blue Sky Events）",
+     "url": "https://www.nsw.gov.au/visiting-and-exploring-nsw/nsw-events/chinatown-market"
+    }
+   ],
+   "verified": {
+    "status": "verified",
+    "checked": "2026-12-14"
+   },
+   "added": "2026-12-14"
+  },
+  {
+   "id": "haig-park-village-markets-canberra",
+   "type": "event",
+   "title": "Haig Park Village Markets",
+   "title_zh": "Haig Park 村莊市集（坎培拉）",
+   "category": "market",
+   "region": "ACT",
+   "city": "Canberra",
+   "venue": "Haig Park, Girrahween Street, Braddon",
+   "lat": -35.2735,
+   "lng": 149.1355,
+   "start": "2025-01-12",
+   "end": "2028-02-27",
+   "schedule_zh": "每週日 8:00–14:00",
+   "price_zh": "免費入場",
+   "free": true,
+   "highlight": "免費入場・每週日市集",
+   "summary_zh": "每週日 8:00 至 14:00 在坎培拉 Braddon 的 Haig Park 舉行的戶外市集，免費入場。",
+   "tip_zh": "聖誕節與新年期間是否照常舉行，官網未載明，出發前請先查看主辦單位公告。",
+   "sources": [
+    {
+     "kind": "official",
+     "platform": "官方網站",
+     "label": "Visit Canberra – Haig Park Village Markets（每週日 8:00–14:00，免費入場）",
+     "url": "https://visitcanberra.com.au/events/601f4d54abdc6fd55146d2c9/haig-park-village-markets"
+    }
+   ],
+   "verified": {
+    "status": "partial",
+    "checked": "2026-12-14",
+    "unconfirmed_zh": "官網未載明 12 月 27 日及新年假期是否休市；Visit Canberra 列出的結束日 2028-02-27 為其活動檔期，主辦單位網站未見相同說明。"
+   },
+   "added": "2026-12-14"
   }
  ]
 }

@@ -350,3 +350,5 @@
 - 2026-12-13｜活動 VIC｜Good Food & Wine Show 官網｜https://goodfoodshow.com.au/｜美食與葡萄酒展官網，目前列出 2027 年墨爾本、雪梨、伯斯、布里斯本場次日期，票務尚未開放
 - 2026-12-13｜購物 VIC｜Chadstone – Boxing Day Sales 2026｜https://www.chadstone.com.au/boxing-day｜Chadstone 購物中心節禮日特賣頁，列出 2026 年 12 月 26 日起延長營業時間與各品牌促銷
 - 2026-12-13｜行程交通 QLD｜Queensland Public Holidays（qld.gov.au）｜https://www.qld.gov.au/recreation/travel/holidays/public｜昆州 2026 年公共假日表，含 12 月 25 日、26 日及 28 日替代假日
+- 2026-12-14｜活動 NSW｜NSW Government – Chinatown Market｜https://www.nsw.gov.au/visiting-and-exploring-nsw/nsw-events/chinatown-market｜Haymarket 中國城每週五夜市，2027 年 1 月至 4 月日期、免費入場與美食區說明（主辦單位 Blue Sky Events）
+- 2026-12-14｜活動 ACT｜Visit Canberra – Haig Park Village Markets｜https://visitcanberra.com.au/events/601f4d54abdc6fd55146d2c9/haig-park-village-markets｜Haig Park 每週日市集時段 8:00–14:00、免費入場與在地美食說明
