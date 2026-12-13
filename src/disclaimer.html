@@ -152,13 +152,13 @@ html:lang(ja) .brand b,html:lang(ja) h1,html:lang(ja) h2{word-break:auto-phrase}
 html[data-theme="dark"] .brand svg{filter:drop-shadow(1px 0 0 #E9E5DC) drop-shadow(-1px 0 0 #E9E5DC) drop-shadow(0 1px 0 #E9E5DC) drop-shadow(0 -1px 0 #E9E5DC)}
 
 /* ===== 全站統一語言按鈕（2026-12-06：讓切換語言更明顯）=====
-   黃色底＋地球＋下拉箭頭；手機也顯示地球。各站同一套，改這裡要一起改其他網站。 */
-.top .lang-menu summary{background:#F1E6D6!important;border:1.5px solid #CDB394!important;border-radius:10px!important;color:#4A3826!important;font-weight:700!important;gap:6px!important;padding:0 10px!important;box-shadow:none!important}
-.top .lang-menu summary:hover{background:#E9DAC6!important}
-.top .lang-menu summary .lang-globe{display:inline-block!important;flex:none;width:17px!important;height:17px!important;color:#8A6A45!important}
-html[data-theme="dark"] .top .lang-menu summary{background:rgba(255,212,92,.14)!important;border-color:rgba(255,212,92,.6)!important;color:#FFE7A3!important}
-html[data-theme="dark"] .top .lang-menu summary:hover{background:rgba(255,212,92,.24)!important}
-html[data-theme="dark"] .top .lang-menu summary .lang-globe{color:#FFD45C!important}
+   地球＋下拉箭頭；手機也顯示地球。2026-12-13 起底色、框線、字重跟其他頁首按鈕一致（白底細框）。各站同一套，改這裡要一起改其他網站。 */
+.top .lang-menu summary{background:#FFFDFA!important;border:1px solid #D3C3AE!important;border-radius:10px!important;color:#2A2F36!important;font-weight:600!important;gap:6px!important;padding:0 12px!important;box-shadow:none!important}
+.top .lang-menu summary:hover{background:#F1E6D6!important}
+.top .lang-menu summary .lang-globe{display:inline-block!important;flex:none;width:17px!important;height:17px!important;color:currentColor!important}
+html[data-theme="dark"] .top .lang-menu summary{background:#1A1A1D!important;border-color:#4A4A52!important;color:#ECEAE4!important}
+html[data-theme="dark"] .top .lang-menu summary:hover{background:#2B2A24!important}
+html[data-theme="dark"] .top .lang-menu summary .lang-globe{color:currentColor!important}
 .top .lang-menu .lang-chev{display:inline-block!important;flex:none;opacity:.8}
 @media (max-width:430px){.top .lang-menu .lang-chev{display:none!important}.top .lang-menu summary{padding:0 8px!important;gap:5px!important}}
 /* 語言選單展開後的樣式（2026-12-06）：和其他網站的語言選單一樣（標題、語言代號小框、目前語言黃底打勾） */
@@ -183,6 +183,18 @@ html:lang(ko) .lang-menu .lang-pop::before{content:"언어 선택"}
 html:not([data-theme="dark"]){--bg:#F5EFE7;--tint:#F1E6D6;--tint-2:#E9DAC6;--line:#E3D7C7;--line-2:#EFE6DA;--line-strong:#D3C3AE;
 --paper:#FFFDFA;--land:#FFFDFA;--deep:#2A2F36;--on-deep:#FFFFFF;--focus:#85592E;--bar-bg:rgba(255,253,250,.97);--amber-soft:#F8F1E7;
 --ozfb-accent:#2A2F36;--ozfb-on-accent:#FFFFFF}
+/* ===== 頁首按鈕統一（2026-12-13，使用者：右上按鈕顏色要一致）=====
+   頁首每個按鈕（回首頁、語言、深色模式）同一種：白底、1px 奶茶框、高 40、圓角 10、字重 600。各站同一套，改這裡要一起改其他網站。 */
+.top .back,.top .theme-btn,.top .lang-menu summary{height:40px!important;border:1px solid #D3C3AE!important;border-radius:10px!important;background:#FFFDFA!important;color:#2A2F36!important;font-weight:600!important}
+.top .theme-btn{width:40px!important}
+.top .back{display:inline-flex;align-items:center;gap:6px;padding:0 12px;text-decoration:none}
+.top .back:hover,.top .theme-btn:hover,.top .lang-menu summary:hover{background:#F1E6D6!important}
+html[data-theme="dark"] .top .back,html[data-theme="dark"] .top .theme-btn,html[data-theme="dark"] .top .lang-menu summary{background:#1A1A1D!important;border-color:#4A4A52!important;color:#ECEAE4!important}
+html[data-theme="dark"] .top .back:hover,html[data-theme="dark"] .top .theme-btn:hover,html[data-theme="dark"] .top .lang-menu summary:hover{background:#2B2A24!important}
+.ozwh-hubnav-btn{border:1px solid #D3C3AE!important;border-radius:10px!important;background:#FFFDFA!important;color:#2A2F36!important;font-weight:600!important}
+.ozwh-hubnav-btn:hover{background:#F1E6D6!important}
+html[data-theme="dark"] .ozwh-hubnav-btn{background:#1A1A1D!important;border-color:#4A4A52!important;color:#ECEAE4!important}
+html[data-theme="dark"] .ozwh-hubnav-btn:hover{background:#2B2A24!important}
 </style>
 
 <div class="notice" role="note" aria-label="免責聲明">
