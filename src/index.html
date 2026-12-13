@@ -1,4 +1,4 @@
-<title>澳洲活動優惠地圖</title>
+<title>澳洲活動與優惠地圖</title>
 <meta name="description" content="為在澳洲打工度假的人整理各州進行中的活動與優惠：超市特價、速食與外送 App、節慶市集、交通與旅遊。每筆均附官方來源，並經獨立查證日期、價格與地點。">
 <meta name="color-scheme" content="light dark">
 <script>
@@ -23,6 +23,11 @@
 #quick:empty{min-height:267px}
 #tabs:empty{min-height:50px}
 @media (max-width:640px){#quick:empty{min-height:46px}}
+
+/* 奶茶色（2026-12-13，全站統一淡色系；分類色與深色模式不變） */
+html:not([data-theme="dark"]){--bg:#F5EFE7;--tint:#F1E6D6;--tint-2:#E9DAC6;--line:#E3D7C7;--line-2:#EFE6DA;--line-strong:#D3C3AE;
+--paper:#FFFDFA;--land:#FFFDFA;--deep:#2A2F36;--on-deep:#FFFFFF;--focus:#85592E;--bar-bg:rgba(255,253,250,.97);--amber-soft:#F8F1E7;
+--ozfb-accent:#2A2F36;--ozfb-on-accent:#FFFFFF}
 </style>
 <style>
 /* 版面：由上而下閱讀。頁首 → 標題與搜尋、地區 → 快速入口 → 分類列（捲動時固定）→ 卡片牆。
@@ -195,14 +200,14 @@ html:not(:lang(zh)) .brand-name{white-space:normal;line-height:1.2;text-wrap:bal
 .i18n-note{background:var(--amber-soft);border-bottom:1px solid var(--line);font-size:13px;line-height:1.5;color:var(--ink-2)}
 .i18n-note .wrap{padding-top:8px;padding-bottom:8px}
 /* 回到平台列（品牌規範第 6 點，方案 C：麵包屑＋按鈕） */
-.ozwh-hubnav{display:flex;align-items:center;gap:12px;min-height:52px;padding:6px 16px;background:#fff;border-top:4px solid #FFD45C;border-bottom:1.5px solid #D9D7CF;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang TC","Microsoft JhengHei","Noto Sans TC",Roboto,sans-serif;line-height:1.3}
+.ozwh-hubnav{display:flex;align-items:center;gap:12px;min-height:52px;padding:6px 16px;background:#FFFDFA;border-top:4px solid #CDB394;border-bottom:1.5px solid #D9D7CF;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang TC","Microsoft JhengHei","Noto Sans TC",Roboto,sans-serif;line-height:1.3}
 .ozwh-hubnav-crumb{display:flex;align-items:center;flex-wrap:wrap;gap:6px;min-width:0;font-size:14px}
-.ozwh-hubnav-crumb a{display:inline-flex;align-items:center;gap:6px;min-height:40px;color:#2A2F36;font-weight:800;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px;text-decoration-color:#FFD45C}
+.ozwh-hubnav-crumb a{display:inline-flex;align-items:center;gap:6px;min-height:40px;color:#2A2F36;font-weight:800;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px;text-decoration-color:#CDB394}
 .ozwh-hubnav-crumb img{width:26px;height:26px;flex:none}
 .ozwh-hubnav-sep{color:#9AA0A6}
 .ozwh-hubnav-here{color:#5B6169}
 .ozwh-hubnav-btn{margin-left:auto;display:inline-flex;align-items:center;gap:6px;height:40px;padding:0 14px;border:2px solid #2A2F36;border-radius:6px;background:#fff;color:#2A2F36;font-size:14px;font-weight:700;text-decoration:none;white-space:nowrap}
-.ozwh-hubnav-btn:hover{background:#F6F5F1}
+.ozwh-hubnav-btn:hover{background:#F5EFE7}
 .ozwh-hubnav-btn svg{width:18px;height:18px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .ozwh-hubnav a:focus-visible{outline:2px solid #2A2F36;outline-offset:2px}
 @media (max-width:560px){.ozwh-hubnav-sep,.ozwh-hubnav-here{display:none}}
@@ -799,9 +804,9 @@ html[data-theme="dark"]{--oz-mark:rgba(255,212,92,.38)}
 
 /* ===== 全站統一語言按鈕（2026-12-06：讓切換語言更明顯）=====
    黃色底＋地球＋下拉箭頭；手機也顯示地球。各站同一套，改這裡要一起改其他網站。 */
-.nav .lang-menu summary{background:#FFF4CC!important;border:1.5px solid #E8B52E!important;border-radius:10px!important;color:#3D2E00!important;font-weight:700!important;gap:6px!important;padding:0 10px!important;box-shadow:none!important}
-.nav .lang-menu summary:hover{background:#FFE9A3!important}
-.nav .lang-menu summary .lang-globe{display:inline-block!important;flex:none;width:17px!important;height:17px!important;color:#A86B00!important}
+.nav .lang-menu summary{background:#F1E6D6!important;border:1.5px solid #CDB394!important;border-radius:10px!important;color:#4A3826!important;font-weight:700!important;gap:6px!important;padding:0 10px!important;box-shadow:none!important}
+.nav .lang-menu summary:hover{background:#E9DAC6!important}
+.nav .lang-menu summary .lang-globe{display:inline-block!important;flex:none;width:17px!important;height:17px!important;color:#8A6A45!important}
 html[data-theme="dark"] .nav .lang-menu summary{background:rgba(255,212,92,.14)!important;border-color:rgba(255,212,92,.6)!important;color:#FFE7A3!important}
 html[data-theme="dark"] .nav .lang-menu summary:hover{background:rgba(255,212,92,.24)!important}
 html[data-theme="dark"] .nav .lang-menu summary .lang-globe{color:#FFD45C!important}
@@ -810,7 +815,7 @@ html[data-theme="dark"] .nav .lang-menu summary .lang-globe{color:#FFD45C!import
 @media (max-width:430px){.nav svg[data-ok]{display:inline-block}#howBtn .nav-label{display:none}}
 @media (max-width:430px){.nav .lang-menu .lang-chev{display:none!important}.nav .lang-menu summary{padding:0 8px!important;gap:5px!important}}
 /* 語言選單展開後的樣式（2026-12-06）：和其他網站的語言選單一樣（標題、語言代號小框、目前語言黃底打勾） */
-.lang-menu .lang-pop{--lp-i:#2A2F36;--lp-p:#fff;--lp-m:#5C636B;--lp-h:#F6F5F1;--lp-on:#FFF4CC;--lp-ck:#A86B00;--lp-bd:#E4E2DC;min-width:200px!important;padding:6px!important;border:1px solid var(--lp-bd)!important;border-radius:12px!important;background:var(--lp-p)!important;color:var(--lp-i);box-shadow:0 14px 34px -14px rgba(42,47,54,.4),0 2px 6px rgba(42,47,54,.08)!important}
+.lang-menu .lang-pop{--lp-i:#2A2F36;--lp-p:#fff;--lp-m:#5C636B;--lp-h:#F5EFE7;--lp-on:#F1E6D6;--lp-ck:#8A6A45;--lp-bd:#E4E2DC;min-width:200px!important;padding:6px!important;border:1px solid var(--lp-bd)!important;border-radius:12px!important;background:var(--lp-p)!important;color:var(--lp-i);box-shadow:0 14px 34px -14px rgba(42,47,54,.4),0 2px 6px rgba(42,47,54,.08)!important}
 html[data-theme="dark"] .lang-menu .lang-pop{--lp-i:#ECEAE4;--lp-p:#1E1E21;--lp-m:#BFC3C9;--lp-h:#2A2A2F;--lp-on:rgba(255,212,92,.16);--lp-ck:#FFD45C;--lp-bd:#3A3A40}
 .lang-menu .lang-pop::before{content:"選擇語言";display:block;padding:6px 10px 8px;font-size:12px;font-weight:800;letter-spacing:.08em;color:var(--lp-m)}
 html:lang(en) .lang-menu .lang-pop::before{content:"Language"}
@@ -826,6 +831,11 @@ html:lang(ko) .lang-menu .lang-pop::before{content:"언어 선택"}
 .lang-menu .lang-pop a[data-lang="ko"]::before{content:"한"}
 .lang-menu .lang-pop a[aria-current]::before{opacity:1;color:var(--lp-ck)}
 .lang-menu .lang-pop a[aria-current]::after{content:"";flex:none;width:6px;height:11px;margin:-3px 4px 0 auto;border-right:2.4px solid var(--lp-ck);border-bottom:2.4px solid var(--lp-ck);transform:rotate(45deg)}
+.nav{gap:6px}
+.top .nav > a,.nav > button:not(.theme-btn):not(.ozl){height:40px;border:1px solid var(--line-strong);border-radius:10px;background:var(--paper)}
+.top .nav > a:hover,.nav > button:hover{text-decoration:none;background:var(--tint)}
+.nav > * + *::before{content:none!important}
+@media (max-width:640px){.top .nav{gap:4px}.top .nav > button:not(.theme-btn){padding:0 8px}.brand-name{font-size:14.5px;white-space:normal;line-height:1.25;max-width:5.2em}}
 </style>
 
 <div class="notice" role="note" aria-label="免責聲明">
@@ -839,10 +849,10 @@ html:lang(ko) .lang-menu .lang-pop::before{content:"언어 선택"}
 
 <header class="top">
   <div class="wrap">
-    <a class="brand" href="./" aria-label="澳洲活動優惠地圖 首頁">
+    <a class="brand" href="./" aria-label="澳洲活動與優惠地圖 首頁">
       <svg width="42" height="42" viewBox="12.5 5.9 98 98" aria-hidden="true"><g fill="#F4A21C"><path d="M92 10 93.6 14.4 98 16 93.6 17.6 92 22 90.4 17.6 86 16 90.4 14.4Z"/><path d="M104 22 105.2 25.3 108.5 26.5 105.2 27.7 104 31 102.8 27.7 99.5 26.5 102.8 25.3Z"/><path d="M86 26 87 28.8 89.8 29.8 87 30.8 86 33.6 85 30.8 82.2 29.8 85 28.8Z"/><circle cx="97" cy="36" r="2.2"/></g><g transform="rotate(-14 62 66)"><path d="M28 66C26 64 26 62 28 60L42 44Q44 42 47 42H92Q98 42 98 48V84Q98 90 92 90H47Q44 90 42 88Z" fill="#FFFFFF" stroke="#2A2F36" stroke-width="4" stroke-linejoin="round"/><circle cx="42" cy="66" r="5" fill="#DF9A2B" stroke="#2A2F36" stroke-width="3"/><ellipse cx="64" cy="62" rx="4.2" ry="5.2" fill="#2A2F36"/><ellipse cx="82" cy="62" rx="4.2" ry="5.2" fill="#2A2F36"/><circle cx="65.5" cy="60" r="1.5" fill="#fff"/><circle cx="83.5" cy="60" r="1.5" fill="#fff"/><path d="M68 71q5 5.5 10 0" fill="none" stroke="#2A2F36" stroke-width="3" stroke-linecap="round"/></g><path d="M42 67C34 54 26 47 16 47" fill="none" stroke="#2A2F36" stroke-width="3" stroke-linecap="round"/></svg>
       <div>
-        <p class="brand-name">澳洲活動優惠地圖</p>
+        <p class="brand-name">澳洲活動與優惠地圖</p>
         <div class="brand-sub">Australia · Deals &amp; Events</div>
       </div>
     </a>
@@ -863,7 +873,7 @@ html:lang(ko) .lang-menu .lang-pop::before{content:"언어 선택"}
   <nav class="ozwh-hubnav-crumb" aria-label="目前位置">
     <a href="https://au-working-holiday.pages.dev/"><img src="/brand/hub.svg" width="26" height="26" alt="">澳洲打工度假資訊平台</a>
     <span class="ozwh-hubnav-sep" aria-hidden="true">›</span>
-    <span class="ozwh-hubnav-here" aria-current="page">澳洲活動優惠地圖</span>
+    <span class="ozwh-hubnav-here" aria-current="page">澳洲活動與優惠地圖</span>
   </nav>
   <a class="ozwh-hubnav-btn" href="https://au-working-holiday.pages.dev/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.5L12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg>所有網站</a>
 </div></div>
@@ -875,7 +885,7 @@ html:lang(ko) .lang-menu .lang-pop::before{content:"언어 선택"}
     <!--LANG_MENU_HERO-->
     <p class="hero-kick">FOR WORKING HOLIDAY MAKERS</p>
 <p class="eyebrow"><span class="live" aria-hidden="true"></span><span>最後更新 <span class="mono js-updated"></span>・每日清晨自動更新</span></p>
-    <h1 class="headline"><span class="h1a">在澳洲打工度假，</span><span class="h1b"><span class="hmark">活動與優惠</span>一次整理</span></h1>
+    <h1 class="headline"><span class="h1a">澳洲各州</span><span class="h1b"><span class="hmark">活動與優惠</span>總覽</span></h1>
     <p class="sub">預算有限也能過得充實：超市特價、免費活動、速食與外送 App、交通與旅遊優惠都在這裡。換城市或到地區工作時，選擇所在地區即可查看當地與全澳適用的優惠。目前收錄 <b class="mono js-count"></b> 筆，每筆均附官方來源，其中 <b class="mono js-verified"></b> 筆的日期、價格與地點已完整查證。</p>
     <div class="search" role="search">
       <svg width="18" height="18" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="5.2" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M11 11l3.5 3.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
@@ -951,7 +961,7 @@ html:lang(ko) .lang-menu .lang-pop::before{content:"언어 선택"}
   <div class="wrap foot-social"><div id="social"></div></div>
   <div class="wrap foot-info">
     <div class="foot-item">
-      <h4>澳洲活動優惠地圖</h4>
+      <h4>澳洲活動與優惠地圖</h4>
       <p>整理澳洲各州的超市特價、餐飲優惠、節慶活動與交通旅遊資訊，每筆均附官方來源並經獨立查證。</p>
       <p class="fine" id="footFine"></p>
     </div>
@@ -962,7 +972,7 @@ html:lang(ko) .lang-menu .lang-pop::before{content:"언어 선택"}
       <p>本站整理公開資訊供參考，與各品牌及主辦單位無隸屬或合作關係。所有項目雖經官方頁面查證，活動與優惠仍可能臨時異動、提前結束或依門市而異，出發或購買前請以官方公告為準。<a class="more js-disclaimer" href="disclaimer/index.html">閱讀完整免責聲明</a></p>
       <p>收藏功能由「澳洲打工度假資訊平台」提供，收藏僅儲存於此裝置的瀏覽器；個人資料的處理方式請見<a href="https://au-working-holiday.pages.dev/privacy/">隱私權政策</a>。</p>
     </div>
-    <div class="foot-item"><p class="copy">© 2026 澳洲打工度假資訊平台・澳洲活動優惠地圖</p></div>
+    <div class="foot-item"><p class="copy">© 2026 澳洲打工度假資訊平台・澳洲活動與優惠地圖</p></div>
   </div>
 </footer>
 

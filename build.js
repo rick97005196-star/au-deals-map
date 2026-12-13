@@ -1,4 +1,4 @@
-// 澳洲活動優惠地圖：把 data/ 的資料塞進 src/ 的版型，產生可上線的 public/ 和 Claude 預覽用的 artifact/
+// 澳洲活動與優惠地圖：把 data/ 的資料塞進 src/ 的版型，產生可上線的 public/ 和 Claude 預覽用的 artifact/
 // 用法：node build.js   （零相依，Node 18 以上）
 //
 // 多語言（和集簽圖書館、澳洲超市特價同樣四種語言）：繁中在根目錄，英文 /en/、日文 /ja/、韓文 /ko/。
@@ -200,7 +200,7 @@ ${body}</body>
 `;
 }
 
-const og = (l) => `<meta property="og:title" content="澳洲活動優惠地圖">
+const og = (l) => `<meta property="og:title" content="澳洲活動與優惠地圖">
 <meta property="og:description" content="為在澳洲打工度假的人整理各州的超市特價、餐飲優惠、節慶活動與交通旅遊資訊，每筆均附官方來源並經獨立查證。">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="${LANG_META[l].og}">
@@ -278,7 +278,7 @@ ${LANG_META[l].prefix}/
   for (const f of fs.readdirSync(path.join(ROOT, 'brand')).filter((f) => f.endsWith('.png'))) fs.copyFileSync(path.join(ROOT, 'brand', f), path.join(ROOT, 'public/brand', f));
   fs.copyFileSync(path.join(ROOT, 'brand/apple-touch-icon.png'), path.join(ROOT, 'public/apple-touch-icon.png'));
   write('public/site.webmanifest', JSON.stringify({
-    name: '澳洲活動優惠地圖', short_name: '優惠地圖', start_url: '/', display: 'browser',
+    name: '澳洲活動與優惠地圖', short_name: '優惠地圖', start_url: '/', display: 'browser',
     background_color: '#FFFDF8', theme_color: '#FFFDF8',
     icons: [
       { src: '/brand/icon-192.png', sizes: '192x192', type: 'image/png' },
