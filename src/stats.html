@@ -1,3 +1,4 @@
+<script>/* 2026-12-14 跨網站深淺色一致：從平台其他網站點過來時網址帶 ?theme=dark|light|auto，先記住再從網址拿掉（各網站同一段，要放在讀 ozwh-theme 之前） */(function(){try{var q=new URLSearchParams(location.search),t=q.get('theme');if(!/^(dark|light|auto)$/.test(t||''))return;if(t==='auto')localStorage.removeItem('ozwh-theme');else localStorage.setItem('ozwh-theme',t);q.delete('theme');history.replaceState(history.state,'',location.pathname+(q.toString()?'?'+q:'')+location.hash)}catch(e){}})();</script>
 <script>/* 2026-12-14 站長模式與自動程式不計入流量（同 platform.js） */try{if(localStorage.getItem("ozwh-owner")||navigator.webdriver||/[?&]shot=/.test(location.search))window.__cfBeacon={load:"single"}}catch(e){}</script>
 <title>網站統計・澳洲活動與優惠地圖</title>
 <meta name="color-scheme" content="light dark">
