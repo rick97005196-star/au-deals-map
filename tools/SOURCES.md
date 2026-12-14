@@ -352,3 +352,5 @@
 - 2026-12-13｜行程交通 QLD｜Queensland Public Holidays（qld.gov.au）｜https://www.qld.gov.au/recreation/travel/holidays/public｜昆州 2026 年公共假日表，含 12 月 25 日、26 日及 28 日替代假日
 - 2026-12-14｜活動 NSW｜NSW Government – Chinatown Market｜https://www.nsw.gov.au/visiting-and-exploring-nsw/nsw-events/chinatown-market｜Haymarket 中國城每週五夜市，2027 年 1 月至 4 月日期、免費入場與美食區說明（主辦單位 Blue Sky Events）
 - 2026-12-14｜活動 ACT｜Visit Canberra – Haig Park Village Markets｜https://visitcanberra.com.au/events/601f4d54abdc6fd55146d2c9/haig-park-village-markets｜Haig Park 每週日市集時段 8:00–14:00、免費入場與在地美食說明
+- 2026-12-15｜活動 VIC｜Australian Open 官方網站｜https://ausopen.com/｜澳洲網球公開賽官網，2027 年 1 月 10 至 31 日、Melbourne Park
+- 2026-12-15｜活動 VIC｜ORCV – Cock of the Bay｜https://www.orcv.org.au/cock-of-the-bay｜維多利亞遠洋帆船俱樂部節禮日帆船賽官網，2026 年 12 月 26 日起航

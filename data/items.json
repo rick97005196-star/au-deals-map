@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "items": [
   {
    "id": "hoyts-cheap-tuesday-uber-one",
@@ -7899,6 +7899,254 @@
     "unconfirmed_zh": "官網未載明 12 月 27 日及新年假期是否休市；Visit Canberra 列出的結束日 2028-02-27 為其活動檔期，主辦單位網站未見相同說明。"
    },
    "added": "2026-12-14"
+  },
+  {
+   "id": "palmerston-christmas-wonderland-2026",
+   "type": "event",
+   "title": "Christmas Wonderland 2026",
+   "title_zh": "帕默斯頓聖誕奇境",
+   "category": "festival",
+   "region": "NT",
+   "city": "Palmerston",
+   "venue": "Palmerston Recreation Centre",
+   "lat": -12.4887,
+   "lng": 130.9842,
+   "start": "2026-12-16",
+   "end": "2026-12-23",
+   "schedule_zh": "每晚 17:00–21:00",
+   "price_zh": "免費入場",
+   "free": true,
+   "highlight": "免費入場・聖誕夜間節慶",
+   "summary_zh": "帕默斯頓市政府於 12 月 16 日至 23 日每晚舉辦的聖誕節慶活動，免費入場。適合在聖誕假期期間於北領地體驗社區活動的旅客。",
+   "tip_zh": "活動內容官方註明可能變動，前往前請再查看市政府活動頁。",
+   "sources": [
+    {
+     "kind": "official",
+     "platform": "官網",
+     "label": "Palmerston City Council – Events（Christmas Wonderland 2026）",
+     "url": "https://palmerston.nt.gov.au/events"
+    }
+   ],
+   "verified": {
+    "status": "verified",
+    "checked": "2026-12-15"
+   },
+   "added": "2026-12-15"
+  },
+  {
+   "id": "perth-festival-2027",
+   "type": "event",
+   "title": "Perth Festival 2027",
+   "title_zh": "伯斯藝術節 2027",
+   "category": "festival",
+   "region": "WA",
+   "city": "Perth",
+   "venue": "East Perth Power Station",
+   "lat": -31.9555,
+   "lng": 115.8744,
+   "start": "2027-02-05",
+   "end": "2027-02-28",
+   "price_zh": "免費與售票節目並列，票價請見官網",
+   "free": false,
+   "highlight": "年度藝術節",
+   "summary_zh": "西澳年度藝術節，節目涵蓋音樂、戲劇與電影，包含露天與免費音樂場次。適合希望在珀斯停留期間欣賞表演藝術的旅客。",
+   "tip_zh": "East Perth Power Station 的 Casa Musica 現場音樂系列免費，其他節目票價請於官網各節目頁確認。",
+   "sources": [
+    {
+     "kind": "official",
+     "platform": "官網",
+     "label": "Perth Festival 2027",
+     "url": "https://www.perthfestival.com.au/"
+    }
+   ],
+   "verified": {
+    "status": "partial",
+    "checked": "2026-12-15",
+    "unconfirmed_zh": "官網首頁未列各節目票價，亦未列 Casa Musica 以外的完整免費場次。"
+   },
+   "added": "2026-12-15"
+  },
+  {
+   "id": "spilt-milk-perth-2026",
+   "type": "event",
+   "title": "Spilt Milk Festival – Perth 2026",
+   "title_zh": "Spilt Milk 音樂節・珀斯 2026",
+   "category": "music",
+   "region": "WA",
+   "city": "Perth",
+   "venue": "Claremont Showground",
+   "lat": -31.98,
+   "lng": 115.78,
+   "area_zh": null,
+   "start": "2026-12-20",
+   "end": "2026-12-20",
+   "schedule_zh": "週日 11:00 起",
+   "price_zh": "Nova Red 一般入場 A$93.70 起（含費用）；一般票 A$234.95",
+   "free": false,
+   "highlight": "單日戶外音樂節",
+   "summary_zh": "2026 年 12 月 20 日（週日）11:00 起於珀斯 Claremont Showground 舉行的戶外音樂節，限 18 歲以上入場，陣容請見官網。",
+   "tip_zh": "Nova Red 票每筆交易限購 4 張；VIP 升級票須與入場票一併購買。",
+   "sources": [
+    {
+     "kind": "official",
+     "platform": "官方網站",
+     "label": "Spilt Milk – 官方網站",
+     "url": "https://www.spilt-milk.com.au/"
+    },
+    {
+     "kind": "official",
+     "platform": "Moshtix",
+     "label": "Spilt Milk Perth 2026 – 售票頁",
+     "url": "https://www.moshtix.com.au/v2/event/spilt-milk-perth-2026/198095?skin=SM26"
+    }
+   ],
+   "verified": {
+    "status": "verified",
+    "checked": "2026-12-15"
+   },
+   "added": "2026-12-15"
+  },
+  {
+   "id": "australian-open-2027",
+   "type": "event",
+   "title": "Australian Open 2027",
+   "title_zh": "澳洲網球公開賽 2027",
+   "category": "sport",
+   "region": "VIC",
+   "city": "Melbourne",
+   "venue": "Melbourne Park",
+   "lat": -37.8219,
+   "lng": 144.9788,
+   "area_zh": null,
+   "start": "2027-01-10",
+   "end": "2027-01-31",
+   "price_zh": "請見官網",
+   "free": false,
+   "highlight": "大滿貫賽事",
+   "summary_zh": "2027 年 1 月 10 日至 31 日於墨爾本公園舉行的年度網球大賽，為四大滿貫賽事之一。官網列有各場地與票種說明。",
+   "tip_zh": "外圍球場與無指定座位區視容量開放；票種與價格請於官網確認。",
+   "sources": [
+    {
+     "kind": "official",
+     "platform": "官方網站",
+     "label": "Australian Open – Ticket Information",
+     "url": "https://ausopen.com/ticket-info"
+    },
+    {
+     "kind": "official",
+     "platform": "官方網站",
+     "label": "Australian Open – 官方首頁",
+     "url": "https://ausopen.com/"
+    }
+   ],
+   "hot": true,
+   "verified": {
+    "status": "partial",
+    "checked": "2026-12-15",
+    "unconfirmed_zh": "官網未列票價與開賣日期。"
+   },
+   "added": "2026-12-15"
+  },
+  {
+   "id": "hobart-nye-fireworks-2026",
+   "type": "event",
+   "title": "Hobart New Year's Eve Fireworks 2026",
+   "title_zh": "霍巴特跨年煙火 2026",
+   "category": "festival",
+   "region": "TAS",
+   "city": "Hobart",
+   "venue": "Hobart Waterfront（Mawson Place）及 Regatta Grounds",
+   "lat": -42.8821,
+   "lng": 147.3272,
+   "start": "2026-12-31",
+   "end": "2027-01-01",
+   "schedule_zh": "2026-12-31 18:00 至 2027-01-01 06:00；煙火於 21:30 與午夜各施放一場，約 8 分鐘",
+   "price_zh": "免費入場",
+   "free": true,
+   "highlight": "免費・跨年煙火",
+   "summary_zh": "霍巴特市政府主辦的跨年活動，煙火由德文特河（River Derwent）上的駁船施放，於 21:30（家庭場次）與午夜各一場，每場約 8 分鐘。",
+   "tip_zh": "31 日下午 3 點起濱水區周邊部分道路封閉，1 日凌晨 1 點起逐步開放；Regatta Grounds 提供免費停車，並有免費接駁巴士往返 Elizabeth Street 巴士站（15:00–01:00）。",
+   "sources": [
+    {
+     "kind": "official",
+     "platform": "官方網站",
+     "label": "Hobart City Council – New Year's Eve",
+     "url": "https://www.hobartcity.com.au/Things-To-Do/Upcoming-events/New-Years-Eve"
+    }
+   ],
+   "verified": {
+    "status": "verified",
+    "checked": "2026-12-15"
+   },
+   "added": "2026-12-15"
+  },
+  {
+   "id": "hobart-twilight-market-2026",
+   "type": "event",
+   "title": "Hobart Twilight Market",
+   "title_zh": "霍巴特黃昏市集（Brooke Street Pier）",
+   "category": "market",
+   "region": "TAS",
+   "city": "Hobart",
+   "venue": "Brooke Street Pier（12 Franklin Wharf）",
+   "lat": -42.8839,
+   "lng": 147.3345,
+   "start": "2026-12-18",
+   "end": "2026-12-18",
+   "schedule_zh": "每月選定週五 16:30–21:00；官網所列 2026 年 12 月 18 日為其中一場",
+   "price_zh": "請見官網（入場費未於官方頁面公告）",
+   "free": false,
+   "highlight": "週五黃昏市集",
+   "summary_zh": "霍巴特濱水區 Brooke Street Pier 的黃昏市集，官方列出 2026 年 12 月 18 日（週五）16:30–21:00 場次，並註明為每月選定週五舉行。",
+   "tip_zh": "官方頁面僅列出選定週五，行前請至市集官網確認當日是否開放及入場費。",
+   "sources": [
+    {
+     "kind": "official",
+     "platform": "官方網站",
+     "label": "Discover Tasmania – Hobart Twilight Market (Brooke Street Pier)",
+     "url": "https://www.discovertasmania.com.au/things-to-do/shopping-and-markets/hobarttwilightbrookestreetpier/"
+    }
+   ],
+   "verified": {
+    "status": "partial",
+    "checked": "2026-12-15",
+    "unconfirmed_zh": "官方頁面僅確認 2026 年 12 月 18 日場次，其餘場次未列；入場費未公告。"
+   },
+   "added": "2026-12-15"
+  },
+  {
+   "id": "cock-of-the-bay-2026",
+   "type": "event",
+   "title": "Cock of the Bay Yacht Race 2026",
+   "title_zh": "Cock of the Bay 帆船賽（節禮日）",
+   "category": "sport",
+   "region": "VIC",
+   "city": "Melbourne",
+   "venue": "Port Melbourne（Station Pier 附近起航）",
+   "lat": -37.8386,
+   "lng": 144.9409,
+   "start": "2026-12-26",
+   "end": "2026-12-26",
+   "schedule_zh": "2026-12-26 上午 10:30 起航",
+   "price_zh": "請見官網（官方頁面未列觀賽費用）",
+   "free": false,
+   "highlight": "節禮日帆船賽",
+   "summary_zh": "2026 年 12 月 26 日節禮日上午 10:30 於 Port Melbourne、Station Pier 附近起航的帆船賽。官網建議觀賽地點包括 Port Melbourne、St Kilda Pier、Brighton Pier 及 Sandringham、Hampton 海濱。",
+   "tip_zh": "觀賽地點請參考官網建議；賽程與終點請以官網公告為準。",
+   "sources": [
+    {
+     "kind": "official",
+     "platform": "官方網站",
+     "label": "ORCV – Cock of the Bay",
+     "url": "https://www.orcv.org.au/cock-of-the-bay"
+    }
+   ],
+   "verified": {
+    "status": "partial",
+    "checked": "2026-12-15",
+    "unconfirmed_zh": "官網未載明岸邊觀賽是否免費，也未列完整終點資訊。"
+   },
+   "added": "2026-12-15"
   }
  ]
 }
