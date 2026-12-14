@@ -29,8 +29,8 @@
 @media (max-width:640px){#quick:empty{min-height:46px}}
 
 /* 奶茶色（2026-12-13，全站統一淡色系；分類色與深色模式不變） */
-html:not([data-theme="dark"]){--bg:#F2E3D0;--tint:#F3E1CC;--tint-2:#EBCBA6;--line:#E3CCB2;--line-2:#EFE6DA;--line-strong:#D9BF9F;
---paper:#F9EDDF;--land:#F9EDDF;--deep:#2A2F36;--on-deep:#FFFFFF;--focus:#85592E;--bar-bg:rgba(255,253,250,.97);--amber-soft:#F8F1E7;
+html:not([data-theme="dark"]){--bg:#F2EFEA;--tint:#EEEAE3;--tint-2:#E6DFD4;--line:#E2DCD2;--line-2:#EFE6DA;--line-strong:#D3CBBF;
+--paper:#FAF8F4;--land:#FAF8F4;--deep:#2A2F36;--on-deep:#FFFFFF;--focus:#85592E;--bar-bg:rgba(255,253,250,.97);--amber-soft:#F8F1E7;
 --ozfb-accent:#2A2F36;--ozfb-on-accent:#FFFFFF}
 </style>
 <style>
@@ -204,14 +204,14 @@ html:not(:lang(zh)) .brand-name{white-space:normal;line-height:1.2;text-wrap:bal
 .i18n-note{background:var(--amber-soft);border-bottom:1px solid var(--line);font-size:13px;line-height:1.5;color:var(--ink-2)}
 .i18n-note .wrap{padding-top:8px;padding-bottom:8px}
 /* 回到平台列（品牌規範第 6 點，方案 C：麵包屑＋按鈕） */
-.ozwh-hubnav{display:flex;align-items:center;gap:12px;min-height:52px;padding:6px 16px;background:#F9EDDF;border-top:4px solid #D2AE86;border-bottom:1.5px solid #D9D7CF;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang TC","Microsoft JhengHei","Noto Sans TC",Roboto,sans-serif;line-height:1.3}
+.ozwh-hubnav{display:flex;align-items:center;gap:12px;min-height:52px;padding:6px 16px;background:#FAF8F4;border-top:4px solid #CDBFAE;border-bottom:1.5px solid #D9D7CF;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang TC","Microsoft JhengHei","Noto Sans TC",Roboto,sans-serif;line-height:1.3}
 .ozwh-hubnav-crumb{display:flex;align-items:center;flex-wrap:wrap;gap:6px;min-width:0;font-size:14px}
-.ozwh-hubnav-crumb a{display:inline-flex;align-items:center;gap:6px;min-height:40px;color:#2A2F36;font-weight:800;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px;text-decoration-color:#D2AE86}
+.ozwh-hubnav-crumb a{display:inline-flex;align-items:center;gap:6px;min-height:40px;color:#2A2F36;font-weight:800;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px;text-decoration-color:#CDBFAE}
 .ozwh-hubnav-crumb img{width:26px;height:26px;flex:none}
 .ozwh-hubnav-sep{color:#9AA0A6}
 .ozwh-hubnav-here{color:#5B6169}
 .ozwh-hubnav-btn{margin-left:auto;display:inline-flex;align-items:center;gap:6px;height:40px;padding:0 14px;border:2px solid #2A2F36;border-radius:6px;background:#fff;color:#2A2F36;font-size:14px;font-weight:700;text-decoration:none;white-space:nowrap}
-.ozwh-hubnav-btn:hover{background:#F2E3D0}
+.ozwh-hubnav-btn:hover{background:#F2EFEA}
 .ozwh-hubnav-btn svg{width:18px;height:18px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .ozwh-hubnav a:focus-visible{outline:2px solid #2A2F36;outline-offset:2px}
 @media (max-width:560px){.ozwh-hubnav-sep,.ozwh-hubnav-here{display:none}}
@@ -813,8 +813,8 @@ html[data-theme="dark"]{--oz-mark:rgba(255,212,92,.38)}
 
 /* ===== 全站統一語言按鈕（2026-12-06：讓切換語言更明顯）=====
    地球＋下拉箭頭；手機也顯示地球。2026-12-13 起底色、框線、字重跟其他頁首按鈕一致（白底細框）。各站同一套，改這裡要一起改其他網站。 */
-.nav .lang-menu summary{background:#F9EDDF!important;border:1px solid #D9BF9F!important;border-radius:10px!important;color:#2A2F36!important;font-weight:600!important;gap:6px!important;padding:0 12px!important;box-shadow:none!important}
-.nav .lang-menu summary:hover{background:#F3E1CC!important}
+.nav .lang-menu summary{background:#FAF8F4!important;border:1px solid #D3CBBF!important;border-radius:10px!important;color:#2A2F36!important;font-weight:600!important;gap:6px!important;padding:0 12px!important;box-shadow:none!important}
+.nav .lang-menu summary:hover{background:#EEEAE3!important}
 .nav .lang-menu summary .lang-globe{display:inline-block!important;flex:none;width:17px!important;height:17px!important;color:currentColor!important}
 html[data-theme="dark"] .nav .lang-menu summary{background:#1E1B18!important;border-color:#4A433C!important;color:#ECEAE4!important}
 html[data-theme="dark"] .nav .lang-menu summary:hover{background:#2A2622!important}
@@ -824,7 +824,7 @@ html[data-theme="dark"] .nav .lang-menu summary .lang-globe{color:currentColor!i
 @media (max-width:430px){.nav svg[data-ok]{display:inline-block}#howBtn .nav-label{display:none}}
 @media (max-width:430px){.nav .lang-menu .lang-chev{display:none!important}.nav .lang-menu summary{padding:0 8px!important;gap:5px!important}}
 /* 語言選單展開後的樣式（2026-12-06）：和其他網站的語言選單一樣（標題、語言代號小框、目前語言黃底打勾） */
-.lang-menu .lang-pop{--lp-i:#2A2F36;--lp-p:#fff;--lp-m:#5C636B;--lp-h:#F2E3D0;--lp-on:#F3E1CC;--lp-ck:#8A6A45;--lp-bd:#E4E2DC;min-width:200px!important;padding:6px!important;border:1px solid var(--lp-bd)!important;border-radius:12px!important;background:var(--lp-p)!important;color:var(--lp-i);box-shadow:0 14px 34px -14px rgba(42,47,54,.4),0 2px 6px rgba(42,47,54,.08)!important}
+.lang-menu .lang-pop{--lp-i:#2A2F36;--lp-p:#fff;--lp-m:#5C636B;--lp-h:#F2EFEA;--lp-on:#EEEAE3;--lp-ck:#8A6A45;--lp-bd:#E4E2DC;min-width:200px!important;padding:6px!important;border:1px solid var(--lp-bd)!important;border-radius:12px!important;background:var(--lp-p)!important;color:var(--lp-i);box-shadow:0 14px 34px -14px rgba(42,47,54,.4),0 2px 6px rgba(42,47,54,.08)!important}
 html[data-theme="dark"] .lang-menu .lang-pop{--lp-i:#ECEAE4;--lp-p:#1E1E21;--lp-m:#BFC3C9;--lp-h:#26221F;--lp-on:rgba(255,212,92,.16);--lp-ck:#FFD45C;--lp-bd:#36312B}
 .lang-menu .lang-pop::before{content:"選擇語言";display:block;padding:6px 10px 8px;font-size:12px;font-weight:800;letter-spacing:.08em;color:var(--lp-m)}
 html:lang(en) .lang-menu .lang-pop::before{content:"Language"}
@@ -847,13 +847,13 @@ html:lang(ko) .lang-menu .lang-pop::before{content:"언어 선택"}
 @media (max-width:640px){.top .nav{gap:4px}.top .nav > button:not(.theme-btn){padding:0 8px}html:lang(zh) .brand-name{font-size:14.5px;white-space:normal;line-height:1.25;max-width:5.2em}html:not(:lang(zh)) .brand-name{font-size:12.5px;letter-spacing:0;line-height:1.2;max-width:9em}html:lang(ja) .brand-name{word-break:auto-phrase;font-size:12px;max-width:9.6em}html:lang(ja) .brand{gap:6px}html:lang(ja) .brand svg{width:30px;height:30px}}
 /* ===== 頁首按鈕統一（2026-12-13，使用者：右上按鈕顏色要一致）=====
    頁首每個按鈕（收藏、查證方式、免責聲明、語言、深色模式、所有網站）同一種：白底、1px 奶茶框、高 40、圓角 10、字重 600。各站同一套，改這裡要一起改其他網站。 */
-.top .nav > a,.top .nav > button,.nav .lang-menu summary{height:40px!important;margin-left:0!important;border:1px solid #D9BF9F!important;border-radius:10px!important;background:#F9EDDF!important;color:#2A2F36!important;font-weight:600!important}
+.top .nav > a,.top .nav > button,.nav .lang-menu summary{height:40px!important;margin-left:0!important;border:1px solid #D3CBBF!important;border-radius:10px!important;background:#FAF8F4!important;color:#2A2F36!important;font-weight:600!important}
 .nav .theme-btn{width:40px!important}
-.top .nav > a:hover,.top .nav > button:hover,.nav .lang-menu summary:hover{background:#F3E1CC!important}
+.top .nav > a:hover,.top .nav > button:hover,.nav .lang-menu summary:hover{background:#EEEAE3!important}
 html[data-theme="dark"] .top .nav > a,html[data-theme="dark"] .top .nav > button,html[data-theme="dark"] .nav .lang-menu summary{background:#1E1B18!important;border-color:#4A433C!important;color:#ECEAE4!important}
 html[data-theme="dark"] .top .nav > a:hover,html[data-theme="dark"] .top .nav > button:hover,html[data-theme="dark"] .nav .lang-menu summary:hover{background:#2A2622!important}
-.ozwh-hubnav-btn{border:1px solid #D9BF9F!important;border-radius:10px!important;background:#F9EDDF!important;color:#2A2F36!important;font-weight:600!important}
-.ozwh-hubnav-btn:hover{background:#F3E1CC!important}
+.ozwh-hubnav-btn{border:1px solid #D3CBBF!important;border-radius:10px!important;background:#FAF8F4!important;color:#2A2F36!important;font-weight:600!important}
+.ozwh-hubnav-btn:hover{background:#EEEAE3!important}
 html[data-theme="dark"] .ozwh-hubnav-btn{background:#1E1B18!important;border-color:#4A433C!important;color:#ECEAE4!important}
 html[data-theme="dark"] .ozwh-hubnav-btn:hover{background:#2A2622!important}
 /* 日文站名「オーストラリア・イベント優待マップ」比較長：手機上語言鈕只留「日本語」三個字（不放地球）、間距小一點，站名才不會擠成好幾行或壓到按鈕 */
