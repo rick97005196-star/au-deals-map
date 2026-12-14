@@ -204,7 +204,11 @@ const og = (l) => `<meta property="og:title" content="澳洲活動與優惠地�
 <meta property="og:description" content="為在澳洲打工度假的人整理各州的超市特價、餐飲優惠、節慶活動與交通旅遊資訊，每筆均附官方來源並經獨立查證。">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="${LANG_META[l].og}">
-<meta property="og:image" content="https://au-working-holiday.pages.dev/images/deals.jpg">
+<meta property="og:image" content="https://au-working-holiday.pages.dev/images/og/deals.jpg?v=20261214">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://au-working-holiday.pages.dev/images/og/deals.jpg?v=20261214">
 ${SITE_URL ? `<meta property="og:url" content="${SITE_URL}${LANG_META[l].prefix}/">\n` : ''}`;
 
 const UNTRANSLATED = '本頁部分內容尚未完成翻譯，暫以繁體中文原文顯示。';
@@ -232,7 +236,7 @@ function buildLang(l, tm) {
   if (l === 'zh') pages.artifact = finish(fill(indexTpl, { api: false, tiles: false }, d, dict), '', false);
   // 免責聲明
   const disclaimerTpl = read('src/disclaimer.html');
-  pages.disclaimer = finish(wrap(disclaimerTpl, '<meta property="og:image" content="https://au-working-holiday.pages.dev/images/deals.jpg">\n' + headLinks(l, 'disclaimer/'), l), 'disclaimer/', false);
+  pages.disclaimer = finish(wrap(disclaimerTpl, '<meta property="og:image" content="https://au-working-holiday.pages.dev/images/og/deals.jpg?v=20261214">\n<meta name="twitter:card" content="summary_large_image">\n' + headLinks(l, 'disclaimer/'), l), 'disclaimer/', false);
   return { pages, used, missing, ui };
 }
 
