@@ -1,3 +1,4 @@
+<script>/* 2026-12-14 跨網站深淺色一致：從平台其他網站點過來時網址帶 ?theme=dark|light|auto，先記住再從網址拿掉（各網站同一段，要放在讀 ozwh-theme 之前） */(function(){try{var q=new URLSearchParams(location.search),t=q.get('theme');if(!/^(dark|light|auto)$/.test(t||''))return;if(t==='auto')localStorage.removeItem('ozwh-theme');else localStorage.setItem('ozwh-theme',t);q.delete('theme');history.replaceState(history.state,'',location.pathname+(q.toString()?'?'+q:'')+location.hash)}catch(e){}})();</script>
 <title>免責聲明｜澳洲活動與優惠地圖</title>
 <meta name="description" content="澳洲活動與優惠地圖的資訊來源、查證方式、使用限制與隱私說明。">
 <meta name="color-scheme" content="light dark">
@@ -365,3 +366,4 @@ html[data-theme="dark"],html.dark{--oz-mark2:rgba(255,212,92,.5)}
   matchMedia('(prefers-color-scheme: dark)').addEventListener('change', e => { let saved; try { saved = localStorage.getItem('ozwh-theme'); } catch (x) {} if (!saved) apply(e.matches ? 'dark' : 'light'); });
 })();
 </script>
+<script>/* 2026-12-14 跨網站語言與深淺色一致：本頁沒有載入 platform.js，連到平台其他網站時在這裡帶上目前的語言與深淺色（同 platform.js 的做法） */document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(!a)return;try{var u=new URL(a.href,location.href);if(!/\.pages\.dev$/.test(u.hostname)||u.hostname===location.hostname)return;var l=(document.documentElement.lang||'zh').toLowerCase();u.searchParams.set('lang',l.indexOf('ja')===0?'ja':l.indexOf('ko')===0?'ko':l.indexOf('zh')===0?'zh':'en');var t=null;try{t=localStorage.getItem('ozwh-theme')}catch(x){}u.searchParams.set('theme',t==='dark'||t==='light'?t:'auto');a.href=u.href}catch(x){}},true);</script>
