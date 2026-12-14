@@ -47,7 +47,9 @@ a{color:inherit}
 .eyebrow{margin:0;font-family:var(--f-mono);font-size:12px;letter-spacing:.18em;color:var(--muted);text-transform:uppercase}
 h1{font-family:var(--f-display);font-size:32px;line-height:1.35;margin:8px 0 10px;letter-spacing:.03em}
 .lead{margin:0;max-width:62ch;color:var(--ink-2);line-height:1.85}
-.layout{display:grid;grid-template-columns:220px 1fr;gap:56px;padding-top:40px;padding-bottom:80px}
+/* 2026-12-14：目錄（點了跳到同一頁某段）拿掉，內容一欄往下讀 */
+.layout{display:block;padding-top:40px;padding-bottom:80px}
+.layout > *{max-width:820px}
 .toc{position:sticky;top:24px;align-self:start;font-size:13.5px}
 .toc p{margin:0 0 10px;font-size:12px;letter-spacing:.1em;color:var(--muted)}
 .toc ol{list-style:none;margin:0;padding:0;display:grid;gap:2px;counter-reset:t}
@@ -202,7 +204,6 @@ html[data-theme="dark"] .ozwh-hubnav-btn:hover{background:#2B2A24!important}
     <b>免責聲明</b>
     <span class="nt-long">本站整理公開資訊供參考，與各品牌及主辦單位無合作關係；活動與優惠可能臨時異動，請以官方公告為準。</span>
     <span class="nt-short">資訊僅供參考，活動與優惠以官方公告為準。</span>
-    <a href="#s1">閱讀完整說明</a>
   </div>
 </div>
 
@@ -231,22 +232,6 @@ html[data-theme="dark"] .ozwh-hubnav-btn:hover{background:#2B2A24!important}
 </div>
 
 <div class="wrap layout">
-  <nav class="toc" aria-label="目錄">
-    <p>目錄</p>
-    <ol>
-      <li><a href="#s1">網站性質</a></li>
-      <li><a href="#s2">資訊來源與查證</a></li>
-      <li><a href="#s3">不保證事項</a></li>
-      <li><a href="#s4">價格與優惠條件</a></li>
-      <li><a href="#s5">品牌與商標</a></li>
-      <li><a href="#s6">外部連結與社群內容</a></li>
-      <li><a href="#s7">非專業建議</a></li>
-      <li><a href="#s8">活動安全</a></li>
-      <li><a href="#s9">責任限制</a></li>
-      <li><a href="#s10">隱私與統計</a></li>
-      <li><a href="#s11">聲明修訂</a></li>
-    </ol>
-  </nav>
 
   <article>
     <div class="callout"><p><b>重點摘要：</b>本站整理公開資訊供參考，並經官方頁面查證，但活動與優惠可能臨時異動。出發或購買前，請務必以主辦單位或品牌的官方公告為準。</p></div>
