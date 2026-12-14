@@ -5,7 +5,7 @@
   (function () { var t; try { t = localStorage.getItem('ozwh-theme'); } catch (e) {}
     if (t !== 'dark' && t !== 'light') t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
     document.documentElement.dataset.theme = t;
-    if (t === 'dark') document.querySelector('meta[name="theme-color"]').content = '#29201A'; })();
+    if (t === 'dark') document.querySelector('meta[name="theme-color"]').content = '#141210'; })();
 </script>
 <script>
   // 語言（各網站共用 ozwh-lang）：網址 ?lang= 或記住的語言和這一頁不同時，轉到對應語言的網址（繁中在根目錄，英日韓在 /en/ /ja/ /ko/）
@@ -101,7 +101,7 @@ b{color:var(--ink);font-weight:500}
 /* 優惠券風格 */
 :root{--bg:#FFFDF8;--ink:#1F2A26;--tint:#F6F1E6;--line:#E7E0D2}
 /* 深色模式（品牌規範第 7 點）：重新配色，不是反轉 */
-html[data-theme="dark"]{color-scheme:dark;--bg:#29201A;--paper:#342A22;--tint:#3A2E25;--ink:#EEE9DF;--ink-2:#D5CEC2;--muted:#ADA597;--faint:#948C7F;--line:#55453A;--edge:#7A6656;--ok:#6FCF97;--ok-soft:#18301F;--deal:#F0B451;--deal-soft:#382C17;--amber-soft:#382C17;--part:#D6C08C}
+html[data-theme="dark"]{color-scheme:dark;--bg:#141210;--paper:#1E1B18;--tint:#26221F;--ink:#EEE9DF;--ink-2:#D5CEC2;--muted:#ADA597;--faint:#948C7F;--line:#3A342E;--edge:#6A6058;--ok:#6FCF97;--ok-soft:#18301F;--deal:#F0B451;--deal-soft:#382C17;--amber-soft:#382C17;--part:#D6C08C}
 body{background:var(--bg);color:var(--ink);font:16px/1.75 var(--f-body)}
 .top,.hero{border-bottom:1.5px solid var(--edge)}
 .brand b,h1,h2{font-weight:800}
@@ -162,14 +162,14 @@ html[data-theme="dark"] .brand svg{filter:drop-shadow(1px 0 0 #E9E5DC) drop-shad
 .top .lang-menu summary{background:#F9EDDF!important;border:1px solid #D9BF9F!important;border-radius:10px!important;color:#2A2F36!important;font-weight:600!important;gap:6px!important;padding:0 12px!important;box-shadow:none!important}
 .top .lang-menu summary:hover{background:#F3E1CC!important}
 .top .lang-menu summary .lang-globe{display:inline-block!important;flex:none;width:17px!important;height:17px!important;color:currentColor!important}
-html[data-theme="dark"] .top .lang-menu summary{background:#342A22!important;border-color:#66533F!important;color:#ECEAE4!important}
-html[data-theme="dark"] .top .lang-menu summary:hover{background:#40342A!important}
+html[data-theme="dark"] .top .lang-menu summary{background:#1E1B18!important;border-color:#4A433C!important;color:#ECEAE4!important}
+html[data-theme="dark"] .top .lang-menu summary:hover{background:#2A2622!important}
 html[data-theme="dark"] .top .lang-menu summary .lang-globe{color:currentColor!important}
 .top .lang-menu .lang-chev{display:inline-block!important;flex:none;opacity:.8}
 @media (max-width:430px){.top .lang-menu .lang-chev{display:none!important}.top .lang-menu summary{padding:0 8px!important;gap:5px!important}}
 /* 語言選單展開後的樣式（2026-12-06）：和其他網站的語言選單一樣（標題、語言代號小框、目前語言黃底打勾） */
 .lang-menu .lang-pop{--lp-i:#2A2F36;--lp-p:#fff;--lp-m:#5C636B;--lp-h:#F2E3D0;--lp-on:#F3E1CC;--lp-ck:#8A6A45;--lp-bd:#E4E2DC;min-width:200px!important;padding:6px!important;border:1px solid var(--lp-bd)!important;border-radius:12px!important;background:var(--lp-p)!important;color:var(--lp-i);box-shadow:0 14px 34px -14px rgba(42,47,54,.4),0 2px 6px rgba(42,47,54,.08)!important}
-html[data-theme="dark"] .lang-menu .lang-pop{--lp-i:#ECEAE4;--lp-p:#1E1E21;--lp-m:#BFC3C9;--lp-h:#3A2E25;--lp-on:rgba(255,212,92,.16);--lp-ck:#FFD45C;--lp-bd:#4E3F33}
+html[data-theme="dark"] .lang-menu .lang-pop{--lp-i:#ECEAE4;--lp-p:#1E1E21;--lp-m:#BFC3C9;--lp-h:#26221F;--lp-on:rgba(255,212,92,.16);--lp-ck:#FFD45C;--lp-bd:#36312B}
 .lang-menu .lang-pop::before{content:"選擇語言";display:block;padding:6px 10px 8px;font-size:12px;font-weight:800;letter-spacing:.08em;color:var(--lp-m)}
 html:lang(en) .lang-menu .lang-pop::before{content:"Language"}
 html:lang(ja) .lang-menu .lang-pop::before{content:"言語を選択"}
@@ -195,12 +195,12 @@ html:not([data-theme="dark"]){--bg:#F2E3D0;--tint:#F3E1CC;--tint-2:#EBCBA6;--lin
 .top .theme-btn{width:40px!important}
 .top .back{display:inline-flex;align-items:center;gap:6px;padding:0 12px;text-decoration:none}
 .top .back:hover,.top .theme-btn:hover,.top .lang-menu summary:hover{background:#F3E1CC!important}
-html[data-theme="dark"] .top .back,html[data-theme="dark"] .top .theme-btn,html[data-theme="dark"] .top .lang-menu summary{background:#342A22!important;border-color:#66533F!important;color:#ECEAE4!important}
-html[data-theme="dark"] .top .back:hover,html[data-theme="dark"] .top .theme-btn:hover,html[data-theme="dark"] .top .lang-menu summary:hover{background:#40342A!important}
+html[data-theme="dark"] .top .back,html[data-theme="dark"] .top .theme-btn,html[data-theme="dark"] .top .lang-menu summary{background:#1E1B18!important;border-color:#4A433C!important;color:#ECEAE4!important}
+html[data-theme="dark"] .top .back:hover,html[data-theme="dark"] .top .theme-btn:hover,html[data-theme="dark"] .top .lang-menu summary:hover{background:#2A2622!important}
 .ozwh-hubnav-btn{border:1px solid #D9BF9F!important;border-radius:10px!important;background:#F9EDDF!important;color:#2A2F36!important;font-weight:600!important}
 .ozwh-hubnav-btn:hover{background:#F3E1CC!important}
-html[data-theme="dark"] .ozwh-hubnav-btn{background:#342A22!important;border-color:#66533F!important;color:#ECEAE4!important}
-html[data-theme="dark"] .ozwh-hubnav-btn:hover{background:#40342A!important}
+html[data-theme="dark"] .ozwh-hubnav-btn{background:#1E1B18!important;border-color:#4A433C!important;color:#ECEAE4!important}
+html[data-theme="dark"] .ozwh-hubnav-btn:hover{background:#2A2622!important}
 
 /* ==== 全站正式標題字體（2026-12-14，使用者選「明體」）====
    大標題、段落標題、重點數字用思源宋體（Noto Serif TC／JP／KR，字重 700），內文維持系統黑體。
