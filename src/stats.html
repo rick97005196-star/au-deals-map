@@ -5,7 +5,7 @@
   (function () { var t; try { t = localStorage.getItem('ozwh-theme'); } catch (e) {}
     if (t !== 'dark' && t !== 'light') t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
     document.documentElement.dataset.theme = t;
-    if (t === 'dark') document.querySelector('meta[name="theme-color"]').content = '#141210'; })();
+    if (t === 'dark') document.querySelector('meta[name="theme-color"]').content = '#0E0F11'; })();
 </script>
 <style>
 /* Layout: owner-only dashboard — KPI row, one trend chart, then ranked lists in two columns. */
@@ -20,7 +20,7 @@
   color-scheme:light;
 }
 /* 深色模式（品牌規範第 7 點）：重新配色，不是反轉 */
-html[data-theme="dark"]{color-scheme:dark;--paper:#141210;--surface:#1E1B18;--ink:#EEE9DF;--ink-2:#D5CEC2;--muted:#ADA597;--faint:#948C7F;--line:#3A342E;--line-2:#2A2622;--grid:#2A2622;--s1:#6CB8D6;--bar:#6CB8D6;--s2:#F0B451;--bar-bg:rgba(20,18,16,.97);--bad:#FF9B80;--focus:#6CB8D6;--kpi:#26221F}
+html[data-theme="dark"]{color-scheme:dark;--paper:#0E0F11;--surface:#16171A;--ink:#EDEEF0;--ink-2:#C2C5CB;--muted:#9A9EA6;--faint:#80858D;--line:#2A2D32;--line-2:#1F2125;--grid:#1F2125;--s1:#6CB8D6;--bar:#6CB8D6;--s2:#F0B451;--bar-bg:rgba(14,15,17,.97);--bad:#FF9B80;--focus:#6CB8D6;--kpi:#1C1D20}
 *{box-sizing:border-box}
 body{margin:0;background:var(--paper);color:var(--ink);font:14px/1.6 var(--f-body);-webkit-font-smoothing:antialiased}
 [hidden]{display:none!important}
@@ -82,8 +82,8 @@ html[data-theme="dark"] .theme-btn .i-sun{display:block}
 html[data-theme="dark"] .tip{box-shadow:0 6px 20px rgba(0,0,0,.5)}
 
 /* 奶茶色（2026-12-13，全站統一淡色系；分類色與深色模式不變） */
-html:not([data-theme="dark"]){--bg:#F2EFEA;--tint:#EEEAE3;--tint-2:#E6DFD4;--line:#E2DCD2;--line-2:#EFE6DA;--line-strong:#D3CBBF;
---paper:#FAF8F4;--land:#FAF8F4;--deep:#2A2F36;--on-deep:#FFFFFF;--focus:#85592E;--bar-bg:rgba(255,253,250,.97);--amber-soft:#F8F1E7;
+html:not([data-theme="dark"]){--bg:#F3F3F1;--tint:#EDEDEA;--tint-2:#E7E7E3;--line:#E2E2DE;--line-2:#EFE6DA;--line-strong:#D6D6D2;
+--paper:#FBFBFA;--land:#FBFBFA;--deep:#2A2F36;--on-deep:#FFFFFF;--focus:#3F4650;--bar-bg:rgba(255,253,250,.97);--amber-soft:#F2F2EF;
 --ozfb-accent:#2A2F36;--ozfb-on-accent:#FFFFFF}
 </style>
 
