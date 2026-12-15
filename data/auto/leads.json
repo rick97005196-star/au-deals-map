@@ -1,21 +1,1174 @@
 {
- "updated": "2026-12-14 17:08",
+ "updated": "2026-12-15 12:18",
  "note": "自動蒐集的線索（RSS），只是線索，每一筆都要到官方頁面查證。",
  "failed": [
   "rd-frugal（HTTP 404）",
   "rd-brisbane（HTTP 404）",
   "rd-goldcoast（HTTP 429）",
   "rd-sunshine（HTTP 404）",
-  "rd-cairns（HTTP 404）",
-  "rd-sydney（HTTP 429）",
-  "rd-melbourne（HTTP 404）",
-  "rd-perth（HTTP 429）",
-  "rd-adelaide（HTTP 404）",
-  "rd-canberra（HTTP 429）",
+  "rd-cairns（HTTP 429）",
+  "rd-sydney（HTTP 404）",
+  "rd-melbourne（HTTP 429）",
+  "rd-perth（HTTP 404）",
+  "soperth（HTTP 415）",
+  "rd-adelaide（HTTP 429）",
+  "rd-canberra（HTTP 404）",
   "rd-hobart（HTTP 404）",
-  "rd-darwin（HTTP 404）"
+  "rd-darwin（HTTP 429）"
  ],
  "leads": [
+  {
+   "for": "C",
+   "feed": "ef-perth",
+   "region": "WA",
+   "topic": "伯斯活動",
+   "title": "Boozy Barco Bingo",
+   "url": "https://www.eventfinda.com.au/2026/boozy-barco-bingo-at-cafe-barco-safety-bay/perth?utm_medium=rss",
+   "date": "2026-12-19",
+   "snippet": "Presented by Cafe Barco Safety Bay. A night of bingo at the cafe, with one complimentary beer or wine on arrival and a bingo card booklet included in every ticket. General Admission is $26.11 including fees. Tickets are ",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "for": "C",
+   "feed": "ef-perth",
+   "region": "WA",
+   "topic": "伯斯活動",
+   "title": "Handel's Messiah",
+   "url": "https://www.eventfinda.com.au/2026/handels-messiah/perth?utm_medium=rss",
+   "date": "2026-12-19",
+   "snippet": "Join us for a festive performance of G.F. Handel's masterpiece, Messiah. After a sold-out performance in 2025, Perth Symphonic Chorus and Perth Baroque Orchestra return to His Majesty's Theatre to present this timeless .",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "for": "A",
+   "feed": "ozb-deals",
+   "region": "AU",
+   "topic": "全澳優惠",
+   "title": "The Unbranded Brand Raw Selvedge Denim from $80, RAINS Accessories from $12 + shipping (Free $180+) @ Everyday Essentials Mkt",
+   "url": "https://www.ozbargain.com.au/node/988989",
+   "date": "2026-12-15",
+   "snippet": "Hi everyone, Following on from our previous deal, we still have a range of The Unbranded Brand raw selvedge denim available on clearance at Everyday Essentials Market. We've also recently …",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "for": "A",
+   "feed": "ozb-deals",
+   "region": "AU",
+   "topic": "全澳優惠",
+   "title": "Gaming PC: Ryzen 5 9600X, RTX 5060 Ti 8GB, 16GB RAM, 1TB SSD $1699 + Free RiTONA Hoodie & Stand + $40 Del (VIC C&C) @ Radium PCs",
+   "url": "https://www.ozbargain.com.au/node/988988",
+   "date": "2026-12-15",
+   "snippet": "Hi all, Gabriel here. I run Radium PCs, so this is a post. This one is built around Palit's RiTONA edition RTX 5060 Ti 8GB, a white two-fan card with a full-colour RiTONA backplate, in our …",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "for": "A",
+   "feed": "ozb-deals",
+   "region": "AU",
+   "topic": "全澳優惠",
+   "title": "AMD Ryzen 7 7700X3D CPU $366.65 + Delivery ($0 NSW C&C) @ Mwave",
+   "url": "https://www.ozbargain.com.au/node/988987",
+   "date": "2026-12-15",
+   "snippet": "cheapest 8 core x3d chip at a local store right now, $366.65 with code BOXINGDAY ($20 off $200+ spend, only works on items in stock at Mwave). not as cheap as aliexpress deals but local stock. watch …",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "for": "A",
+   "feed": "ozb-deals",
+   "region": "AU",
+   "topic": "全澳優惠",
+   "title": "Free 'Beach Passport' Training Course + 150 Qantas Points for Completion @ Surf Life Saving Australia",
+   "url": "https://www.ozbargain.com.au/node/988986",
+   "date": "2026-12-15",
+   "snippet": "This is back for another year Qantas Partners with Surf Life Saving Australia to Promote Beach Safety Qantas has announced an exciting four-year partnership with Surf Life Saving Australia (SLSA), …",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "for": "A",
+   "feed": "ozb-deals",
+   "region": "AU",
+   "topic": "全澳優惠",
+   "title": "Claude Duet US$500/week Promotional Credit for Eligible Paid Pro, Max, Ultra & Team Plans Until 8 Jan 2027 @ Claude",
+   "url": "https://www.ozbargain.com.au/node/988985",
+   "date": "2026-12-15",
+   "snippet": "My AI gets US$500 a week to hunt price errors. I just tap approve 😂 Eligible paid Pro, Max, Ultra and Team users in supported countries get US$500 in Claude Duet promotional credit each week …",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "for": "A",
+   "feed": "ozb-deals",
+   "region": "AU",
+   "topic": "全澳優惠",
+   "title": "Decathlon Trek 100 USB Rechargeable Trekking Head Torch $7.20 + Delivery ($0 with Prime/$59 Spend) @ Amazon AU",
+   "url": "https://www.ozbargain.com.au/node/988984",
+   "date": "2026-12-15",
+   "snippet": "9% claimed but probably won't last long. Over the past 30 days, the price of Decathlon Trek 100 USB Head Torch has ranged from $7.20 to $31.00. The current price is $7.20, the lowest in the …",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "for": "A",
+   "feed": "ozb-deals",
+   "region": "AU",
+   "topic": "全澳優惠",
+   "title": "HP All-in-One Desktop PC: AMD Ryzen AI 7 350, 8GB RAM, 512GB SSD, 27\" FHD IPS Display $745 Delivered @ Amazon AU",
+   "url": "https://www.ozbargain.com.au/node/988982",
+   "date": "2026-12-15",
+   "snippet": "\"Save up to 10% with Ubank\" \"Get 10% off $50+ with a Ubank Visa Debit card. Use code UBANK10 at checkout. T&Cs apply. T&Cs apply\" Features: From a rejuvenated …",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "for": "A",
+   "feed": "ozb-deals",
+   "region": "AU",
+   "topic": "全澳優惠",
+   "title": "Amazon Basics Travel Cubes $7.40 (RRP $24.52), Backpack $13.70 (OOS) + Delivery ($0 Prime/$59 Spend) @ Amazon AU",
+   "url": "https://www.ozbargain.com.au/node/988981",
+   "date": "2026-12-15",
+   "snippet": "Amazon Basics 4 Piece Packing Travel Organizer Cubes Set - Large, Sky Blue & Red https://www.amazon.com.au/Amazon-Basics-Packing-Travel-Organ… OOS - Super cheap Amazon Essentials backpack …",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "for": "A",
+   "feed": "ozb-deals",
+   "region": "AU",
+   "topic": "全澳優惠",
+   "title": "Hungry Panda: $15 off Order $30 Min Spend @ Commbank Yello",
+   "url": "https://www.ozbargain.com.au/node/988980",
+   "date": "2026-12-15",
+   "snippet": "I'm commbank yello plus Tier and be give a promo code so it should be targeted. $15 discount with a minimum spend of $30 excluding fees & charges. Must have a HungryPanda account to …",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "for": "A",
+   "feed": "ozb-deals",
+   "region": "AU",
+   "topic": "全澳優惠",
+   "title": "BOQ Platinum Visa Credit Card: 25,000 Velocity Pts (Converted from 100,000 Q Pts) with $4500 Eligible Spend in 3 Months, $75 Fee",
+   "url": "https://www.ozbargain.com.au/node/988978",
+   "date": "2026-12-15",
+   "snippet": "BOQ Platinum Visa Credit Card Offer Earn 100,000 Q Rewards® Bonus Points when you spend $4,500 on eligible purchases within 90 days from approval. Annual fee of $75 for the first year, and …",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "for": "A",
+   "feed": "ozb-deals",
+   "region": "AU",
+   "topic": "全澳優惠",
+   "title": "TP-Link Deco BE25 Dual-Band Wi-Fi 7 Mesh Router 3-Pack $438.90 Delivered ($0 C&C) @ Bing Lee ($416.96 Price Beat @ Officeworks)",
+   "url": "https://www.ozbargain.com.au/node/988977",
+   "date": "2026-12-15",
+   "snippet": "Hi, Bing Lee suddenly changed the price for the 3 pack BE25 that i was looking at to $438.90 - i just price matched at Officeworks for $416.96 which is currently the cheapest way to get …",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "for": "A",
+   "feed": "ozb-deals",
+   "region": "AU",
+   "topic": "全澳優惠",
+   "title": "Dowie Doole McLaren Vale Mixed 12-Pack (Reserve & Cali Road) $159 ($13.25/Bottle) Delivered @ Skye Cellars",
+   "url": "https://www.ozbargain.com.au/node/988976",
+   "date": "2026-12-15",
+   "snippet": "It's been a while since I have posted, and the main reason I wanted to post is because I noticed SKYECLUB is working again for free membership at Skye Cellars. If your membership has expired, …",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "for": "A",
+   "feed": "ozb-deals",
+   "region": "AU",
+   "topic": "全澳優惠",
+   "title": "Ryobi 36V HP Brushless 1200 PSI Pressure Washer Tool Only $149 (Was $349) Delivered (C&C/In-Store) + $60 eGift Card @ Bunnings",
+   "url": "https://www.ozbargain.com.au/node/988975",
+   "date": "2026-12-15",
+   "snippet": "R36XPWS30. Tool only. Uses a 36V battery so one less thing to get tangled while pressure washing. I already bought the Gerni but if you count the $60 Bunnings egift card it makes this one $10 cheaper …",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "for": "A",
+   "feed": "ozb-deals",
+   "region": "AU",
+   "topic": "全澳優惠",
+   "title": "Apple Watch Ultra 2 GPS + Cellular 49mm Black Titanium Case $999.99 Delivered @ Costco (Membership Required)",
+   "url": "https://www.ozbargain.com.au/node/988972",
+   "date": "2026-12-15",
+   "snippet": "Description Apple Watch Ultra 2 GPS + Cellular 49mm Black Titanium Case With Dark Green Alpine Loop Medium Haven’t often seen the black version this low $999 with $60 voucher with …",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "for": "A",
+   "feed": "ozb-deals",
+   "region": "AU",
+   "topic": "全澳優惠",
+   "title": "[Used] Toshiba Portege X30–Intel Core i7-8550U, 16GB RAM, 256GB SSD, FHD Touchscreen, Win11 $239 Delivered and More @Corporatepc",
+   "url": "https://www.ozbargain.com.au/node/988970",
+   "date": "2026-12-15",
+   "snippet": "Hi, was doing stockcheck and came across these laptops. Will be posted this week. Most of them are graded as A and will have at least 70% battery health. Toshiba Portege X30-E – Intel Core …",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "for": "A",
+   "feed": "ozb-deals",
+   "region": "AU",
+   "topic": "全澳優惠",
+   "title": "20% off TeamPop Event Passes for Office Party Games (from $23.20) with Code OZB20 @ TeamPop",
+   "url": "https://www.ozbargain.com.au/node/988969",
+   "date": "2026-12-15",
+   "snippet": "Hi OzBargainers, I'm the developer of TeamPop. Full disclosure: this is my own site. With office Christmas parties coming up, I thought this might help some of you who've been put in …",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "for": "A",
+   "feed": "ozb-deals",
+   "region": "AU",
+   "topic": "全澳優惠",
+   "title": "Citizen Eco-Drive Promaster Marine 40.5mm (Sapphire, 200M) $369 Delivered @ Starbuy",
+   "url": "https://www.ozbargain.com.au/node/988967",
+   "date": "2026-12-15",
+   "snippet": "Citizen Eco-Drive Promaster Marine BN0269-50W… $369 delivered. Use code - DIVENERD Crystal/Lens - Anti-Reflective Sapphire Diameter - 40.5mm Band width - 20mm Case Thickness - 11.7mm Screw …",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "for": "A",
+   "feed": "ozb-deals",
+   "region": "AU",
+   "topic": "全澳優惠",
+   "title": "45% off 5+ Day Bookings over Xmas @ GoGet",
+   "url": "https://www.ozbargain.com.au/node/988963",
+   "date": "2026-12-15",
+   "snippet": "Not sure if this is open to everyone or emailed to certain members. Goget is offering 45% off bookings of 5 days or more over Christmas and New Year. Use code XMS45X Available for bookings between …",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "for": "A",
+   "feed": "ozb-deals",
+   "region": "AU",
+   "topic": "全澳優惠",
+   "title": "Jimmy Choo Rose Passion Eau de Parfum 100ml $29.99, RRP $191 Free Click & Collect/Plus Delivery @ Chemist Warehouse",
+   "url": "https://www.ozbargain.com.au/node/988960",
+   "date": "2026-12-15",
+   "snippet": "Lowest price ever? RRP $191, down to $29.99. Makes a good stocking filler at that price anyway.",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "for": "A",
+   "feed": "ozb-deals",
+   "region": "AU",
+   "topic": "全澳優惠",
+   "title": "[Refurb] Eufy Security HomeBase 3 (S380) $104.99 + Delivery ($0 delivery on orders over $200*) @ Goodbuyz",
+   "url": "https://www.ozbargain.com.au/node/988959",
+   "date": "2026-12-15",
+   "snippet": "After I saw this deal, I got curious how much they were selling just the HB3 as I didn't need the cameras. And price was suprisingly good. I don't think I have ever seen this price for HB3 …",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "for": "A",
+   "feed": "ozb-deals",
+   "region": "AU",
+   "topic": "全澳優惠",
+   "title": "[NSW] 100 Free Coffees + Lip Tints from 12pm Today (15/12) @ Myer (Sydney)",
+   "url": "https://www.ozbargain.com.au/node/988958",
+   "date": "2026-12-15",
+   "snippet": "First 100 customer enjoy a free BONIIK coffee and a rom&nd lip tint. Beauty Hall.",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "for": "A",
+   "feed": "ozb-deals",
+   "region": "AU",
+   "topic": "全澳優惠",
+   "title": "AMD Ryzen 5 9600x 6-Core, 12-Thread Unlocked Desktop Processor $250.35 Delivered @ Amazon Germany via AU",
+   "url": "https://www.ozbargain.com.au/node/988953",
+   "date": "2026-12-15",
+   "snippet": "Abit cheaper than last time this deal was posted. Previous deal has plenty of comments re: pros and cons and why you might want to spend extra for a X3D chip instead too.",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "for": "A",
+   "feed": "ozb-deals",
+   "region": "AU",
+   "topic": "全澳優惠",
+   "title": "AmazonBasics Enameled Cast Iron Covered Dutch Oven 6.9L $17.90 (RRP $56.42) + Delivery ($0 Prime/$59 Spend) @ Amazon AU",
+   "url": "https://www.ozbargain.com.au/node/988952",
+   "date": "2026-12-15",
+   "snippet": "The green colour is $17.90. The rest are full price. I was hoping to use it for bread, but note that the description says \"oven safe to 204C\" which is too low for bread, right? Then again - …",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "for": "A",
+   "feed": "ozb-deals",
+   "region": "AU",
+   "topic": "全澳優惠",
+   "title": "Solar Festoon Party Lights 15m, 15 Hanging Bulbs $79.95 (Was $99.95) Delivered @ Vibeyard",
+   "url": "https://www.ozbargain.com.au/node/988951",
+   "date": "2026-12-15",
+   "snippet": "If you're hosting this summer, whether it's festive season drinks, a New Year's Eve party on the deck or long evenings in the backyard, these solar festoon lights set the mood with no …",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "for": "A",
+   "feed": "ozb-deals",
+   "region": "AU",
+   "topic": "全澳優惠",
+   "title": "[Switch 2] Pokémon Pokopia $79 + Delivery ($0 C&C/In-Store) @ JB Hi-Fi",
+   "url": "https://www.ozbargain.com.au/node/988950",
+   "date": "2026-12-15",
+   "snippet": "Long-time lurker and finally decided to contribute - really good price for a game that many people regard as system seller. Grabbed one for myself and my wife to enjoy during holidays. Seems like …",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "for": "A",
+   "feed": "ozb-deals",
+   "region": "AU",
+   "topic": "全澳優惠",
+   "title": "50% off NCM Paris Max Folding Mid-Drive E-Bike $1,349 (RRP $2,699) + $29 Delivery ($0 C&C) @ NCM Bikes",
+   "url": "https://www.ozbargain.com.au/node/988949",
+   "date": "2026-12-15",
+   "snippet": "The NCM Paris Max is NCMs, curvy foldable bike series. With a lower tube design and a large rear-mounted battery for extra range. NCM foldable Bikes are designed to be compact and lightweight, whilst …",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "for": "A",
+   "feed": "ozb-deals",
+   "region": "AU",
+   "topic": "全澳優惠",
+   "title": "Samsung Bespoke AI Jet Lite Stick Vacuum - Santorini Beige $300.90 Delivered @ Amazon AU",
+   "url": "https://www.ozbargain.com.au/node/988947",
+   "date": "2026-12-15",
+   "snippet": "Get some more AI in your vacuum. Would argue this price should be RRP for the 280W version. I have another Samsung vacuum and it works ok. Note - reviews mention not receiving the other …",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "for": "A",
+   "feed": "ozb-deals",
+   "region": "AU",
+   "topic": "全澳優惠",
+   "title": "Many Kong Items $20 or Less @ Pet Circle",
+   "url": "https://www.ozbargain.com.au/node/988946",
+   "date": "2026-12-15",
+   "snippet": "Wobblers and Kongs irrespective of size being priced at $20. Great deal if you have a large dog. Wobbler https://www.petcircle.com.au/product/kong-dog-toy-wobbler/da… Kong …",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "for": "A",
+   "feed": "ozb-deals",
+   "region": "AU",
+   "topic": "全澳優惠",
+   "title": "Team Group T-Force Delta RGB 32GB (2 x 16GB) DDR5 5200MT/s CL40 Desktop RAM $599 Delivered @ Centre Com",
+   "url": "https://www.ozbargain.com.au/node/988944",
+   "date": "2026-12-15",
+   "snippet": "If you need 32GB of DDR5, one of the cheaper options right now.",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "for": "A",
+   "feed": "ozb-deals",
+   "region": "AU",
+   "topic": "全澳優惠",
+   "title": "30% off 1kg Noelle Blend $38.50 + $3.95 Delivery ($0 with $50 Order) @ Sndy. Coffee",
+   "url": "https://www.ozbargain.com.au/node/988943",
+   "date": "2026-12-15",
+   "snippet": "Looks like they have a limited blend, similar price to their last sale and the coffee was good when I bought it. Have just ordered to will see how this blend is. Discount was applied at checkout for …",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "for": "A",
+   "feed": "ozb-freebies",
+   "region": "AU",
+   "topic": "免費",
+   "title": "[PC, Steam] Free: Brimstone Brawlers - Early Access @ Steam",
+   "url": "https://www.ozbargain.com.au/node/988937",
+   "date": "2026-12-15",
+   "snippet": "A gothic arena brawler combining hazard-filled stages with MOBA-style abilities. Battle as unique misfits in a cursed city teetering on the edge of ruin. Brimstone Brawlers is leaving Early Access …",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "for": "A",
+   "feed": "ozb-freebies",
+   "region": "AU",
+   "topic": "免費",
+   "title": "[PC, Mac, Linux, Steam] Free - Letter Quest: Grimm's Journey Remastered (Newsletter Sub & Unlimited Steam Acc Req) @ Fanatical",
+   "url": "https://www.ozbargain.com.au/node/988926",
+   "date": "2026-12-15",
+   "snippet": "Get Letter Quest for FREE! Ever wondered what would happen if you crossed Scrabble with an RPG? Now you don't have to, because Letter Quest is here! Help Grimm and Rose, a couple of adorable …",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "for": "E",
+   "feed": "ozb-travel",
+   "region": "AU",
+   "topic": "交通與旅遊",
+   "title": "Up to 100GB Free Global Mobile Data eSIM Valid up to 365 Days for Eligible Visa Card Holders @ GigSky",
+   "url": "https://www.ozbargain.com.au/node/988935",
+   "date": "2026-12-15",
+   "snippet": "Free data for eligible visa card holders, the richer you are, the more free data you get. 😎 Also free Travel Essentials for Infinite and above card holders, which includes unlimited data for …",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "for": "B",
+   "feed": "news-1",
+   "region": "QLD",
+   "topic": "新聞：Brisbane (\"free event\" OR festival OR \"things to do\")",
+   "title": "G20 was supposed to be a festival of Trump, but Putin stole the show - Brisbane Times",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPX3l6OFlzaHpSWXI2OGxnV3R0TmFiV3NFWXN0RUFyWXN1Q2U4Qkw4WXk3VzlVRFIwOTRVVzk4bDd6dG1MZ1FtdWwxamt4TkpROEoxVWl5NVczYnpyRkI3VnlERWItcmVMYW1vbWZQTm1iTzZkSTVsR1F5SlFxbW5FUHlabVNaU2xfLTdTdGVZVkU1MHlBOFM1Z0dpSml5bkNxU3RsWXlUbmFqeW1ZNU83aUxvUmVHNTJaOVk5cmMxTW1XQVdWQUc4eDFkMzN1T0F2bU9kbEg2Tms?oc=5",
+   "date": "2026-12-15",
+   "snippet": "G20 was supposed to be a festival of Trump, but Putin stole the show &nbsp;&nbsp; Brisbane Times",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "for": "C",
+   "feed": "news-4",
+   "region": "NSW",
+   "topic": "新聞：Sydney (\"free event\" OR festival OR \"things to do\")",
+   "title": "High levels of MDMA found in pills at EPIK music festival where two died - Nine.com.au",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNaGdxYWFUWEhJY3ZsWTRrVjBqb3lqYmFlZUtmSHdKb3dka2w5NXZzZl9TOFp5UXNHeDVWaEVDVE1GYU1iTW5GQ19qT2lfdGRCdmRGaW8tQmJmVDV4LXZaNGVTSE1OU2E0QjdDQ0l6Yl9NRFY4dk1XMjdhYVk1VDdPbVlkTEVkWXczWUJxZXp1bzJsR1FOd2IwYW9QZzNWajNSRFRLRi1kZFg3VUxUZHc2aUpMNGU?oc=5",
+   "date": "2026-12-15",
+   "snippet": "High levels of MDMA found in pills at EPIK music festival where two died &nbsp;&nbsp; Nine.com.au",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "for": "C",
+   "feed": "news-4",
+   "region": "NSW",
+   "topic": "新聞：Sydney (\"free event\" OR festival OR \"things to do\")",
+   "title": "Health authorities reveal pill testing results after fatal overdoses at Sydney music festival - 7NEWS",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQajdMSEJGUUJpd2wyYnZzZkt6eEpqYmlmUjJMbVRXN0NJT1YwM1BmTHVndVJNMzNSWjZHUFNydnZzRElYZ0dOWUxqejdUS0E4UV9GZV9qV0tOcVpKNzJXbWQzN0p2SEtIWG93eWpxYzdvNW1uQVJESXdYQlV1WG9aZEpGLUowSWd0dS0wQzBXcG9zZlFwSUkxSGRwNzU3V3NnRHhoVkctUE94eVkxWUZKQVJpNldVVlFLMHBzUkkwd1JlbU1WazhCc3RSTGcxdDVONG1lVTI3RGNLaXJoR3fSAeMBQVVfeXFMT1g0NFFad1JZb2NOWlBPYXkxOVU5eWRTQ09MNFRCdnMwRHhZWlZzSGZCalRGREN3dDVPeF9HOUs1cEhfYTNkakNSZmhidkYtTU5Jc09ZeW1tcUZrbDRmSTNBS1Npa3l1TFlIaE4yWE1oVnpqZTZoZGZCV0RNZjI0MGQ3bmFVd3hGczR4alF6NGRPUUhtZ202S0FrTm9SbDRCSWR6blVGQ1ZKY1VDbUlreFlKMmxmYmZpdlhBQzlCNEt4REtDcmpMV0NDX1Zwd3JSN3otVlVHdkExUy13SkJ0eDV0eW8?oc=5",
+   "date": "2026-12-15",
+   "snippet": "Health authorities reveal pill testing results after fatal overdoses at Sydney music festival &nbsp;&nbsp; 7NEWS",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "for": "C",
+   "feed": "news-4",
+   "region": "NSW",
+   "topic": "新聞：Sydney (\"free event\" OR festival OR \"things to do\")",
+   "title": "Two dead at Sydney music festival amid pill testing debate - 7NEWS",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPak9kSk9JODZUVUEyck9Oa1BodW9ndVNvTC1rbUVtY0VDU3dCdHMwUHhKam9FWmJLV0VPNF83TEhYQ1VQQmVjSGJQZUUxVXhIU3VkRFdCM21WbDI2X2NzX0RYRzlqQjZKMVpuZmlRUERjQVhjU010QXRPR2wwSjFzMFlSRGpjNXpEbW0wYlZQd29HUk5zeVNJWDNmU3M0dWhSRjRNTi1uTHdESHc?oc=5",
+   "date": "2026-12-15",
+   "snippet": "Two dead at Sydney music festival amid pill testing debate &nbsp;&nbsp; 7NEWS",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "for": "C",
+   "feed": "news-4",
+   "region": "NSW",
+   "topic": "新聞：Sydney (\"free event\" OR festival OR \"things to do\")",
+   "title": "Pills from deadly festival contained high MDMA dosage - Canberra CityNews",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZG1wRTlJR3E4ZHg2RG9pcHhjLVlwbDBjaFF2bVRSd2hUNUp5U2h3SnZPOXJrenZIOFZkQzN1MGl4OVo1V1NFMnFPcFpYX0JOY2xpakJSWmRwOEF6LTlMeFFmNHpUcVlYenJtdU1nRk5pamp5QUl6NXJyeTNBamFRb3hNeEZMZ21mblNF?oc=5",
+   "date": "2026-12-15",
+   "snippet": "Pills from deadly festival contained high MDMA dosage &nbsp;&nbsp; Canberra CityNews",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "for": "C",
+   "feed": "news-4",
+   "region": "NSW",
+   "topic": "新聞：Sydney (\"free event\" OR festival OR \"things to do\")",
+   "title": "Two Dead After Music Festival Attended by 20,000 in Sydney - FTN news",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMXNWNHNGRWlUcHp0MnBQLUhrTTM4eWlzSkpseFpqQnhrRHV6bDFtQVh2ay1pNVgxYXFlTXpPNThCX2NjU3VwempuMENudENaWnNyR045V0JHSUtOT29fd3JSNEZSNWJTcDhjWE9rSjNjYkFhWmpJZThKeXhDVXRqSEt5Q292MzdNVWM3ZVJUbkNrTWo2cWN0T0pPTzhON3Vqbk9V?oc=5",
+   "date": "2026-12-15",
+   "snippet": "Two Dead After Music Festival Attended by 20,000 in Sydney &nbsp;&nbsp; FTN news",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "for": "C",
+   "feed": "news-4",
+   "region": "NSW",
+   "topic": "新聞：Sydney (\"free event\" OR festival OR \"things to do\")",
+   "title": "High-dose ecstasy found in pill testing at EPIK festival - The Daily Telegraph",
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPWUtLY1A2WlR3S014Wmp2RHliNzY4U1BwVHBYeTZxcGFCSTBXQUlSTjJjdU04NnZ5aEFLTXplRmp1YURuQXNMbmhaR09tTnJTd0JPaGJHUWJxLXpQeGxQTnUxYWdSMjFHZG5kc1pzSi1oNFFrbzk0bzFvNUNzcTBzSzltNVVMcVV3ZUJZX3QzbF92ZjlYMnc1cWd6NENkWU9RZEdsbmtyRG12VVB5Wkp4V1ZZck0tTVBEcWJUY3o3UmRaeDByczZPbUk3TlByemstaHFrT1I2RDFFa3QxTjJvUXhGY2JpaFR6MU43VHJNOTZ3UmlTZUZj?oc=5",
+   "date": "2026-12-15",
+   "snippet": "High-dose ecstasy found in pill testing at EPIK festival &nbsp;&nbsp; The Daily Telegraph",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "for": "C",
+   "feed": "news-4",
+   "region": "NSW",
+   "topic": "新聞：Sydney (\"free event\" OR festival OR \"things to do\")",
+   "title": "Two dead and three hospitalised after attending Australian hardstyle festival - Mixmag",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWHNxZHpRUjItMFliZU1nX19mTXJRMG1vRWQ3U1l3N1RtcHdTSG1LRDdaeUNNUHQtTjZ6Q2R3WkU3N2lLXzBEUGd5QWptbUswUXdDXzF5TC1yWFhrSmdXS1gwLWlQNFJhbnp0RFZVckZwYlliN3ZILXB1TE45aEdYRjZWOG03c1I4TjhvU3hLZ25nQzhrM2tEVHhJR2UwUnV4NndCLVRfZ1NlbzdHN2hfODBR?oc=5",
+   "date": "2026-12-15",
+   "snippet": "Two dead and three hospitalised after attending Australian hardstyle festival &nbsp;&nbsp; Mixmag",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "for": "C",
+   "feed": "news-5",
+   "region": "VIC",
+   "topic": "新聞：Melbourne (\"free event\" OR festival OR \"things to do\")",
+   "title": "PayPal Australian Fashion Festival: Melbourne Noir Runway x Melbourne. Every Bit Different - Fashion Journal",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOT3pSOEltbDZET2U4X1lzYldGQ0lPN0dtZGpLTklPZ1RvUVRpeUdxZV96aWdiOWVxNGIwUUhUSWJjNHF0SFFncTg3TFRQdEZ3Rnl5TjhQX1hqZnRWQ3VCMEkzcERwX1VwNFE4RFdUdDhRQnMwQ08xNDdCWllpSzVPb3pBdi1DU3daRkE1VlAxUXF6UDVhblE?oc=5",
+   "date": "2026-12-15",
+   "snippet": "PayPal Australian Fashion Festival: Melbourne Noir Runway x Melbourne. Every Bit Different &nbsp;&nbsp; Fashion Journal",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "for": "C",
+   "feed": "news-5",
+   "region": "VIC",
+   "topic": "新聞：Melbourne (\"free event\" OR festival OR \"things to do\")",
+   "title": "PayPal Australian Fashion Festival: Resort Runway - Fashion Journal",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUEJDS1I4QlI0aEN5dmN5UTd1NE5URC1tb3IwVm9yQUdFQ0R0QTNsYWhfbTBOZTRnS3ZCQ3JvSWNjYUsxUEZDa1ppSnVWUzlGUmpzMEhjb3c4Tktlb1FZelg2N3FRUG5sM3NwMUpYYVVfOFd2UkRSTTlJMG4yS1R6RXZucFVoNi1LWHo2NFZTSQ?oc=5",
+   "date": "2026-12-15",
+   "snippet": "PayPal Australian Fashion Festival: Resort Runway &nbsp;&nbsp; Fashion Journal",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "for": "C",
+   "feed": "news-6",
+   "region": "WA",
+   "topic": "新聞：Perth WA (\"free event\" OR festival OR \"things to do\")",
+   "title": "Emerging WA artist wins coveted $30,000 career boost - PerthNow",
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQZURoUG9TeWFFMk8zbHZYNEgxWFg5U3RUNVp3NHhEcnhPU3FlNmtxUEJHR1JoWldqQXBWLXNZYUU4S3Y0UEszVnVxX3VyQVdLWE1jQjByZmVSeGdfRk1NQ1dmX0VTZTEzaVFWUXhXTlZGc1FIamtoc2xZckVOeU9oTGIwN3dxM01XOENvUl8tSGdyTFhGalhrSWc2YUltV3B2ZFBaSmxILVliN3BWanJMc2N1aUxfOUpFWUt6c0pId2t6bnh1bUt6MDN2MFl0MlNWVTh6ejkyYTBZYmNQc3FEOUtLcUxaTlhtb3Vkal9obGxrV1BMVmNN?oc=5",
+   "date": "2026-12-15",
+   "snippet": "Emerging WA artist wins coveted $30,000 career boost &nbsp;&nbsp; PerthNow",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "for": "C",
+   "feed": "news-10",
+   "region": "ACT",
+   "topic": "新聞：Canberra (festival OR event OR \"things to do\")",
+   "title": "Pills from deadly festival contained high MDMA dosage - The Canberra Times",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNeGg0bUpaZ2p2NnRhaG5tc3ZGeXVCQVNEUVlUdlpHNDY5ZlR0X2wtNmJWclpqSjJia09wZDdGRVVUaHZOMjd4UlJ4RE5zdm50bWpYdy1kWjJBWHFlTXJTUWF5cjN6bHJrdy1XNlJ2a3pYTU5sVU04cE94MmFKSG1qcHJGaEctSjc1OWlUb0xYd2tfbWdtdGZib1ZmN0U2RDhZNkZj?oc=5",
+   "date": "2026-12-15",
+   "snippet": "Pills from deadly festival contained high MDMA dosage &nbsp;&nbsp; The Canberra Times",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "for": "C",
+   "feed": "news-11",
+   "region": "NT",
+   "topic": "新聞：(Darwin OR \"Alice Springs\") (festival OR event)",
+   "title": "Ho Chi Minh City, Australia's Darwin court business deals - Vietnam+ (VietnamPlus)",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxON1lNMzA3RHFwbHhNNVpKVlplanlPam5hN1AtZXdOVFdJTzdIcW96eEhpZ2lXN2JNNFNiVUlTRW9mNFh4aGMtN0lQdU5UaWh3TmRpdUxVbllKak83bXVyZzItdkM5bDloZHNadkJvd25zY2g0aTdPSTJVeG1pa05IVzA0eDYyZlZKZjJzU2RYTnh3bWNXZDliRDRBNjg?oc=5",
+   "date": "2026-12-15",
+   "snippet": "Ho Chi Minh City, Australia's Darwin court business deals &nbsp;&nbsp; Vietnam+ (VietnamPlus)",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "for": "C",
+   "feed": "news-11",
+   "region": "NT",
+   "topic": "新聞：(Darwin OR \"Alice Springs\") (festival OR event)",
+   "title": "Tickets on sale for Darwin Festival 2027 as descendants, scientists and authors gather in Shrewsbury - Shropshire Live",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPN25NY2pBaW9vMHU5cWFEQWhxTjFnbFdSRm83V19OdU5vM1NnQlNqNi1ScFNkSTIxb2VhUm1Ub1hOUG40V0lNT0R3LV9QY1VJWmxadjJxVkVUeDNuN0t2bHJVTy1scFBTenYxcHMxMDRiMVJGWWdhaXlWVDMwTVhKVDVCVUJ3Rjg0YXNEZ3BvU2RCNXdnYmJUSTJPMDdyb0RUQ0RuZFBaX21uVW9DRlJIM0xtZ181ZU9NNngyLTBWVWJDcFdYYkpGZDgxbDlxRm5SVDZGd2R3dEJJTHFaUzlqSmQySENZQUtGOEpVNg?oc=5",
+   "date": "2026-12-15",
+   "snippet": "Tickets on sale for Darwin Festival 2027 as descendants, scientists and authors gather in Shrewsbury &nbsp;&nbsp; Shropshire Live",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "for": "D",
+   "feed": "news-13",
+   "region": "AU",
+   "topic": "新聞：(McDonald's OR \"Hungry Jack's\" OR KFC OR \"Guzman y Gomez\" OR Domino's) (deal OR free OR app) Australia",
+   "title": "'Holy Moly!': Marsh's insane deal shatters records as IPL raid explodes... with star offered EVEN MORE - Fox Sports",
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPZURUckwtUC0zUElNcGhFR2Iyd0NEYzVtRFloMGZWdGx2cjl5NzI1NzZLdXlJSXhiVWJabTRHMWJUMFFDOU02anhFQU45VGQ3MzZUWWNGekVuZjEwNzFnSUdkYi1vTEkwbTBwcjlQdEQwY2FIMnl0WGVPeEZYTnhGNVo5T2YwNGFVS0FsenFvbFc4YUxPOXc5bjQyVFpsUEZfSFpyMjBmeFVxWEk4SEZKLUk4NTRTdkdLWWM1TnhOQWhDcVdoVTRqSzFWZkZJRFVXS2MxWmVSdkZUWmI4aUdUNjdqRlJodHRKV0ZxVm1HNkF5Y3NIeDlr?oc=5",
+   "date": "2026-12-15",
+   "snippet": "'Holy Moly!': Marsh's insane deal shatters records as IPL raid explodes... with star offered EVEN MORE &nbsp;&nbsp; Fox Sports",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "for": "D",
+   "feed": "news-13",
+   "region": "AU",
+   "topic": "新聞：(McDonald's OR \"Hungry Jack's\" OR KFC OR \"Guzman y Gomez\" OR Domino's) (deal OR free OR app) Australia",
+   "title": "How to get McDonald’s limited-edition McMuffin wrapping paper & free $10 credit - Dexerto",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMW9RS0R1Q1A0Qk93bVIyRUl5THp1WldMZUZzd0xKTjYwMWs0bmltbzg4S1VweXhOOFA1VVlXTTRMNks4Tnc4TWpiTXpNS08xS2RUaG8zMzB0WFBhM25yZGRudVlDUFFlUkV1Rnkybi1sUEJNdHNPbE1jMTJxcklYUTZ1NUtnMHNDa1NiaU9VWHQxYTk5S0p4VFg0TVZqNldxU3RxUnEtOG5FejQwMHVPY0RRRQ?oc=5",
+   "date": "2026-12-15",
+   "snippet": "How to get McDonald’s limited-edition McMuffin wrapping paper & free $10 credit &nbsp;&nbsp; Dexerto",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "for": "D",
+   "feed": "news-14",
+   "region": "AU",
+   "topic": "新聞：(\"free coffee\" OR \"free food\" OR \"free meal\") Australia",
+   "title": "Employee perks at Australian companies, free food to pets - The Aussie Corporate",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQN1I2ejVFOWFPVzI1VS1WQllncVVsWHJnODVWeEliazNUTk1GTFZyQjdyOGpCQ3l2cWJlWnlaSzB3VU9yOUtCNjB6dnQ4UXFLWG1yYkxLdWNnd3dtc2VoWk1faGhYalFndGpzTlVQV2hvekM0b2RZLWxuUHotRmVBeFdva1NkU3oxc296YkpIZWNkMDNB?oc=5",
+   "date": "2026-12-15",
+   "snippet": "Employee perks at Australian companies, free food to pets &nbsp;&nbsp; The Aussie Corporate",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "for": "E",
+   "feed": "news-15",
+   "region": "AU",
+   "topic": "新聞：(Jetstar OR \"Virgin Australia\" OR Qantas OR Rex) (sale OR fares OR deal)",
+   "title": "Win one million Qantas Points worth $50,000 – just book an Alice Springs hotel by January 12 - The Australian",
+   "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOcUNhVmdhTVRYc0FEY0ZBaC12ZzVpQVpYWUhkUWxFbk1YUlQtWnhTOFcwWFJyYTI3QUEtSDZBZmVmNTZaQzh5aUZtYWNhVnA0aTRMM0sxSXFxUGd1bElWYkZ3b0VPb3R1RmxOTkhpTmxCLVhVX3pKYWxXVXNyakxweVZTemN1VjYtQnZJVzRkeW1QbkhNeVItRzlYaWsyb0VxQnRXVC1vNGtsd29KZjc4aUUtV3ZQcTR6RmZXeDBpdEw0WVEwakxIT21RcXhaQmNCb2E4NlN2VjJzMkp4LVlCV3MxUktnLTVoS0U0c2ctQ3FQdlk0alV2MmM2TW9vUGY5aXFRUC1KVmEtb09PN2N2b252TzJpUQ?oc=5",
+   "date": "2026-12-15",
+   "snippet": "Win one million Qantas Points worth $50,000 – just book an Alice Springs hotel by January 12 &nbsp;&nbsp; The Australian",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "for": "E",
+   "feed": "news-15",
+   "region": "AU",
+   "topic": "新聞：(Jetstar OR \"Virgin Australia\" OR Qantas OR Rex) (sale OR fares OR deal)",
+   "title": "Eric Trump’s Bitcoin Stake Lost Nearly $970 Million on Paper - Gadget Review",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdHJnWmpqMmo4SmtVX0F0aW5HeDV6QU5MQ1R3ZS1xOHYzcGZ5TGJweUVxdjk4TUtrYzFtaWZRZ1NMVVNGWThQalczQ1lwb2trdmFGUWdwbEhCaHFXdE1LYzI4Q2ZjSGY3YUtPZlZaWDBNS29MTGktWWs4N1dFLTBsMFBQcFY4Y1pQRzByN2QzYy0?oc=5",
+   "date": "2026-12-15",
+   "snippet": "Eric Trump’s Bitcoin Stake Lost Nearly $970 Million on Paper &nbsp;&nbsp; Gadget Review",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "for": "E",
+   "feed": "news-17",
+   "region": "AU",
+   "topic": "新聞：Australia (\"national park\" OR tourism) (free OR deal OR discount)",
+   "title": "New rest stop for caravanners with free two-night stay along busy Aussie highway - Yahoo News Australia",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPV3ZFaEhhcmx0TTdzMlNWRm1TN0JjOVhJM3JLSU56RUVybllub1ZUaDY4WUVzN1NoRU5NblllQXljVkcyUzdITlNOR1dIT0xqMVF6cjE4djR0VE9KbVBWYWVDTWpuak9HQkw5NTN1ejJQNjMyYmVGd3pLYlZ6dThKRGVjTVFpWEhpNGNZVXA4YTFwNEtwbkg1blg1WWNWb1dzSUxvMWJHcVdfbktucmFHYVJFMTQ4QUswVlpnZld3?oc=5",
+   "date": "2026-12-15",
+   "snippet": "New rest stop for caravanners with free two-night stay along busy Aussie highway &nbsp;&nbsp; Yahoo News Australia",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "for": "E",
+   "feed": "news-17",
+   "region": "AU",
+   "topic": "新聞：Australia (\"national park\" OR tourism) (free OR deal OR discount)",
+   "title": "National Park Service slashes 'Fee-Free' days in half for 2027 - FOX 13 News Utah",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOaENmX2x4Mmx0X0xpbExtdGtSS0pwRXpJbkw4aXB5T3ltQnNlRkJnWjJuT0hGVjFac3VnZm9FbWtLWmJndGVjWFpuOExkM2VvTjlxYXNZZWNxUS16NFJMQml5dTlyUzM0RlExMEltVXd4SnpZUW5USzNGbzNJQjBYNTF1X1FlaWdieHlWeGhFanlOeFUzV2RuTDJjTU5kcDVOMFBUOUtaSEJzdzFFa1U1TEJ0VmJhel9PMm5YWWVBVQ?oc=5",
+   "date": "2026-12-15",
+   "snippet": "National Park Service slashes 'Fee-Free' days in half for 2027 &nbsp;&nbsp; FOX 13 News Utah",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "for": "E",
+   "feed": "news-17",
+   "region": "AU",
+   "topic": "新聞：Australia (\"national park\" OR tourism) (free OR deal OR discount)",
+   "title": "Criteria cannot be how free and jobless you are: Kangana Ranaut hits back at critics over actors as MPs - Lokmat Times",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPWlFzUThXcHc3LVU2TDNlQ1hva0JCRXNHellhOUhzRUVtLWdfeEJpMlpjVjBPNWpGVHRldFZhcnd1QnlOblVXc1h6YzFFSzY2ZDZSQmE4WTk0SVJDY29rWkowZDVFcXNycDV2RnB3UnRoUld4RXJnV0U4NTZWUXBPWUxSdTBvSDI5RHRHV2lvdnNCRFlLcG9fQ2RPZFlDSkRkVUd4QWxaMV95WnpNREdNZm5FNTFRQjdxZk93WGdxNkx4TnUtN0s4cTdwNGNIUUlEZDFyaG5vSHhMVm5UbUVaRGM5SlBqeXVMYXfSAe8BQVVfeXFMTjZrU2dWRFpnLUxaWml4Z1lwMTlVUDM0TnR3b1lEUlExX0wwU3NjWjhqSnEwVkJYWGc4S1JUdFhKelFocFJ6RWlYOFdqMVY2MG80TDlYZFFLZVZQNWROVGh3ZjhZY3BWNU5ySEdDNzJtNExCVmZ3T2N5ZzlmV1dlNUZYWjViSjc1WFJaZ2NTSF9VMF9taFlwaGprLURGbEtsTE5mcTBnSVUtN2dyYjgtZGRkdWRXRHdPbUZBdllJT1dKRjIyUjRuQ2lPaGF3blZQUDhzNWJYbldmNlRRUkdNRE1TZFFlNFl2M1FDTUhBYjg?oc=5",
+   "date": "2026-12-15",
+   "snippet": "Criteria cannot be how free and jobless you are: Kangana Ranaut hits back at critics over actors as MPs &nbsp;&nbsp; Lokmat Times",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "for": "E",
+   "feed": "news-17",
+   "region": "AU",
+   "topic": "新聞：Australia (\"national park\" OR tourism) (free OR deal OR discount)",
+   "title": "US trade deal will boost exports and create jobs, says PM Modi - Lokmat Times",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONG90R0F0Y0RSNDlxVWF2QVlpNjZoazBpRnIwZEhfZ3ZhNWRsMVhVN1ZOMW8yUndtQUctMEdSMDAwV3lkSGdCSDBKVVlrbl9fRW8tOTI5ZE1IYldpWjVFdmVGcDhGaTdqUTlDSG8xUTVvWkczX2t1SFpMMU9SOENhTG5tTG9KU2V2SzV0Y0Vha1hRSkg4MlFWUGtiOGhBc1JoU0pHTUVTdDY2dDl6ZUJHaWd4Z9IBuAFBVV95cUxNMjJ2TkNJdGNBb0tmbDlFWjlPUEVXRXlhRzBVQ0RqNkE3RTQ0S3pSYWc2U0Zxd3g3bUU0ajZJWEpjR0NQTDZLZ0ZRdTBtb2NOdFNqYkhySU1IT2F3ZUFqZWVHaDZfRVdwYUt0TFFlVWhqNTBxUEFiVGMzWFRUdWJKTWFsa3RabVZuSlJDaW1YWDFCSzN0dG5nZlpFaHZrc2FaSGViSUlLTnY5aHFWV0MzM3QyNzl5XzhP?oc=5",
+   "date": "2026-12-15",
+   "snippet": "US trade deal will boost exports and create jobs, says PM Modi &nbsp;&nbsp; Lokmat Times",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "for": "E",
+   "feed": "news-17",
+   "region": "AU",
+   "topic": "新聞：Australia (\"national park\" OR tourism) (free OR deal OR discount)",
+   "title": "India-US trade deal to complete jigsaw puzzle of global market access and boost rupee: Kotak Neo - Lokmat Times",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOZXpyNjI5TnpqZTN5MHFWek01cXF5MlQ5ZlY0aUNBT1pwWW05d2Q0T1M2R21aeUdDak03RGRxeGxYQVFTTUw4dmdSek54YXZ6b3NIdEpsMFhMV1VYV0xtNF9jbHhnLUJ0aV9pTUJuTXJVSXJVN016SVkycTRkc0NRdWc2UHlxWENnQ1pQTVh0OEdRWFBjeWg1SDZjclU0dTlVSGFWQnhKc0dCa19tc0NRYWY0RkxMcFJ4OU1fbXJkRkprLXZyeXY1azkyc1ZEcUpPM19wSEVnbUdvUdIB3wFBVV95cUxOaThua2lDQ3ZhLTU2eFpkN25PSzhKUm5aUENBVUY2amExRVM0VVVfRHlpcTF2Y3E1blpVUjhibTFlM2M2emVYT1E1aVpUVjBuNnlWMEpGYmNWQWVqR2J3ekFiVWZaY2NsazFUWkduYno0VHUxWnplUXBsdmdwV2xGc0NUdklzZVEtN1NJSTB0N2NOMmdCc20tNGl4cmlYX1JZaV9peG9mR2kzekZtc05EUFRyY1VtYlNKYmtCbGtVUGZqYWpUV2o5ZGh1Um1uenRBalJMcmRvMVF2U0YzRUFJ?oc=5",
+   "date": "2026-12-15",
+   "snippet": "India-US trade deal to complete jigsaw puzzle of global market access and boost rupee: Kotak Neo &nbsp;&nbsp; Lokmat Times",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "for": "E",
+   "feed": "news-17",
+   "region": "AU",
+   "topic": "新聞：Australia (\"national park\" OR tourism) (free OR deal OR discount)",
+   "title": "Legal scrubbing of India-US trade deal may take 2-3 months after announcement, says Commerce Secretary - Lokmat Times",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPY2VvbUtoMHRyN1cxZldOSmIySC1wRi1ORy1KdEFfVDRzMHJVQ2pWTy1waHNSelE2a3g0cGw4YXNxX18xenJ6Q0FtdUw0NDcwWFk2MXFSdHktZGlEY1FqR0toV0Y3eE14Ri1YbDdhd2FTT0wxT1BWMzc4R1NHejR1Um5rMGUzc2RTOWg5VF9vdlc2dVBpX2o1VmlzMm1PZGtIQnNGUTUtOGlrUUt3TVZSMjlGbW9XcmxuaW5KaVBzNXh5VHktSWtMMm5Wa1VvOGRIU2lNaDhhNFo3ZUEwNDN5TlNR0gHnAUFVX3lxTE1ycFRtb2tlbFQtaXhtQnlhRVQzUWEwY1IzWGpheEF5Y0FyTldFVlJicURMUjBvOUUwU0NMQUxOZ25xclNyaFFPNERmMmUtWlVEYlV3SDRKRGV2c0o2WG50dUlWcHd3dGVzVFFvcmU5M3pRTmltVUNLWGNjZ091S1p3Rm5OTTZoVklpUGN4N0VfYmRxQTVOcExXbnNoRlA2WUJLUUFEUUhQLTFDM3VjX210alZlTjRMM0tGMk44U2tTMFRjZVhGTFdWZ1pLdEM5S1NrOWlXalhaVm1IZlRiMWRPdTJUVkpqWQ?oc=5",
+   "date": "2026-12-15",
+   "snippet": "Legal scrubbing of India-US trade deal may take 2-3 months after announcement, says Commerce Secretary &nbsp;&nbsp; Lokmat Times",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "for": "A",
+   "feed": "news-18",
+   "region": "AU",
+   "topic": "新聞：(Kmart OR \"Big W\" OR \"Target Australia\" OR \"JB Hi-Fi\" OR Myer) sale",
+   "title": "Monster $450 off ‘reliable’ KitchenAid - News.com.au",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQNC1MbWxBZzR5cTAxRzViY0xrYTdhbVBMc2haRHRLRGUzUEtKV0M0Y3oyQjlNR2FhQXd4c1o2dTZnV1pHZFFUazlOcm11Q3AxSUNMZ0x3aU4teUNlV2FyZnQyZXVNb3lMVWlDbm1SOFNxSWNxWjNydmd1NjJtVTFNZVZwVTJPVUN3RGU5NGdMdnl4ejU3MWp2WV8xcWs1QjQ1REk0c0dIZi1UM0VLbGlsb20wVDktSnhJQTVmSWpEbHpiUGkwVEFRcU4yOG15SlYt0gHWAUFVX3lxTFB3akVSQjgyZ19Wbm1qcXJyYi1SZVV4VHlvYmZ5Z0hTVzZ3TFdWTW5kRmppdnN0Q1lBZE16VkEtTFVqZzY5a1pCMFJkejBFRlJfYWtFM1lyS29xdHRnak5OWGRjdGdrc3JwMTBfWnI5cnFya2NvcC0tYkxhYnlfVHlpUWE1NEFLNmpoaTBhdHZFQ2V1TjFmd25Lc3VYWEZqYmIxdTM3LTdZUGRxVmlXTXdodjFCajI3TFUyeFltTVNFRTFkdUc1YzhRZE03S1RJdTJmcHQ0UGc?oc=5",
+   "date": "2026-12-15",
+   "snippet": "Monster $450 off ‘reliable’ KitchenAid &nbsp;&nbsp; News.com.au",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "for": "A",
+   "feed": "news-18",
+   "region": "AU",
+   "topic": "新聞：(Kmart OR \"Big W\" OR \"Target Australia\" OR \"JB Hi-Fi\" OR Myer) sale",
+   "title": "Aldi follows Kmart to sell retro buy dubbed ‘best $50 spent in 2026’ - Yahoo Lifestyle Australia",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMHM5X1gtWEU4Z3hKWWdHaDhRMndhalBScVYzeF9hbmtuRjk2bU9aZ2RkcWV4dzlTellTRzF6QWFvQkRCMlc3WlVwQURObEFvLXlfU3dZMEpuSmhRdkFEbEx2OVJjM1BVak1DQUhKSUU5ZDFnX2xfSVhTZW5vWTNSQ1Nmb04zSmRuNGZuclk1aTVsdENDSF9fR0luek8yeXNJc0M0T2JwZzYtb1Utc2cxMQ?oc=5",
+   "date": "2026-12-15",
+   "snippet": "Aldi follows Kmart to sell retro buy dubbed ‘best $50 spent in 2026’ &nbsp;&nbsp; Yahoo Lifestyle Australia",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "for": "A",
+   "feed": "news-19",
+   "region": "AU",
+   "topic": "新聞：(HOYTS OR \"Event Cinemas\" OR \"Village Cinemas\" OR museum) (cheap OR free OR deal) Australia",
+   "title": "Your free family-friendly events guide from December 15th to December 21st - Glam Adelaide",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSFpSM3BfOVlxcDlPOGUwcEFlNkVmVURtZ2RHa3QtLWRPdFBDWWowNjJVSWs4LTB1VzlCS3V0RHBWMXFMWnFtU20tVDl4U0h0WHRxR2p5WjNRNUQwS2RLMkNJTzA3UXF3VDFqSkgyQk15VE90TWktanNORG9iRGRCNjZLZUdRRlRhT2RGeUhDRWIyTUdsaEZQTFMxNXc1elpoN25DUzZR?oc=5",
+   "date": "2026-12-15",
+   "snippet": "Your free family-friendly events guide from December 15th to December 21st &nbsp;&nbsp; Glam Adelaide",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "for": "A",
+   "feed": "news-19",
+   "region": "AU",
+   "topic": "新聞：(HOYTS OR \"Event Cinemas\" OR \"Village Cinemas\" OR museum) (cheap OR free OR deal) Australia",
+   "title": "Mika Ninagawa at the Grand Palais: a vibrant exhibition by the Japanese artist – our photos - Sortir à Paris",
+   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNRk1oamJiQkROb0NLeWdHNUZpOGhYWnJYYXo3bTAtNlI1VkRFQVlLRXJfYmVBSVBKcmhlZkl6bXlKQWNkUjdvSWRsUUVMd2lOb0MtT2hlQmtObE9pVktjUTVaTXp1ak9WWFpCemJZVHM0ZHVWWjY0MGVUQTl2VTQwejdFMWpVclZ2THJ5dS1IQlJmbkJnOGVTTXhTbHVzVXl3WWlfUkE4TWpPR1QyN0pYZXpvRW9OU3hJYmo0M3ctRUhyeFlyQ09VMzlISnM4OFRGMzFkVG5XTXNDdnFjY0hrajdDOUhFeGVCa09OOVdsTm1PN0hsRTUtcUtSY1E3YjlhODd4dVlR?oc=5",
+   "date": "2026-12-15",
+   "snippet": "Mika Ninagawa at the Grand Palais: a vibrant exhibition by the Japanese artist – our photos &nbsp;&nbsp; Sortir à Paris",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "for": "A",
+   "feed": "ozb-freebies",
+   "region": "AU",
+   "topic": "免費",
+   "title": "[PC, Steam] Free - Umbra Lumen @ Steam",
+   "url": "https://www.ozbargain.com.au/node/988890",
+   "date": "2026-12-14",
+   "snippet": "Roguelike Deckbuilder meets puzzle gameplay. Collect tarot cards and mystic items as you face unpredictable events, meet memorable characters, and explore the beyond life. Each run is different, and …",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "for": "D",
+   "feed": "ozb-dining",
+   "region": "AU",
+   "topic": "餐飲與外送",
+   "title": "El Jannah: $10 off Order $25 Min Spend @ CommBank Yello",
+   "url": "https://www.ozbargain.com.au/node/988896",
+   "date": "2026-12-14",
+   "snippet": "Could be targeted needs to be confirmed Can be redeemed in store or online If you wanna redeem at the kiosks, create a barcode online with the coupon code and it scans",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "for": "B",
+   "feed": "news-2",
+   "region": "QLD",
+   "topic": "新聞：(\"Gold Coast\" OR \"Sunshine Coast\") (festival OR event OR \"things to do\")",
+   "title": "Construction begins on $50 million Coochin Creek Holiday Resort on the Sunshine Coast - Australasian Leisure Management Magazine",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOV1pMeDVxVzl6Qjh6TmZ6bHNpRjI2UUluMGhWZGZzMmNpSHFCbUhhRFVRRkNZTUlXVUpYaGdXbmgtSkJHMkVZZmtHcXJCVVVSeDVwemNDYWxWR3h4TFBTOHM5YVdabmR3TlpYQ0V2clp3d2JsRVV0U1VyWXUwWDVQcnB3UGhqWE1iXzR1TTF3NTJic3c3dk5UcEV3dV91Zzg2TE8yMWZtVkdPblgxNlNUd0xBd0huYW14NnBj?oc=5",
+   "date": "2026-12-14",
+   "snippet": "Construction begins on $50 million Coochin Creek Holiday Resort on the Sunshine Coast &nbsp;&nbsp; Australasian Leisure Management Magazine",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "for": "B",
+   "feed": "news-3",
+   "region": "QLD",
+   "topic": "新聞：(Cairns OR Townsville OR Toowoomba) (festival OR event)",
+   "title": "‘A lot to deal with’: Qantas changes jobs pathway for $150,000 pilot academy students - The Australian",
+   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQWi13TnN5T1VvN3ozdFFCQS1ENWFXZk9yMjZVWXRzZ1gxNkhaWjlOdDRFNzJiVWdFUXFDUWpHSkprZDdlalBObzQycGR0bE1JeUh5M3hQeVo1MWRFNGl3OGtRWlhyZ2huUTh2VjVqYVBRRVNTeUV2YTFEQmJwQTRjS1UyZWw1X29kTUtRUXdPSUNHajFMcnBCSnZmQ0hXaUJTblM4OHNPaHF3VmNUSTBIT2VoRlVqdmJwLVRqYkNXZ21BUmUtUFNOdGg4V2FqTXZtMXhJdXp4XzJHd0JNRV9RS0NQNHlMYVZXbFN1YlVOWUhUTEVlQUVZVXczNm4yU1pFcDU1SXNn?oc=5",
+   "date": "2026-12-14",
+   "snippet": "‘A lot to deal with’: Qantas changes jobs pathway for $150,000 pilot academy students &nbsp;&nbsp; The Australian",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "for": "C",
+   "feed": "news-4",
+   "region": "NSW",
+   "topic": "新聞：Sydney (\"free event\" OR festival OR \"things to do\")",
+   "title": "‘It feels like a trap’: Festival deaths won’t stop fears about pill-testing - SMH.com.au",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdHVDMExnbEUzbEQ2eDFxellhOWtnRXJ1N21GQWVyVTc0aWZVVlpFRU9ValZYVVFiVjBWVFE0UGZIWGpEMU15cUMzanhLWnpua2VxYVNDNzlfaEJacUZYTU5QYVhxenhJdmhxNUxjb3JDNjBYQ0FhblBZaTlHUDVvMmxNc1NUZXBSUkR2eDIxM1FraFlnY0xDZjZUNzFMdXR5cmMydFVqUUVOMmE3ekExS0xjV1JRSW0zV3k1UjRNdWFKQUxLRmdTWA?oc=5",
+   "date": "2026-12-14",
+   "snippet": "‘It feels like a trap’: Festival deaths won’t stop fears about pill-testing &nbsp;&nbsp; SMH.com.au",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "for": "C",
+   "feed": "news-4",
+   "region": "NSW",
+   "topic": "新聞：Sydney (\"free event\" OR festival OR \"things to do\")",
+   "title": "Festival pill testing ‘no silver bullet’ - News.com.au",
+   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNRnFrTnNyMTJZOVVrXzFuLUN6cDI5cWc1R3BlY0lvYU1oUVF2MVBvakEzVVBaSHBPZkNIN2pTRkdWNjlyak5JS2x3eExUdTBLV3pqUzQ0T3p2SjV2RndQSUNtdFB2WjBJYUNsRFRrMm1FWTNWeWRLUm5nMHdRUi1YVDlTZ1dTQjZhSlJ0aTFjWlJTa3lIcWZReXJtMWlfbTlqVDI3d0JsWTV0eTAwUlBMTDE3d3FCQ3dqdXFxVTF2aU9ZS0xxQkpTQnI2ak9FTlY3UXdYQ3oyaS1TZnRVNi02aU4tN2xOczJ6ZXRnVjVubEZ1cGZMNnVXVFZBX0pTM3lFUnFQNDFZTlRYLUI4SjBZ0gGUAkFVX3lxTE9haUEwNWp1andRVVZCaERoclUyYVA5LTBOUDM0QV9jVWZOdXcyOVpJT29ueUc5ei1pZEpCSFJ6OHpoaWR6SExBbFFER0Z2VmU5WjlHblJsRzZWcVRNQ3Awcjl3X2pEbWpDRl93X1lyeDlyWXR0NEEyTVQtdE1QblNBZjVPMHVnNWNPUHVWWUNhWEpVY1hxS0xNeDZqeWJ4dERaN1dRZnNob1NOaDRLOWVrTm5SYVFnNlVvdWR2bGVaSGhKVUl6WEtGLVV1WWlwTmhua0xVb0dpdzlFRUF0bmtCQkgtNjNFV2h5VlZlQTNGWnhFNGhZT1BGRWNLWFFMMXQ0MDd4TDk1VDRvSUF3WXNjSk1BbA?oc=5",
+   "date": "2026-12-14",
+   "snippet": "Festival pill testing ‘no silver bullet’ &nbsp;&nbsp; News.com.au",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "for": "C",
+   "feed": "news-4",
+   "region": "NSW",
+   "topic": "新聞：Sydney (\"free event\" OR festival OR \"things to do\")",
+   "title": "‘A horrible thing’: Minns wants action after festival deaths - NT News",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOUUdwY3RpbUZZcHRNbnU1X1ZiT3I5a3FiTExSd1F5UGRKRWozSkN3WG8tdGJTdFNGVU1FVVZXQ1M2M2NkUG13bnYtQUtEUWhDalRMdEM0Nm5PVGx3Qm4yRXZJekNVYUVseFJ3UDZ2RVdHOWc2eUFtU3hPa2JLOFVuSUhyZnNfZnBzaVB1NDJlQm1abVBuV1FaeVJsZTB3a1RtNmZielZYdldEWEYyel9SRTFtSTNyVk9fOWFiYUxaamVaX1hld09vTFJRUVF2dENjRGdzWkRnTWVORU5zNXZFZzEtQmZtTXo0Tzh3T0x3?oc=5",
+   "date": "2026-12-14",
+   "snippet": "‘A horrible thing’: Minns wants action after festival deaths &nbsp;&nbsp; NT News",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "for": "C",
+   "feed": "news-4",
+   "region": "NSW",
+   "topic": "新聞：Sydney (\"free event\" OR festival OR \"things to do\")",
+   "title": "‘A horrible thing’: Minns wants action after festival deaths - Herald Sun",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOeGtoeWhoSnptQ2RCaGh3ZDBHS0U5V0xmUkZsMy00YW9jOEducFY1cTcyUnFYaEpYMFByeDlVZzh5REZUV2ttWUEyX3R6LWNEMVVKdklEZHVzc3FqZWd4d3FxTjh4N0lPRFA4WVN4ckFGZkVGX3dzTnQ3bFdYOFNjZXMzbnRpWDR0MHhfOWRQa0lJWnBpLWJtc3VpNHk2MjlyWXFWYmZscGQzVzAzOWFydWxzcWFtcGkwRHV6TG9kdkdycVJrVGxFWGNMUWpWVVdMaHg3c05JczZuOU1SdjlrVXZvcGVkaFEtWE11MEM3WThrZw?oc=5",
+   "date": "2026-12-14",
+   "snippet": "‘A horrible thing’: Minns wants action after festival deaths &nbsp;&nbsp; Herald Sun",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "for": "C",
+   "feed": "news-4",
+   "region": "NSW",
+   "topic": "新聞：Sydney (\"free event\" OR festival OR \"things to do\")",
+   "title": "‘It feels like a trap’: Festival deaths won’t stop fears about pill-testing - The Age",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOaVkwREdmdnRxRmtFR3lNWEF0a0gycTh6eElFMW90dXFSdjZWbjlYVC1pMVBoM3owRXF1a1l1VDN0aVEzTHU0QjNjSFFKWEZSVDdlUDF1a0ZidEF3cmlvdmJlQ00wLWV6dXdFOXVaNndvTkdXaFVPb05wZ3N6Znk3TmZxRXVhUk5OVk1hRFZueGljU0VZbnlxMTZxN0JzMjM1NDR6VzFCTnlUbmNYZGhDcFZhbzRGdDNFa3dKUm56NFBObVdrajYtdXF6Tm0?oc=5",
+   "date": "2026-12-14",
+   "snippet": "‘It feels like a trap’: Festival deaths won’t stop fears about pill-testing &nbsp;&nbsp; The Age",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "for": "C",
+   "feed": "news-5",
+   "region": "VIC",
+   "topic": "新聞：Melbourne (\"free event\" OR festival OR \"things to do\")",
+   "title": "Review: 2026 Meredith Music Festival - Scenestr",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5hYndfQUpfUHhxaWg5X1NRbktXSzZPOGNvMVNNcG0xWjFKOGZXUlQ3TkxwMWJYdENqMGdDanplUkp3TU9FMGRIOE5iZWZMTFZYNzU0RG1UcUpadFRlQnhFTlV1UnRPelB1YXVaZDFlLVhFQjVHQ2NuT3dPdjRRekE?oc=5",
+   "date": "2026-12-14",
+   "snippet": "Review: 2026 Meredith Music Festival &nbsp;&nbsp; Scenestr",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "for": "C",
+   "feed": "news-5",
+   "region": "VIC",
+   "topic": "新聞：Melbourne (\"free event\" OR festival OR \"things to do\")",
+   "title": "Strip-searched festival goers 'triumph' against cops - Inner East Review",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVWVsQjNmWVpMYmJnN0dqdzJkZVpkZWh1ZFFjOUZFd0JZdEV4djdoQWZaeDZRMUMyYVlNYzREc04xZW1YRGhHdGlGNkU2Y0NDM2Q4amVhQnBHOXRlRWZiSHhPa2hXS0ZYWE1MOFo4cW1vWXh2RVFPc29JcVlZQkxZdGZvVUdOc2g2d0xHUlhNX0dxbDliLTV6RU43TVVaeWJJd1E?oc=5",
+   "date": "2026-12-14",
+   "snippet": "Strip-searched festival goers 'triumph' against cops &nbsp;&nbsp; Inner East Review",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "for": "C",
+   "feed": "news-5",
+   "region": "VIC",
+   "topic": "新聞：Melbourne (\"free event\" OR festival OR \"things to do\")",
+   "title": "List of events and things to do in Australia in the month of Dec 2026 - The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQZnNiUklBRXlIRnh6aVFuXzZsM3ZrMlFtQWtGU2RscnRVUHVKNlNzZUFJcXVkcExzT2lMdWRBQU9BUkFPdGZzaEF6SjNOSUtLdmkwZDNUQ29lSVNzcGk0a1UtRm8xbGlRVXhMWjQ0QzRhSlJDX19wUnJ5MWdPV1lkRlhmOXdIQjFHRG9ZWkw3QTlXSzJjdW8zWWpEUjVLa2xVaVRCOUZXd0plRVdJdUgzZzQwb2NrVUM4Rk1zT3YwVFZNckJzWnViYTZmemx0aURkbTVVYXA3Z3owbW9aSGxsOdIB5gFBVV95cUxOU08wMDN6bUtzSWpfNFBSQmVJVl95dC13Ry1YTjhsc1ktbGlCSnFzSnpETzAtMmJsdmlERUdsandnLU1ReE1MQUtxYXMzMUlUSHRoTVFOaGN3LWtRNVU5a3RRUGJWOE1ya0tkX2pKcGMyMnY2NzZwempHWDltdnh4X01zQWtwTEJURnc1UVU5d0dNckx4WlRoUEVJSFdIRjVfTUJhanNjUkNxTlR0UHVXQUs1UHhOWm05OXNlRHQ5bXlBX2VTYURTNVE2WFczNFo1RDlEQXhMODY4MTVwVGtCTEJZXzd0dw?oc=5",
+   "date": "2026-12-14",
+   "snippet": "List of events and things to do in Australia in the month of Dec 2026 &nbsp;&nbsp; The Times of India",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "for": "C",
+   "feed": "news-6",
+   "region": "WA",
+   "topic": "新聞：Perth WA (\"free event\" OR festival OR \"things to do\")",
+   "title": "Experimental Comedy Club Christmas Special: Perth Comedy on 15 December - ArtsHub",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVDlDSDczR2htWVFjTWFNUkg1b2ZWalk1QzFOZDJmazFDTGdUeHRodmpvbzJXTGFtSEtjbGxCbFhrdy01OHV3cDB2MjYxVEd3bkk3cVotTGZtRlVyQ016NUNVNnlLTkdBeXcwMU1DNjYtV3pLTkx2Njl0aHNSYk1CSkw3c0pPQ1g3SEtwdlJ1TlV4ZlNTLXA5R0Vac2RTNmNHMklKZ0RpVmZ2TDllM0FiWFBn?oc=5",
+   "date": "2026-12-14",
+   "snippet": "Experimental Comedy Club Christmas Special: Perth Comedy on 15 December &nbsp;&nbsp; ArtsHub",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "for": "C",
+   "feed": "news-10",
+   "region": "ACT",
+   "topic": "新聞：Canberra (festival OR event OR \"things to do\")",
+   "title": "Free Drop-in Docos at the NFSA - Region Canberra",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5mY0JCLThyMFhhZ0xRRFNVcE9Cb09zNExISzY2RW9seUJpUF9oQmhyWXdGTHNxZ1k2b3U0X2VGWUZsbm1mbWVsN25fMDZrY2dDNjVkREsyUXY0bFd2eDlkaVlvQjBLeWV5Q1pF?oc=5",
+   "date": "2026-12-14",
+   "snippet": "Free Drop-in Docos at the NFSA &nbsp;&nbsp; Region Canberra",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "for": "D",
+   "feed": "news-12",
+   "region": "AU",
+   "topic": "新聞：(Woolworths OR Coles OR ALDI OR IGA) (specials OR \"half price\" OR catalogue)",
+   "title": "Woolworths Puts a A$180 Million Price on a Week of Cyber Attacks - Security Affairs",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVDhhZHpGeVlscS00WWRIeWxjUTRCXzlNRF9rSTc1dG53R1RiX2JWdDJEYUc3WlN5UVBzRFlqRWY2d1BWRVdSN3ZCYjJuSXVyaWEyX3Fqb1NLYl9pemNNRU5ldl8zWm5PUGR4WUJWUE5adTJYRTk0N0RoLThhRnBCWTVDMkVGUk56M2llbktCLTBQLWZRZkFVeUYxN3cxYzZNY190TE9UcHhSd3o5OVpGbNIBtgFBVV95cUxNb19kenZMU1B2SS1fR21ua3c0YTRHcGpsV1hXZTVPbmZVMUhpZko4YnVHVi1COW5RVkNMaHFZQVlfTEdRc0Z6c0p4SlJZNFBqbU9RcU5SUmd1dTVlUFJoR3ljVXUzOGFFZ0FkYlRJVXlEZXZFRXdkOGhmbnZrQ1pLb21oYWRGRGZweDZOeDRBU0hfRWVqZ0t4X2tYb1gtNjNRc3V1ZGFFb0ZYd0c0cFdUbkU2NjZwdw?oc=5",
+   "date": "2026-12-14",
+   "snippet": "Woolworths Puts a A$180 Million Price on a Week of Cyber Attacks &nbsp;&nbsp; Security Affairs",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "for": "D",
+   "feed": "news-12",
+   "region": "AU",
+   "topic": "新聞：(Woolworths OR Coles OR ALDI OR IGA) (specials OR \"half price\" OR catalogue)",
+   "title": "Aldi is selling real salmon caviar for $9.99 starting Dec. 16 - Pirates and Princesses",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUGFZVmlXZHNlUlNET1Vwcy1zRHJwN1BwYkluUndNMFF4dm9yN1NBTTB0bTkwVURrSC1ELUNBMEdOV1BZZ3VpMEtEelpCQl9RZHItaTNMcl9HUDZ4YzRpRkZKTndPSUZ3UURrR01fSHlOQzExd2kwZ3E0WUN5XzlJUjBWdzhNT2c4T3g0ZFNUcWg5bVdocmF0YQ?oc=5",
+   "date": "2026-12-14",
+   "snippet": "Aldi is selling real salmon caviar for $9.99 starting Dec. 16 &nbsp;&nbsp; Pirates and Princesses",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "for": "D",
+   "feed": "news-13",
+   "region": "AU",
+   "topic": "新聞：(McDonald's OR \"Hungry Jack's\" OR KFC OR \"Guzman y Gomez\" OR Domino's) (deal OR free OR app) Australia",
+   "title": "KFC launches KWENCH-inspired press-on nails and pop-up nail bar via Special PR and Those That Do - Campaign Brief",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcG8wUE16WU0tUUxFcHhDMFpzQ09JdzZjU3pkdGZwdWJqTUprOXBzb0tPUFV0aU9uMWdqTWpMVFduS2QxWTMxX1R2YTBTNHRKMUlmS29MeDNlbzg2S0ZaZG9vd2dnRGR6OHByVWh6bVhScWFlRXhGMmM0VnFwMFdFUzZxX2RLa19WMmdrZk9BMm1hUDNWVG9hSWJNaXFYYWFYeEUxMmJXbkdWRzl4eWZpaFZ6M1lyTnV6WVhv?oc=5",
+   "date": "2026-12-14",
+   "snippet": "KFC launches KWENCH-inspired press-on nails and pop-up nail bar via Special PR and Those That Do &nbsp;&nbsp; Campaign Brief",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "for": "D",
+   "feed": "news-13",
+   "region": "AU",
+   "topic": "新聞：(McDonald's OR \"Hungry Jack's\" OR KFC OR \"Guzman y Gomez\" OR Domino's) (deal OR free OR app) Australia",
+   "title": "Sixers add rising fast-bowler Bryce Jackson on one-year deal - Sydney Sixers",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObzJfcUpJOVh4R1UySW81MHdiQnc1X0tCcFBkdWNuX2M5dHY1cmJuSzg5QkpDOTVDTUtJMWNLODhFR21ScTNVSHE3UXlFbE5NMjNlMDFDY2V4VlpQWklxaXdIWWg3MkpKT2s1cW5SOVVtZm5kRlNYWEVRS1F0Q2Q4Q3AtVkxkY0NSemNDTTFUMlJrTngzOU84YjBEd0gxemZyYkpZWUVpRUo?oc=5",
+   "date": "2026-12-14",
+   "snippet": "Sixers add rising fast-bowler Bryce Jackson on one-year deal &nbsp;&nbsp; Sydney Sixers",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "for": "D",
+   "feed": "news-14",
+   "region": "AU",
+   "topic": "新聞：(\"free coffee\" OR \"free food\" OR \"free meal\") Australia",
+   "title": "Popeyes, Shake Shack, and Denny’s Are Giving Away Free Food This Week—Here’s How to Claim - tandoorikitchen.com.au",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTk12YzNlNVhJX3J2Vzcxa1NwX0pIZlJaWjl4WWF0bFp2YUVuSlNLMVAtRENaYVZrY0ViWFZSNWp1REtiMFF3VWJGRi1BNE9kZnBNZ1NnSUFPeXV5ek5iZ1laOEdCcXRWNklOU2RaRW5LMXhXLUVBVmxNSFpZOEFTUG90MFYwVlFCOXpLdGJiNmViYjRw?oc=5",
+   "date": "2026-12-14",
+   "snippet": "Popeyes, Shake Shack, and Denny’s Are Giving Away Free Food This Week—Here’s How to Claim &nbsp;&nbsp; tandoorikitchen.com.au",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "for": "E",
+   "feed": "news-15",
+   "region": "AU",
+   "topic": "新聞：(Jetstar OR \"Virgin Australia\" OR Qantas OR Rex) (sale OR fares OR deal)",
+   "title": "Amazfit deals bring savings of up to 27% on some excellent watches - Gadgets & Wearables",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBqamg2Wjc4d0JZekgwWENKcjRsekRQcE1CcnM2UjNNTGZQSFRtNmZVMGtVUlhmMzBOOGtVeUVwdmFISUdtTVM2SVRZc3l2VGxROS1jejNvWHdfMkkxSGEtWEFuV0hiWWlOQnlnTEljOXpCWHdXejMxYzJR?oc=5",
+   "date": "2026-12-14",
+   "snippet": "Amazfit deals bring savings of up to 27% on some excellent watches &nbsp;&nbsp; Gadgets & Wearables",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "for": "E",
+   "feed": "news-15",
+   "region": "AU",
+   "topic": "新聞：(Jetstar OR \"Virgin Australia\" OR Qantas OR Rex) (sale OR fares OR deal)",
+   "title": "The best end-of-year smartwatch deals from Garmin, Apple, Amazfit and more - Gadgets & Wearables",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNUEl5SUo3TVhhajRSTWhQVmcwa2JuX2VTbnl0MDhhVUxXdENsLTFGYVZhVExWcFJ2dUZ1Z2ZmU2V0MHJpcXYzeFM0S0NaMy1yTHR3eXdRWExqN1VMbDJMN1Q2MVRPd2xDYXhyQl9XMnpyUHZhY1FUV3BNYm9FZDFYdkJmMA?oc=5",
+   "date": "2026-12-14",
+   "snippet": "The best end-of-year smartwatch deals from Garmin, Apple, Amazfit and more &nbsp;&nbsp; Gadgets & Wearables",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "for": "E",
+   "feed": "news-15",
+   "region": "AU",
+   "topic": "新聞：(Jetstar OR \"Virgin Australia\" OR Qantas OR Rex) (sale OR fares OR deal)",
+   "title": "Families push back on Harvard morgue deal - KPTV",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUVNRUGZ2TDFlaHhRN0xoYUVWMXpCY2hZcWUycUJtSjJfVU02c0tvUWd3VjJSTUE1VDhQYWVLY2hOY1dBN3owdUpULTVzSktuT2hDYUotMGgyZDEyanhfT0s5cUVSYngxaFFtTHdoc2xOelp6UHBjeTFhc0t6VVdhVHhDcw?oc=5",
+   "date": "2026-12-14",
+   "snippet": "Families push back on Harvard morgue deal &nbsp;&nbsp; KPTV",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "for": "E",
+   "feed": "news-15",
+   "region": "AU",
+   "topic": "新聞：(Jetstar OR \"Virgin Australia\" OR Qantas OR Rex) (sale OR fares OR deal)",
+   "title": "Reysuka Says $47.3M Sale of Nanotyrannus ‘Jodi’ is a Loss for Science - Where Is The Buzz",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE53VnNlemw1TzBqMlFwaGtiNjdDMGVTaGhmTkpMOFluWlVSRkltQl81Z3p3SS1xYWdKOEtfeHlzRWprUjN1bGRBOERUMA?oc=5",
+   "date": "2026-12-14",
+   "snippet": "Reysuka Says $47.3M Sale of Nanotyrannus ‘Jodi’ is a Loss for Science &nbsp;&nbsp; Where Is The Buzz",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "for": "E",
+   "feed": "news-17",
+   "region": "AU",
+   "topic": "新聞：Australia (\"national park\" OR tourism) (free OR deal OR discount)",
+   "title": "Indie Campers Lifted Its Offer for Tourism Holdings (NZX:THL) (ASX:THL) to NZ$3.30: Is a Bidding War Under Way? - Kalkine",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNM2ZLbGdQUzVraFdLTTBiZnkyNlV3S2NGME5tU2NHTDJKZk9NWTE2cW1VSnY1NGJfT3pzS1FpWlloNnJKV1JmcVZvRmU0MjN3eDZvdE8zTUNtRG5tNi05cC05U2dQY01FZUZMOGxncFJzTUc1SldNbW9fMGEtVnAzamd3NWpoMUJxSG1SZ0dzX1RvaGhiU1BIanc3RXM4Uk8yRldTN09JOVZyNFFKQXpLczVxSU9kTDFyNTlBeDYxMnFWMHZkcmZJVjlWRGZHdmtkQlE?oc=5",
+   "date": "2026-12-14",
+   "snippet": "Indie Campers Lifted Its Offer for Tourism Holdings (NZX:THL) (ASX:THL) to NZ$3.30: Is a Bidding War Under Way? &nbsp;&nbsp; Kalkine",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "for": "E",
+   "feed": "news-17",
+   "region": "AU",
+   "topic": "新聞：Australia (\"national park\" OR tourism) (free OR deal OR discount)",
+   "title": "Tourism Holdings grants Indie Campers NZ$730.9M exclusivity - grafa.com",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObl90NXhUZ0FXa1ZBWHh0UXRFQ3VYV0x1RVJ1dGl3cVJVcllMcEFXQVVHZ1RVNXZNVjF6aXZxZFRsM2tUWWV3VlJEelExSml0bVB4XzFnTzZVNW1ldUtfZjFJZkFscHI2eHROWFhvNzNxWEJXT2VFUHpZdGd3MWlTSzFFODg3ZklJUmlRcVRCbHYwV0FibHFaUUJpYw?oc=5",
+   "date": "2026-12-14",
+   "snippet": "Tourism Holdings grants Indie Campers NZ$730.9M exclusivity &nbsp;&nbsp; grafa.com",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "for": "E",
+   "feed": "news-17",
+   "region": "AU",
+   "topic": "新聞：Australia (\"national park\" OR tourism) (free OR deal OR discount)",
+   "title": "Tourism Holdings Limited Signs Exclusivity Deal with Indie Campers - Kalkine Media",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOV2wxVDk1b1RaTGhuUFZHMGtMTU9UdjZkeGFPNU5MZ1pwX0tTcjNVX3M5N0sxWnVYb3hlZ3RUUTVHV241eHgzbzBGRndHbGJET24taVVtTXZTcE52eGo0Y3FEQnNmaUMzbTZtUklsSVNNSW9BU2lwcUlzT2xfSmh6Mk9jWmJYeVFqTGQ0THl5MXhjSll5Q1NtT25HMm1RcFJBOTBHd19FMTJnNTM5emkxMGFIdw?oc=5",
+   "date": "2026-12-14",
+   "snippet": "Tourism Holdings Limited Signs Exclusivity Deal with Indie Campers &nbsp;&nbsp; Kalkine Media",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "for": "E",
+   "feed": "news-17",
+   "region": "AU",
+   "topic": "新聞：Australia (\"national park\" OR tourism) (free OR deal OR discount)",
+   "title": "Turkish Airlines Offers 30% Off Award Flights to More Than 100 Destinations - Rus Tourism News",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRFpYWV80bVpXc2hTdFdwd05fd3FPVFN2aFdfbW9TVDE0TWhQN2EtbUJSVURzMENuLU1BcXNISi1PNzVKTkRUS3VudklBbnljQmNBeS1CVnRNZF9saldjenJJMXB6WFMxeVRmTEQ0LUNsYnNNcDlEa3Jnb3ZFcjktWmRhZ2VKX2lnMDRfMHVMU0xzeGtwUGZ4dHJuNm1OZTZDY0ZqZmNiOFNYeEdXZXdIejI0cmNHS0w4?oc=5",
+   "date": "2026-12-14",
+   "snippet": "Turkish Airlines Offers 30% Off Award Flights to More Than 100 Destinations &nbsp;&nbsp; Rus Tourism News",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "for": "A",
+   "feed": "news-20",
+   "region": "AU",
+   "topic": "新聞：(DFO OR \"Harbour Town\" OR \"brand outlet\" OR Uniqlo OR \"Cotton On\" OR Kathmandu OR Bonds OR \"H&M\") (sale OR outlet OR \"off\" OR members)",
+   "title": "Kathmandu Metropolitan City to provide free health insurance to traditional music Gurus and their families - OnlineKhabar English News",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNeGdxWWRwZmxSMmRaNnNBVXQ0cjdXUmk3Z3lEMUZ6NHYxMk1VaHp5cHJ5ZDFNS2xnVEItRWVobVRhN1o1V3ltOU1NRnhtX2hHYVFtLXFQdWliMHJnUlFuZ002RTFhcXQtVFNlOGxnaTI5WlpJd0d4RkxiVkhINXVYVTZiOUJsSHgtam1reUtkX0pUVl83dHo3cTNZVW5aZ2RiRHFURGV4b3FGMVpZQk1MNkxhMmNkUUFzQzB1UG9LRWFZRHRmZjl6NWVUb3Nldlg4dWN3el9rc3FjZnhz?oc=5",
+   "date": "2026-12-14",
+   "snippet": "Kathmandu Metropolitan City to provide free health insurance to traditional music Gurus and their families &nbsp;&nbsp; OnlineKhabar English News",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "for": "B",
+   "feed": "news-1",
+   "region": "QLD",
+   "topic": "新聞：Brisbane (\"free event\" OR festival OR \"things to do\")",
+   "title": "Good Things Festival Puts Its First 2027 Tickets Up For Grabs - Blunt Magazine",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE93aVlTX19IZ2EtMkpoM29WSF91RmZkZ3BpNEFUOVhvcEdIRXhPSG5oZldOM09KeDc1VDJzUTZKSXdKN3hXRFRsZTVRX2ctV1Q4dFhnY2xOeDBjVEJlR3ZtYm40V3c4VzRrMU1NbFljR0g1RS1NUzdnOEs0QQ?oc=5",
+   "date": "2026-12-13",
+   "snippet": "Good Things Festival Puts Its First 2027 Tickets Up For Grabs &nbsp;&nbsp; Blunt Magazine",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "for": "C",
+   "feed": "news-4",
+   "region": "NSW",
+   "topic": "新聞：Sydney (\"free event\" OR festival OR \"things to do\")",
+   "title": "Two men die after Sydney music festival - www.mojkraj.hr",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB2SDVpLS1PWmxxV2p1d1VaOUxLZURwY2I1ZmtyYmxYSW5XU2JvWEhYbFpuOFJUcWlTODdWT0YxSUZlbmh0VTNxd0N5MnRCdHpfVlh6aUFfRVFmM1VPcEU5V29VcWJPOWZ3UnpCbE95RmpLVmZ2NEMtdWE0TQ?oc=5",
+   "date": "2026-12-13",
+   "snippet": "Two men die after Sydney music festival &nbsp;&nbsp; www.mojkraj.hr",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "for": "C",
+   "feed": "news-4",
+   "region": "NSW",
+   "topic": "新聞：Sydney (\"free event\" OR festival OR \"things to do\")",
+   "title": "Australia: Two dead, three critical after Sydney music festival - Yahoo News UK",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9FNlhJODEwQ09ZcVBlZUhWVXBKa1I4U0RwVmdKOHBXaldZUlJ2eGpfRDlpeTR1WFBLMVFoQ09DVFJIYW5CcXlaU0laRlc5X0k2eWJTd1lIaElxeVMtWlpabGRqS0hKR1NmRjYzOTNVSWpQVXh2TzA5QS1nbm5SWHM?oc=5",
+   "date": "2026-12-13",
+   "snippet": "Australia: Two dead, three critical after Sydney music festival &nbsp;&nbsp; Yahoo News UK",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "for": "C",
+   "feed": "news-5",
+   "region": "VIC",
+   "topic": "新聞：Melbourne (\"free event\" OR festival OR \"things to do\")",
+   "title": "Melbourne singer Stella Donnelly to perform live as festival begins on January 14 - Bhaskar English",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQRjFKLXNWLWt1YVhLc0daNUEtdG96OW41S3hNU0FIUkVOV2Q1Q1prNWRnX0k0SEFBQmF2VU14cnJTa3JCRE9xRTFDcEpHQTBOOFp2RlNsMTVhQ1JaRjd0NGxsWmt4WDlzdXJRVFBSeHNEb2tJTzd2LXJDYkk0Y3BIUEM1S0doUE9oVHo0Sm5TTnB0b28wUTFOWTZKV2lsZkVJeDBJeF85WjN6QTRHTnF5RmRmaG02LWZMcmRXWE1OWmFVcXN3d3dEcjJ3WFpGY1U?oc=5",
+   "date": "2026-12-13",
+   "snippet": "Melbourne singer Stella Donnelly to perform live as festival begins on January 14 &nbsp;&nbsp; Bhaskar English",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
   {
    "for": "C",
    "feed": "ef-perth",
@@ -26,7 +1179,7 @@
    "date": "2026-12-18",
    "snippet": "Perth Folk and Roots Club is back in central Perth with a special Xmas Tatts Folk and Roots show at the Perth Bowling and Recreation Club on Thursday 17th December 2026 with the support from City of Perth through a Local",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   },
   {
    "for": "A",
@@ -90,15 +1243,15 @@
   },
   {
    "for": "A",
-   "feed": "ozb-deals",
+   "feed": "ozb-freebies",
    "region": "AU",
-   "topic": "全澳優惠",
+   "topic": "免費",
    "title": "250 Free Welcome Credits for New Users @ WorkBuddy International",
    "url": "https://www.ozbargain.com.au/node/988858",
    "date": "2026-12-14",
    "snippet": "New WorkBuddy International users can get 250 welcome credits when they sign up. Select Sign Up Now at the top of the pricing page. The WorkBuddy Personal Free plan is $0/month, and the credits can …",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   },
   {
    "for": "A",
@@ -125,28 +1278,28 @@
    "last_seen": "2026-12-14"
   },
   {
-   "for": "A",
-   "feed": "ozb-deals",
+   "for": "D",
+   "feed": "ozb-groceries",
    "region": "AU",
-   "topic": "全澳優惠",
-   "title": "Woolworths Online: Get $10 Cash Back When You Spend $50 or More @ Up Bank (Activation Required)",
+   "topic": "超市",
+   "title": "Woolworths Online: Get $10 Cashback When You Spend $50 or More @ Up Bank (Activation Required)",
    "url": "https://www.ozbargain.com.au/node/988853",
    "date": "2026-12-14",
    "snippet": "A deal for (one day) when Woolworths Online is available again… Spend $50 or more in a single transaction. Limited to 1 cashback transaction(s). Offer is valid for online purchases only (oh, …",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   },
   {
    "for": "A",
-   "feed": "ozb-deals",
+   "feed": "ozb-freebies",
    "region": "AU",
-   "topic": "全澳優惠",
-   "title": "Popvpn Premium: 6-Month Subscription (5 Devices, 60+ Countries, No Card) Free w/ Code FREE6M",
+   "topic": "免費",
+   "title": "Free PopVPN Premium 6-Month Subscription (5 Devices, 60+ Countries, No Card Info Required) @ PopVPN",
    "url": "https://www.ozbargain.com.au/node/988852",
    "date": "2026-12-14",
    "snippet": "PopVPN is offering a 6-month (180-day) Premium subscription for $0 with promo code FREE6M — no credit card required and no auto-renewal. What's Included: • 2,400+ servers across 60+ …",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   },
   {
    "for": "A",
@@ -410,19 +1563,19 @@
    "date": "2026-12-14",
    "snippet": "Killing Heidi, Eddy Current and Fat Dog take the honours at a red-hot Meredith Music Festival &nbsp;&nbsp; Brisbane Times",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   },
   {
    "for": "C",
-   "feed": "news-5",
-   "region": "VIC",
-   "topic": "新聞：Melbourne (\"free event\" OR festival OR \"things to do\")",
+   "feed": "news-4",
+   "region": "NSW",
+   "topic": "新聞：Sydney (\"free event\" OR festival OR \"things to do\")",
    "title": "Killing Heidi, Eddy Current and Fat Dog take the honours at a red-hot Meredith Music Festival - SMH.com.au",
    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQRUN6dGpiNG1GcEh1c0Nib3B5a3pkMmt2UFVnRUdIRjlYekdKM2Y2QktabTk1X3M0ZE41NmpDa3dHejlQeV9pb0VneUo2Z2cwcG9xVHJWRXZyd0cwdEo2Rk5zWU14NjdQLW1OckE0ekd6MjNSQmMtSUUwYk1td3NrUDZicHM1V2N2QmJuNUN1eEJnakwzWm9DbDE5cTFZYWNfZkdhM3A4cUJBU3NVZ180MjY5LXM1blBHVGJnWlRWVDhmWHY0WGxtNjhLVXl6djF4Q1ZfSmJIN05hUXFOLWk3N0JOMFM?oc=5",
    "date": "2026-12-14",
    "snippet": "Killing Heidi, Eddy Current and Fat Dog take the honours at a red-hot Meredith Music Festival &nbsp;&nbsp; SMH.com.au",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   },
   {
    "for": "B",
@@ -434,7 +1587,7 @@
    "date": "2026-12-14",
    "snippet": "Two dead and three hospitalised following suspected drug overdoses at Sydney’s EPIK music festival &nbsp;&nbsp; Australasian Leisure Management Magazine",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   },
   {
    "for": "B",
@@ -446,7 +1599,7 @@
    "date": "2026-12-14",
    "snippet": "Ruthless moment festival crowd turned on ‘crybaby’ rapper &nbsp;&nbsp; The Courier Mail",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   },
   {
    "for": "B",
@@ -458,7 +1611,7 @@
    "date": "2026-12-14",
    "snippet": "Discover: Summer Nights at the Taranaki Festival of Lights &nbsp;&nbsp; Gold Coast Magazine",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   },
   {
    "for": "B",
@@ -470,7 +1623,7 @@
    "date": "2026-12-14",
    "snippet": "Main event: Surprise appearances at hottest ticket in town &nbsp;&nbsp; The Courier Mail",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   },
   {
    "for": "B",
@@ -482,7 +1635,7 @@
    "date": "2026-12-14",
    "snippet": "Special cakes decorated &nbsp;&nbsp; Cairns Local News",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   },
   {
    "for": "B",
@@ -494,7 +1647,7 @@
    "date": "2026-12-14",
    "snippet": "Super Early Bird Tickets For Cairns Crocodiles 2027 End 31 December &nbsp;&nbsp; B&T",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   },
   {
    "for": "C",
@@ -506,7 +1659,7 @@
    "date": "2026-12-14",
    "snippet": "Two People Died, Three In Critical Condition Following Epik Music Festival &nbsp;&nbsp; theMusic",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   },
   {
    "for": "C",
@@ -518,7 +1671,7 @@
    "date": "2026-12-14",
    "snippet": "FIRST LOOK: BIRRARANGGA FILM FESTIVAL 2027 - CELEBRATING GLOBAL FIRST NATIONS CULTURE AND OUR SHARED STORIES &nbsp;&nbsp; FilmInk",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   },
   {
    "for": "C",
@@ -530,7 +1683,7 @@
    "date": "2026-12-14",
    "snippet": "Adelaide Festival & Sidney Myer Fund Commissions &nbsp;&nbsp; The Note",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   },
   {
    "for": "C",
@@ -542,7 +1695,7 @@
    "date": "2026-12-14",
    "snippet": "Two men died after attending dance music festival &nbsp;&nbsp; The Examiner",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   },
   {
    "for": "C",
@@ -554,7 +1707,7 @@
    "date": "2026-12-14",
    "snippet": "The Mercury rejected this piece critiquing the $1.5b Macquarie Point stadium. As its columnist for 24 years, it was the final straw &nbsp;&nbsp; Crikey",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   },
   {
    "for": "C",
@@ -578,7 +1731,7 @@
    "date": "2026-12-14",
    "snippet": "The Canberra car-lover’s events guide &nbsp;&nbsp; ACT Government",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   },
   {
    "for": "C",
@@ -590,7 +1743,7 @@
    "date": "2026-12-14",
    "snippet": "Two men died after attending dance music festival &nbsp;&nbsp; The Canberra Times",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   },
   {
    "for": "D",
@@ -602,7 +1755,7 @@
    "date": "2026-12-14",
    "snippet": "Australian court approves A$28.8M KFC rest-breaks class action deal &nbsp;&nbsp; MLQ.ai",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   },
   {
    "for": "D",
@@ -614,7 +1767,7 @@
    "date": "2026-12-14",
    "snippet": "KFC and Special PR open nail bar to launch KWENCH &nbsp;&nbsp; Mediaweek",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   },
   {
    "for": "D",
@@ -638,7 +1791,7 @@
    "date": "2026-12-14",
    "snippet": "No rest for the wicked wings: Court approves $28m KFC rest-breaks class action settlement &nbsp;&nbsp; HR Leader",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   },
   {
    "for": "D",
@@ -650,7 +1803,7 @@
    "date": "2026-12-14",
    "snippet": "Social Media Wrap: Boost Juice launches a Glow Latte range; KFC opens 3-day KWENCH pop-up; YOMG opens in Southbank &nbsp;&nbsp; QSR Media Australia",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   },
   {
    "for": "E",
@@ -662,7 +1815,7 @@
    "date": "2026-12-14",
    "snippet": "Qantas Queensland sale: 400,000 seats from $109 one-way, 72 hours only &nbsp;&nbsp; Karryon",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   },
   {
    "for": "E",
@@ -674,7 +1827,7 @@
    "date": "2026-12-14",
    "snippet": "T-Rex Brushed Neon (2026) by Richard Orlinski - For Sale &nbsp;&nbsp; Artsy",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   },
   {
    "for": "E",
@@ -698,7 +1851,7 @@
    "date": "2026-12-14",
    "snippet": "Woolworths, Big W online closures cost $180m in sales &nbsp;&nbsp; Ragtrader.com.au",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   },
   {
    "for": "A",
@@ -710,7 +1863,7 @@
    "date": "2026-12-14",
    "snippet": "Newcastle Museum to open interactive light exhibition Illuminate alongside two free summer shows &nbsp;&nbsp; newy.com.au",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   },
   {
    "for": "A",
@@ -762,15 +1915,15 @@
   },
   {
    "for": "A",
-   "feed": "ozb-deals",
+   "feed": "ozb-freebies",
    "region": "AU",
-   "topic": "全澳優惠",
-   "title": "[NSW] 10 Free \"Wings for a Year, 50 Merch Packs, then 200 Free 6 Piece Wings from 11am Tuesday (15/12) @ Wing Stop (Top Ryde)",
+   "topic": "免費",
+   "title": "[NSW] 10 Free Wings for a Year, 50 Merch Packs, then 200 Free 6-Piece Wings from 11am Tuesday (15/12) @ Wingstop (Top Ryde)",
    "url": "https://www.ozbargain.com.au/node/988880",
    "date": "2026-12-14",
    "snippet": "To celebrate the grand opening, Wingstop is turning up the heat with an epic line-up of launch day giveaways: First 10 duos: Free wings for a year* for you and your bestie. First 50: …",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   },
   {
    "for": "A",
@@ -785,16 +1938,16 @@
    "last_seen": "2026-12-14"
   },
   {
-   "for": "A",
-   "feed": "ozb-deals",
+   "for": "D",
+   "feed": "ozb-groceries",
    "region": "AU",
-   "topic": "全澳優惠",
-   "title": "½ Price: Cobram Estate Ultra-Premium Olive Oil 500mL $15.00 at Coles + 82 More",
+   "topic": "超市",
+   "title": "½ Price: Cobram Estate Ultra-Premium Olive Oil 500mL $15 + 82 More @ Coles",
    "url": "https://www.ozbargain.com.au/node/988877",
    "date": "2026-12-14",
    "snippet": "Woolworths is still down so no catalogue that's available yet, I'll update this if it becomes available later. Catalogue Half-Price Report - 2026-12-16 Valid from Wed 16 December to Thu …",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   },
   {
    "for": "A",
@@ -861,24 +2014,24 @@
    "feed": "news-1",
    "region": "QLD",
    "topic": "新聞：Brisbane (\"free event\" OR festival OR \"things to do\")",
-   "title": "‘It feels like a trap’: Festival deaths won’t stop fears about pill testing - Brisbane Times",
+   "title": "‘It feels like a trap’: Festival deaths won’t stop fears about pill-testing - Brisbane Times",
    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPTUZMWGxaeTRYdWFQQmVjZWNhYUFNTzUwS3h4WVJRdVFOTk9GVGUxbDZjXzhobG9aSnNQMDJvVnlVYUtqWjZRUmhWOWZYdXF3UnlzYUl5eVQ5VXBiYlpWb0d1N2U2Vkp5OWJsa0JIZ0E5TWJMYU92ZXZZX3MzVDhpckJZZTlicGpiazcxbmZlUVFYZVdUR0IzRU1WZ3ZfTEg1S2JPNHJQV0dYejdwOUQxamJ3dzAtbkFDVmdIT1gyZEtHamkyWFR0bjNrZElGZkpEWGI0VWxB?oc=5",
    "date": "2026-12-14",
-   "snippet": "‘It feels like a trap’: Festival deaths won’t stop fears about pill testing &nbsp;&nbsp; Brisbane Times",
+   "snippet": "‘It feels like a trap’: Festival deaths won’t stop fears about pill-testing &nbsp;&nbsp; Brisbane Times",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   },
   {
    "for": "C",
    "feed": "news-4",
    "region": "NSW",
    "topic": "新聞：Sydney (\"free event\" OR festival OR \"things to do\")",
-   "title": "Mother of teen who died in drug overdose 'devastated' over festival fatalities - ABC News & Headlines – Australian Broadcasting Corporation",
+   "title": "Mother of teen who died of drug overdose 'devastated' over festival fatalities - ABC News & Headlines – Australian Broadcasting Corporation",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRG5jSDduVmtsZEx0RUx6MWYycUJsUG9Keml4aHBreTVQaE5SWXNxMG5MeXVuQndYNWxfSGR1TG5SSXhmRHlkcmpIeXphRTdfTWdPSGFNRlhjVFNpRGxBc1VQRS1wdzlUay1hMmFKNl9zT1RrN0pzem5JUTRDWnRzY3FUc2FjbW9Yc1dndUJuQzVKdTVNa3ppRlFhRjJxeE5tekVTQjlfaFA?oc=5",
    "date": "2026-12-14",
-   "snippet": "Mother of teen who died in drug overdose 'devastated' over festival fatalities &nbsp;&nbsp; ABC News & Headlines – Australian Broadcasting Corporation",
+   "snippet": "Mother of teen who died of drug overdose 'devastated' over festival fatalities &nbsp;&nbsp; ABC News & Headlines – Australian Broadcasting Corporation",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   },
   {
    "for": "C",
@@ -890,7 +2043,7 @@
    "date": "2026-12-14",
    "snippet": "The Inaugural Ballarat Arts Festival Launches This March With a Three-Day Celebration of Arts & Culture &nbsp;&nbsp; Theatre Matters",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   },
   {
    "for": "C",
@@ -902,7 +2055,7 @@
    "date": "2026-12-14",
    "snippet": "Strip-searched festival goers 'triumph' against cops &nbsp;&nbsp; The Canberra Times",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   },
   {
    "for": "C",
@@ -926,7 +2079,7 @@
    "date": "2026-12-14",
    "snippet": "Cricket's fiercest rivalry has exploded with Aussies in the middle. Marsh's $7m bombshell is just the start &nbsp;&nbsp; Fox Sports",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   },
   {
    "for": "E",
@@ -938,7 +2091,7 @@
    "date": "2026-12-14",
    "snippet": "The kindness of strangers: The train inspectors were approaching but a fellow passenger slipped me her ticket &nbsp;&nbsp; The Guardian",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   },
   {
    "for": "A",
@@ -950,7 +2103,7 @@
    "date": "2026-12-13",
    "snippet": "Long-time lurker and first-time poster here, so please go easy on me! I was genuinely surprised nobody had posted this yet, especially since the 1.0 launch just went live. Need to refresh the search …",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   },
   {
    "for": "A",
@@ -962,7 +2115,7 @@
    "date": "2026-12-13",
    "snippet": "A top-down tank shooter on iPhone and iPad, with online co-op. For the launch, the full version is free for one week, until 20 December 2026. THE GAME One thumb to drive, one thumb to aim: you lead …",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   },
   {
    "for": "B",
@@ -1010,7 +2163,7 @@
    "date": "2026-12-13",
    "snippet": "2 dead, 3 in hospital from suspected drug overdoses following Sydney music festival &nbsp;&nbsp; US Muslims",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   },
   {
    "for": "C",
@@ -1021,18 +2174,6 @@
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUU40dzktX1VVR2JCbUhOa3Q5VUM3Nkc4cVdnd2x6YjMxbGowUTNPbUdpQkViRHpWRm13UFVERlJ0VWt0VWx6MUdpcUpNT2xNYUNKR1B0NTFkZVpDS2tTYnVTbHB0VXcyODFheEZJek1VaGtCYTZ2a0w4TWszQzIwVFFJclRaVXVZdDVHdkE5ZjhtMFZDby1hdUV4TC1oOHBpMmI0?oc=5",
    "date": "2026-12-13",
    "snippet": "Two dead, three people critical after music festival &nbsp;&nbsp; Inner East Review",
-   "first_seen": "2026-12-14",
-   "last_seen": "2026-12-14"
-  },
-  {
-   "for": "C",
-   "feed": "news-6",
-   "region": "WA",
-   "topic": "新聞：Perth WA (\"free event\" OR festival OR \"things to do\")",
-   "title": "Perth Festival announce big disco opening night with Todd Terje - OUTinPerth",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQeWZjamgzUV80S1VmeGt1U0hEM21ZbGtTaHJxZlMtS3ZiMG5iYUduYUdkVHZPOHdfcHkxMGVhbk53aWtpSElHVERsREIzVUFJb2J0bE9kNWJTb1RjQUJDdG5PSzhxbUg2WHVEbXlyby1VeTFaSGJPTGotQ284N1JickpVeU5wNVJkWGhUOGt0bkVEZHY4d3c?oc=5",
-   "date": "2026-12-13",
-   "snippet": "Perth Festival announce big disco opening night with Todd Terje &nbsp;&nbsp; OUTinPerth",
    "first_seen": "2026-12-14",
    "last_seen": "2026-12-14"
   },
@@ -1058,7 +2199,7 @@
    "date": "2026-12-13",
    "snippet": "Sydney Museum Preserves Bondi Tributes in Memorial Exhibition &nbsp;&nbsp; cwibc.co.id",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   },
   {
    "for": "B",
@@ -1070,7 +2211,7 @@
    "date": "2026-12-13",
    "snippet": "Tszyu vs Lara ultimate guide: Every fight on stacked Gold Coast card and when main event will start &nbsp;&nbsp; Fox Sports",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   },
   {
    "for": "C",
@@ -1142,7 +2283,19 @@
    "date": "2026-12-19",
    "snippet": "Get tangled up in the magic this Christmas as Zealous Productions presents Rapunzel, a traditional Christmas pantomime, at the Regal Theatre in Subiaco. Expect laugh-out-loud comedy, spectacular costumes, catchy songs ..",
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
+  },
+  {
+   "for": "C",
+   "feed": "news-4",
+   "region": "NSW",
+   "topic": "新聞：Sydney (\"free event\" OR festival OR \"things to do\")",
+   "title": "Two dead, three critical after 'episodes' at Sydney music festival - 1News",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQXzhrMmhSTlFqY25RamRvZmFLQ1MwU016RjlCTnhBcVN1SHR5eXY4RHNnMzNrMEZiWmpPRHcxMEw3TW8zZUtPUDg0bWdlZi1ncFlYM012SERoeDJ0cXdENS1SMUQwaGVXZjQ5elZlQS1JZmpicjV6Z2dmTHAtNXBqTlA0MVg1Tm5rYzVaaWx1WnQtdHRqVU5yeWNqekhtNVp6?oc=5",
+   "date": "2026-12-15",
+   "snippet": "Two dead, three critical after 'episodes' at Sydney music festival &nbsp;&nbsp; 1News",
+   "first_seen": "2026-12-13",
+   "last_seen": "2026-12-15"
   },
   {
    "for": "E",
@@ -1154,7 +2307,7 @@
    "date": "2026-12-14",
    "snippet": "‘Your whole body, finished pain-free while you sleep’: inside Bali’s anaesthesia tattoo tourism boom &nbsp;&nbsp; The Guardian",
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   },
   {
    "for": "C",
@@ -1166,7 +2319,7 @@
    "date": "2026-12-14",
    "snippet": "Two Dead After Sydney Olympic Park Music Festival &nbsp;&nbsp; Oz Arab Media",
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   },
   {
    "for": "C",
@@ -1178,7 +2331,7 @@
    "date": "2026-12-14",
    "snippet": "Two dead, three critical after Sydney Olympic Park music festival &nbsp;&nbsp; Daily Voice Of Asia",
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   },
   {
    "for": "C",
@@ -1190,7 +2343,19 @@
    "date": "2026-12-14",
    "snippet": "2 young people died after a music festival in Sydney! 3 people are fighting for their lives &nbsp;&nbsp; Haberler.com",
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
+  },
+  {
+   "for": "E",
+   "feed": "news-15",
+   "region": "AU",
+   "topic": "新聞：(Jetstar OR \"Virgin Australia\" OR Qantas OR Rex) (sale OR fares OR deal)",
+   "title": "Qantas launches major regional sale with one million discount seats - The Times Australia",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPeDdDOUJ2TVpuZ1A0a3hDUERNRjg3OFBsajZzZkZ4ZDJFNEpuRmd2SWJvOWNIbVJsZll0NVIyUVo5amRnajB1aC02YlJnZVA4MWJNV0lNaWs1TGZPZjM4b0p2NjMxLURldC1TOVRITXc4d0RMXzYzd0Y2VlRraEptLWZOMThrODhsd2RMVkVJYmdIZ1NHdDJhUVpkM0o2N3N6aEVWTWZDTQ?oc=5",
+   "date": "2026-12-14",
+   "snippet": "Qantas launches major regional sale with one million discount seats &nbsp;&nbsp; The Times Australia",
+   "first_seen": "2026-12-13",
+   "last_seen": "2026-12-15"
   },
   {
    "for": "A",
@@ -1310,7 +2475,7 @@
    "date": "2026-12-13",
    "snippet": "Two dead, three in critical condition after drug overdoses at Sydney music festival &nbsp;&nbsp; The Age",
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   },
   {
    "for": "C",
@@ -1322,7 +2487,7 @@
    "date": "2026-12-13",
    "snippet": "Two dead, three fighting for life after suspected drug overdoses at Sydney music festival &nbsp;&nbsp; Nine.com.au",
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   },
   {
    "for": "C",
@@ -1490,7 +2655,7 @@
    "date": "2026-12-13",
    "snippet": "Stan Smith Shoes An authentic version of the iconic 1972 tennis classic. Most sizes available except US13 which I of course happen to be.",
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   },
   {
    "for": "A",
@@ -1754,19 +2919,7 @@
    "date": "2026-12-13",
    "snippet": "Two dead and three fighting for life after attending Sydney music festival &nbsp;&nbsp; 7NEWS",
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-14"
-  },
-  {
-   "for": "C",
-   "feed": "news-4",
-   "region": "NSW",
-   "topic": "新聞：Sydney (\"free event\" OR festival OR \"things to do\")",
-   "title": "Two dead, three critical after 'episodes' at Sydney music festival - 1News",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQXzhrMmhSTlFqY25RamRvZmFLQ1MwU016RjlCTnhBcVN1SHR5eXY4RHNnMzNrMEZiWmpPRHcxMEw3TW8zZUtPUDg0bWdlZi1ncFlYM012SERoeDJ0cXdENS1SMUQwaGVXZjQ5elZlQS1JZmpicjV6Z2dmTHAtNXBqTlA0MVg1Tm5rYzVaaWx1WnQtdHRqVU5yeWNqekhtNVp6?oc=5",
-   "date": "2026-12-13",
-   "snippet": "Two dead, three critical after 'episodes' at Sydney music festival &nbsp;&nbsp; 1News",
-   "first_seen": "2026-12-13",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   },
   {
    "for": "C",
@@ -1790,7 +2943,7 @@
    "date": "2026-12-13",
    "snippet": "Two People Dead, Three in Critical Condition After Sydney Music Festival &nbsp;&nbsp; Rolling Stone Australia",
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   },
   {
    "for": "C",
@@ -1826,7 +2979,7 @@
    "date": "2026-12-13",
    "snippet": "Australia: Two dead, three critical after Sydney music festival &nbsp;&nbsp; DW.com",
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   },
   {
    "for": "C",
@@ -1838,7 +2991,7 @@
    "date": "2026-12-13",
    "snippet": "Two dead, three people critical at Sydney music festival &nbsp;&nbsp; Inquirer.net",
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   },
   {
    "for": "C",
@@ -1862,7 +3015,7 @@
    "date": "2026-12-13",
    "snippet": "Two dead, three critical after Sydney music festival &nbsp;&nbsp; The Nightly",
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   },
   {
    "for": "C",
@@ -1910,7 +3063,7 @@
    "date": "2026-12-13",
    "snippet": "Two men dead and three critically ill after Sydney music festival &nbsp;&nbsp; News24",
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   },
   {
    "for": "C",
@@ -1970,7 +3123,7 @@
    "date": "2026-12-13",
    "snippet": "Pill Testing Inside, Drug Dogs Outside: Two Deaths at Sydney’s EPIK Festival Raise Questions &nbsp;&nbsp; Blunt Magazine",
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   },
   {
    "for": "C",
@@ -1982,7 +3135,7 @@
    "date": "2026-12-13",
    "snippet": "Two Dead, Three Hospitalized at Sydney Music Festival &nbsp;&nbsp; Ratopati",
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   },
   {
    "for": "C",
@@ -2006,7 +3159,7 @@
    "date": "2026-12-13",
    "snippet": "Two dead, three critical after Syd festival &nbsp;&nbsp; Yahoo News Australia",
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   },
   {
    "for": "C",
@@ -2030,7 +3183,7 @@
    "date": "2026-12-13",
    "snippet": "Two Dead, Three Hospitalized at Sydney Music Festival &nbsp;&nbsp; Hamro Patro",
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   },
   {
    "for": "C",
@@ -2042,7 +3195,7 @@
    "date": "2026-12-13",
    "snippet": "Two men die and three people critically ill after Sydney’s Epik festival &nbsp;&nbsp; Antigua News",
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   },
   {
    "for": "C",
@@ -2054,7 +3207,7 @@
    "date": "2026-12-13",
    "snippet": "Two dead, three critically ill after Sydney music festival &nbsp;&nbsp; 联合早报",
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   },
   {
    "for": "C",
@@ -2066,7 +3219,7 @@
    "date": "2026-12-13",
    "snippet": "Two dead, three critical after Sydney music festival: police &nbsp;&nbsp; Gulf News",
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   },
   {
    "for": "C",
@@ -2102,7 +3255,7 @@
    "date": "2026-12-13",
    "snippet": "Two young men died, while three other attendees are in critical condition at an electronic music festival in Sydney &nbsp;&nbsp; Informat.ro",
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   },
   {
    "for": "C",
@@ -2330,7 +3483,7 @@
    "date": "2026-12-13",
    "snippet": "Millions of corals reproduce almost simultaneously. A spectacular event on the Great Barrier Reef &nbsp;&nbsp; Wodne Sprawy",
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   },
   {
    "for": "C",
@@ -2342,7 +3495,7 @@
    "date": "2026-12-13",
    "snippet": "Two dead, three critical after Syd festival &nbsp;&nbsp; News.com.au",
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   },
   {
    "for": "C",
@@ -2366,7 +3519,7 @@
    "date": "2026-12-13",
    "snippet": "Two Dead, Three Hospitalised Following Sydney Dance Festival &nbsp;&nbsp; Music Feeds",
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   },
   {
    "for": "C",
@@ -2378,7 +3531,7 @@
    "date": "2026-12-13",
    "snippet": "Australia: Two Dead, Three Critical After Sydney Music Festival &nbsp;&nbsp; Tempo.co English",
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-15"
   },
   {
    "for": "C",
@@ -2390,7 +3543,7 @@
    "date": "2026-12-13",
    "snippet": "Two dead after suspected overdoses at Sydney music festival &nbsp;&nbsp; 7NEWS",
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   },
   {
    "for": "C",
@@ -2402,7 +3555,7 @@
    "date": "2026-12-13",
    "snippet": "Two Die After Sydney’s Epik Music Festival &nbsp;&nbsp; Oz Arab Media",
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   },
   {
    "for": "C",
@@ -2414,7 +3567,7 @@
    "date": "2026-12-13",
    "snippet": "Two people die from drugs at music festival in Sydney &nbsp;&nbsp; 1News.az",
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   },
   {
    "for": "C",
@@ -2486,7 +3639,7 @@
    "date": "2026-12-13",
    "snippet": "Inaugural Ballarat Arts Festival Brings Comedy, Drag and Clowning to the City in March 2027 &nbsp;&nbsp; The Otaku's Study",
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   },
   {
    "for": "C",
@@ -2498,7 +3651,7 @@
    "date": "2026-12-13",
    "snippet": "MIFF 2027 Opens Its Third Round of Film Submissions as Melbourne's Festival Heads Into Its 75th Year &nbsp;&nbsp; AltBollywood.com",
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   },
   {
    "for": "C",
@@ -2522,7 +3675,7 @@
    "date": "2026-12-13",
    "snippet": "AGATA THE WRITER STARRING MIA WASIKOWSKA TO PREMIERE AT VENICE FILM FESTIVAL &nbsp;&nbsp; FilmInk",
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   },
   {
    "for": "C",
@@ -2534,7 +3687,7 @@
    "date": "2026-12-13",
    "snippet": "Stunning weekend highlights Sydney Hobart Classic Yacht Regatta &nbsp;&nbsp; Cruising Yacht Club of Australia",
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   },
   {
    "for": "C",
@@ -2569,18 +3722,6 @@
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbHNtSktwUmdSVl9SYkZiVkU0VXBVQ0xXX3gtdS0zMVc4dUZUdjdmRDVDY0prNDNWQW1kdEhOTjNfQzF5ZXRWaXlaRUtlbjgwVk1nQjhhNDZESDNZM3N4NkVNUHpPQzhYSWZxYVBheHM0cFdTVUZoMTlDWGtFcWRGQnFSRFVHZUxNa1JUcmM2TVNLd0kwdHFmeWY0czFpQQ?oc=5",
    "date": "2026-12-13",
    "snippet": "Aldi's Self-Warming Mats Keep Pets Cozy This Winter for Under $8 &nbsp;&nbsp; Yahoo",
-   "first_seen": "2026-12-13",
-   "last_seen": "2026-12-14"
-  },
-  {
-   "for": "E",
-   "feed": "news-15",
-   "region": "AU",
-   "topic": "新聞：(Jetstar OR \"Virgin Australia\" OR Qantas OR Rex) (sale OR fares OR deal)",
-   "title": "Qantas launches major regional sale with one million discount seats - The Times Australia",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPeDdDOUJ2TVpuZ1A0a3hDUERNRjg3OFBsajZzZkZ4ZDJFNEpuRmd2SWJvOWNIbVJsZll0NVIyUVo5amRnajB1aC02YlJnZVA4MWJNV0lNaWs1TGZPZjM4b0p2NjMxLURldC1TOVRITXc4d0RMXzYzd0Y2VlRraEptLWZOMThrODhsd2RMVkVJYmdIZ1NHdDJhUVpkM0o2N3N6aEVWTWZDTQ?oc=5",
-   "date": "2026-12-13",
-   "snippet": "Qantas launches major regional sale with one million discount seats &nbsp;&nbsp; The Times Australia",
    "first_seen": "2026-12-13",
    "last_seen": "2026-12-14"
   },
@@ -2858,7 +3999,7 @@
    "date": "2027-02-21",
    "snippet": "Freo's favourite 90s shindig FREOPALOOZA returns to turn the summer of 2027 up to 11 with THE ULTIMATE 90S TRIBUTE FESTIVAL! Celebrating an era when bands ruled the festival stages and south of the river was home to ... ",
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   },
   {
    "for": "C",
@@ -2870,7 +4011,7 @@
    "date": "2027-02-20",
    "snippet": "BIGGER AND BOLDER. SAILGP IS BACK. The world’s most exciting racing on water returns to Bathers Bay for the Oracle Perth Sail Grand Prix, Presented by KPMG, Australia’s standalone SailGP event, on 20–21 February ... Pert",
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   },
   {
    "for": "C",
@@ -2882,7 +4023,7 @@
    "date": "2027-02-20",
    "snippet": "Akmal returns, sharing stories and thoughts about people who affected his life. Like his uncle, who pretended to be a doctor for many years by skipping medical school and simply buying a stethoscope and a white coat. ...",
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   },
   {
    "for": "C",
@@ -2894,7 +4035,7 @@
    "date": "2027-02-20",
    "snippet": "LANDSLIDE CELEBRATE 50 YEARS OF RUMOURS IN 2027! One of the greatest albums of all time turns 50, and LANDSLIDE are celebrating with a special live tribute to FLEETWOOD MAC'S all time classic, \"RUMOURS\"! Experience the .",
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   },
   {
    "for": "C",
@@ -2906,7 +4047,7 @@
    "date": "2027-02-20",
    "snippet": "Join us at Royal Perth Yacht Club’s Fremantle Annexe for an action-packed weekend watching the Oracle Perth Sail Grand Prix! Enjoy all the racing action on the huge screen, with mall day entertainment in a fantastic, ...",
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   },
   {
    "for": "C",
@@ -2918,7 +4059,7 @@
    "date": "2027-01-31",
    "snippet": "The Charing Cross Crew return to the sea breeze surrounds of PORT BEACH BREWERY, NORTH FREMANTLE for SOHO SOCIAL – THE GREATEST BRITS | SUMMER SETS on SATURDAY 30 JANUARY 2027. Come soak up some festive summer fun, as ..",
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   },
   {
    "for": "C",
@@ -2930,7 +4071,7 @@
    "date": "2026-12-21",
    "snippet": "Bring the family along to the Circus Substation in Fremantle for a relaxed session of circus play, where you can explore, experiment and have a go at a range of beginner circus skills. Please note: This is a casual, ... ",
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   },
   {
    "for": "C",
@@ -2942,7 +4083,7 @@
    "date": "2026-12-20",
    "snippet": "Paint your own ceramic piece and learn to whisk Japanese matcha in a relaxed two-hour creative workshop at the Willagee Community Centre, a short drive from Fremantle and the Perth CBD. A friendly host shows you how to .",
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   },
   {
    "for": "A",
@@ -3674,1146 +4815,6 @@
    "date": "2026-12-12",
    "snippet": "Meghan Markle Wears An Easy Navy Shirt Dress By Her Wedding Gown Designer – It's Now In The Sale For £19.99 &nbsp;&nbsp; ELLE",
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-13"
-  },
-  {
-   "for": "A",
-   "feed": "ozb-freebies",
-   "region": "AU",
-   "topic": "免費",
-   "title": "[iOS] Free: Hold the Front: Tower Defense Full Version (Was $4.99) @ Apple App Store",
-   "url": "https://www.ozbargain.com.au/node/988538",
-   "date": "2026-12-11",
-   "snippet": "A Tower Defense just released on iPhone and iPad. For the launch, the full version is free until 31 December 2026. THE GAME You don't just place towers here. You drive a hero right on the …",
-   "first_seen": "2026-12-12",
-   "last_seen": "2026-12-13"
-  },
-  {
-   "for": "B",
-   "feed": "news-1",
-   "region": "QLD",
-   "topic": "新聞：Brisbane (\"free event\" OR festival OR \"things to do\")",
-   "title": "Your ultimate 2026 guide to Australia’s best Christmas lights – all pinned on one free map - Time Out Worldwide",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOellsOXczLVR4Nl9zWG1IdENWT3B5LWVPdEVKV1FScTMtUnlnajdneXJHTEpyZlhkMjdIVTg3RlBlc2VaWnZpMnJVZVdVTnpDMS1Wa2xvTGJVNXBtT2NFR3A5T2ZwemdfbndIaDkyUEh2TkEwc0RvQTB4XzdpaV9qc09TY0o?oc=5",
-   "date": "2026-12-11",
-   "snippet": "Your ultimate 2026 guide to Australia’s best Christmas lights – all pinned on one free map &nbsp;&nbsp; Time Out Worldwide",
-   "first_seen": "2026-12-12",
-   "last_seen": "2026-12-12"
-  },
-  {
-   "for": "C",
-   "feed": "news-10",
-   "region": "ACT",
-   "topic": "新聞：Canberra (festival OR event OR \"things to do\")",
-   "title": "Spilt Milk, Terracotta Warriors and festive fun: what’s on in Canberra this weekend - HerCanberra",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQVBCWV82Q1ZuUHlMWFpsX0ptc1dzaElLTlR3T2ZiWmk0OU1BaUUtb1dZT1o3Um9aTVlXS3NuaFZiX3ZWNnlkSlVXREszeDZsTWprS2JkeGg1aWg3am1JQmpKTUVLa245VjVmUkQxM1NFSTJmUXNpV3pCWTFkcUhxUENiM3BHVlRWb0x3NWlTV2daeDlCN3gycVlha0xFZw?oc=5",
-   "date": "2026-12-11",
-   "snippet": "Spilt Milk, Terracotta Warriors and festive fun: what’s on in Canberra this weekend &nbsp;&nbsp; HerCanberra",
-   "first_seen": "2026-12-12",
-   "last_seen": "2026-12-12"
-  },
-  {
-   "for": "C",
-   "feed": "news-11",
-   "region": "NT",
-   "topic": "新聞：(Darwin OR \"Alice Springs\") (festival OR event)",
-   "title": "Darwin Blanch vs Martin Landaluce Prediction & Odds - Tennis - OG Prediction Markets",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1SVjVyeFh3a0NtWUFpVEM4Vk5NS1VlTkVvVDZRNHlnS3BmX3VyUzN6ODNlVUE0YmtpY3BqR0o5OUhEakJraEZidGtBeXNPc0hIdktfME43aXo2Z3NOSjMwV0xDYnpUVjVYWThzQ3lYSm1GRVdMc2hiaFJlNlJSN0U?oc=5",
-   "date": "2026-12-11",
-   "snippet": "Darwin Blanch vs Martin Landaluce Prediction & Odds - Tennis &nbsp;&nbsp; OG Prediction Markets",
-   "first_seen": "2026-12-12",
-   "last_seen": "2026-12-12"
-  },
-  {
-   "for": "D",
-   "feed": "news-13",
-   "region": "AU",
-   "topic": "新聞：(McDonald's OR \"Hungry Jack's\" OR KFC OR \"Guzman y Gomez\" OR Domino's) (deal OR free OR app) Australia",
-   "title": "Federal Court approves $28.8m settlement in KFC class action - Human Resources Director",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSDQyYjkzOWYwV2RrcWxXa2tjbTByS0YwZEg3WTk3NGtLU2d1dEM2S3pkRWR5Ml9BeXFXT2VTTGkxYWRkVWRZQ0tlVTBKYjdCNUtLcWE2WVNsS3J5UnBCNW9pc0dZWjRRU1hia0otR3FQbnhuNHowWWQzeEo0N3NsbU5jOGFfZWpSVHZWTjl2TW1Jbm5xWFZ5em5zUDZFTFo1MTJwVHBXZGkxdXR6WThPbnRBSzdoSktlU2lXQUdn?oc=5",
-   "date": "2026-12-11",
-   "snippet": "Federal Court approves $28.8m settlement in KFC class action &nbsp;&nbsp; Human Resources Director",
-   "first_seen": "2026-12-12",
-   "last_seen": "2026-12-12"
-  },
-  {
-   "for": "E",
-   "feed": "news-15",
-   "region": "AU",
-   "topic": "新聞：(Jetstar OR \"Virgin Australia\" OR Qantas OR Rex) (sale OR fares OR deal)",
-   "title": "How to watch Rex: Vienna Calling online for free from anywhere - TechRadar",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1zbG0zRnhKLUpsSlExYW9kc0ZKZy1NSi02R2RhdUhfbUQxX3BnSENiY3R3VV9jYTI5Nlk0QTdfdEZGb0NmUnNKZVprVzY0ZnNCeUpaNTlQUHdlNElPN0pVMGhmeTNmRWRhN09TZGdKY3lhUQ?oc=5",
-   "date": "2026-12-11",
-   "snippet": "How to watch Rex: Vienna Calling online for free from anywhere &nbsp;&nbsp; TechRadar",
-   "first_seen": "2026-12-12",
-   "last_seen": "2026-12-12"
-  },
-  {
-   "for": "E",
-   "feed": "news-16",
-   "region": "AU",
-   "topic": "新聞：(\"free public transport\" OR \"free travel\" OR \"fare\") (Queensland OR NSW OR Victoria OR Perth OR Adelaide OR Tasmania OR Canberra OR Darwin)",
-   "title": "Victoria Public Transport Fares Return to Full Price in January - deeparrival.com",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcVowcVZTZVY4dHcyY1J5Ymx0R0NtSHV5YnRLaDk3N3Z0NWZZWlJyWmtCSGhIbGpPTUt4dzloWEFuU0V0SHVGYXNPMWZuVkpISWgydmRBOE5QZ2VqZ3BnVXNERUR5Ykdjem4zdmNfZWVDa19WNFA2Y1RyM1NwUXdfOC0xR0V1Xy1wbnpnV0hKRQ?oc=5",
-   "date": "2026-12-11",
-   "snippet": "Victoria Public Transport Fares Return to Full Price in January &nbsp;&nbsp; deeparrival.com",
-   "first_seen": "2026-12-12",
-   "last_seen": "2026-12-13"
-  },
-  {
-   "for": "E",
-   "feed": "news-16",
-   "region": "AU",
-   "topic": "新聞：(\"free public transport\" OR \"free travel\" OR \"fare\") (Queensland OR NSW OR Victoria OR Perth OR Adelaide OR Tasmania OR Canberra OR Darwin)",
-   "title": "Airlines Advertise Return Fares From R3 731 to Zimbabwe for December 2026 Travel - Wisevoter",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1EYi1JVkhXa2RPSnJ5bzFmUkltNXZIZ3dYV3ZuVlZKX284ZWtzT0VsVUdaUUZZLUhLZ01UWjFGaVo5c1p6dEhrcFNzUm04LS1rbGJYeVBrVHV3cmNWUmlEWEVvdzV5Vnc5WEVTekR1UVFYWnB4cHpScVJTTFkxMm8?oc=5",
-   "date": "2026-12-11",
-   "snippet": "Airlines Advertise Return Fares From R3 731 to Zimbabwe for December 2026 Travel &nbsp;&nbsp; Wisevoter",
-   "first_seen": "2026-12-12",
-   "last_seen": "2026-12-13"
-  },
-  {
-   "for": "E",
-   "feed": "news-17",
-   "region": "AU",
-   "topic": "新聞：Australia (\"national park\" OR tourism) (free OR deal OR discount)",
-   "title": "Adelaide International returns with 2027 tickets on sale now - Tennis Australia",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPSzAxQlRRZ3dkeTRxRzA1YjNXVkJtOXQ1X0s0dVV0UHhwa0JvOTBEVlB4eUozN2ZCX0JUNmJ3U3ZpLUtyVlBoNWo2LTIyNGRvbnROR0VZRGx5OEN6RzV3Sk85cTNpTDVMMFl4Y0Y1QjNfaDgtR19qcEYxUTVmTWZraV9BeUdpSlZhOUVvSF9SLUZSanlVVG9sUnlpMHZ6dTc1YVR4Nm5xVVp1OFVORFM0ZzFzclRWcDBDajljTlI5aVRzSjFyM2x6WGIwSU1ncVpiYXZnd0MtenM?oc=5",
-   "date": "2026-12-11",
-   "snippet": "Adelaide International returns with 2027 tickets on sale now &nbsp;&nbsp; Tennis Australia",
-   "first_seen": "2026-12-12",
-   "last_seen": "2026-12-12"
-  },
-  {
-   "for": "E",
-   "feed": "news-17",
-   "region": "AU",
-   "topic": "新聞：Australia (\"national park\" OR tourism) (free OR deal OR discount)",
-   "title": "Snowy 2.0 gets a fresh $7 billion lifeline, but funding doubts remain - SMH.com.au",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQeURqU0hFSTEyUlFlTGoxekVVT0tXSjJmV0pIcDVZRXJlSkxhSW5uVUY4UmlEUmtGeEhEOFpfdFhOOVRUX19ZOGgwbnZJTm0xLTFvLXBldi1uOFZZa3pSSElJZkQ2ZGtoSUJPajA1Qm1hNUpfSWJ4dHA0Rk81clV3bDhKeXdSTHFIbjB4ZnU1Z1FWQmhoZTFGMmstUmhHbWQxVmY2eU9zM3MzendYWWlNTG9qLVA4a1J6Vm1TLUVfQ1JZbDMyYXpmSXRR?oc=5",
-   "date": "2026-12-11",
-   "snippet": "Snowy 2.0 gets a fresh $7 billion lifeline, but funding doubts remain &nbsp;&nbsp; SMH.com.au",
-   "first_seen": "2026-12-12",
-   "last_seen": "2026-12-12"
-  },
-  {
-   "for": "E",
-   "feed": "news-17",
-   "region": "AU",
-   "topic": "新聞：Australia (\"national park\" OR tourism) (free OR deal OR discount)",
-   "title": "Tourism Australia targets Indian market with $3.73 billion spending opportunity and expanded air connectivity by 2035 - Trav Talk",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNSldMMTJ2cWY4TmZjajVWaUp6RlR3ZlRYaUZrYjlneldTaFc3Q2NObDEtYVFrZFFEdTIzMFB2MHVaR05DUmc4YnNzSnR2Q0NWRWw0TmpPVDNCVzdoMWhmRVJVYmhpcXYxZFVaY1BGTHFWbmdGN3lQNk9WaFh2R1JZcDlVRGx1Vkh3ZXlDa1U5eEtEUjRsbVJDc2IyOU9SZ214NWttTTF2NDdOc1ZzMVROUzdQcmdrdTE3S2xZU0xSa25uelNnX3BMSlc3by15SW5yRW5VeW0xWGZVMUE?oc=5",
-   "date": "2026-12-11",
-   "snippet": "Tourism Australia targets Indian market with $3.73 billion spending opportunity and expanded air connectivity by 2035 &nbsp;&nbsp; Trav Talk",
-   "first_seen": "2026-12-12",
-   "last_seen": "2026-12-13"
-  },
-  {
-   "for": "A",
-   "feed": "news-19",
-   "region": "AU",
-   "topic": "新聞：(HOYTS OR \"Event Cinemas\" OR \"Village Cinemas\" OR museum) (cheap OR free OR deal) Australia",
-   "title": "Who bought Princess Diana's $7.2 million revenge dress? - Gulf News",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNOEJMaTRNZVBtY2hpVEwzQzFjdlZWbjZwLUxtNldKR2ZmN0diaVdITnpqVXNfcWp0T1Zubk9KTkJSdTdIU3NHS3BZRnVhandFczV6aHMzVVVNekpWZHIxMjl2V0xEUDBObG05R2F1Qnh6NkRXeVNySFAtRk9UdXhNYWFub0Y3NWY4dTVFQl9DaE1ld2M4empuWTNJM3dQZU1veTYzMg?oc=5",
-   "date": "2026-12-11",
-   "snippet": "Who bought Princess Diana's $7.2 million revenge dress? &nbsp;&nbsp; Gulf News",
-   "first_seen": "2026-12-12",
-   "last_seen": "2026-12-12"
-  },
-  {
-   "for": "A",
-   "feed": "news-19",
-   "region": "AU",
-   "topic": "新聞：(HOYTS OR \"Event Cinemas\" OR \"Village Cinemas\" OR museum) (cheap OR free OR deal) Australia",
-   "title": "The Kerala Story controversy: Australia's free speech debate - OpIndia",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNmxJNG1BUi1jSDdEZ2lWWEFVU0ZualZDVGUya3ZjVm9ReVlQUHh5Z1pfVHhMM3ZiZW5CUThaaUplMzBVOEFpT2xUcTRFOEtuNUdZOW1LWlhrMWZRc2t0Y3dCaGFiWTdzLUEzR3BycTlRSEIweURaVGZpRkdKemlVVXR4SlBaNW00alVvWE1za0RITEZGb21ydFlGdWpOUHQwMS1HXzJYQQ?oc=5",
-   "date": "2026-12-11",
-   "snippet": "The Kerala Story controversy: Australia's free speech debate &nbsp;&nbsp; OpIndia",
-   "first_seen": "2026-12-12",
-   "last_seen": "2026-12-13"
-  },
-  {
-   "for": "C",
-   "feed": "news-10",
-   "region": "ACT",
-   "topic": "新聞：Canberra (festival OR event OR \"things to do\")",
-   "title": "Find out Lewis Capaldi’s 2026 festival setlist ahead of Spilt Milk - - Happy Mag",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBTT043Y0FsbldBWm8wakFaUGhhTGl3eENZZEtsTHlOcHhkLWN6QW4wQVp2Y2pCNVhNN3pJNUI4OVlla0tjQUs0cTVWQmZCU1liQ3R2Rw?oc=5",
-   "date": "2026-12-11",
-   "snippet": "Find out Lewis Capaldi’s 2026 festival setlist ahead of Spilt Milk - &nbsp;&nbsp; Happy Mag",
-   "first_seen": "2026-12-12",
-   "last_seen": "2026-12-12"
-  },
-  {
-   "for": "D",
-   "feed": "news-14",
-   "region": "AU",
-   "topic": "新聞：(\"free coffee\" OR \"free food\" OR \"free meal\") Australia",
-   "title": "Free Food for Veterans on Veterans Day 2026: Starbucks, IHOP, Applebee's, Wendy's and Dozens More Deals Today - International Business Times Australia",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdXQ2QUxpOFR6UUtFYkU5N0xjWFZIcVJmeHNWeFdzdXFJRUF3QTllOElxNm9QM3JfWGZkaUdlMzE4MnZScTNVNWJiQ2toajNHMXVYVUQ2dTloTGN4TTlSNFVmNjlWaEVrYlNqWVZvYlhnS2VTbndrNmR6dV9jN24wZw?oc=5",
-   "date": "2026-12-11",
-   "snippet": "Free Food for Veterans on Veterans Day 2026: Starbucks, IHOP, Applebee's, Wendy's and Dozens More Deals Today &nbsp;&nbsp; International Business Times Australia",
-   "first_seen": "2026-12-12",
-   "last_seen": "2026-12-12"
-  },
-  {
-   "for": "B",
-   "feed": "news-2",
-   "region": "QLD",
-   "topic": "新聞：(\"Gold Coast\" OR \"Sunshine Coast\") (festival OR event OR \"things to do\")",
-   "title": "Top 5 Things to Do This Week on Fairfield County’s Gold Coast - Moffly Media",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNY01UTktTYS1wd1dUdTE4TkNyNVBLWjhGYlBrbHp1NmNxMzlaWjRVWlZJOWxLZ3ZjS0VXd0V2NGhXa09mdEJDVW54MXN5LUJfcEV2eFNwajF0YnZWX3pWMko3UjVPNUNQVjFubnl3aHEyR0pRSTNWRnk3S2R5OXJDY1pKdm53VW9LMFE?oc=5",
-   "date": "2026-12-10",
-   "snippet": "Top 5 Things to Do This Week on Fairfield County’s Gold Coast &nbsp;&nbsp; Moffly Media",
-   "first_seen": "2026-12-12",
-   "last_seen": "2026-12-12"
-  },
-  {
-   "for": "C",
-   "feed": "news-8",
-   "region": "SA",
-   "topic": "新聞：Adelaide (\"free event\" OR festival OR \"things to do\")",
-   "title": "Adelaide Festival and Sidney Myer Fund announce three major international commissions for Sidney Myer Fellows - AussieTheatre.com",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxON0d4c2lqSncwVE15cnF3WlZjR19Ib0NWNk5QZ252VUxsdmI3b0lNQU9GTXpGbFAtbzlhT0drbWdtbjAzN1NEUlZlLXJrLUFfcnNWU2t4M2MtWTVXU0laN1BVNk9meDc3RlMwWHNJYzdfVng0S1FzUVRPY1Rrd093bUVFbXBtN2ZNQ1cwSF9UcmtJSXVjc1REME5PZVhYczBXNmotczNFdnpQbHU0cTUtLTl0SGNEb1NVM3ljVnFQNHAyMUlXZS1fOW5hZzU0NkZTbFQ2RHpyYWpvUzN5ZUxBT2VB0gHnAUFVX3lxTFB6Y0hnTEhWSnkwLWJnbFNkWEpBbzR0cTlLRWNrZDBqWC1pZ3h2SktyU242VWV0cUoyYUhIdXFrbUVfYmlRQTRJSl9qWHF6TkhTLUZaVTJIM2tYX0tWbEMxdlJpNGk1VEdTeWxyOWNWMG1IVDNmbFVRQ1NjdzktdmVIdGxpSzFSbEFiZHBXUnJhOGNZUVlhLXVGbGhUQVJleVhYV3RLaGNVSU1zWTRSUVBER2lMVWw5a2c4eUFyTE00NjRjbEt4WEQzM2RoUmMxR01pQWJaQnRKYUo4TllLOEtSM0dkVlFYWQ?oc=5",
-   "date": "2026-12-10",
-   "snippet": "Adelaide Festival and Sidney Myer Fund announce three major international commissions for Sidney Myer Fellows &nbsp;&nbsp; AussieTheatre.com",
-   "first_seen": "2026-12-12",
-   "last_seen": "2026-12-12"
-  },
-  {
-   "for": "D",
-   "feed": "news-13",
-   "region": "AU",
-   "topic": "新聞：(McDonald's OR \"Hungry Jack's\" OR KFC OR \"Guzman y Gomez\" OR Domino's) (deal OR free OR app) Australia",
-   "title": "$28m windfall for 153k KFC workers - News.com.au",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQMGV6aDN3U2paYVg4NjcwYm0xOFhsd2hlOXlrRHh6WVYxT09DSXU3cjdCZkFxRXdrMzFZZUVUamRlaTA3cjJvWW85NnFPT1dfZXNXb1E4Ujl0LU9TMVZQek9zTzBrQjJxci1xaURqekRDS1ZYQUplVll2cTEtclg3Q29sZXdWWFFJMDN4NVJYajFnSGxDRHk5bk9ZQjkxdlZ4Y0dtVjdXbDlOT3phV3BzRnhaa3Nwc2dDMko3T3FrSENuVExneTlvYWdYZzNMU1ZqalhxV1JicmlKNDjSAeABQVVfeXFMTW53N1M3d01PdDl0UWo3U2UxbFI2cUdXOHpCZWxtVENBcnZNSEppdXY3Y2dfSUlhUUQ0dThOYkEzQ3lCVG9mTks4MERveVpnWnRtSEFhVFFkemEtUDNRTmtnZ2pYY2I2SW0ya0pacTU2S2RUQkZWNlJoeWNCTVJMcGNCUFpKUHMyMk00cFlLUHlZbmxUaXNVTUJ1cFlUeWxQd2k2cndVVk56dDBIakQxSjhfTWZWT0UzSkI4UUo5OE40RGhUa08yVlBLY0NEYTNPRlE5bklDdHlYd1lkQVUyT1M?oc=5",
-   "date": "2026-12-10",
-   "snippet": "$28m windfall for 153k KFC workers &nbsp;&nbsp; News.com.au",
-   "first_seen": "2026-12-12",
-   "last_seen": "2026-12-12"
-  },
-  {
-   "for": "C",
-   "feed": "ef-fremantle",
-   "region": "WA",
-   "topic": "Fremantle 活動",
-   "title": "Coastal Drift",
-   "url": "https://www.eventfinda.com.au/2026/coastal-drift2/perth?utm_medium=rss",
-   "date": "2027-03-07",
-   "snippet": "Coastal Drift make their debut at Shenanigans Sports Bar in Freo & will have 3 sets of up-tempo 'banging' cool tunes to keep those feet a tapping! Perth | Friday, 11 December 2026 - Sunday, 7 March 2027",
-   "first_seen": "2026-12-11",
-   "last_seen": "2026-12-14"
-  },
-  {
-   "for": "C",
-   "feed": "ef-perth",
-   "region": "WA",
-   "topic": "伯斯活動",
-   "title": "The Eton Rifles - A Tribute To The Jam | \"Weller In The Cellar\"",
-   "url": "https://www.eventfinda.com.au/2026/the-eton-rifles-tribute-to-the-jam-weller-in-the-cellar/perth/maylands?utm_medium=rss",
-   "date": "2026-12-20",
-   "snippet": "A NIGHT OF WELLER IN THE CELLAR Perth's brilliant tribute to UK music icon Paul Weller, THE ETON RIFLES – A TRIBUTE TO THE JAM, starring SALV DI CRISCITO as \"The Modfather\", present a spectacular end-of-year ... Perth | ",
-   "first_seen": "2026-12-11",
-   "last_seen": "2026-12-14"
-  },
-  {
-   "for": "C",
-   "feed": "ef-perth",
-   "region": "WA",
-   "topic": "伯斯活動",
-   "title": "Leederville Comedy Club: One Hour Comedy Show",
-   "url": "https://www.eventfinda.com.au/2025/leederville-comedy-club-one-hour-comedy-show/perth/leederville?utm_medium=rss",
-   "date": "2026-12-20",
-   "snippet": "Enjoy a pre-dinner one hour show at our New-York Style comedy club upstairs at the Leederville Hotel. Featuring local, national and international acts in a comedy showcase. Perfect to kick off your Saturday night out! ..",
-   "first_seen": "2026-12-11",
-   "last_seen": "2026-12-14"
-  },
-  {
-   "for": "C",
-   "feed": "ef-perth",
-   "region": "WA",
-   "topic": "伯斯活動",
-   "title": "The Speakeasy Comedy Club",
-   "url": "https://www.eventfinda.com.au/2026/the-speakeasy-comedy-club/perth?utm_medium=rss",
-   "date": "2026-12-19",
-   "snippet": "Friday night in Northbridge now comes with an hour of live comedy, a drink in hand and the whole weekend still ahead of you. Presented by Grassroots Comedy, The Speakeasy Comedy Club is a weekly stand-up showcase held ..",
-   "first_seen": "2026-12-11",
-   "last_seen": "2026-12-14"
-  },
-  {
-   "for": "C",
-   "feed": "ef-perth",
-   "region": "WA",
-   "topic": "伯斯活動",
-   "title": "Jazz On The Corner 2026",
-   "url": "https://www.eventfinda.com.au/2026/jazz-on-the-corner-2026/perth/highgate?utm_medium=rss",
-   "date": "2026-12-18",
-   "snippet": "Jazz On The Corner happens every Thursday at Tom's from 6-8pm. A smorgasbord of jazz awaits to tantalise your musical taste buds and it's FREE ENTRY :) Bass player Pete Jeavons assembles his talented friends every ... Pe",
-   "first_seen": "2026-12-11",
-   "last_seen": "2026-12-14"
-  },
-  {
-   "for": "C",
-   "feed": "ef-perth",
-   "region": "WA",
-   "topic": "伯斯活動",
-   "title": "Youth Ballet WA presents Don Quixote",
-   "url": "https://www.eventfinda.com.au/2026/youth-ballet-wa-presents-don-quixote/perth/bull-creek?utm_medium=rss",
-   "date": "2026-12-18",
-   "snippet": "Fire up for your festive season with dance classic Don Quixote Join Youth Ballet WA and Charlesworth Ballet for their pocket production of the classic Spanish tale, Don Quixote. Featuring striking costumes, choreography ",
-   "first_seen": "2026-12-11",
-   "last_seen": "2026-12-14"
-  },
-  {
-   "for": "C",
-   "feed": "ef-perth",
-   "region": "WA",
-   "topic": "伯斯活動",
-   "title": "Jazz Wednesdays",
-   "url": "https://www.eventfinda.com.au/2024/jazz-wednesdays/perth/northbridge?utm_medium=rss",
-   "date": "2026-12-17",
-   "snippet": "Presented by bass player Pete Jeavons in partnership with The Moon Cafe, Jazz Wednesdays happens every week from 6-8pm, FREE ENTRY! That's right, there is no cover charge to come and enjoy the music so you can just drop ",
-   "first_seen": "2026-12-11",
-   "last_seen": "2026-12-14"
-  },
-  {
-   "for": "C",
-   "feed": "ef-perth",
-   "region": "WA",
-   "topic": "伯斯活動",
-   "title": "Unshakeable Happiness: How to Live With Confidence, Compassion and Joy",
-   "url": "https://www.eventfinda.com.au/2026/unshakeable-happiness-how-to-live-with-confidence-compassion-and-joy/perth/fremantle?utm_medium=rss",
-   "date": "2026-12-17",
-   "snippet": "Public talk with international guest teacher Buddhist nun Gen-la Kelsang Kunsang ESCAPE FROM THE BUSYNESS of the festive season and enjoy a peaceful, uplifting evening of wisdom and meditation at the Fremantle Town ... P",
-   "first_seen": "2026-12-11",
-   "last_seen": "2026-12-14"
-  },
-  {
-   "for": "C",
-   "feed": "ef-perth",
-   "region": "WA",
-   "topic": "伯斯活動",
-   "title": "Hudsons Circus – Midland 2026",
-   "url": "https://www.eventfinda.com.au/2026/hudsons-circus-midland-2026/perth?utm_medium=rss",
-   "date": "2026-12-17",
-   "snippet": "Experience the magic of Hudsons Circus as the Big Top arrives in Midland, Western Australia! Get ready for an unforgettable family entertainment experience featuring spectacular aerial performances, incredible ... Perth ",
-   "first_seen": "2026-12-11",
-   "last_seen": "2026-12-14"
-  },
-  {
-   "for": "C",
-   "feed": "ef-perth",
-   "region": "WA",
-   "topic": "伯斯活動",
-   "title": "Experimental Comedy Club",
-   "url": "https://www.eventfinda.com.au/2026/experimental-comedy-club/perth/northbridge?utm_medium=rss",
-   "date": "2026-12-16",
-   "snippet": "\"Wall-to-wall comedy at this show. A jam-packed dead-to-rights laugh factory.\" ★★★★★ Josh Woodward, FringeFeed, 2022 \"It is better than any ‘best of’ shows at FRINGE\" ★★★★★ FringeFeed, 2023 ... Perth | Tuesday, 13 Januar",
-   "first_seen": "2026-12-11",
-   "last_seen": "2026-12-14"
-  },
-  {
-   "for": "C",
-   "feed": "ef-perth",
-   "region": "WA",
-   "topic": "伯斯活動",
-   "title": "Swingin’ at the Savoy | The Jazz Club of WA",
-   "url": "https://www.eventfinda.com.au/2026/swingin-at-the-savoy-the-jazz-club-of-wa/perth/inglewood?utm_medium=rss",
-   "date": "2026-12-16",
-   "snippet": "Join Swingin' at the Savoy, for a jazz party packed with guaranteed dance floor action! From the timeless magic of Ella Fitzgerald, Duke Ellington and Benny Goodman (plus many more), to fresh original tunes from our ... ",
-   "first_seen": "2026-12-11",
-   "last_seen": "2026-12-14"
-  },
-  {
-   "for": "C",
-   "feed": "ef-perth",
-   "region": "WA",
-   "topic": "伯斯活動",
-   "title": "Perth's Ghosts & Dark History Tour",
-   "url": "https://www.eventfinda.com.au/2026/perths-ghosts-dark-history-tour/perth?utm_medium=rss",
-   "date": "2026-12-16",
-   "snippet": "Unearth the Restless Past on Perth's Ghosts & Dark History Tour Take a Walk on the Dark Side... Get comfortably unsettled on a journey through Perth’s supernatural past, where some secrets refuse to stay buried. ... Pert",
-   "first_seen": "2026-12-11",
-   "last_seen": "2026-12-14"
-  },
-  {
-   "for": "C",
-   "feed": "ef-perth",
-   "region": "WA",
-   "topic": "伯斯活動",
-   "title": "Perth's True Crime Tour",
-   "url": "https://www.eventfinda.com.au/2025/perths-true-crime-tour/perth?utm_medium=rss",
-   "date": "2026-12-16",
-   "snippet": "Delve into Perth’s Dark Past on Perth’s True Crime Tour Take a Walk on the Dark Side… Discover Perth’s darkest true crime tales intertwined with its shadowy past… Follow the trail on a guided tour of Perth’s ... Perth | ",
-   "first_seen": "2026-12-11",
-   "last_seen": "2026-12-14"
-  },
-  {
-   "for": "C",
-   "feed": "ef-perth",
-   "region": "WA",
-   "topic": "伯斯活動",
-   "title": "Fremantle's True Crime Tour",
-   "url": "https://www.eventfinda.com.au/2025/fremantles-true-crime-tour/perth?utm_medium=rss",
-   "date": "2026-12-16",
-   "snippet": "Unlock Fremantle’s Forgotten Crimes on Fremantle’s True Crime Tour Take a Walk on the Dark Side… Venture into Fremantle’s history and reveal the secret tales of a town whose tough residents created a much darker ... Pert",
-   "first_seen": "2026-12-11",
-   "last_seen": "2026-12-14"
-  },
-  {
-   "for": "C",
-   "feed": "ef-perth",
-   "region": "WA",
-   "topic": "伯斯活動",
-   "title": "Monday Night Comedy",
-   "url": "https://www.eventfinda.com.au/2026/monday-night-comedy-at-the-bassendean-hotel-free-entry/perth?utm_medium=rss",
-   "date": "2026-12-15",
-   "snippet": "\"There’s nothing to do in Perth on a Monday night.\" Yeah? Not anymore. Cap Off Comedy is live every Monday at 7:30PM at the Bassendean Hotel — and entry is completely free, sponsored by the Hotel! No tickets. No ... Pert",
-   "first_seen": "2026-12-11",
-   "last_seen": "2026-12-14"
-  },
-  {
-   "for": "C",
-   "feed": "ef-perth",
-   "region": "WA",
-   "topic": "伯斯活動",
-   "title": "Music and Play (Playgroup for Ages 0 to 5)",
-   "url": "https://www.eventfinda.com.au/2026/music-and-play-playgroup-for-ages-0-to-5/perth/maylands?utm_medium=rss",
-   "date": "2026-12-15",
-   "snippet": "Music and Play (Playgroup for ages 0-5) 9.30am to 11.00am Tuesday (during school term) Maylands Mt Lawley Uniting Church 165 Railway Pde, Mt Lawley WA For children under school age (babies to 5 years) and their ... Perth",
-   "first_seen": "2026-12-11",
-   "last_seen": "2026-12-14"
-  },
-  {
-   "for": "C",
-   "feed": "ef-perth",
-   "region": "WA",
-   "topic": "伯斯活動",
-   "title": "Oceans: The World Beneath the Waves",
-   "url": "https://www.eventfinda.com.au/2026/oceans-the-world-beneath-the-waves/perth?utm_medium=rss",
-   "date": "2026-12-15",
-   "snippet": "Explore the wonders of our oceans in Scitech's brand-new feature exhibition, Oceans: The World Beneath the Waves, developed in partnership with Minderoo Foundation. Climb aboard a research vessel and discover how ... Per",
-   "first_seen": "2026-12-11",
-   "last_seen": "2026-12-14"
-  },
-  {
-   "for": "C",
-   "feed": "ef-perth",
-   "region": "WA",
-   "topic": "伯斯活動",
-   "title": "Perth Folk and Roots Club Xmas Show with Dilip Parekh and The Jukes",
-   "url": "https://www.eventfinda.com.au/2026/perth-folk-and-roots-club-xmas-show-with-dilip-parekh-and-the-jukes/perth/mount-lawle?utm_medium=rss",
-   "date": "2026-12-14",
-   "snippet": "Perth Folk and Roots Club is back at the Inglewood Bowling and Sports Club on Sunday 13th December 2026 for a special Xmas show supported by City of Stirling with renewed Community Grants support and the Inglewood ... Pe",
-   "first_seen": "2026-12-11",
-   "last_seen": "2026-12-13"
-  },
-  {
-   "for": "C",
-   "feed": "news-5",
-   "region": "VIC",
-   "topic": "新聞：Melbourne (\"free event\" OR festival OR \"things to do\")",
-   "title": "Campaigns | Festival of Racing - Racing.com",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8ydUJZYy01R2lveUF5V2dMbjdzRlNHN25fcnBMSmMzM3M5QVU3eU1ieVY2bHpnT3Q4Zk5ZbnFVN3ZiSUhxb3lFcUJxLU5fZGc0Y2FnS2l3NGxoTjZYWjdzZQ?oc=5",
-   "date": "2026-12-14",
-   "snippet": "Campaigns | Festival of Racing &nbsp;&nbsp; Racing.com",
-   "first_seen": "2026-12-11",
-   "last_seen": "2026-12-14"
-  },
-  {
-   "for": "D",
-   "feed": "news-13",
-   "region": "AU",
-   "topic": "新聞：(McDonald's OR \"Hungry Jack's\" OR KFC OR \"Guzman y Gomez\" OR Domino's) (deal OR free OR app) Australia",
-   "title": "Katelyn McDonald's Pakenham tips - $12 Pakenham Cup play - Punters",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPYzhlaXo0VFUzTnREVU16RGFmRzNBZUFyT2RYcmJyeTFhcl9LRmF1WWJLMl9jcFhBY3R2WWt5X1VIbHhXdlhQclh6ZkZ1YmJEZFdWNW5nTFI2ZlUzOFJoV0FwWk1IdERIdDd6WVAyQTlMUUNzZ2lSRHktbVdpZFVCZWhBcEN6c05ZMmt6SWpGTGFoLW5Z?oc=5",
-   "date": "2026-12-13",
-   "snippet": "Katelyn McDonald's Pakenham tips - $12 Pakenham Cup play &nbsp;&nbsp; Punters",
-   "first_seen": "2026-12-11",
-   "last_seen": "2026-12-14"
-  },
-  {
-   "for": "E",
-   "feed": "news-16",
-   "region": "AU",
-   "topic": "新聞：(\"free public transport\" OR \"free travel\" OR \"fare\") (Queensland OR NSW OR Victoria OR Perth OR Adelaide OR Tasmania OR Canberra OR Darwin)",
-   "title": "This Myki loophole can save you $3043 in fees — but you better act fast - Herald Sun",
-   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPdjRQQXpZSmh1c29xSzIzYjR3ZzZOMTZXU0tRb0NmZk1RNExNNktSMUlaVmg0eG1ZWVZVaHdHRUdWTWtQcWhnZUJ2SFBsUnlXbTVwZGtYTXB6eEZwamNVanA3a2lMbDdpYmxZSFRXWDREX2p4eEh0ejJ6VHMyUWNxOFRBUi1KLXBZamFHN0VIOHQ2Ym1LSzZMTGhldjBzSVM2TEZmdnRSY0xOMjJWS1hHVk9LRGJPVzd3RXJwZERXbHg5bjZsb244OUtUWDhraC1iTlBlNEl0WVVicU5HUzJFdUVYaGpCYVREai1BSmRKSVV3VHpCWU9fM2MxbjM3Q3V5SVg0?oc=5",
-   "date": "2026-12-12",
-   "snippet": "This Myki loophole can save you $3043 in fees — but you better act fast &nbsp;&nbsp; Herald Sun",
-   "first_seen": "2026-12-11",
-   "last_seen": "2026-12-13"
-  },
-  {
-   "for": "C",
-   "feed": "news-8",
-   "region": "SA",
-   "topic": "新聞：Adelaide (\"free event\" OR festival OR \"things to do\")",
-   "title": "Revealed: Gather Round music acts set to kickstart footy festival - Adelaide Now",
-   "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQRVN1SXlPbXc2Z3lzLTY0R2hvemVXN1VudUVNczZCSWh2d01pWDd6Z214bnZISXN2Z0dUV1RjdnFUcElod3lKM0ZjVGFTRmtGM3hjMm1QYVFod2U2TFhvMHNNS0tRT2FLT2dJWU1ob3VHY25fUlh5TzJuT1ltamE1Q0ZSV2VXTzZTUFo5cjRkNFljV1lnX2Nwa1k4MVpjU3NmbmdaNUN2VVlvbWxwY0lGUXBzZmxoSjduempFcXJtRFk3d1BZcGNqajMxaFNkaEIwNHdRdnZscjZHeno3bGU5dFdhR2t0eS1TSHZUelhBVTNqMVlLdFh4SC1vb2IzOG1RaFJYZDE1cEV0OVlic1c0cW1BcGY?oc=5",
-   "date": "2026-12-11",
-   "snippet": "Revealed: Gather Round music acts set to kickstart footy festival &nbsp;&nbsp; Adelaide Now",
-   "first_seen": "2026-12-11",
-   "last_seen": "2026-12-13"
-  },
-  {
-   "for": "A",
-   "feed": "ozb-deals",
-   "region": "AU",
-   "topic": "全澳優惠",
-   "title": "[PC, Steam] Spyro Reignited Trilogy $6.39 @ Steam",
-   "url": "https://www.ozbargain.com.au/node/988405",
-   "date": "2026-12-11",
-   "snippet": "Same sick burns, same smoldering attitude, now all scaled up in stunning HD, Spyro is back in the Spyro™ Reignited Trilogy! Rekindle the fire with remastered versions of the original three games, …",
-   "first_seen": "2026-12-11",
-   "last_seen": "2026-12-11"
-  },
-  {
-   "for": "A",
-   "feed": "ozb-freebies",
-   "region": "AU",
-   "topic": "免費",
-   "title": "[PC, Epic] Free - Skull and Bones Deluxe Edition | [Android] Horn @ Epic Games",
-   "url": "https://www.ozbargain.com.au/node/988402",
-   "date": "2026-12-11",
-   "snippet": "Next PC/mobile freebie from Epic games. Available to claim at 2am AEST. PC - Skull and Bones Deluxe Edition Mobile - Horn Skull and Bones Deluxe Edition - …",
-   "first_seen": "2026-12-11",
-   "last_seen": "2026-12-12"
-  },
-  {
-   "for": "A",
-   "feed": "ozb-deals",
-   "region": "AU",
-   "topic": "全澳優惠",
-   "title": "[Refurb] Apple TV 4K (3rd Generation) 64GB $249, 128GB Wi-Fi + Ethernet $329 Delivered @ Apple",
-   "url": "https://www.ozbargain.com.au/node/988400",
-   "date": "2026-12-11",
-   "snippet": "Apple refurbished rarely disappoints, and you can also stack with gift cards from this Coles 20x Flybuys deal: https://www.ozbargain.com.au/node/987033 Not as cheap as the last time I saw them …",
-   "first_seen": "2026-12-11",
-   "last_seen": "2026-12-11"
-  },
-  {
-   "for": "A",
-   "feed": "ozb-deals",
-   "region": "AU",
-   "topic": "全澳優惠",
-   "title": "Bosch Aerotwin A871S Front Windscreen Wiper Blades $48.00 + Delivery ($0 with Prime/ $59 Spend) @ Amazon AU",
-   "url": "https://www.ozbargain.com.au/node/988399",
-   "date": "2026-12-11",
-   "snippet": "There are other discounted Bosch Aerotwin wiper blades, on Amazon, but check to see if it is compatible with your car model. Bosch Aerotwin A871S Windscreen Wiper Blades Features : …",
-   "first_seen": "2026-12-11",
-   "last_seen": "2026-12-11"
-  },
-  {
-   "for": "C",
-   "feed": "news-10",
-   "region": "ACT",
-   "topic": "新聞：Canberra (festival OR event OR \"things to do\")",
-   "title": "'Just a normal Saturday': festival footprint shrinks as ticket value drops - The Canberra Times",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZGJ5ZTVIc1QtbEdEa1pYeERPbGx5OHM2T2NYUzJGQ0hHVlBGUzlXZmdHV3ZrakNPeURacVZfN3JRWGFudmxOOFJoSHU3NGVDblFoSW1UV29TTml3emdjUHdtaDNnM2Fja2ZpTU52UzBPQm9MZm9tWFREdW8tXzEtTTI0TUI2TXk2S0Zjajg5MWQ5Z2pIeWFPZjA3QThrVEZEcXZab25OVHVNZw?oc=5",
-   "date": "2026-12-11",
-   "snippet": "'Just a normal Saturday': festival footprint shrinks as ticket value drops &nbsp;&nbsp; The Canberra Times",
-   "first_seen": "2026-12-11",
-   "last_seen": "2026-12-12"
-  },
-  {
-   "for": "C",
-   "feed": "news-11",
-   "region": "NT",
-   "topic": "新聞：(Darwin OR \"Alice Springs\") (festival OR event)",
-   "title": "December 10, 2026: Darwin Blanch vs Martin Landaluce Tennis Prediction Market - Robinhood",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbV9LWkMyYThpQmRhR0RRM0taOWwyTjBPZW0tSjhpbkdHVEpsTXZUNHZKc01PVzh1V3BSWkRxbFFob3hNN21lVVVYcFg4eFFoOU0zTEQ2NmJQUXdWUUplaWtrRUxoNUlPVkZ3T21ycHFHX3FfWGprTG9xRk9hd3Z2NXJxVVhKVGdLVkZONGtXNWdlQ3ZtYl9UUEpFdXhXNXM?oc=5",
-   "date": "2026-12-11",
-   "snippet": "December 10, 2026: Darwin Blanch vs Martin Landaluce Tennis Prediction Market &nbsp;&nbsp; Robinhood",
-   "first_seen": "2026-12-11",
-   "last_seen": "2026-12-11"
-  },
-  {
-   "for": "E",
-   "feed": "news-17",
-   "region": "AU",
-   "topic": "新聞：Australia (\"national park\" OR tourism) (free OR deal OR discount)",
-   "title": "Australia urged to strengthen tourism competitiveness as forecasts point to $249 billion visitor economy - Australasian Leisure Management Magazine",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPUlRSWnJHRTlHbFZxZGx1bnZtaGYyOW9wdjJObEhZTTNhVEJBR1pQUTU3NE5PRUlzR3VEdWRrM0s2NnRIb2hEQS1MRE1lZnZBR2Vxa1Q2b25WR0N6SGFvdkxiYTM0dzdnSlZveUZkaUdVMFhYcjFiVTB6VXhPNmNyM1NHeEFiU1oxQUxsOFNXT21Yc2FlWXFyLXUxQV9ob1EzM01PM0RYSDhDeE5FbEZMaDZxd3UtUF8yc1EyTm9OUXJyN1hxY0pab3BITXoxU1Z3ZDVjOQ?oc=5",
-   "date": "2026-12-11",
-   "snippet": "Australia urged to strengthen tourism competitiveness as forecasts point to $249 billion visitor economy &nbsp;&nbsp; Australasian Leisure Management Magazine",
-   "first_seen": "2026-12-11",
-   "last_seen": "2026-12-12"
-  },
-  {
-   "for": "E",
-   "feed": "news-17",
-   "region": "AU",
-   "topic": "新聞：Australia (\"national park\" OR tourism) (free OR deal OR discount)",
-   "title": "Australia's Visitor Spending Forecast to Rise to $249 Billion by 2031 - Wisevoter",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNbzFaOEdyVjVvcW1tVjktamg2d0ZudUVkbFFyMkN2Q3M3MEtYRUdFZWZyVkp5MEIyVXJEQ3ZoR0RBdldyZVhxQ2tRcTNmX0JtOTduTmVtd2FRYWtqR2JUa2JIT3VLY1dTX0VwX0lETGVvRzctX2dEOHhmdXBaaTk0VmlVdHVnUTlIZVE?oc=5",
-   "date": "2026-12-11",
-   "snippet": "Australia's Visitor Spending Forecast to Rise to $249 Billion by 2031 &nbsp;&nbsp; Wisevoter",
-   "first_seen": "2026-12-11",
-   "last_seen": "2026-12-11"
-  },
-  {
-   "for": "A",
-   "feed": "news-19",
-   "region": "AU",
-   "topic": "新聞：(HOYTS OR \"Event Cinemas\" OR \"Village Cinemas\" OR museum) (cheap OR free OR deal) Australia",
-   "title": "Event Cinemas expands premium experiences at Sydney venues - Australasian Leisure Management Magazine",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPOTl3blRBdWZMN24xTVVrZGMwWm1SeFhzdm5yMkdSMm5qYUhGenY5eGxKYllZTXdGN0FKVWZIS0lMYVRCbzNMdVF5YTNrZVU5dkFLYWRZWHlUem1WVmlmejRvTGZDV082bjloNXc4TXVwWmR2U0o3ZFUzYmw2LVlpRW5UWDVlYWp6c3poSkNLckVFSHhXclc3VGlKV0wycnFjM3JaSXdB?oc=5",
-   "date": "2026-12-11",
-   "snippet": "Event Cinemas expands premium experiences at Sydney venues &nbsp;&nbsp; Australasian Leisure Management Magazine",
-   "first_seen": "2026-12-11",
-   "last_seen": "2026-12-12"
-  },
-  {
-   "for": "A",
-   "feed": "news-19",
-   "region": "AU",
-   "topic": "新聞：(HOYTS OR \"Event Cinemas\" OR \"Village Cinemas\" OR museum) (cheap OR free OR deal) Australia",
-   "title": "In Volume! The Palais Galliera fashion exhibition showcasing technical craftsmanship - Sortir à Paris",
-   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNbUljVWNtQ3kya1I0dDZCNlhkaDY3TV9fUG0zMnRxeE8ycnZmRjF2THVxeDc4VTQ3VDZjX0kxX1VrVG4zV2FtdXQ2OTg2cWtSXzFIS2duU0h0UnI3dXpkYTd0UDhSaldTQTNTbF9iUEdMRkNmb2s4MU9SZGFRNnp6UTdzaVk3UWJjY05WWW9XejNHQXFwd3F4OTIzbF9FWURUMllDZUNjak1EWlNDOHE2WEpqZHllNi1tQkluT21rdnJlQkFBTjJNamJYQjdwcmdUb3NTdVBMOFJCaGt4N3ppZUJmUmtxVXdvcGU3dWVxbGg3OTBlOXFZ?oc=5",
-   "date": "2026-12-11",
-   "snippet": "In Volume! The Palais Galliera fashion exhibition showcasing technical craftsmanship &nbsp;&nbsp; Sortir à Paris",
-   "first_seen": "2026-12-11",
-   "last_seen": "2026-12-12"
-  },
-  {
-   "for": "A",
-   "feed": "ozb-deals",
-   "region": "AU",
-   "topic": "全澳優惠",
-   "title": "Vinomofo Xmas Mega Sale eg. Xmas Lucky Dip 12x Reds $167 + Free Delivery",
-   "url": "https://www.ozbargain.com.au/node/988506",
-   "date": "2026-12-11",
-   "snippet": "Use a referral code to get $25 off order for new customer. https://www.vinomofo.com/wines/mixed-case/lucky-dip-83-0-12p…",
-   "first_seen": "2026-12-11",
-   "last_seen": "2026-12-11"
-  },
-  {
-   "for": "D",
-   "feed": "ozb-dining",
-   "region": "AU",
-   "topic": "餐飲與外送",
-   "title": "Buy One Get One Free Burrito at Taco Bell (Thursday to Sunday Only) @ DoorDash",
-   "url": "https://www.ozbargain.com.au/node/988503",
-   "date": "2026-12-11",
-   "snippet": "Buy one select burrito, get the second one for free. Max 3 redemptions per customer, max 1 redemption per order. Burritos: Crispy chicken burrito Chipotle crunch burrito Boss burrito Shredded beef …",
-   "first_seen": "2026-12-11",
-   "last_seen": "2026-12-13"
-  },
-  {
-   "for": "D",
-   "feed": "ozb-dining",
-   "region": "AU",
-   "topic": "餐飲與外送",
-   "title": "7-Eleven - 12 Days of Deals",
-   "url": "https://www.ozbargain.com.au/node/988502",
-   "date": "2026-12-11",
-   "snippet": "Sharing an up-coming Christmas promotion by 7-Eleven starting this Sunday 13th Dec 2026. 13th Dec - $2 Gatorade 600ml varieties 14th Dec - $2 Super Slurpee 15th Dec - $3.50 Drumstick Slurpee …",
-   "first_seen": "2026-12-11",
-   "last_seen": "2026-12-13"
-  },
-  {
-   "for": "A",
-   "feed": "ozb-deals",
-   "region": "AU",
-   "topic": "全澳優惠",
-   "title": "$2 off Your Next 3 Coffees with Mastercard Click to Pay @ Skip App",
-   "url": "https://www.ozbargain.com.au/node/988501",
-   "date": "2026-12-11",
-   "snippet": "Because ‘tis the season to be spending, we wanted to give your wallet a little relief and keep your caffeinated spirits high! All thanks to our partners at Mastercard. As if you didn’t love …",
-   "first_seen": "2026-12-11",
-   "last_seen": "2026-12-11"
-  },
-  {
-   "for": "A",
-   "feed": "ozb-deals",
-   "region": "AU",
-   "topic": "全澳優惠",
-   "title": "Bestway Lay-Z-Spa St. Lucia Inflatable Portable Spa $299 In-Store Only @ Kmart / Target",
-   "url": "https://www.ozbargain.com.au/node/988500",
-   "date": "2026-12-11",
-   "snippet": "Seen it in my local kmart in stock 3029. Available in target also https://files.ozbargain.com.au/upload/131532/133680/img_1063…",
-   "first_seen": "2026-12-11",
-   "last_seen": "2026-12-11"
-  },
-  {
-   "for": "A",
-   "feed": "ozb-freebies",
-   "region": "AU",
-   "topic": "免費",
-   "title": "[VIC] Free Pidapipo Gelato from 3-7pm Sat. (12/12), 1-5pm Sun. (13/12), 4-9pm (18/12), 3-4pm (19/12) @ TAC Pop-up (Melbourne)",
-   "url": "https://www.ozbargain.com.au/node/988499",
-   "date": "2026-12-11",
-   "snippet": "The TAC is bringing an interactive activation to life at City Square, encouraging Victorians to think about the small choices they can make to help keep everyone safe on the road this festive …",
-   "first_seen": "2026-12-11",
-   "last_seen": "2026-12-13"
-  },
-  {
-   "for": "A",
-   "feed": "ozb-deals",
-   "region": "AU",
-   "topic": "全澳優惠",
-   "title": "[VIC] Kia EV5 Air SR $49,990 Drive Away Estimate + $3,000 Loan Deposit Contribution (Finance Required) @ Cranbourne Kia",
-   "url": "https://www.ozbargain.com.au/node/988498",
-   "date": "2026-12-11",
-   "snippet": "Disclosure: I work at Cranbourne Kia. Kia EV5 offers, each Drive Away estimate plus a $3,000 deposit contribution: EV5 Air SR (400 km range): from $49,990 EV5 Air LR (555 km WLTP range): from …",
-   "first_seen": "2026-12-11",
-   "last_seen": "2026-12-11"
-  },
-  {
-   "for": "A",
-   "feed": "ozb-freebies",
-   "region": "AU",
-   "topic": "免費",
-   "title": "[NSW] Free Coffee & Scrolls from 9:30am-12pm Saturday (12/12) @ five by flynn (Paddington)",
-   "url": "https://www.ozbargain.com.au/node/988496",
-   "date": "2026-12-11",
-   "snippet": "free coffee and scrolls, thanks to @cocoandbean, this saturday 12th at the paddo flagship. all new season has landed in-store. 16 Elizabeth, Paddington via FREEBIES with LEELEE on Instagram",
-   "first_seen": "2026-12-11",
-   "last_seen": "2026-12-13"
-  },
-  {
-   "for": "A",
-   "feed": "ozb-deals",
-   "region": "AU",
-   "topic": "全澳優惠",
-   "title": "$12.50 Shirts + $10 Hats (75% off Sitewide) + Delivery @ The Palms Brand",
-   "url": "https://www.ozbargain.com.au/node/988495",
-   "date": "2026-12-11",
-   "snippet": "Closing Down Sale – 50% Off Site-Wide (+ Extra 50% for OzBargainers) Total is 75% off retail. Extra 50% off for OzBargainers with code OZBARGAIN We’re sadly closing our lifestyle/surf brand …",
-   "first_seen": "2026-12-11",
-   "last_seen": "2026-12-11"
-  },
-  {
-   "for": "A",
-   "feed": "ozb-deals",
-   "region": "AU",
-   "topic": "全澳優惠",
-   "title": "Dunlop 26 Inch Mountain Bike $49 + Delivery ($0 C&C / in-Store) @ Bunnings",
-   "url": "https://www.ozbargain.com.au/node/988494",
-   "date": "2026-12-11",
-   "snippet": "looks like this bike is on clearance. previous price was $129 last black friday sale.",
-   "first_seen": "2026-12-11",
-   "last_seen": "2026-12-11"
-  },
-  {
-   "for": "A",
-   "feed": "ozb-deals",
-   "region": "AU",
-   "topic": "全澳優惠",
-   "title": "15% off Vietnamese Specialty Coffee Beans + Delivery ($0 with $75 Order) @ coffeeden",
-   "url": "https://www.ozbargain.com.au/node/988492",
-   "date": "2026-12-11",
-   "snippet": "Hey all, We run coffeeden.co. Vietnamese-Australian founders, beans sourced direct from small farms in the Vietnamese Highlands. Right now it's 15% off all coffee until 31 December: …",
-   "first_seen": "2026-12-11",
-   "last_seen": "2026-12-11"
-  },
-  {
-   "for": "A",
-   "feed": "ozb-freebies",
-   "region": "AU",
-   "topic": "免費",
-   "title": "[NSW] 100 Free Gelatos from 10am Saturday (12/12) @ July (Westfield Bondi)",
-   "url": "https://www.ozbargain.com.au/node/988491",
-   "date": "2026-12-11",
-   "snippet": "From 10am, Saturday 12th December free gelato for the first 100 customers. Spend $400+ and receive a Small Everyday Tote and Go Beyond Tote Patches. Free personalised Holiday Postcards. via …",
-   "first_seen": "2026-12-11",
-   "last_seen": "2026-12-13"
-  },
-  {
-   "for": "A",
-   "feed": "ozb-freebies",
-   "region": "AU",
-   "topic": "免費",
-   "title": "[NSW] 50 Free Loaded Croffles from 10am-2pm Saturday (12/12) @ Hop in (Gymea)",
-   "url": "https://www.ozbargain.com.au/node/988487",
-   "date": "2026-12-11",
-   "snippet": "Our Grand Opening is Saturday 12 December, and the first 50 customers receive a free loaded croffle 🧇 Join the celebration from 10am to 2pm. There’ll be balloons throughout the shop, a …",
-   "first_seen": "2026-12-11",
-   "last_seen": "2026-12-13"
-  },
-  {
-   "for": "A",
-   "feed": "ozb-deals",
-   "region": "AU",
-   "topic": "全澳優惠",
-   "title": "Dune 4WD Lithium Jump Starter (1200A) 2 for $79.99 + Delivery ($0 C&C/ in-Store) @ Anaconda",
-   "url": "https://www.ozbargain.com.au/node/988486",
-   "date": "2026-12-11",
-   "snippet": "Got two cars, but don’t always drive in convoy with a set of jumper cables? For $39.99-and-half cents, these have both vehicles covered. Usual $5 coupon for C&C (gets given to you at the …",
-   "first_seen": "2026-12-11",
-   "last_seen": "2026-12-11"
-  },
-  {
-   "for": "A",
-   "feed": "ozb-deals",
-   "region": "AU",
-   "topic": "全澳優惠",
-   "title": "adidas Predator Elite David Beckham Football Boots $240 Delivered @ adidas",
-   "url": "https://www.ozbargain.com.au/node/988485",
-   "date": "2026-12-11",
-   "snippet": "PREDATOR ELITE FOLD-OVER TONGUE FIRM GROUND FOOTBALL BOOTS DAVID ВЕСКНАМ $240.00 ($400.00 Original price -40%) Use ShopBack 20% cashback capped at $30 to bring it down to $210 Still lots of …",
-   "first_seen": "2026-12-11",
-   "last_seen": "2026-12-11"
-  },
-  {
-   "for": "A",
-   "feed": "ozb-deals",
-   "region": "AU",
-   "topic": "全澳優惠",
-   "title": "10% off Sitewide (Online Only) + $10 Delivery ($0 C&C/ $99 Order) @ BWS (Excludes NT)",
-   "url": "https://www.ozbargain.com.au/node/988483",
-   "date": "2026-12-11",
-   "snippet": "No promotional code required. Discount applied at the check out/payment stage. Remember to use BWS clearance list to find even better deals. 10% Off Sitewide: Terms & Conditions: AU residents …",
-   "first_seen": "2026-12-11",
-   "last_seen": "2026-12-11"
-  },
-  {
-   "for": "A",
-   "feed": "ozb-deals",
-   "region": "AU",
-   "topic": "全澳優惠",
-   "title": "Spend $200 & Get 10% off Sitewide (Free Membership Required) + Delivery ($0 C&C/ $199 Order) @ Dan Murphy's Online & App",
-   "url": "https://www.ozbargain.com.au/node/988476",
-   "date": "2026-12-11",
-   "snippet": "SPEND $200 GET 10% OFF Offer available to My Dan’s members from 10/12/2026 to 13/12/2026 using code GET10 at online checkout. Dan Murphy’s online and app orders only. Retail limits apply. Spend …",
-   "first_seen": "2026-12-11",
-   "last_seen": "2026-12-11"
-  },
-  {
-   "for": "A",
-   "feed": "ozb-deals",
-   "region": "AU",
-   "topic": "全澳優惠",
-   "title": "Zyron PowaSnap MagSafe Power Bank 10000mAh with Built-In USB-C Cable $35 + $5.99 Delivery @ Zyron Tech",
-   "url": "https://www.ozbargain.com.au/node/988465",
-   "date": "2026-12-11",
-   "snippet": "On the website RRP is $69.99 but discount code brings it down to $35. The Zyron PowaSnap 10000mAh MagSafe Power Bank combines magnetic wireless convenience with a built-in USB-C cable so you never …",
-   "first_seen": "2026-12-11",
-   "last_seen": "2026-12-11"
-  },
-  {
-   "for": "A",
-   "feed": "ozb-freebies",
-   "region": "AU",
-   "topic": "免費",
-   "title": "[NSW] 100 Free Cups of Froyo Daily from 12pm Saturday & Sunday (12-13/12) @ Yogurberry (Ashfield Mall, Freq. Froyo Members)",
-   "url": "https://www.ozbargain.com.au/node/988464",
-   "date": "2026-12-11",
-   "snippet": "Join us for our Grand Opening on the 12th & 13th December from 12pm. What's on? • First 100 customers each day get a FREE cup (Frequent Froyo members only) • Claw Machine …",
-   "first_seen": "2026-12-11",
-   "last_seen": "2026-12-13"
-  },
-  {
-   "for": "A",
-   "feed": "ozb-deals",
-   "region": "AU",
-   "topic": "全澳優惠",
-   "title": "Dune 4WD Frontier 2.0 30L Single Zone Fridge/Freezer: 2 for $399 + Delivery ($0 C&C) @ Anaconda",
-   "url": "https://www.ozbargain.com.au/node/988462",
-   "date": "2026-12-11",
-   "snippet": "Two Dune Frontier 30L Fridge Freezers for $399 instead of $249 each",
-   "first_seen": "2026-12-11",
-   "last_seen": "2026-12-11"
-  },
-  {
-   "for": "A",
-   "feed": "ozb-deals",
-   "region": "AU",
-   "topic": "全澳優惠",
-   "title": "Uber One Exclusive: Get $30 off 1 Order after Completing 4 Qualifying Orders (Ends 22 Dec) @ Uber Eats",
-   "url": "https://www.ozbargain.com.au/node/988461",
-   "date": "2026-12-11",
-   "snippet": "Note: Targeted Uber One promotion — check your Uber Eats app (Account > Offers / Promotions or the home screen banner) to see if the punch card appears for your account. ​Uber One members have …",
-   "first_seen": "2026-12-11",
-   "last_seen": "2026-12-11"
-  },
-  {
-   "for": "A",
-   "feed": "ozb-deals",
-   "region": "AU",
-   "topic": "全澳優惠",
-   "title": "Diplomatico Reserva Exclusiva Rum 700mL $43 + Delivery ($0 C&C/ in-Store) @ The Bottle-O",
-   "url": "https://www.ozbargain.com.au/node/988460",
-   "date": "2026-12-11",
-   "snippet": "Was able to price match at my local dan Murphy's in NSW from https://www.thebottle-o.com.au/sm/pickup/rsid/36333/product/… since the store is too far from me. At $43 a bottle, I was able to …",
-   "first_seen": "2026-12-11",
-   "last_seen": "2026-12-11"
-  },
-  {
-   "for": "A",
-   "feed": "ozb-freebies",
-   "region": "AU",
-   "topic": "免費",
-   "title": "[iOS, iPadOS, macOS] Mindful Coffee & Mindful Body - Free Pro Access (No Card, No Auto-Renew) with Code @ Apple App Store",
-   "url": "https://www.ozbargain.com.au/node/988453",
-   "date": "2026-12-11",
-   "snippet": "Disclosure: Associated with the developer of Mindful Coffee and Mindful Body (sharing a promo code created for a university campaign that is currently open to everyone). Both apps are native iOS, …",
-   "first_seen": "2026-12-11",
-   "last_seen": "2026-12-13"
-  },
-  {
-   "for": "A",
-   "feed": "ozb-deals",
-   "region": "AU",
-   "topic": "全澳優惠",
-   "title": "Kings Escape 20 Portable 12V Camping Fridge $119 + Delivery @ 4WD Supa Centre",
-   "url": "https://www.ozbargain.com.au/node/988452",
-   "date": "2026-12-11",
-   "snippet": "Seems like ATL, use TopCashBack for 5% off and then pick up from a local store. Planning to use it in my the sub trunk of my pre-facelift Model Y",
-   "first_seen": "2026-12-11",
-   "last_seen": "2026-12-11"
-  },
-  {
-   "for": "A",
-   "feed": "ozb-freebies",
-   "region": "AU",
-   "topic": "免費",
-   "title": "[NSW] 100 Free Acai, Fruit & Chocolate Bowls from 9am Saturday (12/12) @ Oakberry Truck (North Bondi)",
-   "url": "https://www.ozbargain.com.au/node/988451",
-   "date": "2026-12-11",
-   "snippet": "Our first 100 customers at the OAKBERRY North Bondi truck get a FREE Bomberry bowl. 📍 OAKBERRY North Bondi truck 🎁 100 FREE Bomberry bowls 📅 Saturday 12 December ⏰ From 9am …",
-   "first_seen": "2026-12-11",
-   "last_seen": "2026-12-13"
-  },
-  {
-   "for": "A",
-   "feed": "ozb-deals",
-   "region": "AU",
-   "topic": "全澳優惠",
-   "title": "adidas: 20% Cashback ($30 Cap Per Order) @ ShopBack",
-   "url": "https://www.ozbargain.com.au/node/988449",
-   "date": "2026-12-11",
-   "snippet": "20% Cashback, $30 cap per order. Until midnight. Take note If you use any Promo, coupon or discount code, your whole order will not be eligible for Cashback. Accept cookies if you're …",
-   "first_seen": "2026-12-11",
-   "last_seen": "2026-12-11"
-  },
-  {
-   "for": "A",
-   "feed": "ozb-deals",
-   "region": "AU",
-   "topic": "全澳優惠",
-   "title": "[NSW] 15% off Sydney Airport Parking (Excludes Blu Emu Parking) @ Sydney Airport via Linkt App",
-   "url": "https://www.ozbargain.com.au/node/988448",
-   "date": "2026-12-11",
-   "snippet": "15% off when prebooking your parking at Sydney Airport (excluding Blue Emu carpark), using Linkt Rewards discount code. Unique code for every user, generated in the Linkt app. Valid till 15 Dec …",
-   "first_seen": "2026-12-11",
-   "last_seen": "2026-12-11"
-  },
-  {
-   "for": "A",
-   "feed": "ozb-deals",
-   "region": "AU",
-   "topic": "全澳優惠",
-   "title": "American Express Business Gold Plus Metal Card: 100,000 Points ($5,000 Spend in 3 Months), $395/Yr Fee Less up to $650 in Credit",
-   "url": "https://www.ozbargain.com.au/node/988447",
-   "date": "2026-12-11",
-   "snippet": "The Business Gold Plus Card is a lower priced card than the Business Platinum and is potentially free if you can take advantage of the credits for spending with Xero, Google Ads, Meta, Amazon Web …",
-   "first_seen": "2026-12-11",
-   "last_seen": "2026-12-11"
-  },
-  {
-   "for": "A",
-   "feed": "ozb-deals",
-   "region": "AU",
-   "topic": "全澳優惠",
-   "title": "ASICS GEL-Nimbus 28 Men's & Women's Running Shoes (All Widths) $155 Delivered (RRP $280) @ Runners Shop",
-   "url": "https://www.ozbargain.com.au/node/988446",
-   "date": "2026-12-11",
-   "snippet": "ASICS Gel Nimbus 28 – Road Running & Walking Shoe Designed for runners and walkers , the ASICS Gel Nimbus 28 continues as one of ASICS’ most trusted cushioned shoes. Built for road running …",
-   "first_seen": "2026-12-11",
-   "last_seen": "2026-12-11"
-  },
-  {
-   "for": "A",
-   "feed": "ozb-freebies",
-   "region": "AU",
-   "topic": "免費",
-   "title": "[VIC] 7 Large Handmade Dumplings Each for First 40 People from 12pm Saturday (12/12) @ Tabby Fusion (Ascot Vale, Instagram Req.)",
-   "url": "https://www.ozbargain.com.au/node/988443",
-   "date": "2026-12-11",
-   "snippet": "Celebrate our opening on 12 December from 12 noon. The first 40 eligible customers get 7 large handmade dumplings FREE! Follow us and tag a friend on our original opening post, then join us …",
-   "first_seen": "2026-12-11",
-   "last_seen": "2026-12-13"
-  },
-  {
-   "for": "A",
-   "feed": "ozb-freebies",
-   "region": "AU",
-   "topic": "免費",
-   "title": "[NSW] 100 Free Chicken Burgers, Cheesesticks + Pokémon Packs from 3-6pm Saturday (12/12) @ Smash Em Burgers (Parramatta)",
-   "url": "https://www.ozbargain.com.au/node/988436",
-   "date": "2026-12-11",
-   "snippet": "Parramatta, who wants free burgers? 🍔🔥 @smashemburgers_ This Saturday from 3-6PM ONLY For the Smash Em Burgers grand opening, the first 100 customers each get a FREE Nashville chicken …",
-   "first_seen": "2026-12-11",
-   "last_seen": "2026-12-13"
-  },
-  {
-   "for": "C",
-   "feed": "soperth",
-   "region": "WA",
-   "topic": "伯斯在地活動報導",
-   "title": "New Circus Show Cirque Empire Is Coming To Crown Perth In January",
-   "url": "https://soperth.com.au/whats-on/cirque-empire-crown-perth-january-139490",
-   "date": "2026-12-11",
-   "snippet": "Rob Mills leads the cast of the 1920s New York circus show, which opens at Crown Theatre on January 22nd. The post New Circus Show Cirque Empire Is Coming To Crown Perth In January appeared first on So Perth",
-   "first_seen": "2026-12-11",
-   "last_seen": "2026-12-13"
-  },
-  {
-   "for": "B",
-   "feed": "news-1",
-   "region": "QLD",
-   "topic": "新聞：Brisbane (\"free event\" OR festival OR \"things to do\")",
-   "title": "Brisbane Festival figure acquitted of two rape charges, as jury deadlocks - The Courier Mail",
-   "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOcF96eWFzQWs5WHEySGcwYzI5VHZZYUNrODNMNEFQTUczb0xpTnRxSlJnZ012dERxam10Mm1XdzBuaFVTdUlLSWIzSDZLaEdoUG5DWURKWmszYkJPcW41T0NRYndRck1GZnozMW01dmN3cTNqSl9GYjVxalVEZjVhcWlvNlZFQUgxM0g2VGtFWDdici1SeUtBYnJwc2dHWmdzZzkxSHY1SEVBLXhRdzB4RXJWOG1kNlhzVnYzZ3Y1ZGwxcVFZdGpuS3lEbHFSZl9sN09lN0VYTklrVUlETEl5WHJwNVlKcTRSa3ZJRGNsbi1uQUFQcUlHTWJaR1VWTGg5bWlNWVo5cTAwb0JsWVNfYUlNUDNySnhFUWc?oc=5",
-   "date": "2026-12-11",
-   "snippet": "Brisbane Festival figure acquitted of two rape charges, as jury deadlocks &nbsp;&nbsp; The Courier Mail",
-   "first_seen": "2026-12-11",
-   "last_seen": "2026-12-13"
-  },
-  {
-   "for": "B",
-   "feed": "news-1",
-   "region": "QLD",
-   "topic": "新聞：Brisbane (\"free event\" OR festival OR \"things to do\")",
-   "title": "Gig: Gettaround 2027 featuring Dice, Laundry Day (US), Selfish Sons, Dizzy Days and Willowbank Grove - themusic.com.au",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTW91Q3dRaU1JOUhnQ192dWRzSU9OdVdqSUxkb0V5em1JcjBuZjJJb2VZUWhudlRacjYxaVNyallUeFc1dlVudE1Ua0VuY3ZIMU5YRTZBNGwxaFNobEV1S2VTUFQ3eEV4bGhnSTJVbGMzd1FUN2hfaW1BcU52NWR4YUtFMGZYS0FyY1hBeWRjMlBlWDlBMXBGUTVmM2F1a01tWUJVZy01Wm0yVXJfVnZfbUp1b0R4TkRXZFdRT1R2ZERuQUV5bTVsNlZFRQ?oc=5",
-   "date": "2026-12-11",
-   "snippet": "Gig: Gettaround 2027 featuring Dice, Laundry Day (US), Selfish Sons, Dizzy Days and Willowbank Grove &nbsp;&nbsp; themusic.com.au",
-   "first_seen": "2026-12-11",
-   "last_seen": "2026-12-11"
-  },
-  {
-   "for": "B",
-   "feed": "news-2",
-   "region": "QLD",
-   "topic": "新聞：(\"Gold Coast\" OR \"Sunshine Coast\") (festival OR event OR \"things to do\")",
-   "title": "Spilt Milk adds four sponsors for 2026 festival tour - Australasian Leisure Management Magazine",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOM2ZOaUNFb2dhYlNjcGpfa2RLX2o1Tm41RE40MFYza1g5X09NZ3ByaWNDTjhqb1h1NC1FWjRnMGhWRzNWUEZiTktxYzc1VC05eHJPV2ZjQTYtMHlCeE9GRl9YdTA1dHd4MTY5bkhicDNGNzhNZ3NzTWVrTWY1YUc0cXl0bU1CS2VWNTdocTFGNHc?oc=5",
-   "date": "2026-12-11",
-   "snippet": "Spilt Milk adds four sponsors for 2026 festival tour &nbsp;&nbsp; Australasian Leisure Management Magazine",
-   "first_seen": "2026-12-11",
-   "last_seen": "2026-12-13"
-  },
-  {
-   "for": "B",
-   "feed": "news-3",
-   "region": "QLD",
-   "topic": "新聞：(Cairns OR Townsville OR Toowoomba) (festival OR event)",
-   "title": "10 things to do in Toowoomba this weekend - Toowoomba Chronicle",
-   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOOHBrcUVxRWxUWl85eVlHRVJXOG03ZmpiMkJDMkoxS3VpVFNtV3ZTaVB5NUFmdXRSbTJxT0M3Ung2YkhFUkZoR0V1Y3BtUkxNS0E2cUtkbFdnTG02c1BxbG03QUxfYXZ0RXFoakc4WFNmTFBSZUlrU1lnVXNBeUstQzE0YmgyeW9PVjRZT1luLU5nbHpZWEhrdmlYRzRCVzlkalBTRnRUTElRTU5MWWJjVDRVMEpyQk5PV282alVRSVhhWFljUXlVaXQzY0VUcy05em1lMXB2eC1RM1hjeGVMZnk3ZTdhc1lUMU51TXE1WnVfS3FKaE9LZ2dfLXFnNzVWMm0tMTBYbzg?oc=5",
-   "date": "2026-12-11",
-   "snippet": "10 things to do in Toowoomba this weekend &nbsp;&nbsp; Toowoomba Chronicle",
-   "first_seen": "2026-12-11",
-   "last_seen": "2026-12-13"
-  },
-  {
-   "for": "B",
-   "feed": "news-3",
-   "region": "QLD",
-   "topic": "新聞：(Cairns OR Townsville OR Toowoomba) (festival OR event)",
-   "title": "PBR Australia unveils 16-event bull riding calendar - Local Ipswich News",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBrM3BjelNUc1JLSzl2Vm8wU3hyelhfV3ZHM0hqWThrRDJ5RkhpX3FlOVN5cGhKQ1ZDdFpNVGtjcVlZRjZFd1pCTXZvWUxJSlRvbVd4bHp4Mm5LUGZ1N01qYjVGM3FxWmRsM3FxaTdkUTRFbGM?oc=5",
-   "date": "2026-12-11",
-   "snippet": "PBR Australia unveils 16-event bull riding calendar &nbsp;&nbsp; Local Ipswich News",
-   "first_seen": "2026-12-11",
-   "last_seen": "2026-12-13"
-  },
-  {
-   "for": "C",
-   "feed": "news-5",
-   "region": "VIC",
-   "topic": "新聞：Melbourne (\"free event\" OR festival OR \"things to do\")",
-   "title": "Ballarat Arts Festival Launches in March 2027 With Comedy, Drag, Dance and More - Whats The Show",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQajNGYmgtaUxoTmpVaUFWZW02R2d2M2xVWThEQ0VlQXktQmxLVm04b3FRU01zbTRqZVRqb1d2aEh4TTVuRTRTUl9ydU4wVUluMjc1OEZ3M3RMekl3RXEyNFdVZ3NiaFo5MkZwTktqVzQ3MFZGeW4wQ2hQYWRWWVlaY2lSUHFjVkRSUzJVVTFfeTBrVzk5NktGcTg1SWktZ1hubl9EdjVMaFBGZw?oc=5",
-   "date": "2026-12-11",
-   "snippet": "Ballarat Arts Festival Launches in March 2027 With Comedy, Drag, Dance and More &nbsp;&nbsp; Whats The Show",
-   "first_seen": "2026-12-11",
-   "last_seen": "2026-12-13"
-  },
-  {
-   "for": "C",
-   "feed": "news-5",
-   "region": "VIC",
-   "topic": "新聞：Melbourne (\"free event\" OR festival OR \"things to do\")",
-   "title": "The immersive Dome Under Film Festival returns to Melbourne with 35 films from 18 countries - Melbourning.",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPa1FqQ0dwSTQzdFhMbWhwaEJlN1c0WGNWTEhtTUhlQ3QxU21meHpycURPd2FWdUZrY01hdnI2VHNfMnpXT0N0RGMtUnlLQ1hkSXo4M3A3alYzNmpXbkJDYkJfSEkzaVl2QWZnT0lISnd3cjFUUFBZdzdQaThGZjgwT1lWdjl6ZG1xVDJjVFdrMWhjeFBidmRDMUo3elNxV3o0Z0t0cUtSd2pjaXhiSE1ZS2ROZ3JDOGlHb01ObTNtU0k5aVNBZGtXVUx3anNtaGc?oc=5",
-   "date": "2026-12-11",
-   "snippet": "The immersive Dome Under Film Festival returns to Melbourne with 35 films from 18 countries &nbsp;&nbsp; Melbourning.",
-   "first_seen": "2026-12-11",
-   "last_seen": "2026-12-11"
-  },
-  {
-   "for": "C",
-   "feed": "news-6",
-   "region": "WA",
-   "topic": "新聞：Perth WA (\"free event\" OR festival OR \"things to do\")",
-   "title": "Governor thanks patronage organisations at final Government House event - Government House Western Australia",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZDRQWTI4VzFheHlLQndKeTNCamtRWlVYSzBLd19ickRIT3pVNWQxcEhhdjN5OW5fMy13dXFPd3BjcHFXYW10ZF8wMXcwcy1CQzJOQWdEZ1dXcDZaS01QTlpWWlNXTm1EWGRqdVRxSmJ5TzlJeGhKZEFkWFJrbGZGOXZEcmZuZVVVdGtNZFRsVTFSY1llUVBtWnlkSElnaVp4TFBuNTlPTTdrbjA?oc=5",
-   "date": "2026-12-11",
-   "snippet": "Governor thanks patronage organisations at final Government House event &nbsp;&nbsp; Government House Western Australia",
-   "first_seen": "2026-12-11",
-   "last_seen": "2026-12-12"
-  },
-  {
-   "for": "C",
-   "feed": "news-6",
-   "region": "WA",
-   "topic": "新聞：Perth WA (\"free event\" OR festival OR \"things to do\")",
-   "title": "Party Smarter with our guide to Perth’s 2026/27 summer music festival season - Perth is OK!",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBSTVphS0VkTDVWVDhXWF9xNTdmeFlxenlVOUJ5cEtEakJmWm9LYUc4cmFXa0xUcXF4NmcxbXJDTWRVYXNQdjFKV3E2TTdDSGNKN3IwZlBXd1BUNkp4SkdHUE84WGg1aGF4RFlN?oc=5",
-   "date": "2026-12-11",
-   "snippet": "Party Smarter with our guide to Perth’s 2026/27 summer music festival season &nbsp;&nbsp; Perth is OK!",
-   "first_seen": "2026-12-11",
-   "last_seen": "2026-12-13"
-  },
-  {
-   "for": "C",
-   "feed": "news-6",
-   "region": "WA",
-   "topic": "新聞：Perth WA (\"free event\" OR festival OR \"things to do\")",
-   "title": "Pollen festival set to return this summer - X-Press Magazine",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5kNmlnRVViSmM4aXFCQXpCSTl2aXdBM0tDdlFoS1RLWW84YlVXdEF6ek9pS0c2dzJ3b2ZRdDBzVjlCRFdKbzVBaUhiQVl2QUpsRHliOVl5WS04ZGE1S0pQbU9qc21XYk9BUE9JTGc3RVpSSmZJVlE?oc=5",
-   "date": "2026-12-11",
-   "snippet": "Pollen festival set to return this summer &nbsp;&nbsp; X-Press Magazine",
-   "first_seen": "2026-12-11",
-   "last_seen": "2026-12-12"
-  },
-  {
-   "for": "C",
-   "feed": "news-8",
-   "region": "SA",
-   "topic": "新聞：Adelaide (\"free event\" OR festival OR \"things to do\")",
-   "title": "Jennifer Holliday Adelaide Cabaret Festival June 2027 - On Your Markus",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9xZVFwNU5tMVhLd0xTRzVrRW9hS1ZmNEhnOFVDajJCTEMxd2g3WnFEYUlnU0p3SkNVcGFZQl9td3lYREF6Wm1Kb0l1UElqTjNxYkhjdkZyN3NUODJYb2UyclBMQkE4UUtBYkhJV1N0M2M?oc=5",
-   "date": "2026-12-11",
-   "snippet": "Jennifer Holliday Adelaide Cabaret Festival June 2027 &nbsp;&nbsp; On Your Markus",
-   "first_seen": "2026-12-11",
-   "last_seen": "2026-12-13"
-  },
-  {
-   "for": "B",
-   "feed": "news-2",
-   "region": "QLD",
-   "topic": "新聞：(\"Gold Coast\" OR \"Sunshine Coast\") (festival OR event OR \"things to do\")",
-   "title": "Spilt Milk Festival drop 2026 brand partners and event line-up - Mi-3.com.au",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSjFhdDVrZXd0NmJxYnpZUElZS1BydnNkeV9IMm5CYnp3eU9Ub08ydHBzalVCV3dWeHA3end2V3JGUzlCZFhPejRNUE9SYWxWR21BcGZhd3F4NVNHUW9GQVpmLTk2S1BST2JMYmpuQU1nejI1UkRDbWZVNUxTTUt0QmFyTXJGOG9lOGVsUW4ycDUxdGFzZEdRX2xB?oc=5",
-   "date": "2026-12-11",
-   "snippet": "Spilt Milk Festival drop 2026 brand partners and event line-up &nbsp;&nbsp; Mi-3.com.au",
-   "first_seen": "2026-12-11",
-   "last_seen": "2026-12-13"
-  },
-  {
-   "for": "D",
-   "feed": "news-14",
-   "region": "AU",
-   "topic": "新聞：(\"free coffee\" OR \"free food\" OR \"free meal\") Australia",
-   "title": "Here's how to win 15 years of free coffee - QSR Media Australia",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1aR0UwZHl5aWIzRVNKVE9kU2V6eUJoNU02TUJvZE1QZ2RfbVJOMVVMdk5DZ3NOR3dscjRpUVQ1REFIb1lZd2sxeTJFeFZfQWRIWHNoRmlUa0NfVUNGcl9oMjFCR1U0X0J6ckxMVFBxbEVmQ2JBV3k0LWx4b01Rdw?oc=5",
-   "date": "2026-12-11",
-   "snippet": "Here's how to win 15 years of free coffee &nbsp;&nbsp; QSR Media Australia",
-   "first_seen": "2026-12-11",
    "last_seen": "2026-12-13"
   }
  ]
