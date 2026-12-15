@@ -354,3 +354,4 @@
 - 2026-12-14｜活動 ACT｜Visit Canberra – Haig Park Village Markets｜https://visitcanberra.com.au/events/601f4d54abdc6fd55146d2c9/haig-park-village-markets｜Haig Park 每週日市集時段 8:00–14:00、免費入場與在地美食說明
 - 2026-12-15｜活動 VIC｜Australian Open 官方網站｜https://ausopen.com/｜澳洲網球公開賽官網，2027 年 1 月 10 至 31 日、Melbourne Park
 - 2026-12-15｜活動 VIC｜ORCV – Cock of the Bay｜https://www.orcv.org.au/cock-of-the-bay｜維多利亞遠洋帆船俱樂部節禮日帆船賽官網，2026 年 12 月 26 日起航
+- 2026-12-16｜travel｜City of Adelaide 官網（What's on／Christmas）｜https://www.adelaidecc.com.au/santas｜阿德雷德市議會官網，市中心聖誕與節慶活動的官方列表（2026 年 12 月列表目前未載入具體日期）

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "items": [
   {
    "id": "hoyts-cheap-tuesday-uber-one",
@@ -305,7 +305,7 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-12-13",
+    "checked": "2026-12-16",
     "unconfirmed_zh": "官方頁面無法直接開啟（403），內容由搜尋結果中的官方頁面摘要確認；免費電車區間的確切邊界與服務時間未能確認。"
    },
    "area_zh": "阿德雷德市區"
@@ -675,7 +675,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-09"
+    "checked": "2026-12-16"
    }
   },
   {
@@ -1500,7 +1500,7 @@
    "free": false,
    "highlight": "沉浸式展覽",
    "summary_zh": "David Hockney 與倫敦 Lightroom 共同打造的沉浸式展覽，以 360 度投影與音樂呈現其創作歷程，需依場次購票。",
-   "tip_zh": "採場次制，建議提前於官網選定時段，並於場次開始前 10 分鐘到場。",
+   "tip_zh": "採場次制，票價依日期與時段而異，建議提前於官網選定時段購票。",
    "sources": [
     {
      "kind": "official",
@@ -1517,8 +1517,8 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-12-13",
-    "unconfirmed_zh": "官方 FAQ 頁面未列出展期與票價，展期 2026/10/22 至 2027/1/24 僅由搜尋結果確認。"
+    "checked": "2026-12-16",
+    "unconfirmed_zh": "官方頁面未明確列出展期起日與票價，展期 2026/10/22 至 2027/1/24 由 Destination NSW 與搜尋結果確認。"
    },
    "added": "2026-10-15"
   },
@@ -1584,7 +1584,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-15"
+    "checked": "2026-12-16"
    },
    "added": "2026-10-18"
   },
@@ -2094,7 +2094,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-15"
+    "checked": "2026-12-16"
    },
    "added": "2026-10-31"
   },
@@ -2166,7 +2166,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-09"
+    "checked": "2026-12-16"
    },
    "added": "2026-11-03"
   },
@@ -2204,7 +2204,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-09"
+    "checked": "2026-12-16"
    },
    "added": "2026-11-03"
   },
@@ -2281,7 +2281,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-09"
+    "checked": "2026-12-16"
    },
    "added": "2026-11-03"
   },
@@ -2517,7 +2517,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-12"
+    "checked": "2026-12-16"
    },
    "added": "2026-10-31"
   },
@@ -2573,7 +2573,7 @@
    "free": false,
    "highlight": "每週四・夜市",
    "summary_zh": "Scarborough 海灘前的夏季夜市，每週四傍晚舉行，2026 年 11 月 5 日至 2027 年 4 月 29 日。",
-   "tip_zh": "官網標示每週四 17:00–21:00；入場費用請見官網。",
+   "tip_zh": "官網標示每週四傍晚舉行；確切時段與入場費用請見官網。",
    "sources": [
     {
      "kind": "official",
@@ -2590,8 +2590,8 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-12-13",
-    "unconfirmed_zh": "官網未說明入場是否免費。"
+    "checked": "2026-12-16",
+    "unconfirmed_zh": "官網只標示每週四傍晚，未列出確切時段，也未說明入場是否免費。"
    },
    "added": "2026-10-31"
   },
@@ -2647,7 +2647,7 @@
    "lng": 153.105,
    "start": "2026-11-03",
    "end": null,
-   "schedule_zh": "每日 10:00–18:00；各店時間可能不同",
+   "schedule_zh": "週一至週三 10:00–18:00；週四至週日 9:00–19:00；各店時間可能不同",
    "price_zh": "各店折扣不一，以店內標示為準",
    "free": false,
    "highlight": "Outlet 常態折扣・布里斯本機場旁",
@@ -2663,7 +2663,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-09"
+    "checked": "2026-12-16"
    },
    "added": "2026-11-03"
   },
@@ -2680,7 +2680,7 @@
    "lng": 151.0768,
    "start": "2026-11-03",
    "end": null,
-   "schedule_zh": "週四 10:00–20:00；其餘日期 10:00–18:00；各店時間可能不同",
+   "schedule_zh": "週一至週三 10:00–18:00；週四 10:00–20:00；週五至週日 9:00–19:00；各店時間可能不同",
    "price_zh": "各店折扣不一，以店內標示為準",
    "free": false,
    "highlight": "Outlet 常態折扣・雪梨 Homebush",
@@ -2696,7 +2696,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-09"
+    "checked": "2026-12-16"
    },
    "added": "2026-11-03"
   },
@@ -2713,7 +2713,7 @@
    "lng": 144.9044,
    "start": "2026-11-03",
    "end": null,
-   "schedule_zh": "每日 10:00–18:00；各店時間可能不同",
+   "schedule_zh": "週一至週三 10:00–18:00；週四至週日 9:00–19:00；各店時間可能不同",
    "price_zh": "各店折扣不一，以店內標示為準",
    "free": false,
    "highlight": "Outlet 常態折扣・墨爾本 Essendon",
@@ -2729,7 +2729,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-09"
+    "checked": "2026-12-16"
    },
    "added": "2026-11-03"
   },
@@ -2746,7 +2746,7 @@
    "lng": 115.9486,
    "start": "2026-11-03",
    "end": null,
-   "schedule_zh": "每日 10:00–18:00；各店時間可能不同",
+   "schedule_zh": "週一至週三 10:00–18:00；週四至週日 9:00–19:00；各店時間可能不同",
    "price_zh": "各店折扣不一，以店內標示為準",
    "free": false,
    "highlight": "Outlet 常態折扣・伯斯機場旁",
@@ -2762,7 +2762,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-09"
+    "checked": "2026-12-16"
    },
    "added": "2026-11-03"
   },
@@ -2796,8 +2796,8 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-12-13",
-    "unconfirmed_zh": "官網未標示優惠起迄日期。"
+    "checked": "2026-12-16",
+    "unconfirmed_zh": "官網未標示優惠起迄日期，僅標示限時優惠。"
    },
    "added": "2026-11-03"
   },
@@ -2846,11 +2846,11 @@
    "lng": 144.9517,
    "start": "2026-11-04",
    "end": null,
-   "schedule_zh": "週一至週四 10:00–18:00；週五 10:00–21:00；週六、週日 10:00–18:00",
+   "schedule_zh": "週一至週三 10:00–18:00；週四 9:00–19:00；週五 9:00–21:00；週六、週日 9:00–19:00",
    "price_zh": "免費入場；品牌折扣依店家公布",
    "free": true,
    "highlight": "Outlet 購物中心",
-   "summary_zh": "位於墨爾本 South Wharf 的 Outlet，進駐 Calvin Klein、Coach、Nike Factory Outlet、Peter Alexander、Puma、Tommy Hilfiger 等品牌。官網優惠頁列有 Lorna Jane 倉庫特賣（最高 5 折，12 月 8 日至 2027 年 1 月 11 日）等店家優惠。",
+   "summary_zh": "位於墨爾本 South Wharf 的 Outlet，進駐 Calvin Klein、Coach、Nike Factory Outlet、Peter Alexander、Puma、Tommy Hilfiger 等品牌。官網優惠頁列有 Sheike 全店最高 3 折（12 月 14 日至 2027 年 1 月 7 日）、Guess 指定款最高 4 折（12 月 14 至 25 日）等店家優惠。",
    "tip_zh": "各店折扣與期間不同，出發前請先看官網優惠頁與營業時間頁。",
    "sources": [
     {
@@ -2862,7 +2862,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-09"
+    "checked": "2026-12-16"
    },
    "added": "2026-11-04"
   },
@@ -2878,10 +2878,10 @@
    "area_zh": "全澳區域航線",
    "start": "2026-11-03",
    "end": null,
-   "price_zh": "單程 A$149 起（依航線與出發日）",
+   "price_zh": "單程 A$187 起（依航線與出發日）",
    "free": false,
    "highlight": "區域航線特價",
-   "summary_zh": "Rex 官網列出多條區域航線的單程特價，例如 Coffs Harbour 至雪梨 A$149（2027 年 1 月 12 日出發）、Esperance 至伯斯 A$187（2026 年 12 月 9 日出發）、Townsville 至 Cairns A$189（2026 年 12 月 15 日出發）。每條航線僅列一個固定出發日。",
+   "summary_zh": "Rex 官網列出多條區域航線的單程特價，例如 Albany 至伯斯 A$187（2027 年 1 月 19 日出發）、Merimbula 至雪梨 A$194（2027 年 1 月 31 日出發）、Coffs Harbour 至雪梨 A$199（2027 年 2 月 5 日出發）。每條航線僅列一個固定出發日。",
    "tip_zh": "票價為單程，另有付款手續費與訂位費；每條航線僅列一個出發日，票價隨時變動，請在官網確認。",
    "sources": [
     {
@@ -2893,7 +2893,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-09"
+    "checked": "2026-12-16"
    },
    "added": "2026-11-04"
   },
@@ -2912,7 +2912,7 @@
    "free": false,
    "highlight": "新客折扣",
    "summary_zh": "Target Australia 官網標示，新訂閱電子報者可獲 A$10 折扣，用於首次線上訂單滿 A$50。",
-   "tip_zh": "須訂閱 Target 電子報，優惠券寄至歡迎信，單次使用、發出後 30 天到期；不可與其他優惠併用，不含運費與清倉商品。",
+   "tip_zh": "須訂閱 Target 電子報；詳細使用條件請見官網。",
    "sources": [
     {
      "kind": "official",
@@ -2923,7 +2923,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-09"
+    "checked": "2026-12-16"
    },
    "added": "2026-11-05"
   },
@@ -2961,7 +2961,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-09"
+    "checked": "2026-12-16"
    },
    "added": "2026-11-05"
   },
@@ -3213,7 +3213,7 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-12-13",
+    "checked": "2026-12-16",
     "unconfirmed_zh": "官網未列出開始日期。"
    },
    "added": "2026-11-06"
@@ -3418,7 +3418,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-09"
+    "checked": "2026-12-16"
    },
    "added": "2026-11-06"
   },
@@ -3467,13 +3467,13 @@
    "lat": -27.4398,
    "lng": 153.0702,
    "start": "2026-11-27",
-   "end": "2027-01-03",
-   "schedule_zh": "每週五、六 16:00–22:00，週日 16:00–21:00；12/26 與 1/1 另有營業",
-   "price_zh": "入場費 A$6（未滿 13 歲免費），採浮動定價",
+   "end": "2027-01-01",
+   "schedule_zh": "12 月 20 日前每週五、六 16:00–22:00，週日 16:00–21:00；之後僅 12/26（六）16:00–22:00、12/27（日）16:00–21:00、1/1（五）16:00–22:00 營業，12/24、12/25 休息",
+   "price_zh": "入場費 A$6（未滿 13 歲免費）",
    "free": false,
    "highlight": "60 多個美食攤位",
    "summary_zh": "布里斯本河畔的夜間美食園區，官網列出 60 多個微型廚房、酒吧與體驗。",
-   "tip_zh": "票價採浮動定價，出發前請先查官網；12/20 之後除 12/26 與 1/1 外的營業日官網未明列，請先確認。",
+   "tip_zh": "12 月 20 日之後僅 12/26、12/27 與 1/1 營業，12/24、12/25 休息；出發前請再查官網。",
    "sources": [
     {
      "kind": "official",
@@ -3484,7 +3484,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-09"
+    "checked": "2026-12-16"
    },
    "added": "2026-11-07"
   },
@@ -3517,7 +3517,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-12"
+    "checked": "2026-12-16"
    },
    "added": "2026-11-07"
   },
@@ -3606,11 +3606,11 @@
    "lng": 145.0889,
    "start": "2026-11-08",
    "end": null,
-   "schedule_zh": "每日 10:00–18:00；各店時間可能不同",
+   "schedule_zh": "週一至週三 10:00–18:00；週四至週日 9:00–19:00；各店時間可能不同",
    "price_zh": "各店折扣不一，以店內標示為準",
    "free": false,
    "highlight": "Outlet 常態折扣・墨爾本東南",
-   "summary_zh": "墨爾本東南 Moorabbin Airport 的 DFO Outlet 購物中心，官網列有 Bonds Outlet、Fossil、lululemon、Polo Ralph Lauren Outlet、Tommy Hilfiger 等品牌，每日營業。",
+   "summary_zh": "墨爾本東南 Moorabbin Airport 的 DFO Outlet 購物中心，官網列有 Bonds Outlet、Fossil、lululemon、Oroton、Polo Ralph Lauren Outlet、Tommy Hilfiger 等品牌。",
    "tip_zh": "各店折扣不同，前往前可先查官網品牌清單。",
    "sources": [
     {
@@ -3622,7 +3622,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-09"
+    "checked": "2026-12-16"
    },
    "added": "2026-11-08"
   },
@@ -3639,11 +3639,11 @@
    "lng": 145.0707,
    "start": "2026-11-08",
    "end": null,
-   "schedule_zh": "每日 10:00–18:00；各店時間可能不同",
+   "schedule_zh": "週一至週三 10:00–18:00；週四至週日 9:00–19:00；各店時間可能不同",
    "price_zh": "各店折扣不一，以店內標示為準",
    "free": false,
    "highlight": "Outlet 常態折扣・墨爾本北區",
-   "summary_zh": "墨爾本北區 Bundoora 的 DFO Outlet 購物中心，官網列有 Coach、Nike Factory Outlet、Peter Alexander、Puma、Tommy Hilfiger 等品牌，每日營業。",
+   "summary_zh": "墨爾本北區 Bundoora 的 DFO Outlet 購物中心，官網列有 Coach、Nike Factory Outlet、Peter Alexander、Puma、Tommy Hilfiger 等品牌。",
    "tip_zh": "各店折扣不同，交通方式請見官網 Getting Here 頁面。",
    "sources": [
     {
@@ -3655,7 +3655,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-09"
+    "checked": "2026-12-16"
    },
    "added": "2026-11-08"
   },
@@ -3687,7 +3687,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-09"
+    "checked": "2026-12-16"
    },
    "added": "2026-11-08"
   },
@@ -3726,7 +3726,7 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-12-15",
+    "checked": "2026-12-16",
     "unconfirmed_zh": "官網僅列出 12 月 19 日、1 月 16 日與 30 日的日期，2 月、3 月場次日期（含最後一場 3 月 27 日）未能確認。"
    },
    "added": "2026-11-08"
@@ -3771,45 +3771,6 @@
    "added": "2026-11-08"
   },
   {
-   "id": "christmas-at-hota-2026",
-   "type": "event",
-   "title": "Christmas at HOTA",
-   "title_zh": "HOTA 聖誕節節目季",
-   "category": "arts",
-   "region": "QLD",
-   "city": "Gold Coast",
-   "venue": "HOTA, Home of the Arts",
-   "lat": -28.0003,
-   "lng": 153.4128,
-   "start": "2026-12-01",
-   "end": "2026-12-20",
-   "price_zh": "依場次而異，請見官網",
-   "free": false,
-   "highlight": "聖誕節目季",
-   "summary_zh": "HOTA 聖誕節目包含《Christmas Carol Goes Wrong》（12 月 1–12 日）、《Dangerous Distractions Unwrapped》（12 月 9 日）及《胡桃鉗》皇家芭蕾電影轉播（12 月 20 日）等場次；12 月 18 日的 Christmas Comedy Gala 官網顯示已無票。",
-   "tip_zh": "各場次分別售票，請於官網查詢票價與餘票。",
-   "sources": [
-    {
-     "kind": "official",
-     "platform": "官方網站",
-     "label": "HOTA – Christmas at HOTA",
-     "url": "https://hota.com.au/events/christmas_at_hota"
-    },
-    {
-     "kind": "official",
-     "platform": "官方網站",
-     "label": "Experience Gold Coast – Christmas at HOTA",
-     "url": "https://experiencegoldcoast.com/events/christmas-at-hota"
-    }
-   ],
-   "verified": {
-    "status": "partial",
-    "checked": "2026-12-13",
-    "unconfirmed_zh": "官網未列出票價。"
-   },
-   "added": "2026-11-10"
-  },
-  {
    "id": "docklands-waterfront-farmers-market-2026",
    "type": "event",
    "title": "Docklands Waterfront Farmers' Market",
@@ -3838,7 +3799,7 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-12-13",
+    "checked": "2026-12-16",
     "unconfirmed_zh": "攤位時間僅由市府列表摘要確認，系列官方頁面只列出 2027 年日期。"
    },
    "added": "2026-11-10"
@@ -3937,7 +3898,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-09"
+    "checked": "2026-12-16"
    },
    "added": "2026-11-12"
   },
@@ -4684,7 +4645,7 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-12-15",
+    "checked": "2026-12-16",
     "unconfirmed_zh": "12 月 20 日場次的時段官方未列出。"
    },
    "added": "2026-11-14",
@@ -4751,7 +4712,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-15"
+    "checked": "2026-12-16"
    },
    "schedule_zh": "週五 16:00–19:30、週六 16:00–20:00、週日 19:30–22:00",
    "added": "2026-11-14"
@@ -4890,8 +4851,8 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-12-13",
-    "unconfirmed_zh": "官方頁面對特展起始日與票價的標示不一致，無法確認。"
+    "checked": "2026-12-16",
+    "unconfirmed_zh": "官方頁面無法直接開啟，且對特展起始日（12 月 9 日或 11 日）的標示不一致。"
    },
    "hot": true,
    "schedule_zh": null,
@@ -4926,7 +4887,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-09"
+    "checked": "2026-12-16"
    },
    "hot": true,
    "added": "2026-11-18"
@@ -5043,7 +5004,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-15"
+    "checked": "2026-12-16"
    },
    "added": "2026-11-18"
   },
@@ -5149,7 +5110,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-09"
+    "checked": "2026-12-16"
    },
    "added": "2026-11-18"
   },
@@ -5217,47 +5178,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-15"
-   },
-   "added": "2026-11-18"
-  },
-  {
-   "id": "riverside-at-the-gardens-market-2026",
-   "type": "event",
-   "title": "Riverside at the Gardens Market",
-   "title_zh": "Riverside 花園週日市集（布里斯本）",
-   "category": "market",
-   "region": "QLD",
-   "city": "Brisbane",
-   "venue": "City Botanic Gardens（147 Alice Street）",
-   "lat": -27.4745,
-   "lng": 153.03,
-   "area_zh": null,
-   "start": "2026-12-13",
-   "end": null,
-   "schedule_zh": "每週日 08:00–15:00",
-   "price_zh": "免費入場",
-   "free": true,
-   "highlight": "免費入場・每週日市集",
-   "summary_zh": "位於布里斯本市區植物園（City Botanic Gardens）的週日市集，販售藝術與工藝品，並有國際美食、咖啡與現場音樂，入場免費、無須預約。",
-   "tip_zh": "出發前可先查看主辦單位網站，確認當日營業狀況。",
-   "sources": [
-    {
-     "kind": "official",
-     "platform": "官方網站",
-     "label": "Brisbane City Council – Riverside at the Gardens Market",
-     "url": "https://www.brisbane.qld.gov.au/events/riverside-at-the-gardens-market/201096854"
-    },
-    {
-     "kind": "official",
-     "platform": "官方網站",
-     "label": "Queensland Markets – Riverside Markets",
-     "url": "https://queenslandmarkets.com.au/riverside-markets/"
-    }
-   ],
-   "verified": {
-    "status": "verified",
-    "checked": "2026-12-13"
+    "checked": "2026-12-16"
    },
    "added": "2026-11-18"
   },
@@ -5324,7 +5245,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-15"
+    "checked": "2026-12-16"
    },
    "added": "2026-11-19"
   },
@@ -5880,7 +5801,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-15"
+    "checked": "2026-12-16"
    },
    "added": "2026-11-23"
   },
@@ -5913,8 +5834,8 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-12-13",
-    "unconfirmed_zh": "官網未明確標示展覽起始日與年份，僅列出自 12 月 13 日起的開放時段。"
+    "checked": "2026-12-16",
+    "unconfirmed_zh": "官網未明確標示展覽起始日與年份。"
    },
    "added": "2026-11-24"
   },
@@ -5967,8 +5888,8 @@
    "price_zh": "請見官網",
    "free": false,
    "highlight": "三日民謠音樂節",
-   "summary_zh": "2027 年 1 月 8 至 10 日於塔斯馬尼亞 Cygnet 舉行的民謠音樂節，官方列有音樂會、展演與工作坊。",
-   "tip_zh": "官方票務條款載明票券原則上不可退款；營運單位另設露營區與車輛通行證，票價請見官方 Humanitix 頁面。",
+   "summary_zh": "2027 年 1 月 8 至 10 日於塔斯馬尼亞 Huon Valley 的 Cygnet 鎮舉行的民謠音樂節，官方網站列出多位講師的大師班與完整節目表。",
+   "tip_zh": "官方票務頁載明票券不可退款，結帳時可加購退款保障；露營與豪華露營可另向 Wallaroo Camping Hire 預訂，票價請見官方 Humanitix 頁面。",
    "sources": [
     {
      "kind": "official",
@@ -5985,7 +5906,7 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-12-13",
+    "checked": "2026-12-16",
     "unconfirmed_zh": "官網尚未列出票價。"
    },
    "added": "2026-11-25"
@@ -6024,7 +5945,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-09"
+    "checked": "2026-12-16"
    },
    "added": "2026-11-25"
   },
@@ -6096,7 +6017,7 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-12-15",
+    "checked": "2026-12-16",
     "unconfirmed_zh": "官網未載明入場費用。"
    },
    "added": "2026-11-27"
@@ -6260,7 +6181,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-15"
+    "checked": "2026-12-16"
    },
    "added": "2026-11-30"
   },
@@ -6495,7 +6416,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-09"
+    "checked": "2026-12-16"
    },
    "added": "2026-12-02"
   },
@@ -6593,7 +6514,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-15"
+    "checked": "2026-12-16"
    },
    "added": "2026-12-03"
   },
@@ -6626,7 +6547,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-15"
+    "checked": "2026-12-16"
    },
    "added": "2026-12-03"
   },
@@ -6659,7 +6580,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-15"
+    "checked": "2026-12-16"
    },
    "added": "2026-12-03"
   },
@@ -6789,7 +6710,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-15"
+    "checked": "2026-12-16"
    },
    "added": "2026-12-05"
   },
@@ -6854,7 +6775,7 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-12-14",
+    "checked": "2026-12-16",
     "unconfirmed_zh": "官網未列票價。"
    },
    "added": "2026-12-05"
@@ -6919,7 +6840,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-15"
+    "checked": "2026-12-16"
    },
    "added": "2026-12-06"
   },
@@ -7186,7 +7107,7 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-12-15",
+    "checked": "2026-12-16",
     "unconfirmed_zh": "官網未列入場費與節目內容。"
    },
    "added": "2026-12-09"
@@ -7239,10 +7160,10 @@
    "lng": null,
    "start": "2026-12-17",
    "end": "2026-12-24",
-   "price_zh": "原價及降價款鞋款 7 折，售完為止；禮品卡不適用",
+   "price_zh": "鞋款 7 折，線上結帳自動折抵；禮品卡不適用",
    "free": false,
    "highlight": "Boxing Day 鞋款 7 折",
-   "summary_zh": "Williams 鞋店官網公告 2026 年 12 月 17 日至 24 日的特賣，原價與降價款鞋款享 7 折，結帳時自動折抵。",
+   "summary_zh": "Williams 鞋店官網公告 2026 年 12 月 17 日至 24 日的特賣，鞋款享 7 折，線上結帳時自動折抵。",
    "tip_zh": "條款標示為線上限定，但亦可在門市依顧客要求適用；網站標題寫 30–70%，條款僅寫 30%，請以結帳時的實際折扣為準。",
    "sources": [
     {
@@ -7254,7 +7175,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-15"
+    "checked": "2026-12-16"
    },
    "added": "2026-12-10"
   },
@@ -7305,8 +7226,8 @@
    "area_zh": null,
    "start": "2026-12-01",
    "end": "2026-12-24",
-   "price_zh": "免費參加",
-   "free": true,
+   "price_zh": "搭乘霍巴特 Metro 公車即可參加（詳細規則請見官網）",
+   "free": false,
    "highlight": "聖誕抽獎・搭車即可參加",
    "summary_zh": "Metro Tasmania 自 2026 年 12 月 1 日起推出為期 24 天的聖誕活動，於霍巴特搭乘 Metro 公車即可參加，獎品為共 100 份、總值 A$12,500 的 Hello Hobart 禮品卡。",
    "tip_zh": "於霍巴特搭乘 Metro 公車即可參加，詳細規則請見官網。",
@@ -7320,8 +7241,8 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-12-13",
-    "unconfirmed_zh": "官網未明確標示活動結束日。"
+    "checked": "2026-12-16",
+    "unconfirmed_zh": "官網未明確標示活動結束日，也未說明參加是否免費。"
    },
    "added": "2026-12-10"
   },
@@ -7695,8 +7616,8 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-12-13",
-    "unconfirmed_zh": "官網頁面未明確標示年份（列出的星期與日期對應 2027 年 1 月 1 日），2026 年跨年場次的日期尚待官方確認。"
+    "checked": "2026-12-16",
+    "unconfirmed_zh": "官網頁面未明確標示年份（列出的星期對應 2027 年 1 月 1 日午夜場）。"
    },
    "added": "2026-12-13"
   },
@@ -7714,11 +7635,11 @@
    "start": "2026-12-26",
    "end": "2027-01-01",
    "schedule_zh": "12 月 26 日 07:00–23:00；12 月 27 日 09:00–19:00；12 月 28 日 10:00–18:00；12 月 29 至 31 日 09:00–18:00；1 月 1 日 10:00–18:00",
-   "price_zh": "免費入場；折扣依品牌而定，官網列出的優惠最高可達 5 至 6 折（例如 25%–50% off、最高 60% off）",
+   "price_zh": "折扣依品牌而定，官網列出約 20% 至最高 60% off 的優惠（例如 H&M 最高 60%、House 25–50%）",
    "free": true,
    "highlight": "節禮日特賣・延長營業",
    "summary_zh": "墨爾本 Chadstone 購物中心的節禮日特賣，涵蓋多個零售品牌，並於 12 月 26 日至 1 月 1 日延長營業時間。",
-   "tip_zh": "各品牌優惠條款與期限請以店家頁面為準；官網所列部分節禮日優惠於 12 月 28 日結束。",
+   "tip_zh": "各品牌優惠條款與期限請以店家頁面為準；官網另提供墨爾本市區往返的免費接駁巴士。",
    "sources": [
     {
      "kind": "official",
@@ -7729,8 +7650,8 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-12-13",
-    "unconfirmed_zh": "官網未公布整體折扣範圍，部分品牌優惠至 12 月 28 日結束；結束日暫以延長營業至 1 月 1 日推定。"
+    "checked": "2026-12-16",
+    "unconfirmed_zh": "官網未說明入場費用與整體結束日；結束日暫以延長營業至 1 月 1 日推定。"
    },
    "added": "2026-12-13"
   },
@@ -7863,7 +7784,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-15"
+    "checked": "2026-12-16"
    },
    "added": "2026-12-15"
   },
@@ -7914,12 +7835,12 @@
    "area_zh": null,
    "start": "2026-12-20",
    "end": "2026-12-20",
-   "schedule_zh": "週日 11:00 起",
-   "price_zh": "Nova Red 一般入場 A$93.70 起（含費用）；一般票 A$234.95",
+   "schedule_zh": "週日 11:00–22:00",
+   "price_zh": "請見官網（Moshtix 售票）",
    "free": false,
    "highlight": "單日戶外音樂節",
-   "summary_zh": "2026 年 12 月 20 日（週日）11:00 起於珀斯 Claremont Showground 舉行的戶外音樂節，限 18 歲以上入場，陣容請見官網。",
-   "tip_zh": "Nova Red 票每筆交易限購 4 張；VIP 升級票須與入場票一併購買。",
+   "summary_zh": "2026 年 12 月 20 日（週日）11:00 至 22:00 於珀斯 Claremont Showground 舉行的戶外音樂節，陣容請見官網。",
+   "tip_zh": "票務與 VIP 加購請至官方連結的 Moshtix 頁面確認。",
    "sources": [
     {
      "kind": "official",
@@ -7935,8 +7856,9 @@
     }
    ],
    "verified": {
-    "status": "verified",
-    "checked": "2026-12-15"
+    "status": "partial",
+    "checked": "2026-12-16",
+    "unconfirmed_zh": "Perth 場次的票價、年齡限制與購票規則無法在官方頁面確認。"
    },
    "added": "2026-12-15"
   },
@@ -8043,8 +7965,8 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-12-15",
-    "unconfirmed_zh": "官方頁面僅確認 2026 年 12 月 18 日場次，其餘場次未列；入場費未公告。"
+    "checked": "2026-12-16",
+    "unconfirmed_zh": "官方頁面僅確認 2026 年 12 月 18 日場次；入場費未公告。"
    },
    "added": "2026-12-15"
   },
@@ -8081,6 +8003,104 @@
     "unconfirmed_zh": "官網未載明岸邊觀賽是否免費，也未列完整終點資訊。"
    },
    "added": "2026-12-15"
+  },
+  {
+   "id": "nandos-quarter-chicken-chips-10-2026",
+   "type": "deal",
+   "title": "Nando's ¼ Chicken and Regular Chips for $10",
+   "title_zh": "Nando's 四分之一烤雞與薯條 A$10",
+   "category": "dining",
+   "region": "AU",
+   "city": null,
+   "venue": null,
+   "lat": null,
+   "lng": null,
+   "start": "2026-12-15",
+   "end": "2026-12-22",
+   "price_zh": "A$10（¼ 烤雞與常規薯條）",
+   "free": false,
+   "highlight": "限時套餐 A$10",
+   "summary_zh": "Nando's 澳洲參與門市的限時套餐，內容為四分之一烤雞與常規薯條，售價 A$10。適合想以固定價格用餐的旅客。",
+   "tip_zh": "可內用、外帶或得來速（部分門市），也可透過 App 或官網外送（另收運費，起算 A$5）；不適用於第三方外送平台與團體餐點。每人每天限用一次。",
+   "sources": [
+    {
+     "kind": "official",
+     "platform": "官方網站",
+     "label": "Nando's Australia – Offers Terms and Conditions",
+     "url": "https://www.nandos.com.au/offers-terms"
+    }
+   ],
+   "verified": {
+    "status": "verified",
+    "checked": "2026-12-16"
+   },
+   "added": "2026-12-16"
+  },
+  {
+   "id": "woolworths-weekly-catalogue-2026-12-16",
+   "type": "deal",
+   "title": "Woolworths Weekly Catalogue",
+   "title_zh": "Woolworths 每週特價型錄",
+   "category": "grocery",
+   "region": "AU",
+   "city": null,
+   "venue": null,
+   "lat": null,
+   "lng": null,
+   "start": "2026-12-16",
+   "end": "2026-12-22",
+   "price_zh": "部分商品 A$0.99 起，火腿 A$7.50/kg 起（NSW 版型錄，依型錄為準）",
+   "free": false,
+   "highlight": "每週型錄特價",
+   "summary_zh": "Woolworths 本週型錄（12 月 16 日至 22 日）列出火腿、烤肉食材、熟蝦與蔬果等特價商品，適合採買節慶前後的食材。",
+   "tip_zh": "型錄商品與價格依門市及州別而異，部分生鮮與海鮮僅限特定門市供應，請以門市為準。",
+   "sources": [
+    {
+     "kind": "official",
+     "platform": "官方型錄平台",
+     "label": "Woolworths Weekly Catalogue（SaleFinder 官方型錄）",
+     "url": "https://www.salefinder.com.au/woolworths-catalogue"
+    }
+   ],
+   "verified": {
+    "status": "partial",
+    "checked": "2026-12-16",
+    "unconfirmed_zh": "woolworths.com.au 本次無法讀取，資料取自官方型錄平台 SaleFinder 的 NSW 版；各州與門市商品及價格可能不同。"
+   },
+   "added": "2026-12-16"
+  },
+  {
+   "id": "iga-weekly-catalogue-2026-12-16",
+   "type": "deal",
+   "title": "IGA Weekly Catalogue",
+   "title_zh": "IGA 每週門市特價型錄",
+   "category": "grocery",
+   "region": "AU",
+   "city": null,
+   "venue": null,
+   "lat": null,
+   "lng": null,
+   "start": "2026-12-16",
+   "end": "2026-12-22",
+   "price_zh": "依型錄為準，例如整隻雞 A$7/kg、火腿 A$8/kg（NSW 版型錄）",
+   "free": false,
+   "highlight": "每週型錄特價",
+   "summary_zh": "IGA 本週型錄（12 月 16 日至 22 日）列出整隻雞、半腿火腿與水果餡餅等節慶食材商品，適合採買節日食材。",
+   "tip_zh": "IGA 依門市規模（大型、中型、社區型）分版型錄，商品與價格會有差異，請到附近門市確認。",
+   "sources": [
+    {
+     "kind": "official",
+     "platform": "官方型錄平台",
+     "label": "IGA catalogues（SaleFinder 官方型錄）",
+     "url": "https://www.salefinder.com.au/iga-catalogue"
+    }
+   ],
+   "verified": {
+    "status": "partial",
+    "checked": "2026-12-16",
+    "unconfirmed_zh": "iga.com.au 本次未能讀取，資料取自官方型錄平台 SaleFinder 的 NSW 版；各州與門市商品及價格可能不同。"
+   },
+   "added": "2026-12-16"
   }
  ]
 }
