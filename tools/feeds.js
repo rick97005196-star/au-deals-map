@@ -1,4 +1,4 @@
-// 讀 tools/feeds.json 的 RSS（OzBargain、Reddit、Google 新聞），整理成研究員用的線索（零相依，Node 18 以上）。
+// 讀 tools/feeds.json 的 RSS（OzBargain、Eventfinda 各城市活動、Google 新聞），整理成研究員用的線索（零相依，Node 18 以上）。
 // 用法：node tools/feeds.js [輸出檔，預設 /tmp/leads-rss.json] [天數，預設 3]
 // 也可以被 tools/collect.js 呼叫：require('./feeds.js').readFeeds(天數, 已知標題)
 //
@@ -17,10 +17,33 @@ const SKIP = /\b(alcohol|beer|wine|whisky|vodka|gin|bet|betting|casino|pokies|sp
 const RELEVANT = /\b(free|freebies?|festival|fest|events?|markets?|fair|expo|concert|gig|exhibition|parade|fireworks|deals?|sale|discount|cheap|bargain|half[- ]price|specials?|promo|offers?|voucher|coupon|fares?|tickets?|weekend|things to do|what'?s on|pop[- ]?up)\b|\d+\s?% off|\$\d/i;
 const decode = (s) => String(s || '')
   .replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, '$1')
-  .replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#39;|&apos;/g, "'").replace(/&#(\d+);/g, (_, n) => String.fromCharCode(n)).replace(/&amp;/g, '&');
+  .replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#39;|&apos;/g, "'").replace(/&#(\d+);/g, (_, n) => String.fromCharCode(n))
+  .replace(/&ndash;/g, '–').replace(/&mdash;/g, '—').replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&');
 const strip = (s) => decode(decode(s)).replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
 const tag = (block, name) => { const m = block.match(new RegExp(`<${name}\\b[^>]*>([\\s\\S]*?)</${name}>`, 'i')); return m ? m[1] : ''; };
 const norm = (s) => String(s || '').toLowerCase().replace(/20\d\d/g, '').replace(/[^a-z0-9]+/g, '');
+// 去掉網址裡的追蹤參數（utm_…）：同一個活動才不會因為參數不同被當成兩筆
+function cleanUrl(u) {
+  if (!/[?&]utm_/i.test(String(u || ''))) return u;           // 沒有追蹤參數：原樣不動
+  try {
+    const x = new URL(u);
+    for (const k of [...x.searchParams.keys()]) if (/^utm_/i.test(k)) x.searchParams.delete(k);
+    return x.toString();
+  } catch { return u; }
+}
+// Eventfinda 的 pubDate 是活動「當地時間」、沒有時區（例 2026-12-17T19:00:00）：直接取日期。
+// 2026-12-16 前把它當成 UTC 再加 10 小時，下午 2 點以後開始的活動日期都多算了一天。
+const LOCAL_TIME = /^(\d{4}-\d{2}-\d{2})T\d{2}:\d{2}(?::\d{2})?$/;
+// Eventfinda 的說明最後一段是「城市 | 日期」，content:encoded 是「時間, 場地<br/>地區」：整理成 when／time／venue
+function details(desc, encoded) {
+  const out = {};
+  const w = decode(decode(desc)).match(/<p>\s*([^<|]{2,60}?)\s*\|\s*([^<|]{6,90}?)\s*<\/p>\s*$/i);
+  if (w) out.when = strip(w[2]);
+  const first = strip(decode(encoded).split(/<br\s*\/?>/i)[0]);
+  const v = first.match(/^(.*\d\s?(?:am|pm))\s*,\s*(.{2,120})$/i);
+  if (v) { out.time = v[1]; out.venue = v[2]; }
+  return out;
+}
 const knownTitles = (items) => items.map((i) => norm(i.title)).filter((t) => t.length >= 8);
 
 function parse(xml) {
@@ -30,9 +53,12 @@ function parse(xml) {
     const title = strip(tag(b, 'title'));
     let link = strip(tag(b, 'link'));
     if (!link) { const h = b.match(/<link\b[^>]*href="([^"]+)"/i); link = h ? decode(h[1]) : ''; }
-    const date = Date.parse(strip(tag(b, 'pubDate') || tag(b, 'published') || tag(b, 'updated') || tag(b, 'dc:date')));
-    const snippet = strip(tag(b, 'description') || tag(b, 'content') || tag(b, 'summary')).slice(0, 220);
-    if (title && link) out.push({ title, link, date: isNaN(date) ? null : date, snippet });
+    const raw = strip(tag(b, 'pubDate') || tag(b, 'published') || tag(b, 'updated') || tag(b, 'dc:date'));
+    const date = Date.parse(raw), local = raw.match(LOCAL_TIME);
+    const desc = tag(b, 'description') || tag(b, 'content') || tag(b, 'summary');
+    const snippet = strip(desc).slice(0, 220);
+    if (title && link) out.push({ title, link: cleanUrl(link), date: isNaN(date) ? null : date, day: local ? local[1] : null, snippet,
+      ...(/eventfinda\.com/.test(link) ? details(desc, tag(b, 'content:encoded')) : {}) });   // 只有 Eventfinda 有這種格式
   }
   return out;
 }
@@ -66,12 +92,15 @@ async function readFeeds(DAYS = 3, known = [], log = console.log) {
         if (it.date && it.date < SINCE) continue;
         if (SKIP.test(it.title)) continue;
         if (s.kind !== 'rss' && !RELEVANT.test(it.title + ' ' + (s.kind === 'reddit' ? '' : it.snippet))) continue;
-        const k = norm(it.title);
+        const t0 = norm(it.title);
+        // 同名活動在不同城市（巡迴演出、連鎖工作坊）是不同的活動：Eventfinda 用網址分辨，其他來源用標題
+        const k = /eventfinda\.com/.test(s.url) ? 'url:' + it.link : t0;
         if (seen.has(k)) continue;
-        if (known.some((t) => k.includes(t) || t.includes(k))) continue; // 網站上已經有
+        if (known.some((t) => t0.includes(t) || t.includes(t0))) continue; // 網站上已經有
         seen.add(k); n++;
         leads.push({ for: s.for, feed: s.id, region: s.region, topic: s.topic, title: it.title, url: it.link,
-          date: it.date ? new Date(it.date + 10 * 3600e3).toISOString().slice(0, 10) : null, snippet: it.snippet });
+          date: it.day || (it.date ? new Date(it.date + 10 * 3600e3).toISOString().slice(0, 10) : null), snippet: it.snippet,
+          ...(it.when ? { when: it.when } : {}), ...(it.time ? { time: it.time } : {}), ...(it.venue ? { venue: it.venue } : {}) });
       }
       log(`  ${s.id.padEnd(14)} ${String(n).padStart(3)} 筆`);
     } catch (e) {
@@ -83,7 +112,7 @@ async function readFeeds(DAYS = 3, known = [], log = console.log) {
   return { leads, failed };
 }
 
-module.exports = { readFeeds, knownTitles, norm };
+module.exports = { readFeeds, knownTitles, norm, parse, cleanUrl };
 
 if (require.main === module) (async () => {
   const ITEMS = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'data', 'items.json'), 'utf8')).items;

@@ -35,7 +35,7 @@
 ### 3.0 先拿自動蒐集的線索（RSS、官方網址、官方活動頁）與電子報
 GitHub Actions「自動蒐集線索」（`.github/workflows/collect.yml`）每 3 小時讀一次 RSS，每天清晨 03:10 再檢查官方網址與官方活動頁，結果都在 `data/auto/`，不用自己從頭找。
 1. **自動線索**：`node tools/daily.js leads /tmp`。會產生：
-   - `/tmp/leads-all.json`：最近 5 天累積、網站上還沒有的 RSS 線索（OzBargain、Reddit、Google 新聞）。
+   - `/tmp/leads-all.json`：最近 5 天累積、網站上還沒有的 RSS 線索（OzBargain、Eventfinda 各城市活動、Google 新聞）。Eventfinda 的線索另有 `when`（活動日期範圍）、`time`（時間）、`venue`（場地），`date` 是下一場的日期；仍要到主辦單位官方頁面確認。
    - `/tmp/leads-watch.json`：官方活動頁（SOURCES.md「新增來源」）最近 3 天新出現的文字，`new_lines` 是新內容，常常就是新活動。
    - 如果印出「沒有自動蒐集的線索」，或 `leads.json` 的更新時間超過 12 小時，改用舊方法：`node tools/feeds.js /tmp/leads-all.json 3`。
 2. **電子報**：用 Gmail 工具的 search_threads 搜尋 `label:Label_2 newer_than:3d`（Label_2 是標籤「澳洲優惠電子報」的 ID；Gmail 工具的 label: 只接受 ID，若搜尋失敗先用 list_labels 確認這個名稱的 labelId）（**只能用這個搜尋條件，絕對不要讀、搜尋或動到信箱裡的其他信件**）。逐封讀內容，把裡面提到的公開活動與優惠整理成線索，寫到 `/tmp/leads-email.json`（欄位：brand、title、summary、date）。
