@@ -1,9 +1,7 @@
 {
- "updated": "2026-12-17 09:26",
+ "updated": "2026-12-17 09:34",
  "note": "自動蒐集的線索（RSS），只是線索，每一筆都要到官方頁面查證。",
- "failed": [
-  "news-10（HTTP 429）"
- ],
+ "failed": [],
  "leads": [
   {
    "for": "A",
@@ -286,7 +284,7 @@
    "feed": "ozb-deals",
    "region": "AU",
    "topic": "全澳優惠",
-   "title": "50% off JAYO J1 FilaDryer Set $38.50, Additional Storage Box $20 + Shipping @ JAYO",
+   "title": "50% off Jayo J1 FilaDryer Set $38.50, Additional Storage Box $20 + Shipping (Free over ~ $78 Ex. WA) @ Jayo",
    "url": "https://www.ozbargain.com.au/node/989301",
    "date": "2026-12-17",
    "snippet": "Get 50% off the JAYO J1 FilaDryer with code J1FLASH50 Applies to all sub-listings. Make sure to select Australia as your shipping destination. Free shipping on orders of US$50 (approx. A$78) or …",
@@ -462,6 +460,30 @@
    "last_seen": "2026-12-17"
   },
   {
+   "for": "C",
+   "feed": "news-10",
+   "region": "ACT",
+   "topic": "新聞：Canberra (festival OR event OR \"things to do\")",
+   "title": "Australia Opens $688 Million Fund for SAF and Renewable Diesel - ESG News",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1MVFBoeVZubjR5dVZWV3hpNWEtVGJEY0VSTll0YXZ6akJFOUZMRklzNXFrVGpENUhXeWFzaFpRRFcyenpJdXJiY2VtS0RaQS1lQjhnNjNlNUNzMjJ1ektmOW9UMVVib193ZHhCQnhSbVFKMjJmMFNNXw?oc=5",
+   "date": "2026-12-17",
+   "snippet": "Australia Opens $688 Million Fund for SAF and Renewable Diesel ESG News",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17"
+  },
+  {
+   "for": "E",
+   "feed": "news-17",
+   "region": "AU",
+   "topic": "新聞：Australia (\"national park\" OR tourism) (free OR deal OR discount)",
+   "title": "Great Barrier Reef faces severe coral bleaching amid fifth global heat stress event - eia.media",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPX0NOYkhyM2VoZi03dlhjNUhXTEZwODVHX3k5azFfNWNDVENHT0xmQkZFZjFacmhSVGR4U3poVXlVSGhuNmx1VnVDaXAzMkJZZHNmOHBRbmloRU5qQU1Wdnl4UGlDTVRQTjYyN0c4TVp2VkRXWFZsOVNwcmNqV2Uzc0tWRVFNdlh1QnY1YkxqOW5hbWt3UDJMUFlwaEJEUkJPOXpGcEwtbzVpQVVDVWxMOFlqT2VyMU1x?oc=5",
+   "date": "2026-12-17",
+   "snippet": "Great Barrier Reef faces severe coral bleaching amid fifth global heat stress event eia.media",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17"
+  },
+  {
    "for": "A",
    "feed": "ozb-deals",
    "region": "AU",
@@ -566,6 +588,18 @@
    "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxOSnRpNEdVdVE0X3FXS051aDc3b2ptTmU1ZkNDbXpETEtrYnBsSVpzOUtWS2hwT0FnQndkSVQ5WENjN0RsMjVuYUlXc0N0TTExWnN4RmpKQTJaZ2JaeGxsbkMxbG1EdklZUlloOGRXY1MyT3V4TmNweU55aml4UjZnTk85aTRhaWlLSTZIY2ViWVVJU2dGNjVIOU42RFpBVUt1eXcyRWJoUGw0MDRxREVodmtOS1FaZUJWVmVfdGhUMXdpYklUbTVzdmNLOG5Odjd3Y18ySVVoZmswMV9rMDJxN2hYdjlRaGFJWVlDc1ZYYzVaYXZ4SF8xMEhqQ2NqeFlwQmlIRlN1dl9wUWFwMGI5QVpzcWNNTF9Rd1ltaFBmd05EWTJLVlHSAasCQVVfeXFMTUhMNXNlejV3TDBsMEdtaUxHN1RYVzIzYlJzc1hjZ2lOVW1HZlpKU0VSTkFaTC1FeHlFWXhhdm1wYjlaLTFMRGp3SnhNVFJoZUxXb0ZlUms0MENHNzNLbzd6dkdJTzF1a1BFTWFYUTNaUTNDNHM4dEY4ekpObjB6UTlUR21XMUo1NHMwRXBHdExaVWFfMFpNemRWcW9NeXNJenpmXzlCZURtYVRDZXFkQlZJcWJzVUZzRUszTi1oZHdzVHNMeHQwcUMxcFhMRHV1MTh6bFdPcjFjNkZBWTBURkZEc2ZsQXE2bWVwclRia2tKcnluSnJvOWNfLVd2VjA1WUg1S182V2hKdHd0bnh6M0l1YVlRaVZ1akVuajRUNGtJZnZDeFpRUEVFSTg?oc=5",
    "date": "2026-12-16",
    "snippet": "Dodgers sign 18-year-old Darwin Rivas after reported $250,000 Yankees deal falls through amid scouting sh The Times of India",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17"
+  },
+  {
+   "for": "B",
+   "feed": "news-3",
+   "region": "QLD",
+   "topic": "新聞：(Cairns OR Townsville OR Toowoomba) (festival OR event)",
+   "title": "Associate Global Partners Director Brett Cairns Acquires 39,328 Shares at $0.27 Each - Kalkine",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOc2dYVFZMWk1ZaE0zUG1oVUN2dlBzMDJKWDBLUFpEelkzX2RoMmpPY3R6ZEtoSnk1M2p2ZnlQcmI0dkdqN3NyQVNSMWN1QkRLbm9sNGpzb21KZmd4S1M0WXFobnhiYjBRV3lmVS1fYXFWeVhJX0VnaTZ6cEtWVWZJNVk3SW5TVmt0NVZIVUNBME83MV9UZmlhS3lEV2xDOGVTVFgtQjJDSkdBano5eVpZUE0xTHlZeWxKV3hDbE5pNkU?oc=5",
+   "date": "2026-12-16",
+   "snippet": "Associate Global Partners Director Brett Cairns Acquires 39,328 Shares at $0.27 Each Kalkine",
    "first_seen": "2026-12-17",
    "last_seen": "2026-12-17"
   },
