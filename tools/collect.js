@@ -14,13 +14,16 @@
 const fs = require('fs');
 const path = require('path');
 const crypto = require('crypto');
-const { readFeeds, knownTitles, norm } = require('./feeds.js');
+const { readFeeds, knownTitles, norm, cleanUrl } = require('./feeds.js');
 
 const ROOT = path.join(__dirname, '..');
 const AUTO = path.join(ROOT, 'data', 'auto');
 const CACHE = path.join(ROOT, '.cache');
 const UA = 'Mozilla/5.0 (compatible; au-deals-map link checker; +https://au-deals-map.pages.dev)';
-const LEAD_DAYS = 5, WATCH_DAYS = 3, MAX_LEADS = 400, MAX_LINES = 12;
+// MAX_LEADS：2026-12-16 加了 12 個城市的 Eventfinda 活動 RSS（每個約 20 筆），400 筆會把 5 天內的線索提早擠掉，改 700
+const LEAD_DAYS = 5, WATCH_DAYS = 3, MAX_LEADS = 700, MAX_LINES = 12;
+// 2026-12-16 官方頁面比對加入 JSON-LD 活動資料：舊指紋全部作廢，第一次只重新記錄，不把整批當成新內容
+const WATCH_STATE_VERSION = 2;
 const now = () => new Date(Date.now() + 10 * 3600e3);
 const bne = (offsetDays = 0) => new Date(now().getTime() + offsetDays * 86400e3).toISOString().slice(0, 10);
 const stamp = () => now().toISOString().slice(0, 16).replace('T', ' ');
@@ -33,10 +36,10 @@ const items = () => readJson(path.join(ROOT, 'data', 'items.json'), { items: [] 
 // ---------- rss ----------
 function mergeLeads(old, fresh, known, today) {
   const cut = new Date(Date.parse(today + 'T00:00:00Z') - LEAD_DAYS * 86400e3).toISOString().slice(0, 10); // 以傳入的「今天」算，測試才不會隨日期壞掉
-  const by = new Map(old.map((l) => [l.url, l]));
+  const by = new Map(old.map((l) => [cleanUrl(l.url), { ...l, url: cleanUrl(l.url) }]));   // 舊線索的網址也去掉追蹤參數
   for (const l of fresh) {
-    const prev = by.get(l.url);
-    by.set(l.url, { ...l, first_seen: prev ? prev.first_seen : today, last_seen: today });
+    const url = cleanUrl(l.url), prev = by.get(url);
+    by.set(url, { ...l, url, first_seen: prev ? prev.first_seen : today, last_seen: today });
   }
   return [...by.values()]
     .filter((l) => l.first_seen >= cut)                                            // 太舊的線索丟掉
@@ -107,7 +110,38 @@ async function links() {
 }
 
 // ---------- watch ----------
-// 把網頁變成一行一行的文字（去掉程式碼、選單），用來比對新出現的內容
+// 網頁裡給搜尋引擎看的活動資料（JSON-LD，schema.org 的 Event）：很多活動頁的內容是 JavaScript 載入的，
+// 文字讀不到，這段資料裡卻有活動名稱、日期、地點。整理成「活動：名稱｜日期｜地點｜免費」一行一行。
+const EVENT_TYPE = /Event$|^Festival$|^EventSeries$/;
+const plain = (s) => String(s || '').replace(/<[^>]+>/g, ' ').replace(/&amp;/g, '&').replace(/&#39;|&rsquo;|&lsquo;/g, "'")
+  .replace(/&quot;|&ldquo;|&rdquo;/g, '"').replace(/&ndash;|&mdash;/g, '-').replace(/&[a-z]+;|&#\d+;/g, ' ').replace(/\s+/g, ' ').trim();
+function eventLine(e) {
+  const day = (v) => (typeof v === 'string' && /^\d{4}-\d\d-\d\d/.test(v) ? v.slice(0, 10) : '');
+  const start = day(e.startDate), end = day(e.endDate);
+  const loc = [].concat(e.location || [])[0] || {};
+  const addr = loc.address && (typeof loc.address === 'string' ? loc.address : loc.address.addressLocality);
+  const place = typeof loc === 'string' ? loc : [loc.name, addr && addr !== loc.name ? addr : ''].filter(Boolean).join(', ');
+  const offers = [].concat(e.offers || []).filter((o) => o && typeof o === 'object');
+  const free = String(e.isAccessibleForFree).toLowerCase() === 'true'
+    || (offers.length > 0 && offers.every((o) => o.price !== undefined && o.price !== null && o.price !== '' && Number(o.price) === 0));
+  return ['活動：' + plain(e.name), start && (end && end !== start ? `${start}～${end}` : start), place && plain(place), free && '免費']
+    .filter(Boolean).join('｜').slice(0, 300);
+}
+function ldEvents(html) {
+  const out = [];
+  const visit = (x, depth) => {
+    if (!x || typeof x !== 'object' || depth > 6 || out.length >= 80) return;
+    if (Array.isArray(x)) { for (const y of x) visit(y, depth + 1); return; }
+    if ([].concat(x['@type'] || []).some((t) => EVENT_TYPE.test(String(t))) && typeof x.name === 'string') out.push(eventLine(x));
+    for (const k of ['@graph', 'itemListElement', 'item', 'subEvent', 'event', 'events']) if (x[k]) visit(x[k], depth + 1);
+  };
+  for (const m of html.matchAll(/<script\b[^>]*type\s*=\s*["']?application\/ld\+json["']?[^>]*>([\s\S]*?)<\/script>/gi)) {
+    try { visit(JSON.parse(m[1].trim()), 0); } catch { /* 格式壞掉的就略過 */ }
+  }
+  return out;
+}
+
+// 把網頁變成一行一行的文字（去掉程式碼、選單），用來比對新出現的內容；最後加上 JSON-LD 的活動
 function pageLines(html) {
   const body = html.replace(/<(script|style|noscript|svg|nav|footer|header|form)\b[\s\S]*?<\/\1>/gi, ' ').replace(/<!--[\s\S]*?-->/g, ' ');
   const text = body.replace(/<\/?(p|div|li|h[1-6]|tr|td|th|section|article|br|a|span|time|dd|dt)\b[^>]*>/gi, '\n').replace(/<[^>]+>/g, ' ')
@@ -118,6 +152,7 @@ function pageLines(html) {
     if (l.length < 12 || l.length > 300 || !/[a-z]{3}/i.test(l) || seen.has(l)) continue;
     seen.add(l); out.push(l);
   }
+  for (const l of ldEvents(html)) if (l.length >= 6 && !seen.has(l)) { seen.add(l); out.push(l); }
   return out;
 }
 const lineKey = (l) => sha(l.toLowerCase()).slice(0, 10);
@@ -145,7 +180,8 @@ function diffPage(prevKeys, lines) {
 async function watch() {
   const stateFile = path.join(CACHE, 'watch-state.json');
   const outFile = path.join(AUTO, 'watch.json');
-  const state = readJson(stateFile, {});
+  const saved = readJson(stateFile, {});
+  const state = saved.__v === WATCH_STATE_VERSION ? saved : { __v: WATCH_STATE_VERSION };   // 比對方式改了：重新記錄
   const prevOut = readJson(outFile, { changes: [] }).changes;
   const today = bne(), cut = bne(-WATCH_DAYS);
   const list = watchList();
@@ -172,7 +208,7 @@ async function watch() {
   console.log(`watch：看了 ${list.length} 個官方頁面，有新內容 ${changes.length}、第一次記錄 ${firstSeen}、改版不算 ${redesigned}、打不開或讀不到 ${blocked.length}`);
 }
 
-module.exports = { mergeLeads, classify, updateLink, pageLines, diffPage, watchList };
+module.exports = { mergeLeads, classify, updateLink, pageLines, diffPage, watchList, ldEvents };
 
 if (require.main === module) (async () => {
   const want = process.argv.slice(2);

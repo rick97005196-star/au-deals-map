@@ -1,5 +1,5 @@
 {
- "_說明": "每日任務用 node tools/feeds.js 讀這些 RSS，整理成線索給研究員。feeds 可以直接加；news 是 Google 新聞的搜尋關鍵字（自動加上最近 7 天、澳洲）。",
+ "_說明": "每日任務用 node tools/feeds.js 讀這些 RSS，整理成線索給研究員。feeds 可以直接加；news 是 Google 新聞的搜尋關鍵字（自動加上最近 7 天、澳洲）。2026-12-16：Reddit 的 RSS 從 GitHub 一直讀不到（404／429），換成 Eventfinda 各城市活動 RSS（網址都已確認可讀）。",
  "feeds": [
   {
    "id": "ozb-deals",
@@ -58,59 +58,59 @@
    "for": "A"
   },
   {
-   "id": "rd-frugal",
-   "url": "https://www.reddit.com/r/AussieFrugal/.rss",
-   "topic": "省錢討論",
-   "region": "AU",
-   "for": "D"
-  },
-  {
-   "id": "rd-brisbane",
-   "url": "https://www.reddit.com/r/brisbane/.rss",
-   "topic": "城市討論",
+   "id": "ef-brisbane",
+   "url": "https://www.eventfinda.com.au/feed/events/brisbane/whatson/upcoming.rss",
+   "topic": "布里斯本活動",
    "region": "QLD",
    "for": "B"
   },
   {
-   "id": "rd-goldcoast",
-   "url": "https://www.reddit.com/r/GoldCoast/.rss",
-   "topic": "城市討論",
+   "id": "ef-goldcoast",
+   "url": "https://www.eventfinda.com.au/feed/events/gold-coast/whatson/upcoming.rss",
+   "topic": "黃金海岸活動",
    "region": "QLD",
    "for": "B"
   },
   {
-   "id": "rd-sunshine",
-   "url": "https://www.reddit.com/r/sunshinecoast/.rss",
-   "topic": "城市討論",
+   "id": "ef-sunshine",
+   "url": "https://www.eventfinda.com.au/feed/events/sunshine-coast/whatson/upcoming.rss",
+   "topic": "陽光海岸活動",
    "region": "QLD",
    "for": "B"
   },
   {
-   "id": "rd-cairns",
-   "url": "https://www.reddit.com/r/cairns/.rss",
-   "topic": "城市討論",
+   "id": "ef-toowoomba",
+   "url": "https://www.eventfinda.com.au/feed/events/toowoomba/whatson/upcoming.rss",
+   "topic": "圖文巴活動",
    "region": "QLD",
    "for": "B"
   },
   {
-   "id": "rd-sydney",
-   "url": "https://www.reddit.com/r/sydney/.rss",
-   "topic": "城市討論",
+   "id": "ef-cairns",
+   "url": "https://www.eventfinda.com.au/feed/events/cairns/whatson/upcoming.rss",
+   "topic": "凱恩斯活動",
+   "region": "QLD",
+   "for": "B"
+  },
+  {
+   "id": "ef-townsville",
+   "url": "https://www.eventfinda.com.au/feed/events/townsville/whatson/upcoming.rss",
+   "topic": "湯斯維爾活動",
+   "region": "QLD",
+   "for": "B"
+  },
+  {
+   "id": "ef-sydney",
+   "url": "https://www.eventfinda.com.au/feed/events/sydney/whatson/upcoming.rss",
+   "topic": "雪梨活動",
    "region": "NSW",
    "for": "C"
   },
   {
-   "id": "rd-melbourne",
-   "url": "https://www.reddit.com/r/melbourne/.rss",
-   "topic": "城市討論",
+   "id": "ef-melbourne",
+   "url": "https://www.eventfinda.com.au/feed/events/melbourne/whatson/upcoming.rss",
+   "topic": "墨爾本活動",
    "region": "VIC",
-   "for": "C"
-  },
-  {
-   "id": "rd-perth",
-   "url": "https://www.reddit.com/r/perth/.rss",
-   "topic": "城市討論",
-   "region": "WA",
    "for": "C"
   },
   {
@@ -135,30 +135,30 @@
    "for": "C"
   },
   {
-   "id": "rd-adelaide",
-   "url": "https://www.reddit.com/r/Adelaide/.rss",
-   "topic": "城市討論",
+   "id": "ef-adelaide",
+   "url": "https://www.eventfinda.com.au/feed/events/adelaide/whatson/upcoming.rss",
+   "topic": "阿得雷德活動",
    "region": "SA",
    "for": "C"
   },
   {
-   "id": "rd-canberra",
-   "url": "https://www.reddit.com/r/canberra/.rss",
-   "topic": "城市討論",
+   "id": "ef-canberra",
+   "url": "https://www.eventfinda.com.au/feed/events/canberra/whatson/upcoming.rss",
+   "topic": "坎培拉活動",
    "region": "ACT",
    "for": "C"
   },
   {
-   "id": "rd-hobart",
-   "url": "https://www.reddit.com/r/hobart/.rss",
-   "topic": "城市討論",
+   "id": "ef-hobart",
+   "url": "https://www.eventfinda.com.au/feed/events/hobart/whatson/upcoming.rss",
+   "topic": "荷巴特活動",
    "region": "TAS",
    "for": "C"
   },
   {
-   "id": "rd-darwin",
-   "url": "https://www.reddit.com/r/darwin/.rss",
-   "topic": "城市討論",
+   "id": "ef-darwin",
+   "url": "https://www.eventfinda.com.au/feed/events/darwin/whatson/upcoming.rss",
+   "topic": "達爾文活動",
    "region": "NT",
    "for": "C"
   }

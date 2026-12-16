@@ -1,13 +1,17 @@
 # 自動蒐集線索（不需要 Claude、不需要任何密鑰）：
-# - 每 3 小時讀 RSS（OzBargain、Reddit、Google 新聞），把新線索累積到 data/auto/leads.json
+# - 每 3 小時讀 RSS（OzBargain、Eventfinda 各城市活動、Google 新聞），把新線索累積到 data/auto/leads.json
 # - 每天清晨一次完整檢查：再加上「官方網址還在不在」（data/auto/links.json）和「官方活動頁有沒有新內容」（data/auto/watch.json）
 # 每日 Claude 更新（約 04:50）直接讀這些檔案，不用自己從頭找。
+# GitHub 的排程常晚到或漏跑（2026-12-09～16 實測：每天 9 次只跑 2～3 次），所以清晨的完整檢查排了 3 個時間，
+# 6 小時內已經做過就只讀 RSS；完整檢查超過 22 小時沒做，下一次任何排程都會順便做。
 # commit 訊息帶 [skip ci]：只是線索檔，Cloudflare Pages 不會因此重新上線，其他 GitHub 自動化也不會被觸發。
 name: 自動蒐集線索
 on:
   schedule:
-    - cron: '25 */3 * * *'   # 每 3 小時（布里斯本 01:25、04:25、07:25…）：只讀 RSS
+    - cron: '25 */3 * * *'   # 每 3 小時（布里斯本 01:25、04:25、07:25…）：讀 RSS（完整檢查超過 22 小時沒做就順便做）
     - cron: '10 17 * * *'    # 布里斯本 03:10：完整檢查（RSS＋官方網址＋官方活動頁）
+    - cron: '41 17 * * *'    # 03:41：完整檢查的備援（03:10 那次漏跑時）
+    - cron: '7 18 * * *'     # 04:07：再一次備援，趕在每日 Claude 更新（約 04:50）之前
   workflow_dispatch:
     inputs:
       what:
@@ -30,12 +34,21 @@ jobs:
           node-version: '22'
       - name: 決定這次要做哪些
         id: plan
+        env:
+          EVENT: ${{ github.event_name }}
+          WHAT: ${{ github.event.inputs.what }}
+          SCHED: ${{ github.event.schedule }}
         run: |
-          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then what="${{ github.event.inputs.what }}";
-          elif [ "${{ github.event.schedule }}" = "10 17 * * *" ]; then what="";
-          else what="rss"; fi
+          # 上次完整檢查是幾小時前（data/auto/watch.json 的 updated 是布里斯本時間）
+          age=$(node -e "const u=JSON.parse(require('fs').readFileSync('data/auto/watch.json','utf8')).updated||'';const t=Date.parse(u.replace(' ','T')+':00+10:00');console.log(isNaN(t)?999:Math.floor((Date.now()-t)/3600e3))" 2>/dev/null || echo 999)
+          if [ "$EVENT" = "workflow_dispatch" ]; then what="$WHAT"
+          elif [ "$SCHED" = "25 */3 * * *" ]; then
+            if [ "$age" -ge 22 ]; then what=""; else what="rss"; fi
+          else
+            if [ "$age" -lt 6 ]; then what="rss"; else what=""; fi
+          fi
           echo "what=$what" >> "$GITHUB_OUTPUT"
-          echo "這次：${what:-全部}"
+          echo "這次：${what:-全部}（上次完整檢查：${age} 小時前）"
       - name: 自我檢查
         run: node tools/collect.test.js
       - name: 取回上次的官方頁面指紋
