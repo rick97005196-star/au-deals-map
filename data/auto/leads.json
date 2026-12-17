@@ -1,8 +1,10 @@
 {
- "updated": "2026-12-18 08:00",
+ "updated": "2026-12-18 08:16",
  "note": "自動蒐集的線索（RSS），只是線索，每一筆都要到官方頁面查證。",
  "failed": [
-  "news-19（HTTP 429）"
+  "news-15（HTTP 429）",
+  "news-17（HTTP 429）",
+  "news-20（HTTP 429）"
  ],
  "leads": [
   {
@@ -409,6 +411,30 @@
    "feed": "ozb-deals",
    "region": "AU",
    "topic": "全澳優惠",
+   "title": "[Switch 2] Middle-Earth: Shadow Bundle $26.25 ATL @Nintendo eShop",
+   "url": "https://www.ozbargain.com.au/node/989448",
+   "date": "2026-12-18",
+   "snippet": "Bundle appears to rarely go on sale: Experience the Award-Winning Middle-earth saga and the Nemesis System on Nintendo Switch™ 2 Experience an epic open world brought to life by the award-winning …",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18"
+  },
+  {
+   "for": "C",
+   "feed": "news-5",
+   "region": "VIC",
+   "topic": "新聞：Melbourne (\"free event\" OR festival OR \"things to do\")",
+   "title": "VicScreen and Melbourne International Comedy Festival Back Four New Television Comedy Projects - Variety Australia",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQMk4zcUtzUXI5bFp2WUVidjZnMnVieWpXR3FNYkxxUExRdjUybnhGelJ3VTBlMDN6X0ZUR2RPMlRtLUlCMGFQM1pDSDVRMVZYYWZ0MmI3d1pYdlhLY3ZfZzhMSWt4QmF5bUs3WkVldU5LRmR5cjJRdWlPeHdqdVFoVmZpMXRDOWNINERnd01EZHZnNjl1T0U3MWctdUpxNzltMmFhWnh5Q21nei1YYjRVSDR0WmE5VUlVX0RlTQ?oc=5",
+   "date": "2026-12-18",
+   "snippet": "VicScreen and Melbourne International Comedy Festival Back Four New Television Comedy Projects Variety Australia",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18"
+  },
+  {
+   "for": "A",
+   "feed": "ozb-deals",
+   "region": "AU",
+   "topic": "全澳優惠",
    "title": "Silcron Purity Passive Bookshelf Speakers - Pine/Blue $169 Delivered @ Harvey Norman (Online Only)",
    "url": "https://www.ozbargain.com.au/node/989414",
    "date": "2026-12-17",
@@ -478,9 +504,9 @@
   },
   {
    "for": "A",
-   "feed": "ozb-freebies",
+   "feed": "ozb-deals",
    "region": "AU",
-   "topic": "免費",
+   "topic": "全澳優惠",
    "title": "[NSW] 100 Free Fragrance Gift Bags (Worth $95) from 9am Friday (18/12) from Goldfield and Banks (Strand Sydney)",
    "url": "https://www.ozbargain.com.au/node/989400",
    "date": "2026-12-17",
@@ -5691,9 +5717,9 @@
   },
   {
    "for": "E",
-   "feed": "news-15",
+   "feed": "news-16",
    "region": "AU",
-   "topic": "新聞：(Jetstar OR \"Virgin Australia\" OR Qantas OR Rex) (sale OR fares OR deal)",
+   "topic": "新聞：(\"free public transport\" OR \"free travel\" OR \"fare\") (Queensland OR NSW OR Victoria OR Perth OR Adelaide OR Tasmania OR Canberra OR Darwin)",
    "title": "Qantas launches 72-hour Queensland sale with 400,000 seats - https://www.thetraveler.org/",
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTVRjV2Y0dUNLQi1CeEtsQUNuZG5rakF3QXExczVYNXhXZXNZUnBJTVB6UmtpR0RIekxmTjVwMnE5eEFPM18yb3NnN01SeXgxV0tlUlRWeko0bFhKSWVFSzk5MGgzWVdLLVFoUGYzb01yd1E3al85Q1VsSF9SMjdoRkZHb0tGODMtNmQwckNFeVc?oc=5",
    "date": "2026-12-16",
@@ -9021,30 +9047,6 @@
    "snippet": "Two dead, three fighting for life after popular music festival &nbsp;&nbsp; 1029 Hot Tomato",
    "first_seen": "2026-12-15",
    "last_seen": "2026-12-15"
-  },
-  {
-   "for": "C",
-   "feed": "news-9",
-   "region": "TAS",
-   "topic": "新聞：(Hobart OR Launceston) (festival OR event)",
-   "title": "Two men died after attending dance music festival - The Examiner",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQjdhWEROakVZbFBCWTNvVnljVWJoSVJnbzZibXFmRGhkdE9OWjFyU2xtR1E2Q3BOd09PTTJBYzh4eC0tSEk4Tm9KSGZlNDBDMmY5aXNoNzl3WXNQTDBXMHZCMDU5Szhpa3I4cGdzdDFnNGVRUDQ5eWZGVlM4a0lrcURod2NqazFyd08wNUZvaGtZT093dExZeHJNWHVnNGVRdzdV?oc=5",
-   "date": "2026-12-14",
-   "snippet": "Two men died after attending dance music festival &nbsp;&nbsp; The Examiner",
-   "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15"
-  },
-  {
-   "for": "D",
-   "feed": "news-13",
-   "region": "AU",
-   "topic": "新聞：(McDonald's OR \"Hungry Jack's\" OR KFC OR \"Guzman y Gomez\" OR Domino's) (deal OR free OR app) Australia",
-   "title": "Wells Fargo Maintains McDonald's(MCD.US) With Buy Rating, Raises Target Price to $320 - Moomoo",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRlY4Q0V3TU1uTmo1cmhUMFRpVml0ZzRpTGQyQUw3THdWRnEyNnBsQkE2MlRjOGVsMXdJcS10OFJMT2RuZGFTQU5NQ1BOaFNZYi1NU21DWk9iaFhEVUxyaVNKSzVFRmx3WE4tX2ZocUlQMjhRTFloM3dvekhiczlqamtyZWpzem15Q1ZzczZkRVV1MHJMbDE4cy1mN3lGNWpUeEFFc2lsMDE?oc=5",
-   "date": "2026-12-14",
-   "snippet": "Wells Fargo Maintains McDonald's(MCD.US) With Buy Rating, Raises Target Price to $320 &nbsp;&nbsp; Moomoo",
-   "first_seen": "2026-12-15",
-   "last_seen": "2026-12-16"
   }
  ]
 }
