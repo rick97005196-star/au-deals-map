@@ -356,3 +356,4 @@
 - 2026-12-15｜活動 VIC｜ORCV – Cock of the Bay｜https://www.orcv.org.au/cock-of-the-bay｜維多利亞遠洋帆船俱樂部節禮日帆船賽官網，2026 年 12 月 26 日起航
 - 2026-12-16｜travel｜City of Adelaide 官網（What's on／Christmas）｜https://www.adelaidecc.com.au/santas｜阿德雷德市議會官網，市中心聖誕與節慶活動的官方列表（2026 年 12 月列表目前未載入具體日期）
 - 2026-12-17｜活動 全國｜Australia Day 官方活動頁（What's on）｜https://www.australiaday.com.au/whats-on/｜1 月 26 日全國活動總覽，含 Yabun Festival 等各州與城市活動
+- 2026-12-18｜活動｜Parkes Elvis Festival｜https://www.parkeselvisfestival.com.au/｜帕克斯 Elvis 音樂節官網（每年 1 月，節目與票務）

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "items": [
   {
    "id": "hoyts-cheap-tuesday-uber-one",
@@ -50,52 +50,6 @@
     "checked": "2026-12-17"
    },
    "schedule_zh": "每週二（Uber One 會員每天）"
-  },
-  {
-   "id": "ikea-family-5-dollar-fridays",
-   "type": "deal",
-   "title": "IKEA Family Faves",
-   "title_zh": "IKEA 週三至週五 A$5 餐點",
-   "category": "dining",
-   "region": "AU",
-   "city": null,
-   "venue": null,
-   "lat": null,
-   "lng": null,
-   "start": "2026-09-04",
-   "end": null,
-   "price_zh": "A$5（指定餐點）",
-   "free": false,
-   "highlight": "$5 精選餐點",
-   "summary_zh": "IKEA Family 會員（可免費加入）於 IKEA 瑞典餐廳，可以 A$5 購買指定餐點；官網目前標示為每週三至週五、限期供應。",
-   "tip_zh": "須為 IKEA Family 會員，僅限實體門市；供應的餐點與參與門市請以官網及店內公告為準。",
-   "sources": [
-    {
-     "kind": "official",
-     "platform": "官方網站",
-     "label": "IKEA Australia – IKEA Family Fridays",
-     "url": "https://www.ikea.com/au/en/campaigns/ikea-family-fridays-pubb5f98bd0/"
-    },
-    {
-     "kind": "official",
-     "platform": "官方網站",
-     "label": "IKEA Australia – Swedish Restaurant",
-     "url": "https://www.ikea.com/au/en/stores/restaurant/"
-    },
-    {
-     "kind": "community",
-     "platform": "OzBargain",
-     "label": "OzBargain – $5 Selected Menu Meals for IKEA Family Members Every Friday",
-     "url": "https://www.ozbargain.com.au/node/973388"
-    }
-   ],
-   "verified": {
-    "status": "partial",
-    "checked": "2026-12-15",
-    "unconfirmed_zh": "官網未標示結束日，也未寫明 2026 年日期。"
-   },
-   "schedule_zh": "每週三至週五",
-   "hot": true
   },
   {
    "id": "hunter-valley-gardens-christmas-lights-2026",
@@ -473,7 +427,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-11"
+    "checked": "2026-12-18"
    },
    "area_zh": "塔州全境",
    "hot": true
@@ -518,7 +472,7 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-12-15",
+    "checked": "2026-12-18",
     "unconfirmed_zh": "官網未列入場費，也未列出 2026 年的特定日程。"
    },
    "schedule_zh": "每週日 9:30–14:30",
@@ -635,7 +589,7 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-12-15",
+    "checked": "2026-12-18",
     "unconfirmed_zh": "官網未載明週日免費的起始日。"
    },
    "area_zh": "伯斯都會區",
@@ -798,7 +752,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-11"
+    "checked": "2026-12-18"
    },
    "added": "2026-10-10"
   },
@@ -1082,7 +1036,7 @@
    "free": false,
    "highlight": "車資半價",
    "summary_zh": "維州政府自 2026 年 6 月 1 日起至 2027 年 1 月 1 日，所有乘客搭乘火車、電車、公車及區域火車、長途巴士均以半價計費；全票每日上限由 A$11.40 降為 A$5.70，優待票由 A$5.70 降為 A$2.85。未滿 18 歲持 Youth myki 免費搭乘，持維州 Seniors Card 的長者週末免費。",
-   "tip_zh": "照常以 myki 刷卡即自動以半價計費；SkyBus、渡輪與非補助的區域巴士不適用，跨州行程的票價請向 V/Line 或 Transport Victoria 確認。",
+   "tip_zh": "照常以 myki 刷卡即自動以半價計費；SkyBus、渡輪與非補助的區域巴士不適用。",
    "sources": [
     {
      "kind": "official",
@@ -1105,7 +1059,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-11"
+    "checked": "2026-12-18"
    },
    "added": "2026-10-12"
   },
@@ -1551,7 +1505,7 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-12-15",
+    "checked": "2026-12-18",
     "unconfirmed_zh": "QPAC 官網未列演期起訖日；媒體報導為 2026 年 11 月 15 日至 2027 年 3 月 7 日。"
    },
    "added": "2026-10-18"
@@ -1585,7 +1539,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-17"
+    "checked": "2026-12-18"
    },
    "added": "2026-10-18"
   },
@@ -2095,7 +2049,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-17"
+    "checked": "2026-12-18"
    },
    "added": "2026-10-31"
   },
@@ -2220,13 +2174,13 @@
    "venue": "The Gabba",
    "lat": -27.4858,
    "lng": 153.0381,
-   "start": "2026-12-15",
+   "start": "2026-12-28",
    "end": "2027-01-17",
-   "price_zh": "請見 Ticketek",
+   "price_zh": "成人 A$29 起（Ticketek）",
    "free": false,
    "highlight": "Gabba 主場賽事",
-   "summary_zh": "Big Bash League 第 16 季，Brisbane Heat 在 The Gabba 共 5 場主場：12 月 15 日對 Sydney Sixers、12 月 28 日對 Adelaide Strikers、1 月 1 日對 Hobart Hurricanes、1 月 8 日對 Perth Scorchers、1 月 17 日對 Sydney Thunder。",
-   "tip_zh": "經 Ticketek 購票；12/15 場次 Gabba 官網列為 16:45 開門、18:15 開賽，可搭火車或巴士到 Woolloongabba。",
+   "summary_zh": "Big Bash League 第 16 季，Brisbane Heat 在 The Gabba 尚有 4 場主場：12 月 28 日對 Adelaide Strikers、1 月 1 日對 Hobart Hurricanes、1 月 8 日對 Perth Scorchers、1 月 17 日對 Sydney Thunder。",
+   "tip_zh": "經 Ticketek 購票；開賽時間請見官網，可搭火車或巴士到 Woolloongabba。",
    "sources": [
     {
      "kind": "official",
@@ -2239,17 +2193,11 @@
      "platform": "官方網站",
      "label": "Brisbane Heat – matches",
      "url": "https://www.brisbaneheat.com.au/matches"
-    },
-    {
-     "kind": "official",
-     "platform": "官方網站",
-     "label": "The Gabba – Heat v Sixers",
-     "url": "https://thegabba.com.au/events/heat-v-sixers"
     }
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-15"
+    "checked": "2026-12-18"
    },
    "added": "2026-11-03"
   },
@@ -2473,7 +2421,7 @@
    "price_zh": "免費",
    "free": true,
    "highlight": "市中心廣場的免費聖誕音樂會，連演兩晚",
-   "summary_zh": "City of Perth 在 Forrest Place 舉辦的聖誕音樂會，以舞台劇演出重述聖誕故事並設有合唱環節；18:30 開始暖場表演，19:30 音樂會開始，連續兩晚免費。",
+   "summary_zh": "Forrest Place 的聖誕音樂會，以舞台演出重述聖誕故事並設有合唱環節；18:30 開始暖場表演，19:30 音樂會開始，連續兩晚免費。",
    "tip_zh": "現場設有無障礙觀賞區與 Auslan 手語翻譯；節目含閃光燈與大音量音樂。",
    "sources": [
     {
@@ -2485,7 +2433,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-17"
+    "checked": "2026-12-18"
    },
    "added": "2026-10-31"
   },
@@ -3197,7 +3145,7 @@
    "venue": "Little Stanley Street, South Bank",
    "lat": -27.479,
    "lng": 153.0185,
-   "start": "2026-11-06",
+   "start": "2022-07-29",
    "end": "2027-02-26",
    "schedule_zh": "每週五、六、日",
    "price_zh": "免費入場",
@@ -3215,7 +3163,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-11"
+    "checked": "2026-12-18"
    },
    "added": "2026-11-06"
   },
@@ -3281,7 +3229,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-11"
+    "checked": "2026-12-18"
    },
    "added": "2026-11-06"
   },
@@ -3419,7 +3367,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-11"
+    "checked": "2026-12-18"
    },
    "added": "2026-11-07"
   },
@@ -3485,7 +3433,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-17"
+    "checked": "2026-12-18"
    },
    "added": "2026-11-07"
   },
@@ -3693,9 +3641,8 @@
     }
    ],
    "verified": {
-    "status": "partial",
-    "checked": "2026-12-17",
-    "unconfirmed_zh": "官網只公布 12 月 19 日、1 月 16 日與 30 日三場日期，2 至 3 月場次日期尚未公布。"
+    "status": "verified",
+    "checked": "2026-12-18"
    },
    "added": "2026-11-08"
   },
@@ -3756,7 +3703,7 @@
    "free": true,
    "highlight": "免費・單日市集",
    "summary_zh": "Docklands 海濱的農夫市集，12 月 20 日為聖誕特別場，免費入場；同系列市集設有 50 多個攤位，販售維多利亞州農產、烘焙與現做餐點，並有咖啡。",
-   "tip_zh": "免費入場、免預約；市集官網標示 12 月 20 日為 9:30–14:00，出發前請再確認。",
+   "tip_zh": "免費入場、免預約；市集一般為週日 9:30–14:00，12 月 20 日聖誕特別場的確切時間請於出發前確認。",
    "sources": [
     {
      "kind": "official",
@@ -3766,8 +3713,9 @@
     }
    ],
    "verified": {
-    "status": "verified",
-    "checked": "2026-12-17"
+    "status": "partial",
+    "checked": "2026-12-18",
+    "unconfirmed_zh": "官網未列 12 月 20 日聖誕場的確切時段。"
    },
    "added": "2026-11-10"
   },
@@ -3799,8 +3747,9 @@
     }
    ],
    "verified": {
-    "status": "verified",
-    "checked": "2026-12-11"
+    "status": "partial",
+    "checked": "2026-12-18",
+    "unconfirmed_zh": "官網僅列出 12 月 18 至 25 日場次，起始日 12 月 11 日未能確認。"
    },
    "added": "2026-11-10"
   },
@@ -4021,7 +3970,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-11"
+    "checked": "2026-12-18"
    },
    "added": "2026-11-12"
   },
@@ -4131,7 +4080,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-17"
+    "checked": "2026-12-18"
    },
    "added": "2026-11-12"
   },
@@ -4273,7 +4222,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-11"
+    "checked": "2026-12-18"
    },
    "added": "2026-11-13"
   },
@@ -4294,7 +4243,7 @@
    "free": true,
    "highlight": "免費・近 1 個月",
    "summary_zh": "Fed Square 的聖誕廣場設有 17.5 公尺聖誕樹、燈光音響秀與發光鐘形鞦韆，免費入場。",
-   "tip_zh": "免費且不需預約；11 月 28 日（週六）沒有聖誕樹燈光秀。",
+   "tip_zh": "免費且不需預約；燈光音響秀場次請見官網。",
    "sources": [
     {
      "kind": "official",
@@ -4304,8 +4253,9 @@
     }
    ],
    "verified": {
-    "status": "verified",
-    "checked": "2026-12-11"
+    "status": "partial",
+    "checked": "2026-12-18",
+    "unconfirmed_zh": "官網未明確列出起始日 11 月 27 日。"
    },
    "added": "2026-11-13"
   },
@@ -4441,8 +4391,9 @@
     }
    ],
    "verified": {
-    "status": "verified",
-    "checked": "2026-12-11"
+    "status": "partial",
+    "checked": "2026-12-18",
+    "unconfirmed_zh": "官網文章未列具體起訖日期。"
    },
    "added": "2026-11-13"
   },
@@ -4460,12 +4411,12 @@
    "area_zh": "新州區域火車與巴士路線",
    "start": "2026-11-13",
    "end": "2027-07-01",
-   "schedule_zh": "出發期間：至 2026/12/14、2027/1/31–4/8、2027/4/26–7/1",
+   "schedule_zh": "出發期間：2027/1/31–4/8、2027/4/26–7/1",
    "price_zh": "雪梨至 Coffs Harbour A$53 起、至 Armidale A$57 起、至布里斯本 A$73 起",
    "free": false,
    "highlight": "最高 65 折",
    "summary_zh": "NSW TrainLink 官網的線上特惠票，指定班次成人全票最高減 35%，例如雪梨至 Coffs Harbour A$53、至 Dubbo A$44、至 Broadmeadow A$17。適合安排雪梨出發的新州與昆州長途移動。",
-   "tip_zh": "特惠票僅適用指定出發期間（2026 年 10 月 12 日至 12 月 14 日、2027 年 1 月 31 日至 4 月 8 日、4 月 26 日至 7 月 1 日），訂票前請先確認班次與日期。",
+   "tip_zh": "特惠票僅適用指定出發期間（2027 年 1 月 31 日至 4 月 8 日、4 月 26 日至 7 月 1 日），訂票前請先確認班次與日期。",
    "sources": [
     {
      "kind": "official",
@@ -4482,7 +4433,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-11"
+    "checked": "2026-12-18"
    },
    "added": "2026-11-13"
   },
@@ -4515,7 +4466,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-11"
+    "checked": "2026-12-18"
    },
    "added": "2026-11-13"
   },
@@ -4535,8 +4486,8 @@
    "price_zh": "A$12.50（HOYTS Rewards 會員，需符合條款）",
    "free": false,
    "highlight": "會員優惠票",
-   "summary_zh": "HOYTS 官網標示 Movie of the Week 票價 A$12.50，適用對象為 HOYTS Rewards 會員，場次須具 Movie of the Week 標示，LUX 與 IMAX 場次不適用。",
-   "tip_zh": "出示會員卡或於訂票時登入即可；線上訂票手續費另計，實際場次與影片請見官網。",
+   "summary_zh": "HOYTS 官網的 Movie of the Week 標示票價 A$12.50（附註星號），HOYTS Rewards 會員於指定影片可享 A$12.50 票價。",
+   "tip_zh": "實際影片與適用條款請見官網 Movie of the Week 頁面與 HOYTS Rewards 條款。",
    "sources": [
     {
      "kind": "official",
@@ -4547,8 +4498,8 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-12-15",
-    "unconfirmed_zh": "官網優惠頁未列出 A$12.50 的有效期間與每週指定影片。"
+    "checked": "2026-12-18",
+    "unconfirmed_zh": "官網未載明非會員是否適用，條款與日期亦未列出。"
    },
    "added": "2026-11-14"
   },
@@ -4612,8 +4563,9 @@
     }
    ],
    "verified": {
-    "status": "verified",
-    "checked": "2026-12-17"
+    "status": "partial",
+    "checked": "2026-12-18",
+    "unconfirmed_zh": "官網未列 12 月 20 日的時段。"
    },
    "added": "2026-11-14",
    "schedule_zh": "12/19 16:00–21:00（12/20 時段請見官網）"
@@ -4645,9 +4597,8 @@
     }
    ],
    "verified": {
-    "status": "partial",
-    "checked": "2026-12-15",
-    "unconfirmed_zh": "官方頁面日期欄寫 30 Dec，與跨年日期不一致。"
+    "status": "verified",
+    "checked": "2026-12-18"
    },
    "added": "2026-11-14"
   },
@@ -4668,7 +4619,7 @@
    "free": true,
    "highlight": "免費・3 天",
    "summary_zh": "City of Fremantle 於 12 月 18 至 20 日舉辦免費三天聖誕活動，包含聖誕村、社區頌歌，並安排《The Grinch》與《Love Actually》露天放映。",
-   "tip_zh": "官網說明週五現場不販售餐點，其餘日期亦建議自備野餐或向附近店家外帶；各日時間不同（週五 16:00–19:30、週六 16:00–20:00、週日 19:30–22:00）。",
+   "tip_zh": "官方建議自備野餐或向附近店家外帶，現場不供應餐點；各日時間請見官網。",
    "sources": [
     {
      "kind": "official",
@@ -4678,10 +4629,11 @@
     }
    ],
    "verified": {
-    "status": "verified",
-    "checked": "2026-12-17"
+    "status": "partial",
+    "checked": "2026-12-18",
+    "unconfirmed_zh": "官網頁面被擋，週五時間（16:00–19:30）搜尋結果互相矛盾，未能確認。"
    },
-   "schedule_zh": "週五 16:00–19:30、週六 16:00–20:00、週日 19:30–22:00",
+   "schedule_zh": "週五（時間請見官網）、週六 16:00–20:00、週日 19:30–22:00",
    "added": "2026-11-14"
   },
   {
@@ -4750,9 +4702,8 @@
     }
    ],
    "verified": {
-    "status": "partial",
-    "checked": "2026-12-15",
-    "unconfirmed_zh": "官方頁面未列入場費用。"
+    "status": "verified",
+    "checked": "2026-12-18"
    },
    "added": "2026-11-14",
    "schedule_zh": "17:00–23:59"
@@ -4971,7 +4922,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-17"
+    "checked": "2026-12-18"
    },
    "added": "2026-11-18"
   },
@@ -5025,7 +4976,7 @@
    "price_zh": "請見官網（需購票）",
    "free": false,
    "highlight": "跨年美食活動・兩日",
-   "summary_zh": "Launceston Royal Park 舉辦的兩日跨年啤酒節，12 月 30 至 31 日設有現場音樂與脫口秀，Eskimo Joe（30 日）與 Rogue Traders（31 日）為壓軸演出，12 月 31 日 21:30 與午夜各施放煙火。",
+   "summary_zh": "Launceston Royal Park 舉辦的兩日跨年啤酒節，12 月 30 至 31 日設有現場音樂，Eskimo Joe（30 日）與 Rogue Traders（31 日）為壓軸演出，12 月 31 日 21:30 與午夜各施放煙火。",
    "tip_zh": "需購票入場，分為一般入場與 VIP；票務頁註明不接受退票。",
    "sources": [
     {
@@ -5043,7 +4994,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-11"
+    "checked": "2026-12-18"
    },
    "schedule_zh": "12 月 30 日 16:00–22:00；12 月 31 日 16:00–00:30（21:30 家庭煙火、午夜煙火）",
    "added": "2026-11-18"
@@ -5110,7 +5061,7 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-12-15",
+    "checked": "2026-12-18",
     "unconfirmed_zh": "官方新聞稿未列確切起訖日。"
    },
    "added": "2026-11-18"
@@ -5145,7 +5096,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-17"
+    "checked": "2026-12-18"
    },
    "added": "2026-11-18"
   },
@@ -5212,7 +5163,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-17"
+    "checked": "2026-12-18"
    },
    "added": "2026-11-19"
   },
@@ -5487,7 +5438,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-11"
+    "checked": "2026-12-18"
    },
    "added": "2026-11-20"
   },
@@ -5505,7 +5456,7 @@
    "area_zh": null,
    "start": "2026-11-21",
    "end": "2027-04-25",
-   "schedule_zh": "週四至週日 21:00 自 Rottnest 返回 Fremantle；2027 年 2 月 5 日至 4 月 25 日改為週五至週日",
+   "schedule_zh": "週四至週日 21:00 自 Rottnest 返回 Fremantle（至 2027 年 1 月 31 日）；2027 年 2 月 5 日至 4 月 25 日改為週五至週日",
    "price_zh": "下午班次 A$47.50 起（依條款）；17:00 後免除島嶼入場費（A$21.50）",
    "free": false,
    "highlight": "夏季延長班次",
@@ -5520,8 +5471,9 @@
     }
    ],
    "verified": {
-    "status": "verified",
-    "checked": "2026-12-11"
+    "status": "partial",
+    "checked": "2026-12-18",
+    "unconfirmed_zh": "官方新聞稿未列班次的起始日。"
    },
    "added": "2026-11-21"
   },
@@ -5768,7 +5720,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-17"
+    "checked": "2026-12-18"
    },
    "added": "2026-11-23"
   },
@@ -5834,7 +5786,7 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-12-15",
+    "checked": "2026-12-18",
     "unconfirmed_zh": "官網僅標示 Until 25 Dec，未列起始日與年份。"
    },
    "added": "2026-11-24"
@@ -6118,39 +6070,6 @@
    "added": "2026-11-28"
   },
   {
-   "id": "barangaroo-markets-2026-12",
-   "type": "event",
-   "title": "Barangaroo Markets",
-   "title_zh": "Barangaroo 週五市集",
-   "category": "market",
-   "region": "NSW",
-   "city": "Sydney",
-   "venue": "Watermans Cove, Barangaroo South",
-   "lat": -33.8614,
-   "lng": 151.2006,
-   "area_zh": null,
-   "start": "2026-12-18",
-   "end": "2026-12-18",
-   "price_zh": "免費入場",
-   "free": true,
-   "highlight": "免費入場・週五市集",
-   "summary_zh": "雪梨 Barangaroo South 的 Watermans Cove 週五市集，2026 年 12 月 18 日 11:00 至 20:00 舉行（節慶延長時段），入場免費。",
-   "tip_zh": "出發前請再查官網確認當日是否營業。",
-   "sources": [
-    {
-     "kind": "official",
-     "platform": "官方網站",
-     "label": "Barangaroo – Barangaroo Markets",
-     "url": "https://www.barangaroo.com/whats-on/events/barangaroo-markets"
-    }
-   ],
-   "verified": {
-    "status": "verified",
-    "checked": "2026-12-17"
-   },
-   "added": "2026-11-30"
-  },
-  {
    "id": "acmi-lifelike-2026-2027",
    "type": "event",
    "title": "Lifelike",
@@ -6412,7 +6331,7 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-12-15",
+    "checked": "2026-12-18",
     "unconfirmed_zh": "官方頁面未列優惠起始日。"
    },
    "added": "2026-12-03"
@@ -6450,39 +6369,6 @@
    "added": "2026-12-03"
   },
   {
-   "id": "love-actually-in-concert-2026",
-   "type": "event",
-   "title": "Love Actually in Concert",
-   "title_zh": "電影《Love Actually》現場配樂音樂會",
-   "category": "music",
-   "region": "NSW",
-   "city": "Sydney",
-   "venue": "TikTok Entertainment Centre（ICC Sydney）",
-   "lat": -33.8738,
-   "lng": 151.1997,
-   "start": "2026-12-17",
-   "end": "2026-12-17",
-   "schedule_zh": "12 月 17 日（週四）19:30",
-   "price_zh": "請見官網",
-   "free": false,
-   "highlight": "聖誕檔期現場演出",
-   "summary_zh": "以電影《Love Actually》配樂為主題的現場音樂會，建議 15 歲以上觀眾觀賞。",
-   "tip_zh": "票務請透過官方頁面之 Ticketek 連結購買。",
-   "sources": [
-    {
-     "kind": "official",
-     "platform": "官方網站",
-     "label": "Love Actually in Concert – TikTok Entertainment Centre 活動頁",
-     "url": "https://tiktokentcent.com/event/love-actually-in-concert/"
-    }
-   ],
-   "verified": {
-    "status": "verified",
-    "checked": "2026-12-17"
-   },
-   "added": "2026-12-03"
-  },
-  {
    "id": "the-holiday-in-concert-2026",
    "type": "event",
    "title": "The Holiday in Concert",
@@ -6511,7 +6397,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-17"
+    "checked": "2026-12-18"
    },
    "added": "2026-12-03"
   },
@@ -6610,7 +6496,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-11"
+    "checked": "2026-12-18"
    },
    "added": "2026-12-04"
   },
@@ -6738,7 +6624,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-17"
+    "checked": "2026-12-18"
    },
    "added": "2026-12-05"
   },
@@ -6802,7 +6688,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-17"
+    "checked": "2026-12-18"
    },
    "added": "2026-12-06"
   },
@@ -6834,7 +6720,7 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-12-15",
+    "checked": "2026-12-18",
     "unconfirmed_zh": "免費入場為博物館整體標示，未單獨列出本展。"
    },
    "added": "2026-12-06"
@@ -6867,7 +6753,7 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-12-15",
+    "checked": "2026-12-18",
     "unconfirmed_zh": "官網未列優惠開始日與方案數據量。"
    },
    "added": "2026-12-06"
@@ -6900,7 +6786,7 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-12-15",
+    "checked": "2026-12-18",
     "unconfirmed_zh": "官網未註明年份。"
    },
    "added": "2026-12-06"
@@ -7034,7 +6920,7 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-12-15",
+    "checked": "2026-12-18",
     "unconfirmed_zh": "官網未列開始時間，也未說明是否免費入場。"
    },
    "added": "2026-12-09"
@@ -7068,8 +6954,9 @@
     }
    ],
    "verified": {
-    "status": "verified",
-    "checked": "2026-12-17"
+    "status": "partial",
+    "checked": "2026-12-18",
+    "unconfirmed_zh": "官網未列費用與節目內容。"
    },
    "added": "2026-12-09"
   },
@@ -7103,7 +6990,7 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-12-15",
+    "checked": "2026-12-18",
     "unconfirmed_zh": "寄存服務的細部規定未在官網完整列出。"
    },
    "added": "2026-12-09"
@@ -7169,7 +7056,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-13"
+    "checked": "2026-12-18"
    },
    "added": "2026-12-10"
   },
@@ -7237,7 +7124,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-11"
+    "checked": "2026-12-18"
    },
    "added": "2026-12-11"
   },
@@ -7311,7 +7198,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-11"
+    "checked": "2026-12-18"
    },
    "added": "2026-12-11"
   },
@@ -7345,7 +7232,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-11"
+    "checked": "2026-12-18"
    },
    "added": "2026-12-11"
   },
@@ -7740,7 +7627,7 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-12-15",
+    "checked": "2026-12-18",
     "unconfirmed_zh": "官網首頁未列各節目票價，亦未列 Casa Musica 以外的完整免費場次。"
    },
    "added": "2026-12-15"
@@ -7759,8 +7646,8 @@
    "area_zh": null,
    "start": "2026-12-20",
    "end": "2026-12-20",
-   "schedule_zh": "週日 11:00 起",
-   "price_zh": "Nova Red 一般入場 A$93.70 起（Moshtix 售票，含手續費）",
+   "schedule_zh": "週日 11:00–22:00",
+   "price_zh": "Nova Red 一般入場 A$93.70 起（官網標示，未特別註明珀斯場）",
    "free": false,
    "highlight": "單日戶外音樂節",
    "summary_zh": "2026 年 12 月 20 日（週日）11:00 起於珀斯 Claremont Showground 舉行的戶外音樂節，陣容請見官網。",
@@ -7781,8 +7668,8 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-12-17",
-    "unconfirmed_zh": "官方頁面未載明結束時間。"
+    "checked": "2026-12-18",
+    "unconfirmed_zh": "官網的 A$93.70 起票價未特別註明適用珀斯場，Moshtix 頁面無法開啟。"
    },
    "added": "2026-12-15"
   },
@@ -7822,7 +7709,7 @@
    "hot": true,
    "verified": {
     "status": "partial",
-    "checked": "2026-12-15",
+    "checked": "2026-12-18",
     "unconfirmed_zh": "官網未列票價與開賣日期。"
    },
    "added": "2026-12-15"
@@ -7888,8 +7775,9 @@
     }
    ],
    "verified": {
-    "status": "verified",
-    "checked": "2026-12-17"
+    "status": "partial",
+    "checked": "2026-12-18",
+    "unconfirmed_zh": "官方頁面未列入場費。"
    },
    "added": "2026-12-15"
   },
@@ -7922,7 +7810,7 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-12-15",
+    "checked": "2026-12-18",
     "unconfirmed_zh": "官網未載明岸邊觀賽是否免費，也未列完整終點資訊。"
    },
    "added": "2026-12-15"
@@ -8091,6 +7979,203 @@
     "unconfirmed_zh": "官方頁面未能確認入場是否免費（Visit Brisbane 未列金額，QAGOMA 官網回應 403 無法開啟）；展期結束日 Visit Brisbane 為 3 月 6 日，QAGOMA 搜尋結果為 3 月 7 日。"
    },
    "added": "2026-12-17"
+  },
+  {
+   "id": "prahran-market-christmas-hours-2026",
+   "type": "event",
+   "title": "Prahran Market",
+   "title_zh": "Prahran Market 聖誕假期營業時間",
+   "category": "market",
+   "region": "VIC",
+   "city": "Melbourne",
+   "venue": "Prahran Market",
+   "lat": -37.8519,
+   "lng": 144.9919,
+   "start": "2026-12-21",
+   "end": "2027-01-02",
+   "price_zh": "免費入場",
+   "free": true,
+   "highlight": "聖誕假期營業時間",
+   "summary_zh": "墨爾本 Prahran 傳統生鮮市場公布 2026 年 12 月 21 日至 2027 年 1 月 2 日的聖誕與新年假期營業時間，其中 12 月 25 日、26 日、28 日、30 日及 1 月 1 日休市。",
+   "tip_zh": "各攤位營業時間可能不同；官網一般時段表內數字前後不一致，前往前請以假期時段公告為準。",
+   "sources": [
+    {
+     "kind": "official",
+     "platform": "官方網站",
+     "label": "Prahran Market – Market Hours（聖誕與新年假期時段）",
+     "url": "https://www.prahranmarket.com.au/market-hours"
+    }
+   ],
+   "verified": {
+    "status": "verified",
+    "checked": "2026-12-18"
+   },
+   "added": "2026-12-18"
+  },
+  {
+   "id": "queen-victoria-market-christmas-free-entertainment-2026",
+   "type": "event",
+   "title": "Queen Victoria Market",
+   "title_zh": "維多利亞女王市場 聖誕免費節目",
+   "category": "market",
+   "region": "VIC",
+   "city": "Melbourne",
+   "venue": "Queen Victoria Market",
+   "lat": -37.8076,
+   "lng": 144.9568,
+   "start": "2026-12-19",
+   "end": "2026-12-24",
+   "schedule_zh": "聖誕免費娛樂節目 12/19–12/24；專業聖誕攝影 12/19、12/20 10:00–14:00",
+   "price_zh": "免費入場",
+   "free": true,
+   "highlight": "免費聖誕節目",
+   "summary_zh": "維多利亞女王市場官網公布，2026 年 12 月 19 日至 24 日有免費聖誕娛樂節目，12 月 19 日與 20 日另有免費專業聖誕攝影。適合在墨爾本市中心安排一般市集散步與購物。",
+   "tip_zh": "市場一般營業時間為週二、四、五 6:00–15:00，週六 6:00–16:00，週日 9:00–16:00；節目時段以官網公告為準。",
+   "sources": [
+    {
+     "kind": "official",
+     "platform": "官方網站",
+     "label": "Queen Victoria Market – 聖誕活動與營業時間",
+     "url": "https://www.qvm.com.au/"
+    }
+   ],
+   "verified": {
+    "status": "verified",
+    "checked": "2026-12-18"
+   },
+   "added": "2026-12-18"
+  },
+  {
+   "id": "seven-eleven-coffee-sweet-treat-3-2027",
+   "type": "deal",
+   "title": "7-Eleven Coffee and Sweet Treat Offer",
+   "title_zh": "7-Eleven 咖啡加購甜點 A$3",
+   "category": "dining",
+   "region": "AU",
+   "city": null,
+   "venue": null,
+   "lat": null,
+   "lng": null,
+   "start": "2026-12-18",
+   "end": "2027-01-05",
+   "price_zh": "指定甜點搭配任一咖啡 A$3",
+   "free": false,
+   "highlight": "咖啡加購優惠",
+   "summary_zh": "7-Eleven 官網公布指定甜點搭配咖啡飲品加購價 A$3，優惠有效至 2027 年 1 月 5 日。適合想買咖啡與小點心的旅客。",
+   "tip_zh": "須同時購買咖啡區飲品；排除所有 Loaded Cookie 與甜甜圈品項，各門市品項可能不同，以門市為準。",
+   "sources": [
+    {
+     "kind": "official",
+     "platform": "官方網站",
+     "label": "7-Eleven Australia – Current offers",
+     "url": "https://www.7eleven.com.au/offers.html"
+    }
+   ],
+   "verified": {
+    "status": "partial",
+    "checked": "2026-12-18",
+    "unconfirmed_zh": "官網僅標示優惠有效至 2027 年 1 月 5 日，未載明起始日。"
+   },
+   "added": "2026-12-18"
+  },
+  {
+   "id": "perth-new-years-eve-2026",
+   "type": "event",
+   "title": "Perth New Year's Eve 2026",
+   "title_zh": "珀斯 2026 跨年活動與煙火",
+   "category": "festival",
+   "region": "WA",
+   "city": "Perth",
+   "venue": "Elizabeth Quay、Supreme Court Gardens、Langley Park 等市區場地",
+   "lat": -31.9575,
+   "lng": 115.8565,
+   "start": "2026-12-31",
+   "end": "2027-01-01",
+   "schedule_zh": "17:00–翌日 00:00；20:30 及午夜煙火",
+   "price_zh": "免費入場（無需票券）",
+   "free": true,
+   "highlight": "跨年煙火・免費",
+   "summary_zh": "珀斯市區的跨年活動，內容包括現場樂團表演、靜音舞會、美食車，以及 20:30 與午夜兩場煙火，適合在市中心一起迎接新年。",
+   "tip_zh": "無需票券；煙火分為 20:30 與午夜兩場，請提早前往場地。",
+   "sources": [
+    {
+     "kind": "official",
+     "platform": "官方網站",
+     "label": "Visit Perth – New Year's Eve",
+     "url": "https://www.visitperth.com/events/new-years-eve/"
+    }
+   ],
+   "verified": {
+    "status": "verified",
+    "checked": "2026-12-18"
+   },
+   "added": "2026-12-18"
+  },
+  {
+   "id": "tamworth-country-music-festival-2027",
+   "type": "event",
+   "title": "Toyota Tamworth Country Music Festival 2027",
+   "title_zh": "2027 塔姆沃斯鄉村音樂節",
+   "category": "music",
+   "region": "NSW",
+   "city": "Tamworth",
+   "venue": "Tamworth 市區多處場地（含 Toyota Park、Fitzroy Street 的 FanZone 舞台）",
+   "lat": -31.0905,
+   "lng": 150.929,
+   "start": "2027-01-15",
+   "end": "2027-01-24",
+   "price_zh": "部分免費、部分售票（請見官網）",
+   "free": false,
+   "highlight": "年度鄉村音樂節・部分免費",
+   "summary_zh": "新南威爾斯州北部的鄉村音樂節，節目包括售票演出與免費表演，官方表示有超過 170 場 FanZone 免費表演。",
+   "tip_zh": "免費場次與售票節目請至官網確認；2027 年部分票券已於 7 月起開售。",
+   "sources": [
+    {
+     "kind": "official",
+     "platform": "官方網站",
+     "label": "Visit NSW – Tamworth Country Music Festival",
+     "url": "https://www.visitnsw.com/events/tamworth-country-music-festival"
+    }
+   ],
+   "verified": {
+    "status": "partial",
+    "checked": "2026-12-18",
+    "unconfirmed_zh": "2027 年完整節目與免費場次名單，官網仍在陸續公布。"
+   },
+   "added": "2026-12-18"
+  },
+  {
+   "id": "parkes-elvis-festival-2027",
+   "type": "event",
+   "title": "Parkes Elvis Festival 2027",
+   "title_zh": "2027 帕克斯 Elvis 音樂節",
+   "category": "music",
+   "region": "NSW",
+   "city": "Parkes",
+   "venue": null,
+   "lat": -33.1385,
+   "lng": 148.1786,
+   "start": "2027-01-06",
+   "end": "2027-01-10",
+   "price_zh": "請見官網",
+   "free": false,
+   "highlight": "Elvis 主題音樂節",
+   "summary_zh": "帕克斯每年一月第二週舉辦的 Elvis 主題音樂節，2027 年為 1 月 6 日至 10 日，票券透過 123tix 販售。",
+   "tip_zh": "票券請透過官網的購票連結（123tix）購買。",
+   "sources": [
+    {
+     "kind": "official",
+     "platform": "官方網站",
+     "label": "Parkes Elvis Festival 2027",
+     "url": "https://www.parkeselvisfestival.com.au/"
+    }
+   ],
+   "verified": {
+    "status": "partial",
+    "checked": "2026-12-18",
+    "unconfirmed_zh": "官網未列出哪些活動免費或付費、各活動場地與票價。"
+   },
+   "added": "2026-12-18"
   }
  ]
 }
