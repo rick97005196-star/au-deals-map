@@ -1,8 +1,9 @@
 {
- "updated": "2026-12-18 07:11",
+ "updated": "2026-12-18 07:30",
  "note": "自動蒐集的線索（RSS），只是線索，每一筆都要到官方頁面查證。",
  "failed": [
-  "soperth（HTTP 415）"
+  "soperth（HTTP 415）",
+  "news-19（HTTP 429）"
  ],
  "leads": [
   {
@@ -265,6 +266,42 @@
    "feed": "ozb-deals",
    "region": "AU",
    "topic": "全澳優惠",
+   "title": "[PS5] Call of Duty: Modern Warfare 4 $59 + Delivery @ Target, Officeworks, Kmart",
+   "url": "https://www.ozbargain.com.au/node/989438",
+   "date": "2026-12-18",
+   "snippet": "All Links: - Target - PS5 - Kmart - PS5 - Officeworks - PS5 If you missed out on the $49 deal in November like I did, this isn't too bad. Could be part of Boxing Day Sales, but I can't …",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18"
+  },
+  {
+   "for": "A",
+   "feed": "ozb-deals",
+   "region": "AU",
+   "topic": "全澳優惠",
+   "title": "[Steam] Free - 3 Steam Stickers for Going Through Your Steam Discovery Queue (Steam Winter Sale 2026) @ Steam",
+   "url": "https://www.ozbargain.com.au/node/989437",
+   "date": "2026-12-18",
+   "snippet": "Free item Quest: Steam Discovery Queue Dec 18, 2026 - Jan 5, 2027 Go through your Steam Discovery Queue to earn free stickers. You can find the queue on the homepage, or any tag or genre page. …",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18"
+  },
+  {
+   "for": "A",
+   "feed": "news-20",
+   "region": "AU",
+   "topic": "新聞：(DFO OR \"Harbour Town\" OR \"brand outlet\" OR Uniqlo OR \"Cotton On\" OR Kathmandu OR Bonds OR \"H&M\") (sale OR outlet OR \"off\" OR members)",
+   "title": "Oswego District 308 issues $15M in bonds for building improvements - Shaw Local",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRHkyZXlmaDhVOEFDbEdvd3RTNnUxcFpNRVJ2RTg5Uy03QVNzNXd4alFuWWM0cko3VVFGMmVLb2xrcXNSVm92NmdQMW1XNEJQdWJrblJvc1BYU2xkNmljQzVWUVVaM01Pc1JQNkluaWx5bkRPZUV2NmQzbU5Nb3pCLVlRZmo3c2FNQmRSMFJNV3ZFc1gxeHFDM2t2X29aX3kxTXcxeFA0Q3h4YmlFWXJhdjJTeVVOdjNpWDlJWElkWQ?oc=5",
+   "date": "2026-12-18",
+   "snippet": "Oswego District 308 issues $15M in bonds for building improvements Shaw Local",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18"
+  },
+  {
+   "for": "A",
+   "feed": "ozb-deals",
+   "region": "AU",
+   "topic": "全澳優惠",
    "title": "Silcron Purity Passive Bookshelf Speakers - Pine/Blue $169 Delivered @ Harvey Norman (Online Only)",
    "url": "https://www.ozbargain.com.au/node/989414",
    "date": "2026-12-17",
@@ -509,6 +546,18 @@
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQTlES256a2ZrSl8wb01VM1lEcXd5dkU3bEtHS3FXOFhvcERHVzJJRUQyU09INWdyaTRhUU1jN0hjQk1PS19LUEdlX0h1NnNrSVlfR3RPdUltaGppRVUtYTFyYUp2UFR0UjEwbnpZcEhsVXN2UkxHREZ6RHBSZ0t0Mi00OEtWV0RlbFNvb09YazdnWmJNR1FrNldTQQ?oc=5",
    "date": "2026-12-17",
    "snippet": "N.S. government pledges to keep hands off Nova Scotia Power's $1-billion refinancing CBC",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18"
+  },
+  {
+   "for": "E",
+   "feed": "news-15",
+   "region": "AU",
+   "topic": "新聞：(Jetstar OR \"Virgin Australia\" OR Qantas OR Rex) (sale OR fares OR deal)",
+   "title": "MTA expands plan for new subway gates after video shows Liang murder suspects skipped fare - Gothamist",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVElqZmsydnhySEFFY01IV3pKeXFWblBUU3hDTGFYM0pmcFF5MTZaaVc2OFhCZk42VDkzU09LR2Q1N3lNZF91aWdiMDFuUFp2T3hJUldoMFZXQnVBb09Ic2ljV1oydkxld2FGMzZwS2l0N1ZTOWFyeHA3Sk1pb0NQVnh2eFFYWnFOZmQ1UnNxVEpwdnhNcEN0X242QWgtcF9QZjdHb2xCZXBpa1dURkxN?oc=5",
+   "date": "2026-12-17",
+   "snippet": "MTA expands plan for new subway gates after video shows Liang murder suspects skipped fare Gothamist",
    "first_seen": "2026-12-18",
    "last_seen": "2026-12-18"
   },
@@ -1488,10 +1537,10 @@
    "last_seen": "2026-12-18"
   },
   {
-   "for": "A",
-   "feed": "ozb-deals",
+   "for": "E",
+   "feed": "ozb-travel",
    "region": "AU",
-   "topic": "全澳優惠",
+   "topic": "交通與旅遊",
    "title": "[VIC] $9 All Day Weekday Parking (Prepay via App Only) @ Wilson Parking",
    "url": "https://www.ozbargain.com.au/node/989383",
    "date": "2026-12-17",
@@ -8998,54 +9047,6 @@
    "url": "https://www.ozbargain.com.au/node/988861",
    "date": "2026-12-14",
    "snippet": "I bought this for my neighbours young fella yesterday and thought it post worthy. (I promise it didn't buy it for myself!). Not quite an all time low at $2 more, but still a very good deal, …",
-   "first_seen": "2026-12-14",
-   "last_seen": "2026-12-14"
-  },
-  {
-   "for": "A",
-   "feed": "ozb-deals",
-   "region": "AU",
-   "topic": "全澳優惠",
-   "title": "$200/$250/$300 Costco Shop Card with 4 Michelin Tyres + Free Fitting @ Costco (Membership Required)",
-   "url": "https://www.ozbargain.com.au/node/988859",
-   "date": "2026-12-14",
-   "snippet": "Costco is offering up to a $300 Costco Shop Card when you purchase and fit 4 or more select Michelin tyres, plus installation at no additional charge. Tyre Size Costco Shop Card Effective …",
-   "first_seen": "2026-12-14",
-   "last_seen": "2026-12-14"
-  },
-  {
-   "for": "A",
-   "feed": "ozb-freebies",
-   "region": "AU",
-   "topic": "免費",
-   "title": "250 Free Welcome Credits for New Users @ WorkBuddy International",
-   "url": "https://www.ozbargain.com.au/node/988858",
-   "date": "2026-12-14",
-   "snippet": "New WorkBuddy International users can get 250 welcome credits when they sign up. Select Sign Up Now at the top of the pricing page. The WorkBuddy Personal Free plan is $0/month, and the credits can …",
-   "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16"
-  },
-  {
-   "for": "A",
-   "feed": "ozb-deals",
-   "region": "AU",
-   "topic": "全澳優惠",
-   "title": "Samsung 49\" Odyssey G9 G95C VA 240Hz DQHD Curved Monitor $999 ($899 with Trade-In) + $15 Delivery @ Samsung Australia",
-   "url": "https://www.ozbargain.com.au/node/988856",
-   "date": "2026-12-14",
-   "snippet": "Came across this while looking for an ultrawide monitor for my home office. $1,999 down to $999 with SECRETDEC, plus another $100 off when trading in an old monitor. Comes down to $899 in my …",
-   "first_seen": "2026-12-14",
-   "last_seen": "2026-12-14"
-  },
-  {
-   "for": "A",
-   "feed": "ozb-deals",
-   "region": "AU",
-   "topic": "全澳優惠",
-   "title": "Activate Offer, Deposit $1,000 Per Month (Dec, Jan, Feb, March) into Orange Everyday Account, Get Bonus $20 Per Month @ ING",
-   "url": "https://www.ozbargain.com.au/node/988854",
-   "date": "2026-12-14",
-   "snippet": "Got this email from ING again today. It's a newer round of the $20/month deposit offer, with later dates than the current Nov–Feb post (activate by 31 Dec, runs to end of March). Check your …",
    "first_seen": "2026-12-14",
    "last_seen": "2026-12-14"
   }
