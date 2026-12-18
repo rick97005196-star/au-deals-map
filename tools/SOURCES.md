@@ -357,3 +357,7 @@
 - 2026-12-16｜travel｜City of Adelaide 官網（What's on／Christmas）｜https://www.adelaidecc.com.au/santas｜阿德雷德市議會官網，市中心聖誕與節慶活動的官方列表（2026 年 12 月列表目前未載入具體日期）
 - 2026-12-17｜活動 全國｜Australia Day 官方活動頁（What's on）｜https://www.australiaday.com.au/whats-on/｜1 月 26 日全國活動總覽，含 Yabun Festival 等各州與城市活動
 - 2026-12-18｜活動｜Parkes Elvis Festival｜https://www.parkeselvisfestival.com.au/｜帕克斯 Elvis 音樂節官網（每年 1 月，節目與票務）
+
+- 2026-12-19｜活動 QLD｜Brisbane City Council – 活動頁（events）｜https://www.brisbane.qld.gov.au/events/lunar-new-year-in-the-gardens/212849133｜布里斯本市議會活動頁格式，含免費活動、時間與場地（頁面未列年份，需以星期對應）
+- 2026-12-19｜活動 QLD｜Brisbane City Council – 免費植物園導覽｜https://www.brisbane.qld.gov.au/events/free-guided-tours-city-botanic-gardens/215234091｜市區植物園志工導覽，週一至週六 11:00、13:00 出發，免費
+- 2026-12-19｜活動 WA｜Perth Festival – Casa Musica（節目頁）｜https://www.perthfestival.com.au/program/season-2027/casa-musica｜Perth Festival 2027 免費舞台 Casa Musica，標示免費，地點 East Perth Power Station

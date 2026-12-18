@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "items": [
   {
    "id": "hoyts-cheap-tuesday-uber-one",
@@ -259,8 +259,8 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-12-16",
-    "unconfirmed_zh": "官方頁面無法直接開啟（403），內容由搜尋結果中的官方頁面摘要確認；免費電車區間的確切邊界與服務時間未能確認。"
+    "checked": "2026-12-19",
+    "unconfirmed_zh": "官方頁面無法開啟（403），免費電車區間的確切邊界與服務時間未能確認。"
    },
    "area_zh": "阿德雷德市區"
   },
@@ -538,7 +538,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-12"
+    "checked": "2026-12-19"
    },
    "schedule_zh": "每週五 16:30–21:30",
    "hot": true
@@ -996,7 +996,7 @@
    "venue": "The Esplanade, Surfers Paradise",
    "lat": -28.0022,
    "lng": 153.4312,
-   "start": "2026-10-14",
+   "start": "2026-07-01",
    "end": "2027-04-03",
    "schedule_zh": "每週三、五、六 16:00–21:00",
    "price_zh": "免費入場",
@@ -1014,7 +1014,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-12"
+    "checked": "2026-12-19"
    },
    "added": "2026-10-12"
   },
@@ -1098,7 +1098,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-12"
+    "checked": "2026-12-19"
    },
    "added": "2026-10-12"
   },
@@ -1137,7 +1137,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-12"
+    "checked": "2026-12-19"
    },
    "added": "2026-10-12"
   },
@@ -1275,7 +1275,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-12"
+    "checked": "2026-12-19"
    },
    "added": "2026-10-13"
   },
@@ -1392,8 +1392,9 @@
     }
    ],
    "verified": {
-    "status": "verified",
-    "checked": "2026-12-12"
+    "status": "partial",
+    "checked": "2026-12-19",
+    "unconfirmed_zh": "官方頁面確認免費區與 CAT 免費，但 2026-10-13 的起始日期未能確認。"
    },
    "added": "2026-10-13"
   },
@@ -1445,10 +1446,10 @@
    "category": "arts",
    "region": "NSW",
    "city": "Sydney",
-   "venue": "Carriageworks（Wilson Street, Eveleigh）",
+   "venue": "Carriageworks（245 Wilson Street, Eveleigh）",
    "lat": -33.8977,
    "lng": 151.1958,
-   "start": "2026-10-22",
+   "start": "2026-12-19",
    "end": "2027-01-24",
    "schedule_zh": "每日開放，場次時間依日期而異",
    "price_zh": "請見官網",
@@ -1471,9 +1472,8 @@
     }
    ],
    "verified": {
-    "status": "partial",
-    "checked": "2026-12-16",
-    "unconfirmed_zh": "官方頁面未明確列出展期起日與票價，展期 2026/10/22 至 2027/1/24 由 Destination NSW 與搜尋結果確認。"
+    "status": "verified",
+    "checked": "2026-12-19"
    },
    "added": "2026-10-15"
   },
@@ -1606,7 +1606,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-12"
+    "checked": "2026-12-19"
    },
    "added": "2026-10-24"
   },
@@ -1809,7 +1809,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-12"
+    "checked": "2026-12-19"
    },
    "added": "2026-10-31"
   },
@@ -1842,7 +1842,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-12"
+    "checked": "2026-12-19"
    },
    "added": "2026-10-31"
   },
@@ -1875,7 +1875,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-12"
+    "checked": "2026-12-19"
    },
    "added": "2026-10-31"
   },
@@ -1922,7 +1922,7 @@
    "venue": "HOTA, Home of the Arts",
    "lat": -28.0021,
    "lng": 153.4125,
-   "start": "2026-11-01",
+   "start": "2026-03-01",
    "end": "2028-02-06",
    "schedule_zh": "每週日 6:00–11:30",
    "price_zh": "免費入場",
@@ -1940,7 +1940,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-12"
+    "checked": "2026-12-19"
    },
    "added": "2026-10-31"
   },
@@ -1979,7 +1979,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-12"
+    "checked": "2026-12-19"
    },
    "added": "2026-10-31"
   },
@@ -2016,7 +2016,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-12"
+    "checked": "2026-12-19"
    },
    "added": "2026-10-31"
   },
@@ -2334,7 +2334,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-12"
+    "checked": "2026-12-19"
    },
    "added": "2026-10-31"
   },
@@ -2433,7 +2433,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-18"
+    "checked": "2026-12-19"
    },
    "added": "2026-10-31"
   },
@@ -2504,9 +2504,8 @@
     }
    ],
    "verified": {
-    "status": "partial",
-    "checked": "2026-12-16",
-    "unconfirmed_zh": "官網只標示每週四傍晚，未列出確切時段，也未說明入場是否免費。"
+    "status": "verified",
+    "checked": "2026-12-19"
    },
    "added": "2026-10-31"
   },
@@ -2678,41 +2677,6 @@
    "verified": {
     "status": "verified",
     "checked": "2026-12-16"
-   },
-   "added": "2026-11-03"
-  },
-  {
-   "id": "kathmandu-member-deals",
-   "type": "deal",
-   "title": "Kathmandu Member Summer Sale",
-   "title_zh": "Kathmandu 會員夏季特賣 7 折",
-   "category": "shopping",
-   "region": "AU",
-   "city": null,
-   "venue": null,
-   "lat": null,
-   "lng": null,
-   "area_zh": "全澳洲",
-   "start": "2026-11-03",
-   "end": null,
-   "schedule_zh": null,
-   "price_zh": "指定款式 Kathmandu 品牌商品 7 折（需登入 Out There Rewards 會員）",
-   "free": false,
-   "highlight": "會員 7 折・戶外裝備",
-   "summary_zh": "戶外用品品牌 Kathmandu 官網標示 Member Summer Sale，Out There Rewards 會員登入後，指定款式的 Kathmandu 品牌商品享 30% 折扣。",
-   "tip_zh": "折扣不含清倉商品、禮品卡、運費與備品，不得與其他優惠併用；須登入 Out There Rewards 會員帳號（免費加入），售完為止。",
-   "sources": [
-    {
-     "kind": "official",
-     "platform": "官方網站",
-     "label": "Kathmandu Australia – Member Deals",
-     "url": "https://www.kathmandu.com.au/"
-    }
-   ],
-   "verified": {
-    "status": "partial",
-    "checked": "2026-12-16",
-    "unconfirmed_zh": "官網未標示優惠起迄日期，僅標示限時優惠。"
    },
    "added": "2026-11-03"
   },
@@ -2992,7 +2956,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-12"
+    "checked": "2026-12-19"
    },
    "hot": true,
    "added": "2026-11-05"
@@ -3129,8 +3093,8 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-12-16",
-    "unconfirmed_zh": "官網未列出開始日期。"
+    "checked": "2026-12-19",
+    "unconfirmed_zh": "官方頁面只列「展至 2027 年 1 月 31 日」，開始日期未能確認。"
    },
    "added": "2026-11-06"
   },
@@ -3261,8 +3225,9 @@
     }
    ],
    "verified": {
-    "status": "verified",
-    "checked": "2026-12-12"
+    "status": "partial",
+    "checked": "2026-12-19",
+    "unconfirmed_zh": "官方列表只寫「11 月下旬開幕」，確切開幕日未能確認。"
    },
    "added": "2026-11-06"
   },
@@ -3433,7 +3398,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-18"
+    "checked": "2026-12-19"
    },
    "added": "2026-11-07"
   },
@@ -3641,8 +3606,9 @@
     }
    ],
    "verified": {
-    "status": "verified",
-    "checked": "2026-12-18"
+    "status": "partial",
+    "checked": "2026-12-19",
+    "unconfirmed_zh": "官網僅列出 12 月 19 日、1 月 16 日與 30 日三場確切日期，其餘場次日期未列。"
    },
    "added": "2026-11-08"
   },
@@ -3714,8 +3680,8 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-12-18",
-    "unconfirmed_zh": "官網未列 12 月 20 日聖誕場的確切時段。"
+    "checked": "2026-12-19",
+    "unconfirmed_zh": "官方頁面列有 12 月 20 日場次，但該日時間未列（其他日期為 9:30–14:00）。"
    },
    "added": "2026-11-10"
   },
@@ -3847,7 +3813,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-12"
+    "checked": "2026-12-19"
    },
    "added": "2026-11-12"
   },
@@ -3886,7 +3852,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-12"
+    "checked": "2026-12-19"
    },
    "added": "2026-11-12"
   },
@@ -4080,7 +4046,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-18"
+    "checked": "2026-12-19"
    },
    "added": "2026-11-12"
   },
@@ -4270,7 +4236,7 @@
    "venue": "Myer Melbourne, 336 Bourke St",
    "lat": -37.8142,
    "lng": 144.9631,
-   "start": "2026-12-12",
+   "start": "2026-12-19",
    "end": "2027-01-05",
    "price_zh": "免費參觀",
    "free": true,
@@ -4287,7 +4253,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-12"
+    "checked": "2026-12-19"
    },
    "added": "2026-11-13",
    "schedule_zh": "每日 7:00–次日 1:00"
@@ -4504,39 +4470,6 @@
    "added": "2026-11-14"
   },
   {
-   "id": "hota-comedy-underground-saturday-2026",
-   "type": "event",
-   "title": "Comedy Underground Saturday Showcase",
-   "title_zh": "HOTA 週六喜劇秀 Comedy Underground",
-   "category": "entertainment",
-   "region": "QLD",
-   "city": "Gold Coast",
-   "venue": "HOTA, Home of the Arts（The Basement）",
-   "lat": -28.0006,
-   "lng": 153.414,
-   "start": "2026-12-12",
-   "end": "2026-12-19",
-   "schedule_zh": "週六 19:00（官網列出 12 月 12、19 日場次）",
-   "price_zh": "A$37（6 人以上團體每人 A$34）",
-   "free": false,
-   "highlight": "週六現場喜劇",
-   "summary_zh": "HOTA 地下室（The Basement）週六晚間舉辦脫口秀專場，全長約 90 分鐘，限 16 歲以上。",
-   "tip_zh": "官網列出 12 月 12、19 日場次，行前請至售票頁確認；6 人以上團體每人 A$34。",
-   "sources": [
-    {
-     "kind": "official",
-     "platform": "官方網站",
-     "label": "HOTA – Comedy Underground Saturday Showcase",
-     "url": "https://hota.com.au/events/comedy-underground-saturday-showcase"
-    }
-   ],
-   "verified": {
-    "status": "verified",
-    "checked": "2026-12-12"
-   },
-   "added": "2026-11-14"
-  },
-  {
    "id": "hota-christmas-twilight-markets-2026",
    "type": "event",
    "title": "HOTA Christmas Twilight Markets",
@@ -4564,8 +4497,8 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-12-18",
-    "unconfirmed_zh": "官網未列 12 月 20 日的時段。"
+    "checked": "2026-12-19",
+    "unconfirmed_zh": "12 月 20 日的開放時間未能確認。"
    },
    "added": "2026-11-14",
    "schedule_zh": "12/19 16:00–21:00（12/20 時段請見官網）"
@@ -4736,7 +4669,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-12"
+    "checked": "2026-12-19"
    },
    "added": "2026-11-14"
   },
@@ -4756,8 +4689,8 @@
    "price_zh": "常設展免費入場（Terracotta Warriors 特展採時段入場，請見官網）",
    "free": true,
    "highlight": "免費常設展",
-   "summary_zh": "國立澳洲博物館提供免費一般入場，適合想認識澳洲歷史與社會發展的旅客。特展 Terracotta Warriors 於 2026 年 12 月起展出，採時段預約。",
-   "tip_zh": "特展 Terracotta Warriors 展期至 2027 年 5 月 2 日，採時段預約；官方頁面對起始日的標示不一（12 月 9 日或 11 日），票價請於官網確認。",
+   "summary_zh": "國立澳洲博物館官方資料列為免費一般入場，適合想認識澳洲歷史與社會發展的旅客。特展 Terracotta Warriors 自 2026 年 12 月 9 日起展出，採時段入場。",
+   "tip_zh": "特展 Terracotta Warriors 展期至 2027 年 5 月 2 日，採時段入場並需另行購票；票價與時段請於官網確認。",
    "sources": [
     {
      "kind": "official",
@@ -4768,8 +4701,8 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-12-16",
-    "unconfirmed_zh": "官方頁面無法直接開啟，且對特展起始日（12 月 9 日或 11 日）的標示不一致。"
+    "checked": "2026-12-19",
+    "unconfirmed_zh": "官方頁面無法直接開啟，免費一般入場與特展票價未能在官網確認。"
    },
    "hot": true,
    "schedule_zh": null,
@@ -4922,7 +4855,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-18"
+    "checked": "2026-12-19"
    },
    "added": "2026-11-18"
   },
@@ -5063,40 +4996,6 @@
     "status": "partial",
     "checked": "2026-12-18",
     "unconfirmed_zh": "官方新聞稿未列確切起訖日。"
-   },
-   "added": "2026-11-18"
-  },
-  {
-   "id": "brisstyle-twilight-markets-king-george-square-2026",
-   "type": "event",
-   "title": "BrisStyle Twilight Markets",
-   "title_zh": "BrisStyle 黃昏手作市集（布里斯本）",
-   "category": "market",
-   "region": "QLD",
-   "city": "Brisbane",
-   "venue": "King George Square",
-   "lat": -27.4687,
-   "lng": 153.0234,
-   "area_zh": null,
-   "start": "2026-12-18",
-   "end": "2026-12-18",
-   "schedule_zh": "12 月 18 日（週五）16:00–21:00",
-   "price_zh": "免費入場",
-   "free": true,
-   "highlight": "免費入場・手作市集",
-   "summary_zh": "於布里斯本市中心 King George Square 舉行的手作市集，販售手工飾品、陶瓷、藝術品與家飾，現場並有餐車與現場音樂。適合傍晚在市中心逛市集的旅客。",
-   "tip_zh": "官網目前僅列出 12 月 18 日場次，出發前請再確認。",
-   "sources": [
-    {
-     "kind": "official",
-     "platform": "官方網站",
-     "label": "Visit Brisbane – BrisStyle Twilight Markets 2026",
-     "url": "https://visit.brisbane.qld.au/whats-on/the-city/festivals-and-celebrations/brisstyle-twilight-markets-2026"
-    }
-   ],
-   "verified": {
-    "status": "verified",
-    "checked": "2026-12-18"
    },
    "added": "2026-11-18"
   },
@@ -5334,7 +5233,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-12"
+    "checked": "2026-12-19"
    },
    "added": "2026-11-20"
   },
@@ -5369,7 +5268,7 @@
    "hot": true,
    "verified": {
     "status": "verified",
-    "checked": "2026-12-12"
+    "checked": "2026-12-19"
    },
    "added": "2026-11-20"
   },
@@ -5404,7 +5303,7 @@
    "hot": true,
    "verified": {
     "status": "verified",
-    "checked": "2026-12-12"
+    "checked": "2026-12-19"
    },
    "added": "2026-11-20"
   },
@@ -5438,7 +5337,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-18"
+    "checked": "2026-12-19"
    },
    "added": "2026-11-20"
   },
@@ -5559,12 +5458,12 @@
    "area_zh": null,
    "start": "2026-11-28",
    "end": "2026-12-24",
-   "schedule_zh": "11:00–21:15；11 月 28–29 日、12 月 2–5 日、9–12 日、16–24 日",
+   "schedule_zh": "週三至週六 11:00–21:15；聖誕節前最後一週每日開放，至 12 月 24 日",
    "price_zh": "免費入場",
    "free": true,
    "highlight": "免費入場・聖誕市集",
    "summary_zh": "位於 Martin Place 的聖誕市集，設有約 60 個攤位，於指定日期開放，免費入場。適合在市區逛街、感受節慶氣氛的旅客。",
-   "tip_zh": "12 月 12 日的 Latch-hook 免費工作坊需事先預約；開放日期請見官網日期表。",
+   "tip_zh": "開放日期以官網為準；聖誕節前最後一週每日營業。",
    "sources": [
     {
      "kind": "official",
@@ -5575,7 +5474,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-12"
+    "checked": "2026-12-19"
    },
    "added": "2026-11-22"
   },
@@ -5708,7 +5607,7 @@
    "price_zh": "免費一般區（Festive Lawn）；保留座位另售",
    "free": true,
    "highlight": "年度盛事・免費一般區",
-   "summary_zh": "救世軍聖誕頌歌音樂會於 2026 年 12 月 19 日下午 1 時至 11 時在雪梨 The Domain 舉行。Festive Lawn 區域提供免費一般入場，另設付費保留座位與野餐區。",
+   "summary_zh": "Carols in the Domain 於 2026 年 12 月 19 日下午 1 時至 11 時在雪梨 The Domain 舉行。Festive Lawn 區域提供免費一般入場，另設付費保留座位與野餐區。",
    "tip_zh": "免費一般區位於 Festive Lawn，保留座位與 TinselTown 野餐區需於官方網站購票。",
    "sources": [
     {
@@ -5720,7 +5619,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-18"
+    "checked": "2026-12-19"
    },
    "added": "2026-11-23"
   },
@@ -5735,7 +5634,7 @@
    "venue": "Old Treasury Building",
    "lat": -37.8122,
    "lng": 144.9745,
-   "start": "2026-12-10",
+   "start": "2026-12-20",
    "end": "2027-06-30",
    "schedule_zh": "週日至週五 10:00–16:00（官方未列週六）",
    "price_zh": "免費入場",
@@ -5752,9 +5651,8 @@
     }
    ],
    "verified": {
-    "status": "partial",
-    "checked": "2026-12-16",
-    "unconfirmed_zh": "官網未明確標示展覽起始日與年份。"
+    "status": "verified",
+    "checked": "2026-12-19"
    },
    "added": "2026-11-24"
   },
@@ -5807,7 +5705,7 @@
    "price_zh": "請見官網",
    "free": false,
    "highlight": "三日民謠音樂節",
-   "summary_zh": "2027 年 1 月 8 至 10 日於塔斯馬尼亞 Huon Valley 的 Cygnet 鎮舉行的民謠音樂節，官方網站列出多位講師的大師班與完整節目表。",
+   "summary_zh": "2027 年 1 月 8 至 10 日於塔斯馬尼亞 Huon Valley 的 Cygnet 鎮舉行的民謠音樂節，官方網站另提供大師班票券。",
    "tip_zh": "官方票務頁載明票券不可退款，結帳時可加購退款保障；露營與豪華露營可另向 Wallaroo Camping Hire 預訂，票價請見官方 Humanitix 頁面。",
    "sources": [
     {
@@ -5824,9 +5722,8 @@
     }
    ],
    "verified": {
-    "status": "partial",
-    "checked": "2026-12-16",
-    "unconfirmed_zh": "官網尚未列出票價。"
+    "status": "verified",
+    "checked": "2026-12-19"
    },
    "added": "2026-11-25"
   },
@@ -5903,7 +5800,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-12"
+    "checked": "2026-12-19"
    },
    "added": "2026-11-25",
    "schedule_zh": "10:00–20:00"
@@ -6119,8 +6016,8 @@
    "price_zh": "免費入場",
    "free": true,
    "highlight": "免費展覽・展期至 2027 年 4 月",
-   "summary_zh": "坎培拉國家美術館的當代藝術展，靈感來自《Mad Max》系列電影，以汽車為主題探討當代生活，官方資訊列為免費展覽。",
-   "tip_zh": "參觀前請確認展期與開放時間，展覽亦可能有變動。",
+   "summary_zh": "坎培拉國家美術館的當代藝術展 Full Throttle，官方旅遊網站列為免費展覽，展期自 2026 年 12 月 5 日至 2027 年 4 月 11 日。",
+   "tip_zh": "參觀前請至美術館官網確認開放時間。",
    "sources": [
     {
      "kind": "official",
@@ -6130,8 +6027,9 @@
     }
    ],
    "verified": {
-    "status": "verified",
-    "checked": "2026-12-12"
+    "status": "partial",
+    "checked": "2026-12-19",
+    "unconfirmed_zh": "國家美術館官網無法開啟，展覽內容簡介僅見於 Visit Canberra 官方旅遊網站。"
    },
    "added": "2026-12-01"
   },
@@ -6186,7 +6084,7 @@
    "free": false,
    "highlight": "需購票・展期至 2027 年 7 月",
    "summary_zh": "新南威爾斯美術館（AGNSW）的村上隆個展，於 Naala Badu 館展出，2026 年 12 月 5 日開展，展期至 2027 年 7 月 18 日，需購票入場。",
-   "tip_zh": "12 歲以下兒童（需由家長或監護人陪同）免費；週三夜間 17:00–22:00 設有 2 張同價優惠，建議先於官網購票。",
+   "tip_zh": "12 歲以下兒童（需由家長或監護人陪同）免費；週三夜間 2 張同價優惠僅至 12 月 23 日，建議先於官網購票。",
    "sources": [
     {
      "kind": "official",
@@ -6197,7 +6095,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-12"
+    "checked": "2026-12-19"
    },
    "added": "2026-12-02"
   },
@@ -6235,7 +6133,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-12"
+    "checked": "2026-12-19"
    },
    "added": "2026-12-02"
   },
@@ -6397,7 +6295,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-18"
+    "checked": "2026-12-19"
    },
    "added": "2026-12-03"
   },
@@ -6592,7 +6490,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-17"
+    "checked": "2026-12-19"
    },
    "added": "2026-12-05"
   },
@@ -6624,7 +6522,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-18"
+    "checked": "2026-12-19"
    },
    "added": "2026-12-05"
   },
@@ -6641,7 +6539,7 @@
    "lng": 115.7217,
    "start": "2026-12-31",
    "end": "2026-12-31",
-   "price_zh": "免費入場",
+   "price_zh": "請見官網（官網未標示入場費用）",
    "free": true,
    "highlight": "除夕煙火",
    "summary_zh": "曼德拉市政府於 2026 年 12 月 31 日除夕舉辦煙火活動，活動自下午 6 時起在 Eastern Foreshore 及市中心進行，煙火分別於晚上 9 時與午夜施放。",
@@ -6655,8 +6553,9 @@
     }
    ],
    "verified": {
-    "status": "verified",
-    "checked": "2026-12-12"
+    "status": "partial",
+    "checked": "2026-12-19",
+    "unconfirmed_zh": "官網未明確標示是否免費入場。"
    },
    "added": "2026-12-05"
   },
@@ -6688,7 +6587,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-18"
+    "checked": "2026-12-19"
    },
    "added": "2026-12-06"
   },
@@ -6926,41 +6825,6 @@
    "added": "2026-12-09"
   },
   {
-   "id": "adelaide-central-market-festive-fridays-2026",
-   "type": "event",
-   "title": "Adelaide Central Market – A Taste of Christmas (Festive Fridays)",
-   "title_zh": "阿德雷德中央市場聖誕週五夜間活動",
-   "category": "food",
-   "region": "SA",
-   "city": "Adelaide",
-   "venue": "Adelaide Central Market",
-   "lat": -34.9286,
-   "lng": 138.595,
-   "area_zh": null,
-   "start": "2026-12-18",
-   "end": "2026-12-18",
-   "schedule_zh": "12 月 18 日（週五）17:00–21:00",
-   "price_zh": "請見官網",
-   "free": false,
-   "highlight": "聖誕美食夜間活動",
-   "summary_zh": "阿德雷德中央市場「Festive Fridays」聖誕系列的週五夜間美食活動，2026 年 12 月 18 日傍晚舉行。適合想體驗當地市場美食與節慶氣氛的旅客。",
-   "tip_zh": "活動時間為 12 月 18 日 17:00 至 21:00，入場費與節目內容請查官方頁面。",
-   "sources": [
-    {
-     "kind": "official",
-     "platform": "官方網站",
-     "label": "Adelaide Central Market – Christmas 活動與營業時間",
-     "url": "https://adelaidecentralmarket.com.au/christmas/"
-    }
-   ],
-   "verified": {
-    "status": "partial",
-    "checked": "2026-12-18",
-    "unconfirmed_zh": "官網未列費用與節目內容。"
-   },
-   "added": "2026-12-09"
-  },
-  {
    "id": "adelaide-central-market-free-grocery-storage-2026",
    "type": "deal",
    "title": "Adelaide Central Market – Free Grocery Storage",
@@ -7056,41 +6920,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-18"
-   },
-   "added": "2026-12-10"
-  },
-  {
-   "id": "metro-tasmania-24-days-of-christmas-2026",
-   "type": "deal",
-   "title": "Metro Tasmania 24 Days of Christmas",
-   "title_zh": "Metro 塔斯馬尼亞聖誕 24 天抽獎",
-   "category": "tickets",
-   "region": "TAS",
-   "city": "Hobart",
-   "venue": null,
-   "lat": -42.8821,
-   "lng": 147.3272,
-   "area_zh": null,
-   "start": "2026-12-01",
-   "end": "2026-12-24",
-   "price_zh": "搭乘霍巴特 Metro 公車即可參加（詳細規則請見官網）",
-   "free": false,
-   "highlight": "聖誕抽獎・搭車即可參加",
-   "summary_zh": "Metro Tasmania 自 2026 年 12 月 1 日起推出為期 24 天的聖誕活動，於霍巴特搭乘 Metro 公車即可參加，獎品為共 100 份、總值 A$12,500 的 Hello Hobart 禮品卡。",
-   "tip_zh": "於霍巴特搭乘 Metro 公車即可參加，詳細規則請見官網。",
-   "sources": [
-    {
-     "kind": "official",
-     "platform": "官方網站",
-     "label": "Metro Tasmania 首頁（24 Days of Christmas 公告）",
-     "url": "https://www.metrotas.com.au/"
-    }
-   ],
-   "verified": {
-    "status": "partial",
-    "checked": "2026-12-16",
-    "unconfirmed_zh": "官網未明確標示活動結束日，也未說明參加是否免費。"
+    "checked": "2026-12-19"
    },
    "added": "2026-12-10"
   },
@@ -7286,7 +7116,7 @@
    "free": false,
    "highlight": "限時優惠・門市限定",
    "summary_zh": "Nando's 於 Canberra Centre 門市提供的限時優惠，購買指定主餐即可免費加配一份 regular side。",
-   "tip_zh": "線上點餐需輸入代碼 CANBERRASIDE；僅適用 Canberra Centre 門市，外送與團體餐飲訂單不適用，每位顧客限用一次。",
+   "tip_zh": "線上點餐需輸入代碼 CANBERRASIDE；僅適用 Canberra Centre 門市，外送與外燴訂單不適用，每位顧客限用一次。",
    "sources": [
     {
      "kind": "official",
@@ -7297,7 +7127,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-12"
+    "checked": "2026-12-19"
    },
    "added": "2026-12-12"
   },
@@ -7329,7 +7159,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-12"
+    "checked": "2026-12-19"
    },
    "added": "2026-12-12"
   },
@@ -7427,9 +7257,8 @@
     }
    ],
    "verified": {
-    "status": "partial",
-    "checked": "2026-12-16",
-    "unconfirmed_zh": "官網頁面未明確標示年份（列出的星期對應 2027 年 1 月 1 日午夜場）。"
+    "status": "verified",
+    "checked": "2026-12-19"
    },
    "added": "2026-12-13"
   },
@@ -7447,7 +7276,7 @@
    "start": "2026-12-26",
    "end": "2027-01-01",
    "schedule_zh": "12 月 26 日 07:00–23:00；12 月 27 日 09:00–19:00；12 月 28 日 10:00–18:00；12 月 29 至 31 日 09:00–18:00；1 月 1 日 10:00–18:00",
-   "price_zh": "折扣依品牌而定，官網列出約 20% 至最高 60% off 的優惠（例如 H&M 最高 60%、House 25–50%）",
+   "price_zh": "折扣依品牌而定，官網列出例如 H&M 最高 60% off、House 25–50% off",
    "free": true,
    "highlight": "節禮日特賣・延長營業",
    "summary_zh": "墨爾本 Chadstone 購物中心的節禮日特賣，涵蓋多個零售品牌，並於 12 月 26 日至 1 月 1 日延長營業時間。",
@@ -7461,9 +7290,8 @@
     }
    ],
    "verified": {
-    "status": "partial",
-    "checked": "2026-12-16",
-    "unconfirmed_zh": "官網未說明入場費用與整體結束日；結束日暫以延長營業至 1 月 1 日推定。"
+    "status": "verified",
+    "checked": "2026-12-19"
    },
    "added": "2026-12-13"
   },
@@ -7667,9 +7495,8 @@
     }
    ],
    "verified": {
-    "status": "partial",
-    "checked": "2026-12-18",
-    "unconfirmed_zh": "官網的 A$93.70 起票價未特別註明適用珀斯場，Moshtix 頁面無法開啟。"
+    "status": "verified",
+    "checked": "2026-12-19"
    },
    "added": "2026-12-15"
   },
@@ -7744,40 +7571,6 @@
    "verified": {
     "status": "verified",
     "checked": "2026-12-15"
-   },
-   "added": "2026-12-15"
-  },
-  {
-   "id": "hobart-twilight-market-2026",
-   "type": "event",
-   "title": "Hobart Twilight Market",
-   "title_zh": "霍巴特黃昏市集（Brooke Street Pier）",
-   "category": "market",
-   "region": "TAS",
-   "city": "Hobart",
-   "venue": "Brooke Street Pier（12 Franklin Wharf）",
-   "lat": -42.8839,
-   "lng": 147.3345,
-   "start": "2026-12-18",
-   "end": "2026-12-18",
-   "schedule_zh": "每月選定週五 16:30–21:00；官網所列 2026 年 12 月 18 日為其中一場",
-   "price_zh": "請見官網（入場費未於官方頁面公告）",
-   "free": false,
-   "highlight": "週五黃昏市集",
-   "summary_zh": "霍巴特濱水區 Brooke Street Pier 的黃昏市集，官方列出 2026 年 12 月 18 日（週五）16:30–21:00 場次，並註明為每月選定週五舉行。",
-   "tip_zh": "官方頁面僅列出選定週五，行前請至市集官網確認當日是否開放及入場費。",
-   "sources": [
-    {
-     "kind": "official",
-     "platform": "官方網站",
-     "label": "Discover Tasmania – Hobart Twilight Market (Brooke Street Pier)",
-     "url": "https://www.discovertasmania.com.au/things-to-do/shopping-and-markets/hobarttwilightbrookestreetpier/"
-    }
-   ],
-   "verified": {
-    "status": "partial",
-    "checked": "2026-12-18",
-    "unconfirmed_zh": "官方頁面未列入場費。"
    },
    "added": "2026-12-15"
   },
@@ -7863,7 +7656,7 @@
    "price_zh": "部分商品 A$0.99 起，火腿 A$7.50/kg 起（NSW 版型錄，依型錄為準）",
    "free": false,
    "highlight": "每週型錄特價",
-   "summary_zh": "Woolworths 本週型錄（12 月 16 日至 22 日）列出火腿、烤肉食材、熟蝦與蔬果等特價商品，適合採買節慶前後的食材。",
+   "summary_zh": "Woolworths 本週型錄（12 月 16 日至 22 日）列出火腿、熟蝦與蔬果等特價商品，適合採買節慶前後的食材。",
    "tip_zh": "型錄商品與價格依門市及州別而異，部分生鮮與海鮮僅限特定門市供應，請以門市為準。",
    "sources": [
     {
@@ -7875,8 +7668,8 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-12-16",
-    "unconfirmed_zh": "woolworths.com.au 本次無法讀取，資料取自官方型錄平台 SaleFinder 的 NSW 版；各州與門市商品及價格可能不同。"
+    "checked": "2026-12-19",
+    "unconfirmed_zh": "僅在型錄彙整網站確認，Woolworths 官網未開啟。"
    },
    "added": "2026-12-16"
   },
@@ -7908,8 +7701,8 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-12-16",
-    "unconfirmed_zh": "iga.com.au 本次未能讀取，資料取自官方型錄平台 SaleFinder 的 NSW 版；各州與門市商品及價格可能不同。"
+    "checked": "2026-12-19",
+    "unconfirmed_zh": "僅在型錄彙整網站確認，IGA 官網未開啟。"
    },
    "added": "2026-12-16"
   },
@@ -8008,7 +7801,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-18"
+    "checked": "2026-12-19"
    },
    "added": "2026-12-18"
   },
@@ -8041,7 +7834,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-18"
+    "checked": "2026-12-19"
    },
    "added": "2026-12-18"
   },
@@ -8176,6 +7969,181 @@
     "unconfirmed_zh": "官網未列出哪些活動免費或付費、各活動場地與票價。"
    },
    "added": "2026-12-18"
+  },
+  {
+   "id": "brisbane-lunar-new-year-mt-coot-tha-2027",
+   "type": "event",
+   "title": "Lunar New Year in the Gardens (BrisAsia Festival 2027)",
+   "title_zh": "布里斯本植物園農曆新年慶典",
+   "category": "festival",
+   "region": "QLD",
+   "city": "Brisbane",
+   "venue": "Brisbane Botanic Gardens Mt Coot-tha",
+   "lat": -27.4748,
+   "lng": 152.9599,
+   "start": "2027-02-07",
+   "end": "2027-02-07",
+   "schedule_zh": "2027 年 2 月 7 日（星期日）16:00–18:00",
+   "price_zh": "免費入場",
+   "free": true,
+   "highlight": "免費・年度盛事",
+   "summary_zh": "BrisAsia 節慶的戶外活動，於植物園演出亞洲各地傳統音樂、舞蹈與戲劇，包括舞獅、印尼敲擊樂與日本太鼓，並有街頭美食攤位。適合各年齡層與獨自前往的旅客。",
+   "tip_zh": "免預約；可自備野餐墊。活動於 Mt Coot-tha 植物園舉行，前往需搭乘公車或自駕，建議提早抵達找位置。",
+   "sources": [
+    {
+     "kind": "official",
+     "platform": "官方網站",
+     "label": "Brisbane City Council – Lunar New Year in the Gardens",
+     "url": "https://www.brisbane.qld.gov.au/events/lunar-new-year-in-the-gardens/212849133"
+    }
+   ],
+   "verified": {
+    "status": "partial",
+    "checked": "2026-12-19",
+    "unconfirmed_zh": "官網頁面未明列年份（2 月 7 日為星期日，且屬 BrisAsia Festival 2027，對應 2027 年）。"
+   },
+   "added": "2026-12-19"
+  },
+  {
+   "id": "brisbane-city-botanic-gardens-free-walk-2027",
+   "type": "event",
+   "title": "Free guided tours – City Botanic Gardens",
+   "title_zh": "布里斯本市區植物園免費導覽",
+   "category": "travel",
+   "region": "QLD",
+   "city": "Brisbane",
+   "venue": "City Botanic Gardens Information Kiosk",
+   "lat": -27.4749,
+   "lng": 153.0289,
+   "start": "2027-01-27",
+   "end": "2027-01-27",
+   "schedule_zh": "週一至週六 11:00、13:00 出發，每段約 1 小時",
+   "price_zh": "免費導覽",
+   "free": true,
+   "highlight": "免費導覽",
+   "summary_zh": "布里斯本市議會志工帶領的植物園步行導覽，節奏平緩，適合想在市區認識植物與河岸景觀、預算有限的旅客。",
+   "tip_zh": "個人或小團體（10 人以內）免預約，於資訊服務亭集合；10 人以上請先依官網團體預約說明辦理。",
+   "sources": [
+    {
+     "kind": "official",
+     "platform": "官方網站",
+     "label": "Brisbane City Council – Free guided tours, City Botanic Gardens",
+     "url": "https://www.brisbane.qld.gov.au/events/free-guided-tours-city-botanic-gardens/215234091"
+    }
+   ],
+   "verified": {
+    "status": "partial",
+    "checked": "2026-12-19",
+    "unconfirmed_zh": "頁面未明列年份與導覽系列的完整起訖日期（1 月 27 日為星期三，對應 2027 年）。"
+   },
+   "added": "2026-12-19"
+  },
+  {
+   "id": "acmi-neuromancer-free-preview-2027",
+   "type": "event",
+   "title": "ACMI Free Preview Screening: Neuromancer",
+   "title_zh": "ACMI《Neuromancer》免費試映",
+   "category": "entertainment",
+   "region": "VIC",
+   "city": "Melbourne",
+   "venue": "ACMI, Fed Square",
+   "lat": -37.8179,
+   "lng": 144.9689,
+   "start": "2027-01-19",
+   "end": "2027-01-19",
+   "schedule_zh": "2027 年 1 月 19 日（星期二）19:00",
+   "price_zh": "免費入場（需先登記興趣）",
+   "free": true,
+   "highlight": "免費試映",
+   "summary_zh": "ACMI 於墨爾本聯邦廣場舉辦的免費試映場次，放映《Neuromancer》，適合喜愛電影與影視的旅客。",
+   "tip_zh": "官網以「Register Interest」登記，請留意登記截止時間；場次與名額以官網公告為準。",
+   "sources": [
+    {
+     "kind": "official",
+     "platform": "官方網站",
+     "label": "ACMI – What's on",
+     "url": "https://www.acmi.net.au/whats-on/"
+    }
+   ],
+   "verified": {
+    "status": "partial",
+    "checked": "2026-12-19",
+    "unconfirmed_zh": "官網列表未顯示放映廳與登記截止日，名額請以官網為準。"
+   },
+   "added": "2026-12-19"
+  },
+  {
+   "id": "anmm-summer-at-the-sea-museum-2027",
+   "type": "event",
+   "title": "Australian National Maritime Museum – Summer school holidays program",
+   "title_zh": "澳洲國家海事博物館夏季活動",
+   "category": "entertainment",
+   "region": "NSW",
+   "city": "Sydney",
+   "venue": "Australian National Maritime Museum",
+   "lat": -33.8718,
+   "lng": 151.2001,
+   "start": "2026-12-19",
+   "end": "2027-01-31",
+   "schedule_zh": "一般時段 10:00–16:00（船艦末班登船 15:10）；學校假期 9:30–17:00（船艦末班登船 16:10）",
+   "price_zh": "常設展免費入場；船艦參觀與特展請見官網",
+   "free": false,
+   "highlight": "常設展免費",
+   "summary_zh": "雪梨達令港的國家海事博物館，暑假活動至 2027 年 1 月 31 日。常設展免費參觀，另有船艦與海洋主題展覽，適合想以低預算認識澳洲航海歷史的旅客。",
+   "tip_zh": "船艦登船視天候與維修狀況而定；建議先於官網確認當日開放狀況與購票資訊。",
+   "sources": [
+    {
+     "kind": "official",
+     "platform": "官方網站",
+     "label": "Australian National Maritime Museum – Home",
+     "url": "https://www.sea.museum/"
+    }
+   ],
+   "verified": {
+    "status": "partial",
+    "checked": "2026-12-19",
+    "unconfirmed_zh": "官網首頁未列船艦參觀與特展的票價，請以官網為準。"
+   },
+   "added": "2026-12-19"
+  },
+  {
+   "id": "perth-festival-casa-musica-2027",
+   "type": "event",
+   "title": "Casa Musica",
+   "title_zh": "珀斯藝術節免費露天音樂 Casa Musica",
+   "category": "music",
+   "region": "WA",
+   "city": "Perth",
+   "venue": "East Perth Power Station",
+   "lat": -31.956,
+   "lng": 115.869,
+   "start": "2027-02-05",
+   "end": "2027-02-28",
+   "price_zh": "免費入場",
+   "free": true,
+   "highlight": "免費・珀斯藝術節",
+   "summary_zh": "珀斯藝術節 2027 的免費舞台節目，於 East Perth Power Station 河畔舉辦現場音樂演出，陣容涵蓋本地與國際藝人，適合想以免費方式體驗珀斯夏季藝文活動的旅客。",
+   "tip_zh": "官網未列出場次時間，前往前請查看官網節目頁。",
+   "sources": [
+    {
+     "kind": "official",
+     "platform": "官網",
+     "label": "Perth Festival 2027 – Casa Musica（節目頁，標示 Free event）",
+     "url": "https://www.perthfestival.com.au/program/season-2027/casa-musica"
+    },
+    {
+     "kind": "official",
+     "platform": "官網",
+     "label": "Perth Festival 官網首頁（2027 年 2 月 5 日至 28 日）",
+     "url": "https://www.perthfestival.com.au/"
+    }
+   ],
+   "verified": {
+    "status": "partial",
+    "checked": "2026-12-19",
+    "unconfirmed_zh": "官網未列出每日演出時間；藝人陣容為節目頁所列，實際場次請以官網為準。"
+   },
+   "added": "2026-12-19"
   }
  ]
 }
