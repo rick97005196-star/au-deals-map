@@ -1,7 +1,9 @@
 {
- "updated": "2026-12-20 03:12",
+ "updated": "2026-12-20 06:15",
  "note": "自動蒐集的線索（RSS），只是線索，每一筆都要到官方頁面查證。",
- "failed": [],
+ "failed": [
+  "soperth（HTTP 415）"
+ ],
  "leads": [
   {
    "for": "C",
@@ -137,7 +139,7 @@
    "feed": "ozb-deals",
    "region": "AU",
    "topic": "全澳優惠",
-   "title": "50% Off Blind Boxes @ EB Games",
+   "title": "50% Off Blind Boxes + Delivery ($0 C&C/In-Store) @ EB Games",
    "url": "https://www.ozbargain.com.au/node/989687",
    "date": "2026-12-20",
    "snippet": "Plenty of blind boxes, some popmart ones and some pretty good deals :)",
@@ -245,7 +247,55 @@
    "feed": "ozb-deals",
    "region": "AU",
    "topic": "全澳優惠",
-   "title": "UGREEN CCC Certified 25W Magsafe Power Bank 10000mAh Cable $95.98 (RRP $159.99) Delivered @ UGREEN GROUP LIMITED AU Amazon AU",
+   "title": "Mercenary Day Slay Ride Local Flavor Weapon Skin for Borderlands 4 @ Gearbox Software",
+   "url": "https://www.ozbargain.com.au/node/989692",
+   "date": "2026-12-20",
+   "snippet": "Merry Christmas in advance! This is a promotional drop from the Mercenary Day Slay Ride event for Borderlands 4, unlocking the Local Flavor Weapon Skin. The next stop of our Slay Ride brings us to …",
+   "first_seen": "2026-12-20",
+   "last_seen": "2026-12-20"
+  },
+  {
+   "for": "A",
+   "feed": "ozb-deals",
+   "region": "AU",
+   "topic": "全澳優惠",
+   "title": "10% Off Amart Furniture, DoorDash, Hoyts, Temple & Webster, Ticketmaster Gift Cards at Google Play",
+   "url": "https://www.ozbargain.com.au/node/989691",
+   "date": "2026-12-20",
+   "snippet": "This should pop up automatically but it it doesn't, scroll down to Find digital gift cards and then click Deals",
+   "first_seen": "2026-12-20",
+   "last_seen": "2026-12-20"
+  },
+  {
+   "for": "E",
+   "feed": "news-15",
+   "region": "AU",
+   "topic": "新聞：(Jetstar OR \"Virgin Australia\" OR Qantas OR Rex) (sale OR fares OR deal)",
+   "title": "Rufflehorn Companion Vessel, USA (2025) by Rex Kalehoff - For Sale - Artsy",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA2OExyV2pYVzJtd1ZRc2F6Mm9acUI5aWNQc1RERElrTEE3YTc5OUVhTmU0am93LWlXWVhIU2ZuODFGUl9YTFc2OEJOWThOdmZRMTZlZG1jT3gxOE5tMzI5bVE3RE02Q2ctbWI3UGNCaTBfbW1sdnRsanp4NUlzUDQ?oc=5",
+   "date": "2026-12-20",
+   "snippet": "Rufflehorn Companion Vessel, USA (2025) by Rex Kalehoff - For Sale Artsy",
+   "first_seen": "2026-12-20",
+   "last_seen": "2026-12-20"
+  },
+  {
+   "for": "E",
+   "feed": "news-17",
+   "region": "AU",
+   "topic": "新聞：Australia (\"national park\" OR tourism) (free OR deal OR discount)",
+   "title": "‘Antidote’ to AI: Vivid 2027 plans unmissable light festival - The Daily Telegraph",
+   "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNT1NsOElzb0d1Z2JuV2xneW1BeEFtM2ZBTW9oakg5OHAxSzhPYy1xTVhNMXVWNjRhd3hlLXJSQVFfTk85aXVvOHdrYXdwcEZlMW9KVHA5MWZvR0Vva3JKQ3VfdTQwM1BtYWR2a2JmaU5HVnQ1VTA1QkZGLTRaSS1sbGk5aHJsYmxrZkZRLUVSaGNWcGNqVkRwSFBnTmdQWDVDLURiazQ1ODVOOVQ4SjJNTm0wZkVZMlRfVmVKRUUzUWxsNk9sQlRZVEo3cXB2QWNlSnluelk2TldMa1k3dEF2VGE2RkxCVWtOZ2Y5Q1hGUkRJQjIyM1B0cTd3S2JOeHdqdGpHakNoMkx1UnJCcDFaQ2dGazM?oc=5",
+   "date": "2026-12-20",
+   "snippet": "‘Antidote’ to AI: Vivid 2027 plans unmissable light festival The Daily Telegraph",
+   "first_seen": "2026-12-20",
+   "last_seen": "2026-12-20"
+  },
+  {
+   "for": "A",
+   "feed": "ozb-deals",
+   "region": "AU",
+   "topic": "全澳優惠",
+   "title": "UGREEN CCC Certified 25W MagSafe Power Bank 10000mAh Cable $95.98 (RRP $159.99) Delivered @ UGREEN GROUP LIMITED AU Amazon AU",
    "url": "https://www.ozbargain.com.au/node/989685",
    "date": "2026-12-19",
    "snippet": "Features: CCC Certification: Power bank certification varies by region. This portable charger has certifications CCC, meeting mandatory requirements in the USA, EU, CN. It avoids airport …",
@@ -386,6 +436,18 @@
   },
   {
    "for": "B",
+   "feed": "news-3",
+   "region": "QLD",
+   "topic": "新聞：(Cairns OR Townsville OR Toowoomba) (festival OR event)",
+   "title": "High above the coast: Townsville man’s special wish - Townsville Bulletin",
+   "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPa2JTTUhCWVotMEdoajhEbXg5SFk0MUlLR3RuSFQ3MnEwS3djTEF2QkFoWUJhbnZZT2dJcU1pbUhzMVNjX0RkWGkzWTU2eC1GVGpkemotbGFSQUNjQ0VuVlZ1cl9SVDZ0SUVjUkJfOUl2cUhpYkFHWXJyZFJ5TGxTQlk2YXdjRmNob2VLWDlLWW1KTGFoZUstOWFxOVVOSTRxU3RVUTRGVFZkUXY0ZVUwSTZWbU5fNTIySkNQS0V5SW55M2wxNW9YYVZSUWtIZ1RpOUhCVHJGX3BIWEU0bmhQaG13S2M1M0RFdkJfMzg2MWs5WUstb0JEQlFjVkR5WUNvQ2o3YmxBZTJfeFBY?oc=5",
+   "date": "2026-12-19",
+   "snippet": "High above the coast: Townsville man’s special wish Townsville Bulletin",
+   "first_seen": "2026-12-20",
+   "last_seen": "2026-12-20"
+  },
+  {
+   "for": "B",
    "feed": "news-1",
    "region": "QLD",
    "topic": "新聞：Brisbane (\"free event\" OR festival OR \"things to do\")",
@@ -405,6 +467,18 @@
    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQNC1MbWxBZzR5cTAxRzViY0xrYTdhbVBMc2haRHRLRGUzUEtKV0M0Y3oyQjlNR2FhQXd4c1o2dTZnV1pHZFFUazlOcm11Q3AxSUNMZ0x3aU4teUNlV2FyZnQyZXVNb3lMVWlDbm1SOFNxSWNxWjNydmd1NjJtVTFNZVZwVTJPVUN3RGU5NGdMdnl4ejU3MWp2WV8xcWs1QjQ1REk0c0dIZi1UM0VLbGlsb20wVDktSnhJQTVmSWpEbHpiUGkwVEFRcU4yOG15SlYt0gHWAUFVX3lxTFB3akVSQjgyZ19Wbm1qcXJyYi1SZVV4VHlvYmZ5Z0hTVzZ3TFdWTW5kRmppdnN0Q1lBZE16VkEtTFVqZzY5a1pCMFJkejBFRlJfYWtFM1lyS29xdHRnak5OWGRjdGdrc3JwMTBfWnI5cnFya2NvcC0tYkxhYnlfVHlpUWE1NEFLNmpoaTBhdHZFQ2V1TjFmd25Lc3VYWEZqYmIxdTM3LTdZUGRxVmlXTXdodjFCajI3TFUyeFltTVNFRTFkdUc1YzhRZE03S1RJdTJmcHQ0UGc?oc=5",
    "date": "2026-12-18",
    "snippet": "61% off: ‘Best coffee machine ever’ slashed News.com.au",
+   "first_seen": "2026-12-20",
+   "last_seen": "2026-12-20"
+  },
+  {
+   "for": "A",
+   "feed": "news-18",
+   "region": "AU",
+   "topic": "新聞：(Kmart OR \"Big W\" OR \"Target Australia\" OR \"JB Hi-Fi\" OR Myer) sale",
+   "title": "PlayStation’s Holiday Sale Has Deals On Games, Controllers And Accessories - Press Start Australia",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQzdXUkZDdDNIV2daUkZ1QWl0MTZIZ2tNVUhJVnl2akdsQ2pmRENJWkIzdnI0UkwtOHZZQkRZS3A1WlRCVzRJVk1KeUNYSkpHczIweF9qQ25SSE96bEFjUEpib2Zwd0dpSFBUZDdFWUJvamt3TEI0VXdxZnZmMEliYXdWckNFb215X0ZUNm9oX1plRTE0b0E2a1JfeENidHhTOTZWV1lKc0pObUdDa0NOY2dDWFFiZERZa0R0SVFvR3g0b1MyWVFF?oc=5",
+   "date": "2026-12-18",
+   "snippet": "PlayStation’s Holiday Sale Has Deals On Games, Controllers And Accessories Press Start Australia",
    "first_seen": "2026-12-20",
    "last_seen": "2026-12-20"
   },
@@ -923,18 +997,6 @@
    "feed": "ozb-deals",
    "region": "AU",
    "topic": "全澳優惠",
-   "title": "$89 Unlimited Dreamworld Summer Season Pass until End of February @ Dreamworld",
-   "url": "https://www.ozbargain.com.au/node/989590",
-   "date": "2026-12-19",
-   "snippet": "Dreamworld is turning 45 and offering $89 pass for all their worlds until 28th February 2027 Includes: Dreamworld Whitewater World Skypoint",
-   "first_seen": "2026-12-19",
-   "last_seen": "2026-12-19"
-  },
-  {
-   "for": "A",
-   "feed": "ozb-deals",
-   "region": "AU",
-   "topic": "全澳優惠",
    "title": "[PC, Steam] Mirror's Edge Catalyst $1.49 @ Steam",
    "url": "https://www.ozbargain.com.au/node/989588",
    "date": "2026-12-19",
@@ -1019,7 +1081,7 @@
    "feed": "ozb-deals",
    "region": "AU",
    "topic": "全澳優惠",
-   "title": "Glow in The Dark PLA 3D Filament 30% off $20.29 Each + Del ($0 with 3 or More Rolls Until 20 Dec / WA C&C) @ Creative Monkey",
+   "title": "Glow in the Dark PLA Filament 1kg $20.29 + Delivery ($0 with 3+ Rolls Until 20 Dec / WA C&C) @ Creative Monkey",
    "url": "https://www.ozbargain.com.au/node/989663",
    "date": "2026-12-19",
    "snippet": "Glow in the Dark combines the easy printability of premium PLA with a vibrant glow that comes to life after exposure to light. Designed to produce bright, long-lasting luminescence, it's perfect …",
@@ -1423,7 +1485,7 @@
    "date": "2026-12-19",
    "snippet": "SYDNEY UNDERGROUND FILM FESTIVAL CELEBRATES 20th ANNIVERSARY, RETURNING HOME TO FACTORY THEATRE Sydney Times",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-19"
+   "last_seen": "2026-12-20"
   },
   {
    "for": "D",
@@ -1603,7 +1665,7 @@
    "date": "2026-12-18",
    "snippet": "‘A last resort’: 250 Qantas pilots delay Christmas strike after Fair Work meeting Adelaide Now",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-19"
+   "last_seen": "2026-12-20"
   },
   {
    "for": "D",
@@ -3775,7 +3837,7 @@
    "date": "2026-12-19",
    "snippet": "Australian comedy star Rhys Nicholson to film new stand-up special Executive produced by Ronny Chieng and James Acaster FilmInk",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-19"
+   "last_seen": "2026-12-20"
   },
   {
    "for": "B",
@@ -9044,66 +9106,6 @@
    "url": "https://www.ozbargain.com.au/node/989155",
    "date": "2026-12-16",
    "snippet": "Free matcha + a gift for the 1st 100 customers from 12-2pm at Myer Melbourne.",
-   "first_seen": "2026-12-16",
-   "last_seen": "2026-12-18"
-  },
-  {
-   "for": "A",
-   "feed": "ozb-freebies",
-   "region": "AU",
-   "topic": "免費",
-   "title": "[VIC] 200 Free Ice Creams Thurs. (17/12) @ Gelato Papa, Siconi + Billy van Creamy (Fairfield, Preston, Moonee Ponds, Brunswick)",
-   "url": "https://www.ozbargain.com.au/node/989135",
-   "date": "2026-12-16",
-   "snippet": "Join us on Thursday 17 December from 3.30pm for a free scoop at any of our participating locations: 📍 Gelato Papa – Fairfield 📍 Gelato Papa – Preston 📍 Siconi Gelato – …",
-   "first_seen": "2026-12-16",
-   "last_seen": "2026-12-18"
-  },
-  {
-   "for": "C",
-   "feed": "soperth",
-   "region": "WA",
-   "topic": "伯斯在地活動報導",
-   "title": "First Look At The Aboriginal Cultural Centre Planned For Perth’s Riverfront",
-   "url": "https://soperth.com.au/perthnews/aboriginal-cultural-centre-perth-design-139658",
-   "date": "2026-12-16",
-   "snippet": "The State Government has released the detailed design for a proposed Aboriginal Cultural Centre on the Terrace Road car park, with galleries, a theatre, and an open-air gathering space. The post First Look At The Aborigi",
-   "first_seen": "2026-12-16",
-   "last_seen": "2026-12-18"
-  },
-  {
-   "for": "C",
-   "feed": "soperth",
-   "region": "WA",
-   "topic": "伯斯在地活動報導",
-   "title": "Greens Pool In Denmark Has A New Boardwalk And Beach Steps In Time For The Summer Holidays",
-   "url": "https://soperth.com.au/travel-wa/greens-pool-denmark-new-boardwalk-beach-steps-139657",
-   "date": "2026-12-16",
-   "snippet": "One of WA's best-loved beaches has a new boardwalk and new steps down to the sand. The post Greens Pool In Denmark Has A New Boardwalk And Beach Steps In Time For The Summer Holidays appeared first on So Perth",
-   "first_seen": "2026-12-16",
-   "last_seen": "2026-12-18"
-  },
-  {
-   "for": "C",
-   "feed": "soperth",
-   "region": "WA",
-   "topic": "伯斯在地活動報導",
-   "title": "The State Government Will Soon Buy Up To 35% Of An Established Home With You",
-   "url": "https://soperth.com.au/perthnews/keystart-shared-equity-loan-established-homes-wa-139655",
-   "date": "2026-12-16",
-   "snippet": "Keystart's shared equity loan has only covered new homes until now, but it's opening to established homes next month. The post The State Government Will Soon Buy Up To 35% Of An Established Home With You appeared first o",
-   "first_seen": "2026-12-16",
-   "last_seen": "2026-12-18"
-  },
-  {
-   "for": "C",
-   "feed": "soperth",
-   "region": "WA",
-   "topic": "伯斯在地活動報導",
-   "title": "Make A Day Of It: Your Guide To A Festive Day Out In Perth This Christmas",
-   "url": "https://soperth.com.au/lifestyle/make-a-day-of-it-your-guide-to-a-festive-day-out-in-perth-this-christmas-139526",
-   "date": "2026-12-16",
-   "snippet": "Here's how to spend a day exploring the City of Perth in the lead-up to Christmas, leaving with a full stomach, a festive glow, and a considerably shorter present list. The post Make A Day Of It: Your Guide To A Festive ",
    "first_seen": "2026-12-16",
    "last_seen": "2026-12-18"
   }
