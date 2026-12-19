@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "items": [
   {
    "id": "hoyts-cheap-tuesday-uber-one",
@@ -64,11 +64,11 @@
    "lng": 151.2905,
    "start": "2026-10-30",
    "end": "2027-01-31",
-   "price_zh": "門票請見官網；遊樂設施 A$6/次",
+   "price_zh": "門票請見官網",
    "free": false,
    "highlight": "聖誕限定",
-   "summary_zh": "獵人谷花園年度聖誕燈光秀，於 Hunter Valley 酒鄉的 Hunter Valley Gardens 舉行，傍晚 17:30 起開放，並設有收費遊樂設施。",
-   "tip_zh": "燈光秀 17:30–22:30（最後入場 21:30），12/25 休園；遊樂設施單次 A$6，6 次套票 A$30；門票價格請見官網。",
+   "summary_zh": "獵人谷花園（Hunter Valley Gardens）年度聖誕燈光秀，於 Hunter Valley 酒鄉的 Pokolbin 舉行，展期自 2026 年 10 月 30 日至 2027 年 1 月 31 日。",
+   "tip_zh": "每日開放與最後入場時間、休園日及票價請於出發前查閱官網。",
    "sources": [
     {
      "kind": "official",
@@ -84,8 +84,9 @@
     }
    ],
    "verified": {
-    "status": "verified",
-    "checked": "2026-12-13"
+    "status": "partial",
+    "checked": "2026-12-20",
+    "unconfirmed_zh": "官網頁面無法自動讀取，夜間燈光秀的開放時間、票價與休園日未能確認。"
    }
   },
   {
@@ -128,7 +129,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-13"
+    "checked": "2026-12-20"
    }
   },
   {
@@ -165,7 +166,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-13"
+    "checked": "2026-12-20"
    }
   },
   {
@@ -281,7 +282,7 @@
    "free": true,
    "highlight": "免費",
    "summary_zh": "大達爾文地區（Darwin、Casuarina、Palmerston）及 Alice Springs 的公營公車目前免費搭乘；NT 政府公告免費期間延長至 2027 年 1 月，之後將恢復收費。",
-   "tip_zh": "免費期間至 2027 年 1 月 24 日末班車止，1 月 25 日起恢復收費（單程 3 小時內 A$1）；出發前請查閱 nt.gov.au 公告。",
+   "tip_zh": "免費期間至 2027 年 1 月 24 日止，2027 年 1 月 25 日起恢復收費；出發前請查閱 nt.gov.au 公告。",
    "sources": [
     {
      "kind": "official",
@@ -292,7 +293,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-13"
+    "checked": "2026-12-20"
    },
    "area_zh": "達爾文、Alice Springs",
    "hot": true
@@ -364,7 +365,7 @@
    "price_zh": "請見官網（官方未列入場費）",
    "free": true,
    "highlight": "每週六上午",
-   "summary_zh": "Launceston 每週六 8:30–12:30 舉行的農夫市集，主打塔斯馬尼亞在地農產，另有肉類海鮮、烘焙、咖啡與現做餐點攤位。",
+   "summary_zh": "Launceston 每週六 8:30–12:30 舉行的農夫市集，地點在 71 Cimitiere Street 停車場，風雨無阻照常舉行。",
    "tip_zh": "地點在 71 Cimitiere Street 停車場，風雨無阻照常舉行。",
    "sources": [
     {
@@ -382,8 +383,8 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-12-17",
-    "unconfirmed_zh": "官網未列 2026 年具體日期與入場費。"
+    "checked": "2026-12-20",
+    "unconfirmed_zh": "官網未列入場費，也未列出 2026 年各場次的具體日期與攤位類別。"
    },
    "schedule_zh": "每週六 8:30–12:30"
   },
@@ -494,8 +495,8 @@
    "price_zh": "週末一日最多 A$6.22",
    "free": false,
    "highlight": "週末封頂",
-   "summary_zh": "坎培拉公車及輕軌可直接以 Visa / Mastercard 或 MyWay+ 卡感應搭乘，成人票週末與國定假日每日扣款上限為 A$6.22。",
-   "tip_zh": "上下車均須感應（tap on / tap off）方可自動套用封頂上限。",
+   "summary_zh": "坎培拉公車及輕軌使用 MyWay+ 搭乘，成人票於週末與國定假日每日扣款上限為 A$6.22。",
+   "tip_zh": "實際扣款請以 MyWay+ 帳戶紀錄為準，詳細條件請見 Transport Canberra 官網票價頁。",
    "sources": [
     {
      "kind": "official",
@@ -506,7 +507,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-13"
+    "checked": "2026-12-20"
    },
    "area_zh": "坎培拉全區"
   },
@@ -706,7 +707,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-13"
+    "checked": "2026-12-20"
    },
    "added": "2026-10-10",
    "hot": true
@@ -784,7 +785,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-13"
+    "checked": "2026-12-20"
    },
    "added": "2026-10-10",
    "hot": true
@@ -884,7 +885,7 @@
    "price_zh": "免費入場",
    "free": true,
    "highlight": "免費入場・每日解說",
-   "summary_zh": "昆州政府設立的無尾熊教育中心，位於布里斯本南方的 Daisy Hill 保育公園，設有戶外無尾熊園區與展示，每日 11:00 與 14:00 有免費解說，入場免費。",
+   "summary_zh": "昆州政府設立的無尾熊教育中心，位於布里斯本南方 Daisy Hill 保育公園內，每日 11:00 與 14:00 有免費解說，入場免費。",
    "tip_zh": "耶穌受難日、聖誕節與元旦休館。",
    "sources": [
     {
@@ -901,9 +902,8 @@
     }
    ],
    "verified": {
-    "status": "partial",
-    "checked": "2026-12-17",
-    "unconfirmed_zh": "官方頁面無法自動讀取，內容依搜尋結果所引述的官方頁面摘要確認。"
+    "status": "verified",
+    "checked": "2026-12-20"
    },
    "added": "2026-10-10"
   },
@@ -981,7 +981,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-13"
+    "checked": "2026-12-20"
    },
    "added": "2026-10-12"
   },
@@ -1353,7 +1353,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-13"
+    "checked": "2026-12-20"
    },
    "added": "2026-10-13",
    "hot": true
@@ -1434,7 +1434,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-13"
+    "checked": "2026-12-20"
    },
    "added": "2026-10-15"
   },
@@ -1671,46 +1671,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-13"
-   },
-   "added": "2026-10-28"
-  },
-  {
-   "id": "powerhouse-farmers-markets-saturday-2026",
-   "type": "event",
-   "title": "Powerhouse Farmers Markets",
-   "title_zh": "Powerhouse 週六農夫市集",
-   "category": "market",
-   "region": "QLD",
-   "city": "Brisbane",
-   "venue": "Lamington St, New Farm（Brisbane Powerhouse 前）",
-   "lat": -27.4676,
-   "lng": 153.0525,
-   "start": "2026-10-31",
-   "end": "2026-12-19",
-   "schedule_zh": "每週六 6:00–12:00",
-   "price_zh": "請見官網",
-   "free": false,
-   "highlight": "每週六・New Farm",
-   "summary_zh": "Brisbane Powerhouse 前方 Lamington St 每週六舉行的農夫市集。",
-   "tip_zh": "本年度最後一場為 12/19，2027/1/16 恢復營業。",
-   "sources": [
-    {
-     "kind": "official",
-     "platform": "官方網站",
-     "label": "Jan Powers – Powerhouse Farmers Markets",
-     "url": "https://www.janpowersfarmersmarkets.com.au/powerhouse-farmers-markets"
-    },
-    {
-     "kind": "official",
-     "platform": "官方網站",
-     "label": "Brisbane Powerhouse – What's on",
-     "url": "https://brisbanepowerhouse.org/whats-on/"
-    }
-   ],
-   "verified": {
-    "status": "verified",
-    "checked": "2026-12-13"
+    "checked": "2026-12-20"
    },
    "added": "2026-10-28"
   },
@@ -2080,9 +2041,8 @@
     }
    ],
    "verified": {
-    "status": "partial",
-    "checked": "2026-12-17",
-    "unconfirmed_zh": "官網只標示「1 月 6 日」截止，未寫明年份。"
+    "status": "verified",
+    "checked": "2026-12-20"
    },
    "added": "2026-11-03"
   },
@@ -2229,7 +2189,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-13"
+    "checked": "2026-12-20"
    },
    "added": "2026-11-03"
   },
@@ -2280,7 +2240,7 @@
    "start": "2026-10-31",
    "end": null,
    "schedule_zh": "每週五、六、日及週一國定假日；The Yard 美食區 8:00–18:00，Hall 館內 9:00–18:00",
-   "price_zh": "請見官網",
+   "price_zh": "請見官網（官方未列入場費）",
    "free": false,
    "highlight": "週五至週日營業",
    "summary_zh": "Fremantle 的市集，每週五、六、日及週一國定假日營業；The Yard 為美食區，The Hall 為綜合商品與美食區。",
@@ -2294,8 +2254,9 @@
     }
    ],
    "verified": {
-    "status": "verified",
-    "checked": "2026-12-13"
+    "status": "partial",
+    "checked": "2026-12-20",
+    "unconfirmed_zh": "官網未列入場費。"
    },
    "added": "2026-10-31"
   },
@@ -2421,7 +2382,7 @@
    "price_zh": "免費",
    "free": true,
    "highlight": "市中心廣場的免費聖誕音樂會，連演兩晚",
-   "summary_zh": "Forrest Place 的聖誕音樂會，以舞台演出重述聖誕故事並設有合唱環節；18:30 開始暖場表演，19:30 音樂會開始，連續兩晚免費。",
+   "summary_zh": "Forrest Place 的聖誕耶穌誕生音樂會，連續兩晚免費入場；18:30 開始暖場表演，19:30 音樂會開始。",
    "tip_zh": "現場設有無障礙觀賞區與 Auslan 手語翻譯；節目含閃光燈與大音量音樂。",
    "sources": [
     {
@@ -2433,7 +2394,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-19"
+    "checked": "2026-12-20"
    },
    "added": "2026-10-31"
   },
@@ -2525,7 +2486,7 @@
    "schedule_zh": "各店營業時間不同，以官網為準",
    "price_zh": "官網標示最高可享 70% 折扣（up to 70% off）；各店折扣不一",
    "free": false,
-   "highlight": "Outlet 常態折扣・雪梨 Drummoyne",
+   "highlight": "最高 70% 折扣・Drummoyne",
    "summary_zh": "雪梨 Drummoyne 的品牌 Outlet 商場，官網標示最高可享 70% 折扣。",
    "tip_zh": "各店營業時間可能不同，前往前請先在官網確認。",
    "sources": [
@@ -2544,7 +2505,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-13"
+    "checked": "2026-12-20"
    },
    "added": "2026-11-03"
   },
@@ -2708,7 +2669,7 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-12-17",
+    "checked": "2026-12-20",
     "unconfirmed_zh": "官網未列折扣限制與到期日。"
    },
    "added": "2026-11-04"
@@ -3147,8 +3108,8 @@
    "schedule_zh": "週一、二、五、六、日 10:00",
    "price_zh": "免費（需預約）",
    "free": true,
-   "highlight": "免費・志工導覽",
-   "summary_zh": "由志工導覽員帶領，約 90 分鐘、2.5 公里的南岸公園步行導覽，須事先預約。",
+   "highlight": "免費・需預約",
+   "summary_zh": "約 90 分鐘、2.5 公里的南岸公園步行導覽，免費參加，須事先預約。",
    "tip_zh": "名額有限，需透過官網連結的 Eventbrite 預約；集合點在 Stanley Street Plaza 的遊客資訊中心。",
    "sources": [
     {
@@ -3159,8 +3120,9 @@
     }
    ],
    "verified": {
-    "status": "verified",
-    "checked": "2026-12-13"
+    "status": "partial",
+    "checked": "2026-12-20",
+    "unconfirmed_zh": "官網日期寫為 2025 年 11 月 9 日至 2027 年 2 月 28 日，起始日與每日／週五天的說法不一致。"
    },
    "added": "2026-11-06"
   },
@@ -3260,7 +3222,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-13"
+    "checked": "2026-12-20"
    },
    "added": "2026-11-06"
   },
@@ -3398,7 +3360,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-19"
+    "checked": "2026-12-20"
    },
    "added": "2026-11-07"
   },
@@ -3469,7 +3431,7 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-12-17",
+    "checked": "2026-12-20",
     "unconfirmed_zh": "官方條款未列結束日期，也未明確標示適用通路。"
    },
    "added": "2026-11-08"
@@ -3664,12 +3626,12 @@
    "lng": 144.946,
    "start": "2026-12-20",
    "end": "2026-12-20",
-   "schedule_zh": "12 月 20 日（週日）9:30–14:00",
+   "schedule_zh": "12 月 20 日（週日）聖誕特別場",
    "price_zh": "免費入場，免預約",
    "free": true,
    "highlight": "免費・單日市集",
-   "summary_zh": "Docklands 海濱的農夫市集，12 月 20 日為聖誕特別場，免費入場；同系列市集設有 50 多個攤位，販售維多利亞州農產、烘焙與現做餐點，並有咖啡。",
-   "tip_zh": "免費入場、免預約；市集一般為週日 9:30–14:00，12 月 20 日聖誕特別場的確切時間請於出發前確認。",
+   "summary_zh": "Docklands 海濱的農夫市集，12 月 20 日為聖誕特別場，免費入場、免預約；一般場次位於 Harbour Esplanade 海濱。",
+   "tip_zh": "免費入場、免預約；市集一般場次為 9:30–14:00，12 月 20 日聖誕特別場的確切時間請於出發前確認。",
    "sources": [
     {
      "kind": "official",
@@ -3680,8 +3642,8 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-12-19",
-    "unconfirmed_zh": "官方頁面列有 12 月 20 日場次，但該日時間未列（其他日期為 9:30–14:00）。"
+    "checked": "2026-12-20",
+    "unconfirmed_zh": "官方頁面的 12 月 20 日場次未列年份與時間（其他日期為 9:30–14:00）。"
    },
    "added": "2026-11-10"
   },
@@ -3992,22 +3954,23 @@
    "start": "2026-12-06",
    "end": "2026-12-20",
    "schedule_zh": "12 月 6、13、20 日週日 8:00–14:00",
-   "price_zh": "免費入場",
-   "free": true,
-   "highlight": "免費・3 個週日",
-   "summary_zh": "Braddon 的 Haig Park 於 12 月 6、13、20 日週日舉辦聖誕市集，入場免費。",
-   "tip_zh": "三個週日皆為 8:00–14:00，入場免費。",
+   "price_zh": "請見官網",
+   "free": false,
+   "highlight": "聖誕市集・3 個週日",
+   "summary_zh": "Braddon 的 Haig Park 於 12 月 6、13、20 日週日舉辦聖誕市集，每週日營業時間為 8:00 至 14:00。",
+   "tip_zh": "最後一場為 12 月 20 日；入場費用請以主辦單位公告為準。",
    "sources": [
     {
      "kind": "official",
      "platform": "官方網站",
-     "label": "Visit Canberra – The Haig Park Christmas Markets",
-     "url": "https://events.canberra.com.au/whats-on/652dc63e1f77fae26117a42c/the-haig-park-christmas-markets"
+     "label": "Haig Park Village Markets",
+     "url": "https://haigparkvillagemarkets.com.au/"
     }
    ],
    "verified": {
-    "status": "verified",
-    "checked": "2026-12-13"
+    "status": "partial",
+    "checked": "2026-12-20",
+    "unconfirmed_zh": "官方頁面未載明聖誕市集的入場費用，免費入場僅見於第三方列表。"
    },
    "added": "2026-11-12"
   },
@@ -4046,7 +4009,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-19"
+    "checked": "2026-12-20"
    },
    "added": "2026-11-12"
   },
@@ -4287,7 +4250,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-13"
+    "checked": "2026-12-20"
    },
    "added": "2026-11-13"
   },
@@ -4319,8 +4282,8 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-12-17",
-    "unconfirmed_zh": "官方頁面僅顯示 12 月 17 日至 31 日的時段表，12 月 10 日的起始日未能確認。"
+    "checked": "2026-12-20",
+    "unconfirmed_zh": "官方頁面僅顯示至 12 月 31 日，起始日 12 月 10 日未能確認。"
    },
    "added": "2026-11-13"
   },
@@ -4756,12 +4719,12 @@
    "area_zh": null,
    "start": "2026-12-31",
    "end": "2026-12-31",
-   "schedule_zh": "12 月 31 日 20:30 家庭煙火；凱恩斯海濱另於午夜時分施放煙火，迎接 2027 年",
+   "schedule_zh": "12 月 31 日；凱恩斯海濱 20:30 家庭煙火與午夜煙火；Palm Cove 碼頭與 Edmonton 20:30",
    "price_zh": "免費入場",
    "free": true,
    "highlight": "免費・跨年煙火・多會場",
    "summary_zh": "凱恩斯市議會主辦的跨年煙火活動，同日於 Cairns Esplanade、Palm Cove 碼頭與 Edmonton 的 Walker Road 運動園區施放煙火。",
-   "tip_zh": "Cairns Esplanade 餐飲區自 11:00 起封路，Palm Cove 一帶 Esplanade 亦會封路；遇強風或雷電可能取消，下雨照常舉行，出發前請再確認市議會公告。",
+   "tip_zh": "Cairns Esplanade 餐飲區自 11:00 起封路，出發前請查詢市議會公告。",
    "sources": [
     {
      "kind": "official",
@@ -4772,8 +4735,8 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-12-17",
-    "unconfirmed_zh": "市議會官網回傳 403 無法開啟，內容以搜尋結果摘要為準；Palm Cove 封路時段未能確認。"
+    "checked": "2026-12-20",
+    "unconfirmed_zh": "市議會官網回傳 403 無法開啟，內容以搜尋結果摘要為準。"
    },
    "added": "2026-11-18"
   },
@@ -4872,12 +4835,18 @@
    "lng": 144.971,
    "start": "2026-12-11",
    "end": "2026-12-24",
-   "price_zh": "免費入場（官方未說明遊樂設施是否另收費）",
+   "price_zh": "免費入場；遊樂設施另購票券（兒童 A$8、成人 A$12 起）",
    "free": true,
    "highlight": "免費・聖誕節慶",
-   "summary_zh": "墨爾本 Birrarung Marr 的聖誕節慶活動，12 月 11 日至 24 日舉行，設有遊樂設施、遊戲與節慶美食。",
-   "tip_zh": "遊樂設施費用與每日開放時間官網未列，出發前請查詢主辦單位公告。",
+   "summary_zh": "墨爾本 Birrarung Marr 的聖誕嘉年華，設有遊樂設施、遊戲與節慶美食，入場免費，至 12 月 24 日。",
+   "tip_zh": "遊樂設施需另購票券，無需預約。",
    "sources": [
+    {
+     "kind": "official",
+     "platform": "官方網站",
+     "label": "City of Melbourne What's On – Christmas Carnival",
+     "url": "https://whatson.melbourne.vic.gov.au/things-to-do/christmas-carnival"
+    },
     {
      "kind": "official",
      "platform": "官方網站",
@@ -4887,11 +4856,11 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-12-17",
-    "unconfirmed_zh": "官方頁面僅寫「至 12 月 24 日」，起始日 12 月 11 日、每日時間與遊樂設施費用均未載明。"
+    "checked": "2026-12-20",
+    "unconfirmed_zh": "官方頁面僅寫「至 12 月 24 日」，起始日 12 月 11 日未能確認。"
    },
    "added": "2026-11-18",
-   "schedule_zh": null
+   "schedule_zh": "官網所列 12 月 20 至 24 日，每日 14:00–22:30"
   },
   {
    "id": "launceston-beerfest-nye-2026",
@@ -5128,7 +5097,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-13"
+    "checked": "2026-12-20"
    },
    "added": "2026-11-19"
   },
@@ -5160,8 +5129,9 @@
     }
    ],
    "verified": {
-    "status": "verified",
-    "checked": "2026-12-13"
+    "status": "partial",
+    "checked": "2026-12-20",
+    "unconfirmed_zh": "官方頁面標示「已過期」且未列票價，請出發前向 Sunshine Coast Turf Club 確認。"
    },
    "added": "2026-11-19"
   },
@@ -5337,7 +5307,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-19"
+    "checked": "2026-12-20"
    },
    "added": "2026-11-20"
   },
@@ -5591,39 +5561,6 @@
    "added": "2026-11-23"
   },
   {
-   "id": "carols-in-the-domain-sydney-2026",
-   "type": "event",
-   "title": "The Salvation Army's Carols in The Domain",
-   "title_zh": "雪梨 Domain 救世軍聖誕頌歌",
-   "category": "music",
-   "region": "NSW",
-   "city": "Sydney",
-   "venue": "The Domain",
-   "lat": -33.869,
-   "lng": 151.22,
-   "area_zh": null,
-   "start": "2026-12-19",
-   "end": "2026-12-19",
-   "price_zh": "免費一般區（Festive Lawn）；保留座位另售",
-   "free": true,
-   "highlight": "年度盛事・免費一般區",
-   "summary_zh": "Carols in the Domain 於 2026 年 12 月 19 日下午 1 時至 11 時在雪梨 The Domain 舉行。Festive Lawn 區域提供免費一般入場，另設付費保留座位與野餐區。",
-   "tip_zh": "免費一般區位於 Festive Lawn，保留座位與 TinselTown 野餐區需於官方網站購票。",
-   "sources": [
-    {
-     "kind": "official",
-     "platform": "官方網站",
-     "label": "Royal Botanic Garden Sydney – The Salvation Army's Carols in The Domain",
-     "url": "https://www.botanicgardens.org.au/whats-on/carols-domain"
-    }
-   ],
-   "verified": {
-    "status": "verified",
-    "checked": "2026-12-19"
-   },
-   "added": "2026-11-23"
-  },
-  {
    "id": "melbourne-making-modern-melbourne-2026",
    "type": "event",
    "title": "Making Modern Melbourne",
@@ -5652,7 +5589,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-19"
+    "checked": "2026-12-20"
    },
    "added": "2026-11-24"
   },
@@ -5806,38 +5743,6 @@
    "schedule_zh": "10:00–20:00"
   },
   {
-   "id": "coburg-night-market-2026",
-   "type": "event",
-   "title": "Coburg Night Market",
-   "title_zh": "Coburg 夜市（墨爾本北郊）",
-   "category": "food",
-   "region": "VIC",
-   "city": "Coburg",
-   "venue": "Bridges Reserve",
-   "lat": -37.7425,
-   "lng": 144.966,
-   "start": "2026-12-17",
-   "end": "2026-12-19",
-   "price_zh": "請見官網",
-   "free": false,
-   "highlight": "美食夜市・3 天",
-   "summary_zh": "為期三晚的戶外夜市，位於 Merri-bek 的 Bridges Reserve，設有手作與小型商家市集攤位，料理涵蓋土耳其、義大利、越南、墨西哥、日本、馬來西亞等多國風味，另有 Co-Conspirators Brewing Company 經營的酒吧。適合想體驗墨爾本北郊多元飲食文化的旅客。",
-   "tip_zh": "12 月 17、18 日為 17:00–22:00，12 月 19 日為 14:00–22:00；官網未載明入場費，前往前請先向主辦單位確認。",
-   "sources": [
-    {
-     "kind": "official",
-     "platform": "官方網站",
-     "label": "Merri-bek City Council – Coburg Night Market",
-     "url": "https://www.merri-bek.vic.gov.au/coburg-night-market/"
-    }
-   ],
-   "verified": {
-    "status": "verified",
-    "checked": "2026-12-17"
-   },
-   "added": "2026-11-27"
-  },
-  {
    "id": "midsumma-festival-2027",
    "type": "event",
    "title": "Midsumma Festival 2027",
@@ -5897,7 +5802,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-13"
+    "checked": "2026-12-20"
    },
    "added": "2026-11-28"
   },
@@ -6262,40 +6167,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-13"
-   },
-   "added": "2026-12-03"
-  },
-  {
-   "id": "the-holiday-in-concert-2026",
-   "type": "event",
-   "title": "The Holiday in Concert",
-   "title_zh": "電影《The Holiday》現場配樂演出",
-   "category": "music",
-   "region": "NSW",
-   "city": "Sydney",
-   "venue": "Darling Harbour Theatre（ICC Sydney）",
-   "lat": -33.8738,
-   "lng": 151.1997,
-   "start": "2026-12-19",
-   "end": "2026-12-19",
-   "schedule_zh": "12 月 19 日（週六）15:00 與 19:30 兩場",
-   "price_zh": "請見官網",
-   "free": false,
-   "highlight": "聖誕檔期現場演出",
-   "summary_zh": "電影配樂現場演出，於 ICC Sydney 的 Darling Harbour Theatre 舉行，分為下午與晚間兩場。",
-   "tip_zh": "官網提供 Ticketek 購票連結，建議提前確認場次與座位。",
-   "sources": [
-    {
-     "kind": "official",
-     "platform": "官方網站",
-     "label": "ICC Sydney – The Holiday in Concert",
-     "url": "https://iccsydney.com.au/events/the-holiday-in-concert/"
-    }
-   ],
-   "verified": {
-    "status": "verified",
-    "checked": "2026-12-19"
+    "checked": "2026-12-20"
    },
    "added": "2026-12-03"
   },
@@ -6360,7 +6232,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-13"
+    "checked": "2026-12-20"
    },
    "added": "2026-12-03"
   },
@@ -6426,41 +6298,9 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-13"
+    "checked": "2026-12-20"
    },
    "added": "2026-12-04"
-  },
-  {
-   "id": "adelaide-christmas-test-2026",
-   "type": "event",
-   "title": "NRMA Insurance Christmas Test Festival",
-   "title_zh": "阿德雷德聖誕測試賽慶典",
-   "category": "sport",
-   "region": "SA",
-   "city": "Adelaide",
-   "venue": "Adelaide Oval",
-   "lat": -34.9155,
-   "lng": 138.596,
-   "start": "2026-12-17",
-   "end": "2026-12-19",
-   "price_zh": "慶典免費入場；比賽門票請見官網",
-   "free": true,
-   "highlight": "免費慶典・年度盛事",
-   "summary_zh": "NRMA Insurance 聖誕測試賽於 2026 年 12 月 17 至 19 日在阿德雷德橢圓球場舉行，場外 Pennington Gardens 設有免費球迷慶典。適合希望體驗澳洲板球文化的旅客。",
-   "tip_zh": "慶典免費；比賽門票請於 cricket.com.au 購買。",
-   "sources": [
-    {
-     "kind": "official",
-     "platform": "官方網站",
-     "label": "Cricket Australia – Christmas Test 慶典與購票頁",
-     "url": "https://www.cricket.com.au/tickets/experiences/christmas-test"
-    }
-   ],
-   "verified": {
-    "status": "verified",
-    "checked": "2026-12-17"
-   },
-   "added": "2026-12-05"
   },
   {
    "id": "adelaide-strikers-bbl16-adelaide-oval-2026-27",
@@ -6490,7 +6330,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-19"
+    "checked": "2026-12-20"
    },
    "added": "2026-12-05"
   },
@@ -6522,7 +6362,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-19"
+    "checked": "2026-12-20"
    },
    "added": "2026-12-05"
   },
@@ -6720,7 +6560,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-13"
+    "checked": "2026-12-20"
    },
    "added": "2026-12-07"
   },
@@ -6914,49 +6754,16 @@
     {
      "kind": "official",
      "platform": "官方網站",
-     "label": "City of Sydney What's On（免費活動列表，2026 年 12 月 22 日場次）",
-     "url": "https://whatson.cityofsydney.nsw.gov.au/"
+     "label": "Carriageworks – What's on",
+     "url": "https://carriageworks.com.au/whats-on/"
     }
    ],
    "verified": {
-    "status": "verified",
-    "checked": "2026-12-19"
+    "status": "partial",
+    "checked": "2026-12-20",
+    "unconfirmed_zh": "官方列表頁僅顯示活動名稱，時間與免費入場依搜尋結果摘要。"
    },
    "added": "2026-12-10"
-  },
-  {
-   "id": "the-enchanted-garden-roma-street-2026",
-   "type": "event",
-   "title": "The Enchanted Garden",
-   "title_zh": "Enchanted Garden 夜間燈光花園（Roma Street）",
-   "category": "festival",
-   "region": "QLD",
-   "city": "Brisbane",
-   "venue": "Roma Street Parkland",
-   "lat": -27.4657,
-   "lng": 153.0152,
-   "area_zh": null,
-   "start": "2026-11-20",
-   "end": "2026-12-19",
-   "schedule_zh": "每晚 18:30 起，每 15 分鐘一場，至 21:15",
-   "price_zh": "13 歲以上 A$9.50、3 至 12 歲 A$7.50；2 歲以下免費",
-   "free": false,
-   "highlight": "聖誕燈光季・至 12 月 19 日",
-   "summary_zh": "於 Roma Street Parkland 夜間舉辦的燈光花園活動，為聖誕檔期的夜間行程之一，適合想在夜晚前往公園散步的旅客。",
-   "tip_zh": "需事先線上購票（頁面標示透過 Oztix 預購），請至官方頁面確認購票連結。",
-   "sources": [
-    {
-     "kind": "official",
-     "platform": "官方網站",
-     "label": "Visit Brisbane – The Enchanted Garden 2026",
-     "url": "https://visit.brisbane.qld.au/whats-on/the-city/festivals-and-celebrations/the-enchanted-garden-2026"
-    }
-   ],
-   "verified": {
-    "status": "verified",
-    "checked": "2026-12-18"
-   },
-   "added": "2026-12-11"
   },
   {
    "id": "brisasia-lunar-new-year-sunnybank-2027",
@@ -7079,11 +6886,11 @@
    "lng": 153.081,
    "start": "2026-12-13",
    "end": "2026-12-24",
-   "schedule_zh": "每週日 7:00–12:00",
+   "schedule_zh": "12 月 13 日、20 日週日及 12 月 24 日週四，7:00–12:00",
    "price_zh": "請見官網",
    "free": false,
    "highlight": "聖誕與新年檔期",
-   "summary_zh": "Noosa 每週日舉辦的農夫市集，販售在地生產者的新鮮食材與手作食品。官網列出 12 月 13 日、20 日及 24 日（平安夜市集）的營業時段，12 月 27 日休市，1 月 3 日恢復營業。",
+   "summary_zh": "Noosaville 的 Noosa 農夫市集聖誕與新年檔期：官網列出 12 月 13 日、20 日及 24 日（平安夜市集）7:00 至 12:00 營業，12 月 27 日休市，1 月 3 日恢復營業。",
    "tip_zh": "實際營業時段以官網公告為準；12 月 27 日休市，2027 年 1 月 3 日恢復營業。",
    "sources": [
     {
@@ -7094,8 +6901,9 @@
     }
    ],
    "verified": {
-    "status": "verified",
-    "checked": "2026-12-13"
+    "status": "partial",
+    "checked": "2026-12-20",
+    "unconfirmed_zh": "官網未載明入場費用。"
    },
    "added": "2026-12-12"
   },
@@ -7176,7 +6984,7 @@
    "lng": 153.0237,
    "start": "2026-12-04",
    "end": "2026-12-24",
-   "schedule_zh": "每日 11:00–15:00（12 月 18 日為 11:00–19:00；部分夜間營業日加開 16:00–20:00）",
+   "schedule_zh": "每日 11:00–15:00；夜間營業日加開 16:00–20:00",
    "price_zh": "免費入場",
    "free": true,
    "highlight": "免費・聖誕街頭表演",
@@ -7192,7 +7000,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-13"
+    "checked": "2026-12-20"
    },
    "added": "2026-12-13"
   },
@@ -7225,7 +7033,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-13"
+    "checked": "2026-12-20"
    },
    "added": "2026-12-13"
   },
@@ -7496,7 +7304,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-19"
+    "checked": "2026-12-20"
    },
    "added": "2026-12-15"
   },
@@ -7751,13 +7559,13 @@
    "lat": -27.4729,
    "lng": 153.0175,
    "start": "2026-10-03",
-   "end": "2027-03-06",
+   "end": "2027-03-07",
    "schedule_zh": null,
-   "price_zh": "請見官網",
-   "free": false,
-   "highlight": "大型個展",
+   "price_zh": "免費入場",
+   "free": true,
+   "highlight": "免費・大型個展",
    "summary_zh": "Justene Williams 的大型個展，匯集近二十年的錄像表演、雕塑、聲音與裝置作品，並包含新作，適合對當代藝術有興趣的旅客。",
-   "tip_zh": "QAGOMA 官網另標示展期至 3 月 7 日；入場費用與開放時間出發前請至 QAGOMA 官網確認。",
+   "tip_zh": "展出於 Queensland Art Gallery；Visit Brisbane 列出 10:00–17:00 開放，出發前請至 QAGOMA 官網確認。",
    "sources": [
     {
      "kind": "official",
@@ -7768,8 +7576,8 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-12-17",
-    "unconfirmed_zh": "官方頁面未能確認入場是否免費（Visit Brisbane 未列金額，QAGOMA 官網回應 403 無法開啟）；展期結束日 Visit Brisbane 為 3 月 6 日，QAGOMA 搜尋結果為 3 月 7 日。"
+    "checked": "2026-12-20",
+    "unconfirmed_zh": "QAGOMA 官網回應 403 無法開啟，免費入場與 3 月 7 日結束依搜尋結果摘要；Visit Brisbane 寫 3 月 6 日。"
    },
    "added": "2026-12-17"
   },
@@ -7786,11 +7594,11 @@
    "lng": 144.9919,
    "start": "2026-12-21",
    "end": "2027-01-02",
-   "price_zh": "免費入場",
-   "free": true,
+   "price_zh": "請見官網",
+   "free": false,
    "highlight": "聖誕假期營業時間",
    "summary_zh": "墨爾本 Prahran 傳統生鮮市場公布 2026 年 12 月 21 日至 2027 年 1 月 2 日的聖誕與新年假期營業時間，其中 12 月 25 日、26 日、28 日、30 日及 1 月 1 日休市。",
-   "tip_zh": "各攤位營業時間可能不同；官網一般時段表內數字前後不一致，前往前請以假期時段公告為準。",
+   "tip_zh": "官網各頁面的聖誕假期營業日不一致，前往前請至 Prahran Market 官網再確認。",
    "sources": [
     {
      "kind": "official",
@@ -7800,8 +7608,9 @@
     }
    ],
    "verified": {
-    "status": "verified",
-    "checked": "2026-12-19"
+    "status": "partial",
+    "checked": "2026-12-20",
+    "unconfirmed_zh": "官方網站各頁面的假期營業日互相矛盾，且未載明入場費用。"
    },
    "added": "2026-12-18"
   },
@@ -8144,6 +7953,155 @@
     "unconfirmed_zh": "官網未列出每日演出時間；藝人陣容為節目頁所列，實際場次請以官網為準。"
    },
    "added": "2026-12-19"
+  },
+  {
+   "id": "dreamworld-summer-season-pass-2027",
+   "type": "deal",
+   "title": "Dreamworld Summer Season Pass",
+   "title_zh": "Dreamworld 夏季季票",
+   "category": "entertainment",
+   "region": "QLD",
+   "city": "Gold Coast",
+   "venue": "Dreamworld",
+   "lat": -27.8638,
+   "lng": 153.3168,
+   "start": "2026-12-19",
+   "end": "2027-02-28",
+   "price_zh": "A$89（可分 4 期，每期 A$22.25）",
+   "free": false,
+   "highlight": "夏季不限次入園",
+   "summary_zh": "夏季季票可於 2027 年 2 月 28 日前不限次入園 Dreamworld 與 WhiteWater World，適合在黃金海岸停留、希望多次遊玩的旅客。",
+   "tip_zh": "季票限網上購買；使用前請詳閱官方條款與條件。",
+   "sources": [
+    {
+     "kind": "official",
+     "platform": "官方網站",
+     "label": "Dreamworld – Tickets（Summer Season Pass）",
+     "url": "https://www.dreamworld.com.au/tickets/"
+    }
+   ],
+   "verified": {
+    "status": "verified",
+    "checked": "2026-12-20"
+   },
+   "added": "2026-12-20"
+  },
+  {
+   "id": "hungry-jacks-app-deals-2026",
+   "type": "deal",
+   "title": "Hungry Jack's App Deals",
+   "title_zh": "Hungry Jack's App 限定優惠",
+   "category": "dining",
+   "region": "AU",
+   "city": null,
+   "venue": null,
+   "start": "2026-12-19",
+   "end": null,
+   "price_zh": "咖啡 A$2.50 起；Chicken Tender Snack Wrap A$3；Courtside Combo A$7.95",
+   "free": false,
+   "highlight": "App 限定特價",
+   "summary_zh": "Hungry Jack's 手機 App 提供數款指定餐點的固定價格優惠，包括咖啡、烤三明治與套餐，僅限門市取餐。",
+   "tip_zh": "需使用 Hungry Jack's App 點購，優惠僅適用取餐（不適用外送）。",
+   "sources": [
+    {
+     "kind": "official",
+     "platform": "官方網站",
+     "label": "Hungry Jack's – Jack's App Deals",
+     "url": "https://www.hungryjacks.com.au/menu/jacks-app-deals"
+    }
+   ],
+   "verified": {
+    "status": "partial",
+    "checked": "2026-12-20",
+    "unconfirmed_zh": "官網未列出各項優惠的有效期限，使用前請於 App 內確認。"
+   },
+   "added": "2026-12-20"
+  },
+  {
+   "id": "rolex-sydney-hobart-2026",
+   "type": "event",
+   "title": "Rolex Sydney Hobart Yacht Race 2026",
+   "title_zh": "雪梨至荷伯特帆船賽（節禮日出發）",
+   "category": "sport",
+   "region": "NSW",
+   "city": "Sydney",
+   "venue": "Sydney Harbour（North Head 至 South Head 一帶岸邊）",
+   "lat": -33.838,
+   "lng": 151.277,
+   "start": "2026-12-26",
+   "end": "2026-12-26",
+   "schedule_zh": "12 月 26 日 13:00 出發（AEDT）",
+   "price_zh": "免費觀賽（岸邊制高點）",
+   "free": true,
+   "highlight": "免費觀賽・年度盛事",
+   "summary_zh": "一年一度的長程帆船賽，節禮日下午於雪梨港出發，駛向塔斯馬尼亞荷伯特。官方公布的免費岸邊觀賽地點包括 South Head、North Head、Shark Beach、Christison Park 與 Watsons Bay。",
+   "tip_zh": "CYCA 會所（Darling Point 的 Sydney Race Village）以大螢幕轉播出發畫面，免票開放；港區自 12:00 起設有禁航區，岸邊制高點人潮較多，建議提早前往。",
+   "sources": [
+    {
+     "kind": "official",
+     "platform": "官方網站",
+     "label": "Rolex Sydney Hobart – How to follow the start（觀賽指南）",
+     "url": "https://rolexsydneyhobart.com/spectators/how-to-follow-the-start/"
+    },
+    {
+     "kind": "official",
+     "platform": "官方網站",
+     "label": "Rolex Sydney Hobart – 2026 countdown（26 December）",
+     "url": "https://rolexsydneyhobart.com/race/2026/news/pre-race/the-countdown-to-the-2026-rolex-sydney-hobart-begins/"
+    },
+    {
+     "kind": "official",
+     "platform": "官方網站",
+     "label": "Sydney.com – Boxing Day in Sydney",
+     "url": "https://www.sydney.com/destinations/sydney/public-holidays/boxing-day"
+    }
+   ],
+   "verified": {
+    "status": "verified",
+    "checked": "2026-12-20"
+   },
+   "hot": true,
+   "added": "2026-12-20"
+  },
+  {
+   "id": "sydney-sixers-v-brisbane-heat-boxing-day-2026",
+   "type": "event",
+   "title": "BBL|16: Sydney Sixers v Brisbane Heat (Boxing Day Bash)",
+   "title_zh": "BBL 節禮日大戰：Sixers 對 Heat",
+   "category": "sport",
+   "region": "NSW",
+   "city": "Sydney",
+   "venue": "Sydney Cricket Ground（SCG）",
+   "lat": -33.8917,
+   "lng": 151.2247,
+   "start": "2026-12-26",
+   "end": "2026-12-26",
+   "schedule_zh": "12 月 26 日 18:05 開賽（AEDT）",
+   "price_zh": "請見官網",
+   "free": false,
+   "highlight": "節禮日夜間比賽",
+   "summary_zh": "澳洲板球大聯賽（BBL|16）雪梨 Sixers 主場迎戰布里斯本 Heat，於 SCG 舉行，為節禮日傍晚的板球賽事，適合想觀賞本土板球比賽的人。",
+   "tip_zh": "BBL|16 門票自 2026 年 8 月 20 日起發售；本場餘票與票價請至官方頁面的 Ticketmaster 連結確認。",
+   "sources": [
+    {
+     "kind": "official",
+     "platform": "官方網站",
+     "label": "Sydney Cricket Ground – BBL|16 Sydney Sixers v Brisbane Heat",
+     "url": "https://www.sydneycricketground.com.au/events/bbl_16_sydney_sixers_v_brisbane_heat"
+    },
+    {
+     "kind": "official",
+     "platform": "官方網站",
+     "label": "Sydney Sixers – Boxing Day Bash 2026–27 賽程公告",
+     "url": "https://www.sydneysixers.com.au/news/4534497/boxing-day-bash-community-round-return-as-sixers-confirm-historic-home-season"
+    }
+   ],
+   "verified": {
+    "status": "partial",
+    "checked": "2026-12-20",
+    "unconfirmed_zh": "官方頁面未公布票價與餘票，請以售票連結為準。"
+   },
+   "added": "2026-12-20"
   }
  ]
 }

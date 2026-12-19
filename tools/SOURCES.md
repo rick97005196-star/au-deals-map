@@ -361,3 +361,6 @@
 - 2026-12-19｜活動 QLD｜Brisbane City Council – 活動頁（events）｜https://www.brisbane.qld.gov.au/events/lunar-new-year-in-the-gardens/212849133｜布里斯本市議會活動頁格式，含免費活動、時間與場地（頁面未列年份，需以星期對應）
 - 2026-12-19｜活動 QLD｜Brisbane City Council – 免費植物園導覽｜https://www.brisbane.qld.gov.au/events/free-guided-tours-city-botanic-gardens/215234091｜市區植物園志工導覽，週一至週六 11:00、13:00 出發，免費
 - 2026-12-19｜活動 WA｜Perth Festival – Casa Musica（節目頁）｜https://www.perthfestival.com.au/program/season-2027/casa-musica｜Perth Festival 2027 免費舞台 Casa Musica，標示免費，地點 East Perth Power Station
+- 2026-12-19｜活動 QLD｜Dreamworld – Tickets｜https://www.dreamworld.com.au/tickets/｜Dreamworld 與 WhiteWater World 票價頁，含 Summer Season Pass（A$89，有效至 2027 年 2 月 28 日）
+- 2026-12-19｜活動 NSW｜Rolex Sydney Hobart 觀賽指南｜https://rolexsydneyhobart.com/spectators/how-to-follow-the-start/｜節禮日 13:00 出發，岸邊免費觀賽地點與 CYCA 會所免票大螢幕
+- 2026-12-19｜活動 NSW｜Sydney Sixers – Boxing Day Bash 賽程公告｜https://www.sydneysixers.com.au/news/4534497/boxing-day-bash-community-round-return-as-sixers-confirm-historic-home-season｜Sixers 2026–27 主場賽程，12 月 26 日 18:05 開賽
