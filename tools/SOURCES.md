@@ -364,3 +364,5 @@
 - 2026-12-19｜活動 QLD｜Dreamworld – Tickets｜https://www.dreamworld.com.au/tickets/｜Dreamworld 與 WhiteWater World 票價頁，含 Summer Season Pass（A$89，有效至 2027 年 2 月 28 日）
 - 2026-12-19｜活動 NSW｜Rolex Sydney Hobart 觀賽指南｜https://rolexsydneyhobart.com/spectators/how-to-follow-the-start/｜節禮日 13:00 出發，岸邊免費觀賽地點與 CYCA 會所免票大螢幕
 - 2026-12-19｜活動 NSW｜Sydney Sixers – Boxing Day Bash 賽程公告｜https://www.sydneysixers.com.au/news/4534497/boxing-day-bash-community-round-return-as-sixers-confirm-historic-home-season｜Sixers 2026–27 主場賽程，12 月 26 日 18:05 開賽
+- 2026-12-22｜活動（VIC）｜Boroondara City Council – Summer in the Park｜https://www.boroondara.vic.gov.au/parks-recreation/events/major-events-and-festivals/summer-park｜Boroondara 市政府夏季公園免費節目表（2027 年 1 月 29 日至 2 月 28 日），含各場次時間與地點
+- 2026-12-22｜活動（VIC）｜Hobsons Bay City Council – Summer Sounds｜https://www.hobsonsbay.vic.gov.au/Community/Arts-events-and-culture/Events-and-festivals/Major-events-and-festivals/Summer-events/Summer-Sounds｜Hobsons Bay 市政府夏季免費音樂會（Altona 與 Williamstown），含 2027 年日期與免費入場說明
