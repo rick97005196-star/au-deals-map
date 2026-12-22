@@ -366,3 +366,7 @@
 - 2026-12-19｜活動 NSW｜Sydney Sixers – Boxing Day Bash 賽程公告｜https://www.sydneysixers.com.au/news/4534497/boxing-day-bash-community-round-return-as-sixers-confirm-historic-home-season｜Sixers 2026–27 主場賽程，12 月 26 日 18:05 開賽
 - 2026-12-22｜活動（VIC）｜Boroondara City Council – Summer in the Park｜https://www.boroondara.vic.gov.au/parks-recreation/events/major-events-and-festivals/summer-park｜Boroondara 市政府夏季公園免費節目表（2027 年 1 月 29 日至 2 月 28 日），含各場次時間與地點
 - 2026-12-22｜活動（VIC）｜Hobsons Bay City Council – Summer Sounds｜https://www.hobsonsbay.vic.gov.au/Community/Arts-events-and-culture/Events-and-festivals/Major-events-and-festivals/Summer-events/Summer-Sounds｜Hobsons Bay 市政府夏季免費音樂會（Altona 與 Williamstown），含 2027 年日期與免費入場說明
+- 2026-12-23｜購物 AU｜Supré 官網首頁｜https://www.supre.com.au/｜Supré 官網首頁，列出 Boxing Day Sale 入口與各類價格起算，但未標示節禮日日期與折扣
+- 2026-12-23｜購物 AU｜Sportsgirl 官網首頁｜https://www.sportsgirl.com.au/｜Sportsgirl 官網首頁，列出 30–50% 全店折扣與 Early Access 橫幅，日期與條款需以官網內頁為準
+- 2026-12-23｜活動 WA｜FRINGE WORLD（官方節目頁）｜https://fringeworld.com.au/whats-on/filter?tab=when｜珀斯藝穗節官網，2027 年 1 月 20 日至 2 月 14 日節目列表；票價與 Fringey Offers 尚未公布
+- 2026-12-23｜活動（SA）｜Tour Down Under（Tour Village 頁）｜https://tourdownunder.com.au/products/events/2027/city-of-adelaide-tour-village｜Santos Tour Down Under 官網，阿德雷德市區免費遊客村 2027 年日期與每日時段
