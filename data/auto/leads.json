@@ -1,11 +1,7 @@
 {
- "updated": "2026-12-25 08:11",
+ "updated": "2026-12-25 08:47",
  "note": "自動蒐集的線索（RSS），只是線索，每一筆都要到官方頁面查證。",
- "failed": [
-  "news-1（HTTP 429）",
-  "news-2（HTTP 429）",
-  "news-5（HTTP 429）"
- ],
+ "failed": [],
  "leads": [
   {
    "for": "B",
@@ -201,7 +197,7 @@
    "feed": "ozb-deals",
    "region": "AU",
    "topic": "全澳優惠",
-   "title": "Panasonic S9 $1,234.05 Body Only @ digiDirect",
+   "title": "Panasonic Lumix S9 Camera $1,234.05 Body Only @ digiDirect",
    "url": "https://www.ozbargain.com.au/node/990351",
    "date": "2026-12-25",
    "snippet": "Historical low and you can subscribe to the email for $10 coupon. Can use this pack cake lens (almost atl too) https://www.digidirect.com.au/products/viltrox-af-28mm-f-4-5… for your daily use. You …",
@@ -435,6 +431,30 @@
    "feed": "ozb-deals",
    "region": "AU",
    "topic": "全澳優惠",
+   "title": "Spend $500 or More, Get 10% Back in Bonus Gift Cards (1-Month Expiry, Exclusions Apply) @ Harvey Norman",
+   "url": "https://www.ozbargain.com.au/node/990362",
+   "date": "2026-12-25",
+   "snippet": "Harvey Norman is offering a 10% bonus gift card on selected eligible purchases of $500 or more in a single transaction from 25 to 28 December. Examples (look for the bonus gift card badge on the …",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25"
+  },
+  {
+   "for": "C",
+   "feed": "news-5",
+   "region": "VIC",
+   "topic": "新聞：Melbourne (\"free event\" OR festival OR \"things to do\")",
+   "title": "AUSTRALIAN FILM FESTIVAL OF INDIA KICKSTARTS ITS COMEBACK TOUR AS FIRST LIGHT BEGINS ITS OSCAR CAMPAIGN IN INDIA WITH THE FESTIVAL - FilmInk",
+   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOY2JHZERTYlF3emlwSVBFN2Q2MkRQLUFISmhMZ0tFd1FMR2pxc0l1T3lPdi1tWHJYS3Y2S1JyVzFya3hxcFVldHFLUmVkVk51VFhoQmhpTlVJYjVKeUh0aVNuWmhMS0ZjV0wtNUxLcGE4S3hsMEQ3ZURLWUN4UVZxaWw2WHVKeWtTQTNQSUhhWktLVnRVbUxzR2NYSllFbXRuZlM2X2JsREVWdDJ2VUJiWEVTNnV2SUpTX2YtV3RkOG1pUS1NT296ZEx1QnhQLW9oemJaaUNQdkxWX3Vuakp5ei1HNm9ZQzZ4Y3otUjY1anZGQVVmaWtIZGpNc3Z5Q081T0E?oc=5",
+   "date": "2026-12-25",
+   "snippet": "AUSTRALIAN FILM FESTIVAL OF INDIA KICKSTARTS ITS COMEBACK TOUR AS FIRST LIGHT BEGINS ITS OSCAR CAMPAIGN IN INDIA WITH THE FESTIVAL FilmInk",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25"
+  },
+  {
+   "for": "A",
+   "feed": "ozb-deals",
+   "region": "AU",
+   "topic": "全澳優惠",
    "title": "Escape from New York (4K Ultra HD + Blu-Ray) $34.92 (RRP $43.42) + Delivery ($0 Prime/ $59 Spend) @ Amazon UK via AU",
    "url": "https://www.ozbargain.com.au/node/990344",
    "date": "2026-12-24",
@@ -504,9 +524,9 @@
   },
   {
    "for": "C",
-   "feed": "news-8",
-   "region": "SA",
-   "topic": "新聞：Adelaide (\"free event\" OR festival OR \"things to do\")",
+   "feed": "news-5",
+   "region": "VIC",
+   "topic": "新聞：Melbourne (\"free event\" OR festival OR \"things to do\")",
    "title": "Nicole Gulasekharam Brings Don’t Overthink It To Melbourne Comedy Festival 2027 - The Otaku's Study",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcE0yQ1VXZlhRUnVKZlFkRjhSaFNQM3I0ZG12OWFMRzF1YW55bXQ4S2tIQ0xWT0hfZ0xkNWdqd2ViQ1ktbl9RNmdQUk9WTEJINU44QURYakc3MHp6Nkd3eVp5QlJGdTlPMTdSN19YTHB3MHUtZjlLVjg0WC1JemZTbXVhNlhLNFF3TFE3YVIyeDJDWnZKOE5CQkJtYS1VeDlYampzbXE1NlpwaC1fc3NoakNR?oc=5",
    "date": "2026-12-24",
@@ -619,6 +639,18 @@
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNVg3c3VEY0d1WmYxNEJxdEJwZVozelhqUTNiNWozdlFvbzNockFVdGVvUzlzdkZadXkxTWRMX1pmSEd2aGhzbW1mRzZuNnhDYWEzWkIwNEpnaThwTmRmclI3Zy00TjZybF8xRk9NeDMxVTFocTZsM3lDWmhFTmFwaExJcU5Cb1dGeXB1YQ?oc=5",
    "date": "2026-12-24",
    "snippet": "Alliance Aviation targets $45–50M Pacific route deal grafa.com",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25"
+  },
+  {
+   "for": "E",
+   "feed": "news-17",
+   "region": "AU",
+   "topic": "新聞：Australia (\"national park\" OR tourism) (free OR deal OR discount)",
+   "title": "New South Wales budgets overshoot by $2B on pay - grafa.com",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVXR4OHlSbkZWMDhJRjRZLTViNERWb0NxcDByMU9ucnNCMnBCNnpvSVN4STlMNU5QaFhfa2E5SVNlREpLVzRnTkQtdFBkSVNDd3pOS3pQQ2RBNHpqWDIzRDNORHYwNkZ5QkYtRlluU1U5aURQc2s5bE1sRWRDY1pGNTI5ckRZZmdzOHc?oc=5",
+   "date": "2026-12-24",
+   "snippet": "New South Wales budgets overshoot by $2B on pay grafa.com",
    "first_seen": "2026-12-25",
    "last_seen": "2026-12-25"
   },
@@ -1706,7 +1738,7 @@
    "date": "2026-12-24",
    "snippet": "Transform Your Bedroom with Aldi's $20 Floral Flannel Sheet Set for Cozy Cottagecore Style AOL.co.uk",
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-24"
+   "last_seen": "2026-12-25"
   },
   {
    "for": "B",
@@ -1752,7 +1784,7 @@
    "title": "[Web, Android] Free: Christmas Pack Unlock in Funny Family Party Game (Was $2.60) @ Funny Family",
    "url": "https://www.ozbargain.com.au/node/990332",
    "date": "2026-12-24",
-   "snippet": "I'm the developer. Funny Family is a free party game for 3–7 phones: everyone picks silly answers, the game mixes them into stories, and every story becomes a cartoon. The Christmas pack (35 …",
+   "snippet": "I'm the developer. Funny Family is a free party game for 3–7 phones: everyone picks silly answers, the game mixes them into stories, and every story becomes a cartoon drawn by AI. The …",
    "first_seen": "2026-12-24",
    "last_seen": "2026-12-25"
   },
@@ -2534,7 +2566,7 @@
    "date": "2026-12-23",
    "snippet": "This historic town 1 hour from Sydney feels like a storybook NSW getaway — with a boutique-lined main street, 1925 theatre and free 50m saltwater pool Secret Sydney",
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-24"
+   "last_seen": "2026-12-25"
   },
   {
    "for": "C",
@@ -9030,42 +9062,6 @@
    "url": "https://www.ozbargain.com.au/node/989883",
    "date": "2026-12-21",
    "snippet": "If anyone missed out on the previous deal, it is now available again. Dell declined my price match request, so this is the best deal available if you missed the previous one. Expect delivery after …",
-   "first_seen": "2026-12-21",
-   "last_seen": "2026-12-21"
-  },
-  {
-   "for": "A",
-   "feed": "ozb-deals",
-   "region": "AU",
-   "topic": "全澳優惠",
-   "title": "Football Rebounder Net Adjustable Soccer Training Net for Kids $17.99 Delivered @ Topiom",
-   "url": "https://www.ozbargain.com.au/node/989878",
-   "date": "2026-12-21",
-   "snippet": "Little toy for kids, not for professional. Free shipping from Australia. Product Details Frame Material: Powder-Coated Steel Net Material: PE Colour: Red Frame Tube Diameter: 2.5 cm Net …",
-   "first_seen": "2026-12-21",
-   "last_seen": "2026-12-21"
-  },
-  {
-   "for": "A",
-   "feed": "ozb-deals",
-   "region": "AU",
-   "topic": "全澳優惠",
-   "title": "Ring Outdoor Camera Plus 2K Plug-In White $29 + Delivery ($0 C&C/In-Store) @ JB Hi-Fi",
-   "url": "https://www.ozbargain.com.au/node/989877",
-   "date": "2026-12-21",
-   "snippet": "$29 for a 2K Ring camera is getting silly 📸 White plug-in version at JB and the black one was $49 last month. This is cheaper again 😅 Wide angle 2K video with Ring Vision Low light colour, …",
-   "first_seen": "2026-12-21",
-   "last_seen": "2026-12-21"
-  },
-  {
-   "for": "A",
-   "feed": "ozb-deals",
-   "region": "AU",
-   "topic": "全澳優惠",
-   "title": "Air China, Turkish Airlines: Brussels, Belgium Return SYD from $1,185 Incl. Checked Bag (Feb-Mar 2027) @ Long Haul",
-   "url": "https://www.ozbargain.com.au/node/989876",
-   "date": "2026-12-21",
-   "snippet": "About $2,600 cheaper than the usual price for 2 to 12 and 16 to 26 February 2027. Sydney to Brussels with a checked bag is $1,252 to $1,273 return on Turkish Airlines, about 27 hours each way. Air …",
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-21"
   }
