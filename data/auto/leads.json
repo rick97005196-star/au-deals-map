@@ -1,7 +1,9 @@
 {
- "updated": "2026-12-26 07:56",
+ "updated": "2026-12-26 08:11",
  "note": "自動蒐集的線索（RSS），只是線索，每一筆都要到官方頁面查證。",
- "failed": [],
+ "failed": [
+  "news-13（HTTP 429）"
+ ],
  "leads": [
   {
    "for": "B",
@@ -19,6 +21,96 @@
    "last_seen": "2026-12-26"
   },
   {
+   "for": "B",
+   "feed": "ef-cairns",
+   "region": "QLD",
+   "topic": "凱恩斯活動",
+   "title": "Wired for Sound",
+   "url": "https://www.eventfinda.com.au/2027/wired-for-sound/cairns",
+   "date": "2027-03-12",
+   "snippet": "Glenn Starr presents Wired for Sound, a live concert and tribute to Cliff Richard. Glenn Starr performs Wired for Sound at Cairns Performing Arts Centre in Cairns. Tickets are available through the venue website linked .",
+   "when": "Friday, 12 March 2027",
+   "time": "Friday 12th Mar, 7.30pm",
+   "venue": "Cairns Performing Arts Centre",
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26"
+  },
+  {
+   "for": "B",
+   "feed": "ef-brisbane",
+   "region": "QLD",
+   "topic": "布里斯本活動",
+   "title": "Hit Makers",
+   "url": "https://www.eventfinda.com.au/2027/hit-makers/brisbane",
+   "date": "2027-02-13",
+   "snippet": "Glenn Starr presents Hit Makers, a live concert featuring hit songs. Glenn Starr performs Hit Makers at Redcliffe Entertainment Centre in Redcliffe. Tickets are available through the venue website linked on this listing.",
+   "when": "Saturday, 13 February 2027",
+   "time": "Saturday 13th Feb, 2.00pm",
+   "venue": "Redcliffe Entertainment Centre",
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26"
+  },
+  {
+   "for": "B",
+   "feed": "ef-townsville",
+   "region": "QLD",
+   "topic": "湯斯維爾活動",
+   "title": "Margs & Margs Friday",
+   "url": "https://www.eventfinda.com.au/2026/margs-margs-friday/townsville",
+   "date": "2027-01-08",
+   "snippet": "Two ways to marg every Friday at Tiny Mountain. Four curated Olmeca Altos margaritas (to match your slice) and wood-fired Margherita pizzas for just $15, to carry you from post-work to kick-ons. Margs & Margs Friday ... ",
+   "when": "Friday, 18 September 2026 - Friday, 2 April 2027",
+   "time": "Friday 18th Sep, 4.00pm – Friday 2nd Apr, 6.00pm",
+   "venue": "Tiny Mountain Brewery",
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26"
+  },
+  {
+   "for": "C",
+   "feed": "ef-sydney",
+   "region": "NSW",
+   "topic": "雪梨活動",
+   "title": "Velvet Sax: Live Saxophone & Cocktails",
+   "url": "https://www.eventfinda.com.au/2026/velvet-sax-live-saxophone-cocktails-free-entry/sydney/barangaroo",
+   "date": "2027-01-07",
+   "snippet": "Live Saxophonist – Every Thursday (Free Entry) Timeless vibes. Smooth sounds. Effortless elegance. Slip into an evening of live saxophone as rich melodies glide through the room. Sip on jazz-inspired cocktails crafted ..",
+   "when": "Thursday, 5 November 2026 - Thursday, 4 March 2027",
+   "time": "Thursday 5th Nov, 5.30pm – Thursday 4th Mar, 7.30pm",
+   "venue": "Cardea Sydney",
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26"
+  },
+  {
+   "for": "C",
+   "feed": "ef-adelaide",
+   "region": "SA",
+   "topic": "阿得雷德活動",
+   "title": "Jazz In Cheek Quintet - Cheeky Jazz, Smokey Blues & Swinging Rhythms",
+   "url": "https://www.eventfinda.com.au/2026/jazz-in-cheek-quintet-cheeky-jazz-smokey-blues-swinging-rhythms/adelaide",
+   "date": "2027-01-06",
+   "snippet": "FREE ENTRY - TWICE A MONTH on a Wednesday. Cheeky JAZZ, Smokey BLUES & SWINGing Rhythms with Petit French oui oui!!! Jazz, Swing & Blues at The Royal Oak with JAZZ in CHEEK Quintet... Enjoy a great vibe at the ... Adelai",
+   "when": "Wednesday, 5 August 2026 - Wednesday, 24 March 2027",
+   "time": "Wednesday 5th Aug, 7.00pm – Wednesday 24th Mar, 10.00pm",
+   "venue": "Royal Oak Hotel",
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26"
+  },
+  {
+   "for": "C",
+   "feed": "ef-sydney",
+   "region": "NSW",
+   "topic": "雪梨活動",
+   "title": "Sydney Harbour Retro Boat Party",
+   "url": "https://www.eventfinda.com.au/2025/sydney-harbour-retro-boat-party/sydney/darling-harbour",
+   "date": "2027-01-01",
+   "snippet": "3-hour cruise on Sydney Harbour Grazing buffet & hot finger food Fully licensed bar - bar packages available All-night retro DJ 90s nostalgia candy bar Discounts for large group bookings Prizes, giveaways and more ... Sy",
+   "when": "Friday, 26 September 2025 - Friday, 29 January 2027",
+   "time": "Friday 26th Sep, 7.30pm – Friday 29th Jan, 10.30pm",
+   "venue": "Vagabond Cruises - King Street Wharf",
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26"
+  },
+  {
    "for": "C",
    "feed": "ef-melbourne",
    "region": "VIC",
@@ -30,6 +122,21 @@
    "when": "Thursday, 31 December 2026",
    "time": "Thursday 31st Dec, 7.00pm – 1.00am",
    "venue": "Loop Roof",
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26"
+  },
+  {
+   "for": "B",
+   "feed": "ef-sunshine",
+   "region": "QLD",
+   "topic": "陽光海岸活動",
+   "title": "Rhythm & Resolutions",
+   "url": "https://www.eventfinda.com.au/2026/rhythm-resolutions/sunshine-coast",
+   "date": "2026-12-31",
+   "snippet": "Join us for the countdown to 2027 with awesome jams that will have you dancing until you drop! Live entertainment from Rhythm Ratz will not fail to entertain and inspire those New Year resolutions with their extensive ..",
+   "when": "Thursday, 31 December 2026",
+   "time": "Thursday 31st Dec, 9.00pm – 12.30am",
+   "venue": "Club Glass House",
    "first_seen": "2026-12-26",
    "last_seen": "2026-12-26"
   },
@@ -690,6 +797,66 @@
    "feed": "ozb-deals",
    "region": "AU",
    "topic": "全澳優惠",
+   "title": "Up to 40% off Racing Wheels, Controllers & Sim Gear, 20% off Full-Priced Items with Code @ PXN Gaming AU",
+   "url": "https://www.ozbargain.com.au/node/990485",
+   "date": "2026-12-26",
+   "snippet": "PXN's Boxing Day Sale is on: up to 40% off marked-down items, and 20% off full-priced items with code BOXINGDAY20 (code works on full-priced items only and can't be combined with other …",
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26"
+  },
+  {
+   "for": "A",
+   "feed": "ozb-deals",
+   "region": "AU",
+   "topic": "全澳優惠",
+   "title": "50% off Sitewide (Exclusions Apply) + $9.99 Delivery ($0 with $129 Order) @ under Armour",
+   "url": "https://www.ozbargain.com.au/node/990484",
+   "date": "2026-12-26",
+   "snippet": "ONE DAY ONLY! Applicable on products as indicated. No code needed. Prices as marked. Exclusions apply on selected new arrivals, footwear, apparel and teamwear collections. While stocks last. Ends …",
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26"
+  },
+  {
+   "for": "A",
+   "feed": "ozb-deals",
+   "region": "AU",
+   "topic": "全澳優惠",
+   "title": "Palit GeForce RTX 5070 Ti GamingPro-S 16GB GDDR7 Graphics Card $1899 + Free Shipping @ Shopping Express",
+   "url": "https://www.ozbargain.com.au/node/990483",
+   "date": "2026-12-26",
+   "snippet": "Seems the cheapest 5070 ti at the moment. Others over 2k",
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26"
+  },
+  {
+   "for": "A",
+   "feed": "ozb-deals",
+   "region": "AU",
+   "topic": "全澳優惠",
+   "title": "[iOS, Android, Web] Momentum Premium: 50 Lifetime + 12 Months Free (LIFETIME50/NEWYEAR12) (Usually $49.99/yr) @ Momentum",
+   "url": "https://www.ozbargain.com.au/node/990482",
+   "date": "2026-12-26",
+   "snippet": "Momentum is a gym and cardio tracker with a social feed, challenges and Garmin integration. The core app is free. Premium adds unlimited workout templates (free includes 5), unlimited custom …",
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26"
+  },
+  {
+   "for": "A",
+   "feed": "ozb-deals",
+   "region": "AU",
+   "topic": "全澳優惠",
+   "title": "TCL 85C8L $2,589.30 @ The Good Guys",
+   "url": "https://www.ozbargain.com.au/node/990481",
+   "date": "2026-12-26",
+   "snippet": "85 inch TCL 85C8L at $2,589.30 using code BOXING26 Finally a good price",
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26"
+  },
+  {
+   "for": "A",
+   "feed": "ozb-deals",
+   "region": "AU",
+   "topic": "全澳優惠",
    "title": "Dyson Supersonic R Hair Dryer Curly+Coily (Ceramic Pink/Rose Gold) $399 (RRP $799) Delivered @ Dyson Australia",
    "url": "https://www.ozbargain.com.au/node/990459",
    "date": "2026-12-25",
@@ -1030,6 +1197,18 @@
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPa0UxaVFUV0g0dktyM25hMzZURUlOblpaakt3Q2cycmFnMzc3SmlWVlgzenAyWFl4MmJFanloMGVfTWdlSnRjWEJ1NlpuNlQxZTNicXY0OEhOWTNGSVI2NTF1NnFuckRvUXFNeHRSWWdvRF9RNnd5UkFzTlptbnUxNGVjX2xPT2M3TjdFNFl4UnM?oc=5",
    "date": "2026-12-25",
    "snippet": "The Rose Street Artists’ Market – Fitzroy Urban List",
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26"
+  },
+  {
+   "for": "B",
+   "feed": "news-2",
+   "region": "QLD",
+   "topic": "新聞：(\"Gold Coast\" OR \"Sunshine Coast\") (festival OR event OR \"things to do\")",
+   "title": "WARWICK THORNTON TO RECEIVE PRESTIGIOUS CHAUVEL AWARD AT GOLD COAST FILM FESTIVAL 2026 - FilmInk",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNR2MxcktFYmd2bUF2UmZNRUJWa1BENnR4eHdCZjVhbVdLWkxmUjhycFM5LXYwVDJ1cjNaSGttajh5bzZ6N2Fvcnk5U3BjVlVZWTIzOTFUMVY4MHdhOFYxQURNOXNidUdlTkZBN01tS0hGNE5Ha1g4bE9WWEhNUktKRzYyWnlsZ0RmUDNFTDdkYWFOY3U5RkhsdmJPOGV2d3hWQUxDQ3VwbmpBNmZLWDBPNW1YYmU4NzhPcGZWTl94eW12bC14WjhN?oc=5",
+   "date": "2026-12-25",
+   "snippet": "WARWICK THORNTON TO RECEIVE PRESTIGIOUS CHAUVEL AWARD AT GOLD COAST FILM FESTIVAL 2026 FilmInk",
    "first_seen": "2026-12-26",
    "last_seen": "2026-12-26"
   },
@@ -3912,7 +4091,7 @@
    "date": "2026-12-24",
    "snippet": "Inside The $500 Million Transformation Of Marina Mirage Urban List",
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-25"
+   "last_seen": "2026-12-26"
   },
   {
    "for": "B",
@@ -4080,7 +4259,7 @@
    "date": "2026-12-24",
    "snippet": "Japan investors sell most foreign bonds in 3 months on US rate outlook Free Malaysia Today",
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-25"
+   "last_seen": "2026-12-26"
   },
   {
    "for": "A",
@@ -8881,162 +9060,6 @@
    "snippet": "Back to $599, matching the July Prime Day price. RRP is $999. This is the stainless steel model with the temperature-sensing milk jug. Costco had it for $549.99 in November (membership required), …",
    "first_seen": "2026-12-22",
    "last_seen": "2026-12-22"
-  },
-  {
-   "for": "A",
-   "feed": "ozb-deals",
-   "region": "AU",
-   "topic": "全澳優惠",
-   "title": "30% off RRP Storewide Online Only (Exclusions Apply) + $12 Delivery ($0 C&C) @ Repco",
-   "url": "https://www.ozbargain.com.au/node/990016",
-   "date": "2026-12-22",
-   "snippet": "30% off Storewide Repco Online Only Tonight 22nd December 2026, 5.00pm -11.59pm. Discount applies to full retail price. Excludes advertised lines where discounts are greater than 30% and gift …",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "for": "A",
-   "feed": "ozb-deals",
-   "region": "AU",
-   "topic": "全澳優惠",
-   "title": "Square 2nd Generation Eftpos Tap And Go Card Reader $28 + Delivery ($0 C&C/In-Store/OnePass) @ Bunnings",
-   "url": "https://www.ozbargain.com.au/node/990015",
-   "date": "2026-12-22",
-   "snippet": "Appears to be permanent price. Officeworks price match brings it down to $26.60",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "for": "A",
-   "feed": "ozb-deals",
-   "region": "AU",
-   "topic": "全澳優惠",
-   "title": "[Switch 2] Splatoon Raiders $59 + Delivery ($0 Metro Uber Delivery / One Pass / C&C / in Store) @ Officeworks",
-   "url": "https://www.ozbargain.com.au/node/990014",
-   "date": "2026-12-22",
-   "snippet": "Cheaper than the last $69 deals in October and Black Friday. Also eligible for free 2-hour metro delivery if your are shipping to an address within 15km of a store. Otherwise free via onepass, …",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "for": "A",
-   "feed": "ozb-deals",
-   "region": "AU",
-   "topic": "全澳優惠",
-   "title": "Free 2-Hour Delivery (No Min Spend, Addresses within 10km of a Store) @ Officeworks via Uber Eats",
-   "url": "https://www.ozbargain.com.au/node/990013",
-   "date": "2026-12-22",
-   "snippet": "Within 2 hours when ordered at least 3 hours before store closing time. $14.95 FREE until 24 December 2026 Eligibility Standard Parcel Size Weight up to 160kg Within our delivery range …",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "for": "A",
-   "feed": "ozb-deals",
-   "region": "AU",
-   "topic": "全澳優惠",
-   "title": "Samsung Odyssey OLED G7 G73SH 32\" 4K 165Hz / FHD 330Hz Dual Mode Gaming Monitor $789 + Delivery ($0 to Metro/C&C) @ Scorptec",
-   "url": "https://www.ozbargain.com.au/node/990009",
-   "date": "2026-12-22",
-   "snippet": "cheapest 32\" 4K OLED right now not ATL, this was $759 at Centre Com in October and the LG was $749 at PLE in November glossy panel, 4K 165Hz or 1080p 330Hz, 3yr warranty",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "for": "D",
-   "feed": "ozb-groceries",
-   "region": "AU",
-   "topic": "超市",
-   "title": "Carrots 1kg $0.99 @ ALDI",
-   "url": "https://www.ozbargain.com.au/node/990006",
-   "date": "2026-12-22",
-   "snippet": "Very cheap carrots. Less than $1 for 1kg. Beating Coles' 1kg price.",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-24"
-  },
-  {
-   "for": "C",
-   "feed": "soperth",
-   "region": "WA",
-   "topic": "伯斯在地活動報導",
-   "title": "1800MEDICARE Can Connect You To A Free GP 24/7 Over Christmas And New Year",
-   "url": "https://soperth.com.au/perthnews/1800medicare-24-7-gp-christmas-new-year-139778",
-   "date": "2026-12-22",
-   "snippet": "1800MEDICARE's free GP telehealth service usually only runs after hours and on weekends, but from tomorrow, December 23rd, until January 4th it's available around the clock. The post 1800MEDICARE Can Connect You To A Fre",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-24"
-  },
-  {
-   "for": "C",
-   "feed": "news-4",
-   "region": "NSW",
-   "topic": "新聞：Sydney (\"free event\" OR festival OR \"things to do\")",
-   "title": "‘So-called Australia’: Taxpayer-funded art’s festival sparks email row - The Australian",
-   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOZklzdzlDa3VlckJSV2gzMjlYZWdrS0xOc25SeDU4eXVMNGl2ZXZBandOek5DZ0s0Nnd6OWVpb0lRRl8wMk5IRS1vWXdOeV9MMVpZSEdpSGg2X3Z2M0Z4RWpYQm1UNVZiOW9yU1Y3aUxxLXpwTTVIWTlSTnVwc1VPRzJlTjdSOWYxQ0tIa05yRVIzWFNJcHYyNkxHR2E0RWJDMDVoUDNoU3dyTEtZdnhWVFg5OUVQY0ZISFJRRGg2dnBnMFQ5LTJLeEpvYU1iV0ZBWGs3cDhDNU1ENEdtdUszbDUycm1OX2JndlFiQk51dk95TXBOUkhjeA?oc=5",
-   "date": "2026-12-22",
-   "snippet": "‘So-called Australia’: Taxpayer-funded art’s festival sparks email row The Australian",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-24"
-  },
-  {
-   "for": "C",
-   "feed": "news-5",
-   "region": "VIC",
-   "topic": "新聞：Melbourne (\"free event\" OR festival OR \"things to do\")",
-   "title": "What To Do in Melbourne This Summer for Less Than $15 - Broadsheet",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSGdkN0xWaF9ZT2RiWHZfdGM4eUNyZkY3OUV4cUE0Y2VOdmZKRUltbUVXNHdRRnNSNnNzYnBoelBIVmtydnFjVTVIWUFqTkVTZ3luelJYejJ1YlItZk1jeVVkSW9EM3UxRmdGVE5SQjctYURJRFJDa3MxLWp5REgtLU1tN1I1WEtrYXl2YVVqV2FhQURUVnhnYkJB?oc=5",
-   "date": "2026-12-22",
-   "snippet": "What To Do in Melbourne This Summer for Less Than $15 Broadsheet",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "for": "C",
-   "feed": "news-5",
-   "region": "VIC",
-   "topic": "新聞：Melbourne (\"free event\" OR festival OR \"things to do\")",
-   "title": "Nicole Gulasekharam to Present DON'T OVERTHINK IT at 2027 Melbourne Comedy Festival - BroadwayWorld",
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNU2IxM1ctczMwMXY4SW1CYW9ZRUk3VEZPRk1FckZ2dWVkV0N2Z3dZUUhfZ2VFMU9HSmZPd09MYUVIUXdrTm9pTXktNW5yWEtGQ0lXakNfcmljYVpvRVl3VEpsRzBQRGt2dVA3bWZ6MGZPZk12aUpyczZick1yRGRDazFYVXpsdDZQeHpwOEtvdjZHZGNtb191cDE3Ry1UU0JEY3hIZDVhZUdBYzNEYkVHaGpySjNLMGpCVzhzNDZ1MXZHcy1td1VlM1AxOXZIck5LU0psYWREY3Zpdk13MUVzeWZHbw?oc=5",
-   "date": "2026-12-22",
-   "snippet": "Nicole Gulasekharam to Present DON'T OVERTHINK IT at 2027 Melbourne Comedy Festival BroadwayWorld",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-24"
-  },
-  {
-   "for": "C",
-   "feed": "news-5",
-   "region": "VIC",
-   "topic": "新聞：Melbourne (\"free event\" OR festival OR \"things to do\")",
-   "title": "Anna Perry to Debut RED DOG GANGSTER at 2027 Melbourne International Comedy Festival - NewsBreak: Local News & Alerts",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPaXpDZXl1a1VueWg1WlhCUnU1dGhJd3FwdWJFeUFXbk81WV9LTVg3N1JDY3lRNnp2ZFdOVHhRYmlIbFpuMWYtaVhpSzVIa2xUc1ZhOE5hU3RORkhzRVQzdkZvczJrRFVNYld0NEJhckVJWVFNc2hFWGdNeEhJeThDN1ZwWEk2b1NRM0k1TDNzM21VMlN6dUp0WGdJN3BvQ1ZGTnVqbVkzU1ItamgtZEtIdlZFMzA2Y05USnJ1eXk2dFBVbGM4d0Nzc1ZBMUhoazB2MFZDTXJPNUhjZFNKb1IxUjN3?oc=5",
-   "date": "2026-12-22",
-   "snippet": "Anna Perry to Debut RED DOG GANGSTER at 2027 Melbourne International Comedy Festival NewsBreak: Local News & Alerts",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-24"
-  },
-  {
-   "for": "C",
-   "feed": "news-5",
-   "region": "VIC",
-   "topic": "新聞：Melbourne (\"free event\" OR festival OR \"things to do\")",
-   "title": "Australian comedy star Rhys Nicholson to film new stand-up special Executive produced by Ronny Chieng and James Acaster - FilmInk",
-   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxONEI1NklNWUxqRkI0LWsxR0djWm1LbmlaQlRoNUhWc2FvbW5sYXF2U3JtQ1JiaG9wLURVZ2FVVlJWc0V4Z1RhaUtfX3NESDhNQjJHeGw0WDZtQzQtMWw0eEU4bmZRT1h1ZGU1LTFHRUl0bS16WjU0N2FpaEEzTEVLZkZ5NnpEUVlrcEN0T2N1VFdUMEVOQmlkMWhBSUlPSzY3RE9NN0ZDeGpaSkg3ZlFxQlRMVG9kYmVNWVdVMmFmZ2lzejBtY3BnUWt2MDlPanhzbXMySG1iRFM5ZHd0SjFvd2dMYm1CcU5lb3hKeGtnc0lYczg?oc=5",
-   "date": "2026-12-22",
-   "snippet": "Australian comedy star Rhys Nicholson to film new stand-up special Executive produced by Ronny Chieng and James Acaster FilmInk",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-24"
-  },
-  {
-   "for": "C",
-   "feed": "news-6",
-   "region": "WA",
-   "topic": "新聞：Perth WA (\"free event\" OR festival OR \"things to do\")",
-   "title": "CRUEL SEA, YOU AM I, DAVE HOLE & DRAPHT TO HEADLINE NEW TWO-DAY PERTH HILLS MUSIC FEST IN APRIL 2027 - 100% ROCK MAGAZINE",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOSXdwOUVtRWJmY1VVUENoaWdWREhZZldERmEyVy1oXzV6X1pzRXBqNktLbXh5U2praldySDF6WGl4U2VoOGF1Sy16enhQQ3ptb0xobkZuV2J3ZXdpcW5VUnZkTHVCUzVRMm5jY05EQzZMcEFZNHA4M2Rza0E0MHVKNHFIVFlvTVFCaUdFNlZfSVlQYW1oTGlfYjhxb2FuRXRhckxpam5nUnE4b3ZnSkR1TWEtU2l3ajc0VkVkWUs0T0RFWmRNTEIxdnN2N0Q?oc=5",
-   "date": "2026-12-22",
-   "snippet": "CRUEL SEA, YOU AM I, DAVE HOLE & DRAPHT TO HEADLINE NEW TWO-DAY PERTH HILLS MUSIC FEST IN APRIL 2027 100% ROCK MAGAZINE",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-24"
   }
  ]
 }
