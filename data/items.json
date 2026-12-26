@@ -1143,39 +1143,6 @@
    "added": "2026-10-12"
   },
   {
-   "id": "burleigh-market-saturdays-2026",
-   "type": "event",
-   "title": "Burleigh Market",
-   "title_zh": "Burleigh 週六社區農夫市集",
-   "category": "market",
-   "region": "QLD",
-   "city": "Gold Coast",
-   "venue": "Burleigh Heads State School",
-   "lat": -28.0867,
-   "lng": 153.4491,
-   "start": "2026-04-25",
-   "end": "2026-12-26",
-   "schedule_zh": "每週六 7:00–12:00",
-   "price_zh": "免費入場",
-   "free": true,
-   "highlight": "免費・每週六",
-   "summary_zh": "位於 Burleigh Heads 的社區農夫市集，販售生鮮蔬果、熟食、手作藝品與植物，每週六有在地音樂人現場演出。",
-   "tip_zh": "地點在 1750 Gold Coast Highway 的 Burleigh Heads State School 校內；官方建議搭乘大眾運輸、步行或騎單車前往，現場停車位有限。",
-   "sources": [
-    {
-     "kind": "official",
-     "platform": "官方網站",
-     "label": "City of Gold Coast What's On – Burleigh Market",
-     "url": "https://www.whatsongoldcoast.au/All-events/Burleigh-Market"
-    }
-   ],
-   "verified": {
-    "status": "verified",
-    "checked": "2026-12-17"
-   },
-   "added": "2026-10-13"
-  },
-  {
    "id": "dreamworld-night-market-2026",
    "type": "event",
    "title": "Dreamworld Night Market",
@@ -3654,45 +3621,6 @@
    "added": "2026-11-12"
   },
   {
-   "id": "darling-harbour-christmas-2026",
-   "type": "event",
-   "title": "Darling Harbour Christmas",
-   "title_zh": "達令港聖誕季：水上聖誕樹與煙火",
-   "category": "festival",
-   "region": "NSW",
-   "city": "Sydney",
-   "venue": "Cockle Bay / Tumbalong Park, Darling Harbour",
-   "lat": -33.8765,
-   "lng": 151.202,
-   "start": "2026-11-20",
-   "end": "2026-12-26",
-   "schedule_zh": "聖誕煙火 12/5、12/12、12/19 週六；聖誕節慶 12/19 16:30–21:00",
-   "price_zh": "聖誕節慶（12/19）免費入場",
-   "free": true,
-   "highlight": "水上聖誕樹・煙火",
-   "summary_zh": "Cockle Bay 的水上聖誕樹 11 月 20 日至 12 月 26 日點燈，12 月 5、12、19 日週六施放聖誕煙火。12 月 19 日 16:30–21:00 在 Tumbalong Park 另有免費聖誕節慶。",
-   "tip_zh": "12 月 19 日的 Cockle Bay 煙火於晚間 9 點開始；12 月 5、12 日煙火時間官網未列，出發前請查官網。",
-   "sources": [
-    {
-     "kind": "official",
-     "platform": "官方網站",
-     "label": "Darling Harbour – Christmas",
-     "url": "https://www.darlingharbour.com/whats-on/campaigns/christmas"
-    },
-    {
-     "kind": "official",
-     "platform": "官方網站",
-     "label": "Darling Harbour Christmas Festival",
-     "url": "https://www.darlingharbour.com/whats-on/events/christmas-festival"
-    }
-   ],
-   "verified": {
-    "status": "verified",
-    "checked": "2026-12-18"
-   },
-   "added": "2026-11-12"
-  },
-  {
    "id": "npws-perisher-discovery-guided-walk-2026-27",
    "type": "event",
    "title": "Perisher discovery guided walk",
@@ -3832,39 +3760,6 @@
    "verified": {
     "status": "verified",
     "checked": "2026-12-18"
-   },
-   "added": "2026-11-13"
-  },
-  {
-   "id": "melbourne-christmas-square-fed-square-2026",
-   "type": "event",
-   "title": "Christmas Square",
-   "title_zh": "Fed Square 聖誕廣場",
-   "category": "festival",
-   "region": "VIC",
-   "city": "Melbourne",
-   "venue": "Federation Square",
-   "lat": -37.818,
-   "lng": 144.9691,
-   "start": "2026-11-27",
-   "end": "2026-12-26",
-   "price_zh": "免費入場",
-   "free": true,
-   "highlight": "免費・近 1 個月",
-   "summary_zh": "Fed Square 的聖誕廣場開放至 12 月 26 日，免費入場，不需預約。",
-   "tip_zh": "免費且不需預約。",
-   "sources": [
-    {
-     "kind": "official",
-     "platform": "官方網站",
-     "label": "City of Melbourne – Christmas Square",
-     "url": "https://whatson.melbourne.vic.gov.au/things-to-do/christmas-square"
-    }
-   ],
-   "verified": {
-    "status": "partial",
-    "checked": "2026-12-22",
-    "unconfirmed_zh": "官網未明確列出起始日 11 月 27 日。"
    },
    "added": "2026-11-13"
   },
@@ -4502,39 +4397,6 @@
    "added": "2026-11-18"
   },
   {
-   "id": "members-mile-day-eagle-farm-2026",
-   "type": "event",
-   "title": "Seven Members Mile Day",
-   "title_zh": "Eagle Farm 賽馬日（Members Mile）",
-   "category": "sport",
-   "region": "QLD",
-   "city": "Brisbane",
-   "venue": "Eagle Farm Racecourse",
-   "lat": -27.442,
-   "lng": 153.081,
-   "start": "2026-12-26",
-   "end": "2026-12-26",
-   "schedule_zh": null,
-   "price_zh": "一般入場起價 A$20",
-   "free": false,
-   "highlight": "Boxing Day 賽馬日",
-   "summary_zh": "Brisbane Racing Club 於 Eagle Farm 舉辦的 Boxing Day 賽馬日，適合想體驗澳洲賽馬文化的旅客。",
-   "tip_zh": "一般入場起價 A$20，經 Ticketmaster 購票；大門約 10:30 對外開放，非會員票價官方預計於賽前 4 週公布。",
-   "sources": [
-    {
-     "kind": "official",
-     "platform": "官網網站",
-     "label": "Brisbane Racing Club – Members Mile Day, 26 December 2026",
-     "url": "https://www.brc.com.au/?p=25121"
-    }
-   ],
-   "verified": {
-    "status": "verified",
-    "checked": "2026-12-23"
-   },
-   "added": "2026-11-19"
-  },
-  {
    "id": "magic-millions-raceday-gold-coast-2027",
    "type": "event",
    "title": "TAB Magic Millions Raceday",
@@ -4564,40 +4426,6 @@
    "verified": {
     "status": "verified",
     "checked": "2026-12-20"
-   },
-   "added": "2026-11-19"
-  },
-  {
-   "id": "boxing-day-races-sunshine-coast-2026",
-   "type": "event",
-   "title": "Boxing Day Races",
-   "title_zh": "陽光海岸 Boxing Day 賽馬",
-   "category": "sport",
-   "region": "QLD",
-   "city": "Caloundra",
-   "venue": "Sunshine Coast Turf Club",
-   "lat": -26.803,
-   "lng": 153.129,
-   "start": "2026-12-26",
-   "end": "2026-12-26",
-   "schedule_zh": null,
-   "price_zh": "請見官網",
-   "free": false,
-   "highlight": "Boxing Day 賽馬日",
-   "summary_zh": "Sunshine Coast Turf Club 於 Caloundra 舉辦的 Boxing Day 賽馬日，2026 年 12 月 26 日（週六）舉行。",
-   "tip_zh": "票價與入場區域請以官網活動頁或售票頁面為準。",
-   "sources": [
-    {
-     "kind": "official",
-     "platform": "官網網站",
-     "label": "Visit Sunshine Coast – Boxing Day Races 2026",
-     "url": "https://www.visitsunshinecoast.com/event/68db2def41b4004044345b2a/boxing-day-races"
-    }
-   ],
-   "verified": {
-    "status": "partial",
-    "checked": "2026-12-23",
-    "unconfirmed_zh": "官方頁面未列票價與入場區域。"
    },
    "added": "2026-11-19"
   },
@@ -4670,41 +4498,6 @@
    "verified": {
     "status": "verified",
     "checked": "2026-12-19"
-   },
-   "added": "2026-11-20"
-  },
-  {
-   "id": "boxing-day-test-mcg-2026",
-   "type": "event",
-   "title": "2026 Boxing Day Test – Australia v New Zealand (Day 1)",
-   "title_zh": "2026 聖誕節後板球測試賽（墨爾本 MCG）",
-   "category": "sport",
-   "region": "VIC",
-   "city": "Melbourne",
-   "venue": "Melbourne Cricket Ground (MCG)",
-   "lat": -37.82,
-   "lng": 144.9834,
-   "area_zh": null,
-   "start": "2026-12-26",
-   "end": "2026-12-26",
-   "schedule_zh": "12 月 26 日（六）10:30 開賽",
-   "price_zh": "請見官網（已於 Ticketek 開售）",
-   "free": false,
-   "highlight": "年度板球盛事",
-   "summary_zh": "澳洲對紐西蘭板球測試賽首日，於墨爾本板球場舉行，為聖誕節後的代表性體育賽事，適合喜愛運動賽事的旅客。",
-   "tip_zh": "門票經 Ticketek 販售，官網標示一般公眾票已開售；票價以購票頁為準。",
-   "sources": [
-    {
-     "kind": "official",
-     "platform": "官方網站",
-     "label": "MCG – 2026 Boxing Day Test Day 1 活動頁",
-     "url": "https://www.mcg.org.au/events/2026/december/boxing-day-test-day-1-australia-v-new-zealand"
-    }
-   ],
-   "hot": true,
-   "verified": {
-    "status": "verified",
-    "checked": "2026-12-23"
    },
    "added": "2026-11-20"
   },
@@ -6286,39 +6079,6 @@
    "added": "2026-12-15"
   },
   {
-   "id": "cock-of-the-bay-2026",
-   "type": "event",
-   "title": "Cock of the Bay Yacht Race 2026",
-   "title_zh": "Cock of the Bay 帆船賽（節禮日）",
-   "category": "sport",
-   "region": "VIC",
-   "city": "Melbourne",
-   "venue": "Port Melbourne（Station Pier 附近起航）",
-   "lat": -37.8386,
-   "lng": 144.9409,
-   "start": "2026-12-26",
-   "end": "2026-12-26",
-   "schedule_zh": "2026-12-26 上午 10:30 起航",
-   "price_zh": "請見官網（官方頁面未列觀賽費用）",
-   "free": false,
-   "highlight": "節禮日帆船賽",
-   "summary_zh": "2026 年 12 月 26 日節禮日上午 10:30 於 Port Melbourne、Station Pier 附近起航的帆船賽。官網建議觀賽地點包括 Port Melbourne、St Kilda Pier、Brighton Pier 及 Sandringham、Hampton 海濱。",
-   "tip_zh": "觀賽地點請參考官網建議；賽程與終點請以官網公告為準。",
-   "sources": [
-    {
-     "kind": "official",
-     "platform": "官方網站",
-     "label": "ORCV – Cock of the Bay",
-     "url": "https://www.orcv.org.au/cock-of-the-bay"
-    }
-   ],
-   "verified": {
-    "status": "verified",
-    "checked": "2026-12-23"
-   },
-   "added": "2026-12-15"
-  },
-  {
    "id": "yabun-festival-2027",
    "type": "event",
    "title": "Yabun Festival",
@@ -6778,92 +6538,6 @@
     "status": "partial",
     "checked": "2026-12-23",
     "unconfirmed_zh": "官網未列出各項優惠的有效期限，使用前請於 App 內確認。"
-   },
-   "added": "2026-12-20"
-  },
-  {
-   "id": "rolex-sydney-hobart-2026",
-   "type": "event",
-   "title": "Rolex Sydney Hobart Yacht Race 2026",
-   "title_zh": "雪梨至荷伯特帆船賽（節禮日出發）",
-   "category": "sport",
-   "region": "NSW",
-   "city": "Sydney",
-   "venue": "Sydney Harbour（North Head 至 South Head 一帶岸邊）",
-   "lat": -33.838,
-   "lng": 151.277,
-   "start": "2026-12-26",
-   "end": "2026-12-26",
-   "schedule_zh": "12 月 26 日 13:00 出發（AEDT）",
-   "price_zh": "免費觀賽（岸邊制高點）",
-   "free": true,
-   "highlight": "免費觀賽・年度盛事",
-   "summary_zh": "一年一度的長程帆船賽，節禮日下午於雪梨港出發，駛向塔斯馬尼亞荷伯特。官方公布的免費岸邊觀賽地點包括 South Head、North Head、Shark Beach、Christison Park 與 Watsons Bay。",
-   "tip_zh": "CYCA 會所（Darling Point 的 Sydney Race Village）以大螢幕轉播出發畫面，免票開放；岸邊觀賽可選擇官方列出的各處岬角。",
-   "sources": [
-    {
-     "kind": "official",
-     "platform": "官方網站",
-     "label": "Rolex Sydney Hobart – How to follow the start（觀賽指南）",
-     "url": "https://rolexsydneyhobart.com/spectators/how-to-follow-the-start/"
-    },
-    {
-     "kind": "official",
-     "platform": "官方網站",
-     "label": "Rolex Sydney Hobart – 2026 countdown（26 December）",
-     "url": "https://rolexsydneyhobart.com/race/2026/news/pre-race/the-countdown-to-the-2026-rolex-sydney-hobart-begins/"
-    },
-    {
-     "kind": "official",
-     "platform": "官方網站",
-     "label": "Sydney.com – Boxing Day in Sydney",
-     "url": "https://www.sydney.com/destinations/sydney/public-holidays/boxing-day"
-    }
-   ],
-   "verified": {
-    "status": "verified",
-    "checked": "2026-12-23"
-   },
-   "hot": true,
-   "added": "2026-12-20"
-  },
-  {
-   "id": "sydney-sixers-v-brisbane-heat-boxing-day-2026",
-   "type": "event",
-   "title": "BBL|16: Sydney Sixers v Brisbane Heat (Boxing Day Bash)",
-   "title_zh": "BBL 節禮日大戰：Sixers 對 Heat",
-   "category": "sport",
-   "region": "NSW",
-   "city": "Sydney",
-   "venue": "Sydney Cricket Ground（SCG）",
-   "lat": -33.8917,
-   "lng": 151.2247,
-   "start": "2026-12-26",
-   "end": "2026-12-26",
-   "schedule_zh": "12 月 26 日 18:05 開賽（AEDT）",
-   "price_zh": "請見官網",
-   "free": false,
-   "highlight": "節禮日夜間比賽",
-   "summary_zh": "澳洲板球大聯賽（BBL|16）雪梨 Sixers 主場迎戰布里斯本 Heat，於 SCG 舉行，為節禮日傍晚的板球賽事，適合想觀賞本土板球比賽的人。",
-   "tip_zh": "BBL|16 門票自 2026 年 8 月 20 日起發售；本場餘票與票價請至官方頁面的 Ticketmaster 連結確認。",
-   "sources": [
-    {
-     "kind": "official",
-     "platform": "官方網站",
-     "label": "Sydney Cricket Ground – BBL|16 Sydney Sixers v Brisbane Heat",
-     "url": "https://www.sydneycricketground.com.au/events/bbl_16_sydney_sixers_v_brisbane_heat"
-    },
-    {
-     "kind": "official",
-     "platform": "官方網站",
-     "label": "Sydney Sixers – Boxing Day Bash 2026–27 賽程公告",
-     "url": "https://www.sydneysixers.com.au/news/4534497/boxing-day-bash-community-round-return-as-sixers-confirm-historic-home-season"
-    }
-   ],
-   "verified": {
-    "status": "partial",
-    "checked": "2026-12-23",
-    "unconfirmed_zh": "官方頁面未列票價。"
    },
    "added": "2026-12-20"
   },
