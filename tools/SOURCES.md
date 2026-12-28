@@ -370,3 +370,7 @@
 - 2026-12-23｜購物 AU｜Sportsgirl 官網首頁｜https://www.sportsgirl.com.au/｜Sportsgirl 官網首頁，列出 30–50% 全店折扣與 Early Access 橫幅，日期與條款需以官網內頁為準
 - 2026-12-23｜活動 WA｜FRINGE WORLD（官方節目頁）｜https://fringeworld.com.au/whats-on/filter?tab=when｜珀斯藝穗節官網，2027 年 1 月 20 日至 2 月 14 日節目列表；票價與 Fringey Offers 尚未公布
 - 2026-12-23｜活動（SA）｜Tour Down Under（Tour Village 頁）｜https://tourdownunder.com.au/products/events/2027/city-of-adelaide-tour-village｜Santos Tour Down Under 官網，阿德雷德市區免費遊客村 2027 年日期與每日時段
+- 2026-12-29｜活動 WA｜SailGP 官方網站｜https://www.sailgp.com/｜SailGP 國際帆船大獎賽官網，各站賽程與 Australia Sail Grand Prix | Perth 2027 資訊
+- 2026-12-29｜活動 WA｜SailGP 官方售票（Perth）｜https://tickets.sailgp.com/perth｜Australia Sail Grand Prix | Perth 2027 賽程、場地與票種價格（Bathers Bay, Fremantle）
+- 2026-12-29｜活動 NSW｜Cambridge Markets（主辦單位）｜https://cambridgemarkets.com.au/kia-friday-night-racing-at-canterbury-park｜Canterbury Park 週五夜市主辦單位的 2026–27 市集日期與時段一覽
+- 2026-12-29｜活動（VIC）｜Portarlington Mussel Festival 官網｜https://portmusselfestival.com/｜Portarlington 淡菜節官網，2027 年 1 月 9 日日期、票價與預售資訊
