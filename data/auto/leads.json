@@ -1,7 +1,9 @@
 {
- "updated": "2026-12-29 11:03",
+ "updated": "2026-12-29 11:16",
  "note": "自動蒐集的線索（RSS），只是線索，每一筆都要到官方頁面查證。",
- "failed": [],
+ "failed": [
+  "news-15（HTTP 429）"
+ ],
  "leads": [
   {
    "for": "B",
@@ -536,7 +538,7 @@
    "title": "LEGO Star Wars Imperial Lambda-Class Shuttle 75459 $149.99 (RRP $249.99) + Delivery ($0 C&C) @ AG LEGO Certified Stores",
    "url": "https://www.ozbargain.com.au/node/990955",
    "date": "2026-12-29",
-   "snippet": "A part of their LEGO Boxing Day Sales. Effective 40% off RRP. Lowest ever according to price trackers. I’ve been waiting for a decent sale for this set to get it under $150.",
+   "snippet": "A part of their LEGO Boxing Day Sales. Effective 40% off RRP. Lowest ever according to price trackers. I’ve been waiting for a decent sale for this set to get it under $150. Pick up two and make …",
    "first_seen": "2026-12-29",
    "last_seen": "2026-12-29"
   },
@@ -601,10 +603,10 @@
    "last_seen": "2026-12-29"
   },
   {
-   "for": "C",
-   "feed": "news-8",
-   "region": "SA",
-   "topic": "新聞：Adelaide (\"free event\" OR festival OR \"things to do\")",
+   "for": "B",
+   "feed": "news-1",
+   "region": "QLD",
+   "topic": "新聞：Brisbane (\"free event\" OR festival OR \"things to do\")",
    "title": "Laneway Festival 2027 Lineup: Fontaines D.C., Hayley Williams and Slayyyter - RouteNote",
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUlZnNGx0VmdNa1lPRkhZcFhtOTZ4MzJyQ1RqSTZ1M1I0dXlENEQyQmVEdFA4Tm9VSHNUeXRpWXZqZHdrY0hZS2gtMi1jMWVBcXp5YnpDWW1WelUwU2dLNzNUb3dEMXhTWnNTNUlDYVNEbG1KbG9XdTRGTUFtdXhzX0ViU2F0Wm4yVzNYOTNya2ZiSjVzQUVoWktEa2xTRWxONnU4?oc=5",
    "date": "2026-12-29",
@@ -621,6 +623,54 @@
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVmlrdjNwZkU4TkhOa2c5YzBDNFA3b3BlU19aX090cy1meko2VVBJRFlveHpoSDhUTGkwWXprVnBVektNRnlRV0J2UjBwcHdtMUxfakpHQjA3WTNSYUxVVXFicFNqbVdXcHh3MVZvR2QtTFVEN3lJc0pOS2lsVjdpNWY5M2dtdDBrQVZfVDc3UHFDTWNkTWlhbmtfVXU4bnhGc09tcHg1TnU4eUpEaENmcTRXVldoaXc3?oc=5",
    "date": "2026-12-29",
    "snippet": "China’s Visa-Free Travel Extension Supports Australian Tourism Demand Travel And Tour World",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29"
+  },
+  {
+   "for": "A",
+   "feed": "ozb-deals",
+   "region": "AU",
+   "topic": "全澳優惠",
+   "title": "Cuisinart Chefs IA+ Roaster with Rack 39x28cm $58 + Delivery ($0 C&C Sydney) @ Peter's of Kensington",
+   "url": "https://www.ozbargain.com.au/node/990971",
+   "date": "2026-12-29",
+   "snippet": "Features: Professional gauge, hard anodised aluminium construction French inspired cast handles, riveted for added strength Whitford Quantanium Non-Stick Coating PFOA, lead and cadmium free Pan …",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29"
+  },
+  {
+   "for": "A",
+   "feed": "ozb-deals",
+   "region": "AU",
+   "topic": "全澳優惠",
+   "title": "[Free Android] Gutenberg Classics: E-Reader – Read 62,000+ Classic Books, Free eBooks @ Google Play Store",
+   "url": "https://www.ozbargain.com.au/node/990970",
+   "date": "2026-12-29",
+   "snippet": "We’ve launched our app and would love feedback from the OzBargain community! To be transparent, we used AI to help refine the screen-light measurements and create a warmer display feel, as well as …",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29"
+  },
+  {
+   "for": "A",
+   "feed": "ozb-deals",
+   "region": "AU",
+   "topic": "全澳優惠",
+   "title": "Up to US$500/Month Included OpenAI API Credits for Eligible Paid ChatGPT Pro & Business Subscribers @ OpenAI",
+   "url": "https://www.ozbargain.com.au/node/990968",
+   "date": "2026-12-29",
+   "snippet": "If you already pay for ChatGPT Pro or manage a paid ChatGPT Business workspace, check whether you have an unclaimed API credit benefit. No additional subscription or API payment method is required …",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29"
+  },
+  {
+   "for": "A",
+   "feed": "ozb-deals",
+   "region": "AU",
+   "topic": "全澳優惠",
+   "title": "Gravastar Mercury V75 Keyboard $300.99 (RRP $429.99) Delivered @ Clever House Online Amazon",
+   "url": "https://www.ozbargain.com.au/node/990967",
+   "date": "2026-12-29",
+   "snippet": "Gawd damn check this thing out. I have no idea whether it's any good but it's cheaper than anywhere else and it looks bananas. Features: Enhanced Gaming Experience: Experience …",
    "first_seen": "2026-12-29",
    "last_seen": "2026-12-29"
   },
@@ -653,7 +703,7 @@
    "feed": "ozb-deals",
    "region": "AU",
    "topic": "全澳優惠",
-   "title": "Joolz Hub2 Stroller $719.10 (Was $1,099) + Delivery ($0 C&C Where Available) @ Baby Bunting",
+   "title": "Joolz Hub2 Stroller $719.10 (Was $1,099) + Delivery ($0 C&C) @ Baby Bunting",
    "url": "https://www.ozbargain.com.au/node/990928",
    "date": "2026-12-28",
    "snippet": "The Joolz Hub2 stroller is reduced from $1,099 to $799, and qualifies for Baby Bunting’s extra 10% Spend & Save offer on purchases of $750 or more. This brings the price down to $719.10 at …",
@@ -9019,54 +9069,6 @@
    "snippet": "Similar to previous, a little more $ but with basically all sizes US 7-14 available Features: * Genuine oiled leather uppers * Bounce removable contoured footbed with builtin arch support …",
    "first_seen": "2026-12-25",
    "last_seen": "2026-12-25"
-  },
-  {
-   "for": "A",
-   "feed": "ozb-deals",
-   "region": "AU",
-   "topic": "全澳優惠",
-   "title": "Kogan Money Credit Card: $400 Kogan Credit ($3,000 Spend in 90 Days), $0 Annual Fee, Free Kogan FIRST Membership @ Kogan Money",
-   "url": "https://www.ozbargain.com.au/node/990366",
-   "date": "2026-12-25",
-   "snippet": "The $400 Kogan.com credit offer is back for Boxing Day. Apply for a new Kogan Money Credit Card by 17 January 2027 and spend $3,000 on eligible purchases within 90 days of approval. $0 annual …",
-   "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25"
-  },
-  {
-   "for": "A",
-   "feed": "ozb-deals",
-   "region": "AU",
-   "topic": "全澳優惠",
-   "title": "Bambu Lab P2S C $999, X2D C $1299, H2S C $2029 & 10% Bonus Gift Card + Delivery ($0 C&C/In-Store) @ Harvey Norman",
-   "url": "https://www.ozbargain.com.au/node/990364",
-   "date": "2026-12-25",
-   "snippet": "Item Price Bonus gift card (10%) Effective cost P2S AMS 2 Combo $999.00 $99.90 ~$899.10 X2D AMS 2 Combo $1,299.00 $129.90 ~$1,169.10 H2S AMS 2 Combo $2,029.00 …",
-   "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25"
-  },
-  {
-   "for": "E",
-   "feed": "news-15",
-   "region": "AU",
-   "topic": "新聞：(Jetstar OR \"Virgin Australia\" OR Qantas OR Rex) (sale OR fares OR deal)",
-   "title": "Amazfit T-Rex 3 Smartwatch Provides Strong Endurance and Tracking for Active Users, Gets $85 Price Cut - TechEBlog -",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdDEzN0prRFczcnpUa2JJMVRrckpVVVB6V0hJa1RuSmM1SzItVGE1SEdBdG40RDhBTl9OTWx6ZUZNRUJORFJGay16bElwWS12YTl2U2otMVJqV2JEeEFZdExQYnZycHZTMmxKQ2lIRzY0VEI2ZmlvTXBsTGpxUDRmelhCQUFHa2dTVmFZRjVNWQ?oc=5",
-   "date": "2026-12-25",
-   "snippet": "Amazfit T-Rex 3 Smartwatch Provides Strong Endurance and Tracking for Active Users, Gets $85 Price Cut TechEBlog -",
-   "first_seen": "2026-12-25",
-   "last_seen": "2026-12-26"
-  },
-  {
-   "for": "A",
-   "feed": "ozb-freebies",
-   "region": "AU",
-   "topic": "免費",
-   "title": "[VIC] Free Breakfast Muffin from 7-11am Saturday & Sunday (26/12 & 27/12) @ The Underdog (Carnegie)",
-   "url": "https://www.ozbargain.com.au/node/990434",
-   "date": "2026-12-25",
-   "snippet": "FREE BREKKIE MUFFIN! SAT 26 & SUN 27 DEC · 7AM–11AM Crispy bacon, scrambled eggs and melted Swiss cheese on a toasted English muffin. One FREE muffin per person. Just ask for …",
-   "first_seen": "2026-12-25",
-   "last_seen": "2026-12-27"
   }
  ]
 }
