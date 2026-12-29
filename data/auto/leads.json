@@ -1,9 +1,7 @@
 {
- "updated": "2026-12-29 11:16",
+ "updated": "2026-12-29 11:48",
  "note": "自動蒐集的線索（RSS），只是線索，每一筆都要到官方頁面查證。",
- "failed": [
-  "news-15（HTTP 429）"
- ],
+ "failed": [],
  "leads": [
   {
    "for": "B",
@@ -671,6 +669,18 @@
    "url": "https://www.ozbargain.com.au/node/990967",
    "date": "2026-12-29",
    "snippet": "Gawd damn check this thing out. I have no idea whether it's any good but it's cheaper than anywhere else and it looks bananas. Features: Enhanced Gaming Experience: Experience …",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29"
+  },
+  {
+   "for": "A",
+   "feed": "ozb-deals",
+   "region": "AU",
+   "topic": "全澳優惠",
+   "title": "[Switch] Death Squared $2.24, Super One More Jump $1.50 @ Nintendo eShop",
+   "url": "https://www.ozbargain.com.au/node/990972",
+   "date": "2026-12-29",
+   "snippet": "Super One More Jump Super One More Jump is a hand-crafted, frantic, one touch arcade platformer. From the studio that brought you Death Squared. Super One More Jump is a hand-crafted intense …",
    "first_seen": "2026-12-29",
    "last_seen": "2026-12-29"
   },
@@ -6462,6 +6472,36 @@
    "feed": "ef-sydney",
    "region": "NSW",
    "topic": "雪梨活動",
+   "title": "Sydney Secrets Lunch Cruise",
+   "url": "https://www.eventfinda.com.au/2025/sydney-secrets-lunch-cruise/sydney/the-rocks",
+   "date": "2026-12-30",
+   "snippet": "Enjoy an intimate and unforgettable afternoon aboard a luxury sports cruiser as you explore the hidden corners of Sydney Harbour. Cruise past world-famous landmarks, discover harbourside gems, and venture into secluded .",
+   "when": "Friday, 3 October 2025 - Wednesday, 30 December 2026",
+   "time": "Friday 3rd Oct, 12.15pm – Wednesday 30th Dec, 4.30pm",
+   "venue": "Campbells Cove",
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-29"
+  },
+  {
+   "for": "C",
+   "feed": "ef-sydney",
+   "region": "NSW",
+   "topic": "雪梨活動",
+   "title": "Luxury Catamaran Buffet Lunch Cruise",
+   "url": "https://www.eventfinda.com.au/2026/luxury-catamaran-buffet-lunch-cruise/sydney/darling-harbour",
+   "date": "2026-12-30",
+   "snippet": "Experience Sydney Harbour at its best aboard a luxury catamaran, combining iconic sightseeing with a generous multi-cuisine buffet for the ultimate day on the water. Cruise past Sydney’s most famous landmarks, ... Sydney",
+   "when": "Saturday, 11 April 2026 - Wednesday, 31 March 2027",
+   "time": "Saturday 11th Apr, 12.15pm – Wednesday 31st Mar, 2.00pm",
+   "venue": "Prestige Harbour Cruises",
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-29"
+  },
+  {
+   "for": "C",
+   "feed": "ef-sydney",
+   "region": "NSW",
+   "topic": "雪梨活動",
    "title": "Golden Glow Sunset Harbour Cruise",
    "url": "https://www.eventfinda.com.au/2025/golden-glow-sunset-harbour-cruise/sydney/darling-harbour",
    "date": "2026-12-29",
@@ -6557,36 +6597,6 @@
    "when": "Saturday, 15 November 2025 - Friday, 31 December 2027",
    "time": "Saturday 15th Nov, 5.30pm – Friday 31st Dec, 7.00pm",
    "venue": "Adelaide",
-   "first_seen": "2026-12-26",
-   "last_seen": "2026-12-29"
-  },
-  {
-   "for": "C",
-   "feed": "ef-sydney",
-   "region": "NSW",
-   "topic": "雪梨活動",
-   "title": "Sydney Secrets Lunch Cruise",
-   "url": "https://www.eventfinda.com.au/2025/sydney-secrets-lunch-cruise/sydney/the-rocks",
-   "date": "2026-12-29",
-   "snippet": "Enjoy an intimate and unforgettable afternoon aboard a luxury sports cruiser as you explore the hidden corners of Sydney Harbour. Cruise past world-famous landmarks, discover harbourside gems, and venture into secluded .",
-   "when": "Friday, 3 October 2025 - Wednesday, 30 December 2026",
-   "time": "Friday 3rd Oct, 12.15pm – Wednesday 30th Dec, 4.30pm",
-   "venue": "Campbells Cove",
-   "first_seen": "2026-12-26",
-   "last_seen": "2026-12-29"
-  },
-  {
-   "for": "C",
-   "feed": "ef-sydney",
-   "region": "NSW",
-   "topic": "雪梨活動",
-   "title": "Luxury Catamaran Buffet Lunch Cruise",
-   "url": "https://www.eventfinda.com.au/2026/luxury-catamaran-buffet-lunch-cruise/sydney/darling-harbour",
-   "date": "2026-12-29",
-   "snippet": "Experience Sydney Harbour at its best aboard a luxury catamaran, combining iconic sightseeing with a generous multi-cuisine buffet for the ultimate day on the water. Cruise past Sydney’s most famous landmarks, ... Sydney",
-   "when": "Saturday, 11 April 2026 - Wednesday, 31 March 2027",
-   "time": "Saturday 11th Apr, 12.15pm – Wednesday 31st Mar, 2.00pm",
-   "venue": "Prestige Harbour Cruises",
    "first_seen": "2026-12-26",
    "last_seen": "2026-12-29"
   },
@@ -8610,6 +8620,21 @@
    "feed": "ef-perth",
    "region": "WA",
    "topic": "伯斯活動",
+   "title": "Oceans: The World Beneath the Waves",
+   "url": "https://www.eventfinda.com.au/2026/oceans-the-world-beneath-the-waves/perth",
+   "date": "2026-12-30",
+   "snippet": "Explore the wonders of our oceans in Scitech's brand-new feature exhibition, Oceans: The World Beneath the Waves, developed in partnership with Minderoo Foundation. Climb aboard a research vessel and discover how ... Per",
+   "when": "Wednesday, 11 November 2026 - Sunday, 31 January 2027",
+   "time": "Wednesday 11th Nov, 9.30am – Sunday 31st Jan, 4.00pm",
+   "venue": "Scitech",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-29"
+  },
+  {
+   "for": "C",
+   "feed": "ef-perth",
+   "region": "WA",
+   "topic": "伯斯活動",
    "title": "Perth's True Crime Tour",
    "url": "https://www.eventfinda.com.au/2025/perths-true-crime-tour/perth",
    "date": "2026-12-29",
@@ -8664,21 +8689,6 @@
    "venue": "Sydney",
    "first_seen": "2026-12-25",
    "last_seen": "2026-12-28"
-  },
-  {
-   "for": "C",
-   "feed": "ef-perth",
-   "region": "WA",
-   "topic": "伯斯活動",
-   "title": "Oceans: The World Beneath the Waves",
-   "url": "https://www.eventfinda.com.au/2026/oceans-the-world-beneath-the-waves/perth",
-   "date": "2026-12-29",
-   "snippet": "Explore the wonders of our oceans in Scitech's brand-new feature exhibition, Oceans: The World Beneath the Waves, developed in partnership with Minderoo Foundation. Climb aboard a research vessel and discover how ... Per",
-   "when": "Wednesday, 11 November 2026 - Sunday, 31 January 2027",
-   "time": "Wednesday 11th Nov, 9.30am – Sunday 31st Jan, 4.00pm",
-   "venue": "Scitech",
-   "first_seen": "2026-12-25",
-   "last_seen": "2026-12-29"
   },
   {
    "for": "A",
@@ -9055,18 +9065,6 @@
    "url": "https://www.ozbargain.com.au/node/990368",
    "date": "2026-12-25",
    "snippet": "Further price drop from this earlier deal, which was already a great price for a brilliant camera: https://www.ozbargain.com.au/node/987397 Now the listed price has fallen to $2,199 but you can get …",
-   "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25"
-  },
-  {
-   "for": "A",
-   "feed": "ozb-deals",
-   "region": "AU",
-   "topic": "全澳優惠",
-   "title": "Hush Puppies Men's Gravity Sneaker, Navy Wild $79.99 Delivered @ Amazon AU",
-   "url": "https://www.ozbargain.com.au/node/990367",
-   "date": "2026-12-25",
-   "snippet": "Similar to previous, a little more $ but with basically all sizes US 7-14 available Features: * Genuine oiled leather uppers * Bounce removable contoured footbed with builtin arch support …",
    "first_seen": "2026-12-25",
    "last_seen": "2026-12-25"
   }
