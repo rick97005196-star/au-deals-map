@@ -1,11 +1,7 @@
 {
- "updated": "2026-12-30 08:51",
+ "updated": "2026-12-30 09:29",
  "note": "自動蒐集的線索（RSS），只是線索，每一筆都要到官方頁面查證。",
- "failed": [
-  "news-2（HTTP 429）",
-  "news-5（HTTP 429）",
-  "news-6（HTTP 429）"
- ],
+ "failed": [],
  "leads": [
   {
    "for": "C",
@@ -357,10 +353,10 @@
    "feed": "ozb-deals",
    "region": "AU",
    "topic": "全澳優惠",
-   "title": "Liquorland 20% Cashback + 10% Apple Pay @ ShopBack",
+   "title": "Liquorland 20% Cashback ($40 Cap) + 10% Apple Pay Bonus Cashback ($25 Cap) @ ShopBack",
    "url": "https://www.ozbargain.com.au/node/991052",
    "date": "2026-12-30",
-   "snippet": "10packs of 6% 196 Suntory are $31.50 after cashback.",
+   "snippet": "10packs of 6% 196 Suntory are $31.50 after cashback. Pay with Apple Pay using a card linked to your ShopBack account. The linked card should come from Westpac / St George, Bank of Melbourne, Bank …",
    "first_seen": "2026-12-30",
    "last_seen": "2026-12-30"
   },
@@ -493,6 +489,102 @@
    "url": "https://www.ozbargain.com.au/node/991055",
    "date": "2026-12-30",
    "snippet": "Husqvarna Boxing Day Offer. It ends Sun 3 Jan 2027, 11:59pm Melbourne time. • 120 Mark II chainsaw: $264 (Husqvarna RRP $399) • 130 chainsaw: $403 (Husqvarna RRP $569) Limited stock. Delivery …",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30"
+  },
+  {
+   "for": "A",
+   "feed": "ozb-deals",
+   "region": "AU",
+   "topic": "全澳優惠",
+   "title": "10% off Minimum $60 Spend at Coles Online or in-Store (Max $50 off, Activation Required) @ Flybuys",
+   "url": "https://www.ozbargain.com.au/node/991060",
+   "date": "2026-12-30",
+   "snippet": "Get 10% off a single Coles shop of $60 or more¹ Stock up on all your in-season favourites and save with this exclusive offer. Get 10% off one Coles shop of $60 or more from Wed 30 Dec to Fri 1 …",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30"
+  },
+  {
+   "for": "A",
+   "feed": "ozb-deals",
+   "region": "AU",
+   "topic": "全澳優惠",
+   "title": "JISULIFE Neck Fan 5, 100 Speed, Wearable clip $49.99 (RRP $69.99) +Delivery ($0 Prime/$59 Spend) @ JISULIFE-AU Amazon",
+   "url": "https://www.ozbargain.com.au/node/991059",
+   "date": "2026-12-30",
+   "snippet": "Just got this and tested on 40 degree heat. It generates a pretty strong breeze. Decent battery life but a bit noisy. Best selling point is that it clips onto your belt, allowing it to generate a …",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30"
+  },
+  {
+   "for": "A",
+   "feed": "ozb-deals",
+   "region": "AU",
+   "topic": "全澳優惠",
+   "title": "Amazon & CommBank Yello Joy Pass Free Movie",
+   "url": "https://www.ozbargain.com.au/node/991058",
+   "date": "2026-12-30",
+   "snippet": "I jumped onto Amazon this morning and saw a Commbank JoyPass ad, it states if you are a Commbank member and Amazon you can earn a free Movie by watching 7 hours of PRIME and all you had to do is …",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30"
+  },
+  {
+   "for": "A",
+   "feed": "ozb-deals",
+   "region": "AU",
+   "topic": "全澳優惠",
+   "title": "UA 195 Basketball Orange $5 @Rebel",
+   "url": "https://www.ozbargain.com.au/node/991056",
+   "date": "2026-12-30",
+   "snippet": "This deal was posted yesterday but I think Rebel removed the page or OOS. I searched the same basketball and looks like they posted a new link. It's still $5, available for CC",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30"
+  },
+  {
+   "for": "B",
+   "feed": "news-1",
+   "region": "QLD",
+   "topic": "新聞：Brisbane (\"free event\" OR festival OR \"things to do\")",
+   "title": "Looking for Things to Do in Sydney This New Year Long Weekend? - Sydney FC",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRDVsLVhwVHJNcTFzYVZaelR1Snd4M3JlN3RFeG5Xb1lJRXh6eFRnMEJHeFFKaEp6dS1PQ3hVS09jZVZtVWZPRWQ3ZDJfMlNNZHpsd2FoU3pfQ1RsZnctM0xFTzZmMFJLWl9qODZsYzFtSFVTRHB6REl0T3dqUG5tSS1WQ19ZYjBuc1dWWjdZUjRCdnBHOWV3?oc=5",
+   "date": "2026-12-30",
+   "snippet": "Looking for Things to Do in Sydney This New Year Long Weekend? Sydney FC",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30"
+  },
+  {
+   "for": "B",
+   "feed": "news-3",
+   "region": "QLD",
+   "topic": "新聞：(Cairns OR Townsville OR Toowoomba) (festival OR event)",
+   "title": "Emergency crews respond to string of serious crashes, fires over festive long weekend - The Cairns Post",
+   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQMzY0SkZPS3dObXZhaUZjMC13RjBNQ1FTMDRUR3VUS01zTU1wQm11Y0g5R1JWdkNuRWhmUVNramNwQUFKZElPM0c2MzJkZFpuMllLd1czR0FiM1ZleXpLa25jQmhVVTU4bTVTV1dWV2lZbGI0eC1VWF95WWFWR1ZpaHA4cEJKXzREdE1WZG13TG80eDllLUd6UUVwa1Z5bUItOFo4bF9Nc25veENhcHFSdWV6WTR6QjJLMWxlOV8wWE5RZEI2U0ZMQkhKTTY3WGlhZnR5WVVyLXgwQVJ4WUZUNTVLUTFOWC02eFFfMFVjNndNY05kMWR1QkduY0liVHc?oc=5",
+   "date": "2026-12-30",
+   "snippet": "Emergency crews respond to string of serious crashes, fires over festive long weekend The Cairns Post",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30"
+  },
+  {
+   "for": "C",
+   "feed": "news-5",
+   "region": "VIC",
+   "topic": "新聞：Melbourne (\"free event\" OR festival OR \"things to do\")",
+   "title": "AUSTRALIAN FILM FESTIVAL OF INDIA KICKSTARTS ITS COMEBACK TOUR AS FIRST LIGHT BEGINS ITS OSCAR CAMPAIGN IN INDIA WITH THE FESTIVAL - FilmInk",
+   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOY2JHZERTYlF3emlwSVBFN2Q2MkRQLUFISmhMZ0tFd1FMR2pxc0l1T3lPdi1tWHJYS3Y2S1JyVzFya3hxcFVldHFLUmVkVk51VFhoQmhpTlVJYjVKeUh0aVNuWmhMS0ZjV0wtNUxLcGE4S3hsMEQ3ZURLWUN4UVZxaWw2WHVKeWtTQTNQSUhhWktLVnRVbUxzR2NYSllFbXRuZlM2X2JsREVWdDJ2VUJiWEVTNnV2SUpTX2YtV3RkOG1pUS1NT296ZEx1QnhQLW9oemJaaUNQdkxWX3Vuakp5ei1HNm9ZQzZ4Y3otUjY1anZGQVVmaWtIZGpNc3Z5Q081T0E?oc=5",
+   "date": "2026-12-30",
+   "snippet": "AUSTRALIAN FILM FESTIVAL OF INDIA KICKSTARTS ITS COMEBACK TOUR AS FIRST LIGHT BEGINS ITS OSCAR CAMPAIGN IN INDIA WITH THE FESTIVAL FilmInk",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30"
+  },
+  {
+   "for": "C",
+   "feed": "news-6",
+   "region": "WA",
+   "topic": "新聞：Perth WA (\"free event\" OR festival OR \"things to do\")",
+   "title": "Perth Design Week 2027: March 11 to 18 in Western Australia, District Festival of Studios, Galleries and Local Materials - stupidDOPE",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5kYXpHaFg5dnltYVRqUGJFT3NDREFWbExUUUpjaVVMRGowSzFUb0FBVlhaazFBZDB0Mzc4LWxMQ1JpT0NOZkgwUXNzcS05dGd3WmN4WVgtN2pHbnRORzJ6NU5jODBXRmp3U2hsajZrOWM1ZEpi?oc=5",
+   "date": "2026-12-30",
+   "snippet": "Perth Design Week 2027: March 11 to 18 in Western Australia, District Festival of Studios, Galleries and Local Materials stupidDOPE",
    "first_seen": "2026-12-30",
    "last_seen": "2026-12-30"
   },
@@ -925,6 +1017,18 @@
    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdzlqRWtlM09qUm9XQzAwa2Ztc3VlU01wQTd0WENjRFlvM1RKZ01qdnVjYy1lakJlMFdnckdSUy1lNEx4T1dKSUJWWkw4Z25Qc29mNFdDUzFrRF8zLVRHUEswXzlkZTBrZ1p3X3RrRi1fam54MlVhckM1bmljLS1tWTJSYkRqVV9FRE1lalVzN01MREJfVk16NnZHTDE4T1kzT1lfWDl4bkIxZlM4dF85UnkzbkVqcTNrbDFuU204OWdPRTQwelV6ZA?oc=5",
    "date": "2026-12-29",
    "snippet": "Free ice rink and sculptures at the Petit Palais: top picks from January 1 to 3 Sortir à Paris",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30"
+  },
+  {
+   "for": "C",
+   "feed": "news-4",
+   "region": "NSW",
+   "topic": "新聞：Sydney (\"free event\" OR festival OR \"things to do\")",
+   "title": "Following Festival Success of The Charitable Sisterhood, Eternal Entertainment Develops My Vertical Neighbourhood for Sydney Production - FilmInk",
+   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOSmtDR29KX2x1TDhndXluZkdyaGF4V1JIRGZHWG5mcmNrc1ZDZzhSeV8zY0Y3RlJBV2tZaEV0MlVkRlc0NXE2MmZHaTA0R2UtQkJaSkVrNXA2OGxlSm9OZm5BZ2VHMzFLU093dlhsREpZTHBBNW5HcmUtZENBNGRESDQza0t5ZS1saVNYOTQ4dHFLczNIOFp1M2h6ZGhMNUtENzNuQXI4UlVtd3pubUdaOHdHQ1ZqQzRzYjBCa0hhVmVUclVsYWJyejFlbjNTRUt1dFNPS2hoYWV6SVVZMjBxOURXRW4tNVdUVjRGRkwxT1dZazFQai1vc1QzTm9aaUZKeUlITU45WQ?oc=5",
+   "date": "2026-12-29",
+   "snippet": "Following Festival Success of The Charitable Sisterhood, Eternal Entertainment Develops My Vertical Neighbourhood for Sydney Production FilmInk",
    "first_seen": "2026-12-30",
    "last_seen": "2026-12-30"
   },
@@ -8953,114 +9057,6 @@
    "snippet": "Upsized cashback for a limited time. New MacBook Pro (M5), MacBook Air (M5), MacBook Pro (M6), MacBook Pro PROLED XDR Display, new iPad Air (M4), watch bands, iPhone 17, iPhone 17e, HomePod mini 2, …",
    "first_seen": "2026-12-26",
    "last_seen": "2026-12-26"
-  },
-  {
-   "for": "A",
-   "feed": "ozb-deals",
-   "region": "AU",
-   "topic": "全澳優惠",
-   "title": "Motorola Moto Buds+ ANC Wireless Earbuds (Grey or Sand) $65 + Delivery @ JB Hi-Fi",
-   "url": "https://www.ozbargain.com.au/node/990505",
-   "date": "2026-12-26",
-   "snippet": "JB has the original Moto Buds+ for $65 (ticket price $249), while stocks last. Both colours were listed as available online when checked; Sand was marked limited stock. Delivery and collection …",
-   "first_seen": "2026-12-26",
-   "last_seen": "2026-12-26"
-  },
-  {
-   "for": "E",
-   "feed": "news-15",
-   "region": "AU",
-   "topic": "新聞：(Jetstar OR \"Virgin Australia\" OR Qantas OR Rex) (sale OR fares OR deal)",
-   "title": "Virgin Australia launches Boxing Day sale with flights from $75 - News24",
-   "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxOeXNORm5oTkZzdlE0RkZ0Xy1VUHVwZFBjU3pleTEtYkVPSGZnVklkT3M3cFVZc3JTamUtR0s3Zzk0VlluNU5ma0xvc2d5RlF0VzZ6aURpRERCU3FpU0dnZzJGbnhic01KSFR1RTJZbWFzUEZra1BVSFJSY2xWeElVV1Bkb1c2WFc0TXpvVWZqdXluckNGd2pzakMwS1RfNXM0a0VsU25yWEp1SFVJT2drVFFwSTloUnJLVlpwY1ItTFlYMlRVQWx4SE5QRXBxWXd4UXhqOVE1YkQwZDdpZ2R1d0FSZ1NEZkRvSUdhNGk5MkFtT1ZjSVk1c2l0RDExa256cW12VmtFY1d0bThWajU0WmxwcEI5X2R4dEZKRy1QZF8yN0JC0gGqAkFVX3lxTE9ELUNESVoxYmlWWjR4TndodU1GV2M0UUhKUXp2cm85bmJlWE9mN3NqY1FkcnJuUmQxc2Z6Y1NIYUM2RUJnUWVJWDFMd1Y1NS1KWl9fRHhEa3Y5SURlaFcyeDA2aHlZWUFHMmVIc3JnMmJhQWh1VlpHTEF0aGhIRGVkaGRhTWNjcGc0SWZLNE1GTFh2bGdBM1otRFdoZm81UlU4elpET2xOOVQ1WWYxMUFYRFd2MmVuWWRaTzgwajg1ckFFbmo4TDNBMWxfdERKU1NyTW9mZ2Y1cklRWjJJSlUwNlpYQm9aNUI3d3MyUGJOUm1QbEFXWlZ4SDZnT3VTNUJyaldaSzBIQWxkRF9CU1J3U3hjZWtsR0lOdGYzbldjLWtiUFJEMGZzVlE?oc=5",
-   "date": "2026-12-26",
-   "snippet": "Virgin Australia launches Boxing Day sale with flights from $75 News24",
-   "first_seen": "2026-12-26",
-   "last_seen": "2026-12-28"
-  },
-  {
-   "for": "E",
-   "feed": "news-16",
-   "region": "AU",
-   "topic": "新聞：(\"free public transport\" OR \"free travel\" OR \"fare\") (Queensland OR NSW OR Victoria OR Perth OR Adelaide OR Tasmania OR Canberra OR Darwin)",
-   "title": "Massive Boxing Day sale with $75 flights - The Courier Mail",
-   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNTGwxcXd0UzkyU2oyaDB4RTJyckVTb3dGZklrQWNaeUs2U2R2ekNLc3RMVU1odFFWR3FoQWJpbFhQclBLVDBaelF3cXZleGZIemFoZDlOVndkNVg1ejJkSkVhRjdBM3hkczdmUWpqQ1R1WThOWHpUYkJRUmV5aGlMd0dqSk5jRmJnNjh6QWNXUUVfekpLN1QzQ2ZscFFWUGlsLUZodXo5NjF4U0ctMVFkbW9kRzlUZ1llVklzR2pBVUswd0g4Z09fQ1Zxb0tfUk9HYnlMS0l2clduaHN3Vl9IRUd0LUUwMjhMazJKa2FOMW8?oc=5",
-   "date": "2026-12-26",
-   "snippet": "Massive Boxing Day sale with $75 flights The Courier Mail",
-   "first_seen": "2026-12-26",
-   "last_seen": "2026-12-27"
-  },
-  {
-   "for": "A",
-   "feed": "news-18",
-   "region": "AU",
-   "topic": "新聞：(Kmart OR \"Big W\" OR \"Target Australia\" OR \"JB Hi-Fi\" OR Myer) sale",
-   "title": "Bargain overload: Are Northlanders buying into Boxing Day hype? - NZ Herald",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPUGIzVFVPVXpXTEJ1VTJxRUwyMVd3SU5yb3FOa1Fpd25rODRwaHR2NnJ4RDRici13akQxYjRWallOMjdwSW5COHZIOGZtZGNjaklRZGdhVmROek9nWnZ5WWZBeFNTd2lpSmtJWDhvQkkyTlJweVZFVXU3Umduek5CTTU2bG1lbzZjRGRBYmk0LXlzR3lMNjEyd0lWYW1oMHVtdUxQTGY1UHR4RlZzd0lqYkZwaXY1Yk5zN1RURnNZRHZTVWVYaWxfYkFTSjdTVU1EOUE?oc=5",
-   "date": "2026-12-26",
-   "snippet": "Bargain overload: Are Northlanders buying into Boxing Day hype? NZ Herald",
-   "first_seen": "2026-12-26",
-   "last_seen": "2026-12-27"
-  },
-  {
-   "for": "A",
-   "feed": "ozb-deals",
-   "region": "AU",
-   "topic": "全澳優惠",
-   "title": "15% off Sitewide (Excludes Batteries) + Further 10% off with Newsletter Signup @ STIHL",
-   "url": "https://www.ozbargain.com.au/node/990666",
-   "date": "2026-12-26",
-   "snippet": "Hi All, First time posting, apologies if anything isn't quite right. STIHL Australia are running a 15% off deal which stacks with a 10% Newsletter sign up bonus. To get the 10% discount …",
-   "first_seen": "2026-12-26",
-   "last_seen": "2026-12-27"
-  },
-  {
-   "for": "A",
-   "feed": "ozb-deals",
-   "region": "AU",
-   "topic": "全澳優惠",
-   "title": "[Switch 2] [Pre-Order] Metroid Ravenous $88 Delivered @ Amazon AU",
-   "url": "https://www.ozbargain.com.au/node/990665",
-   "date": "2026-12-26",
-   "snippet": "For those looking for the standard edition. At the time of posting, this is the cheapest preorder price I’ve come across yet. ((Might be worth preordering this for $0 charge, just to secure the …",
-   "first_seen": "2026-12-26",
-   "last_seen": "2026-12-27"
-  },
-  {
-   "for": "A",
-   "feed": "ozb-deals",
-   "region": "AU",
-   "topic": "全澳優惠",
-   "title": "CoolCabana 5 (Large) Plus Grass Kit $199 Incl Delivery @ CoolCabanas",
-   "url": "https://www.ozbargain.com.au/node/990663",
-   "date": "2026-12-26",
-   "snippet": "Large Coolcabana (5.8m2) with grass kit, RRP $328. Large Navy stripe colour only for this price. Other colours also on sale for $229 without the grass kit.",
-   "first_seen": "2026-12-26",
-   "last_seen": "2026-12-27"
-  },
-  {
-   "for": "A",
-   "feed": "ozb-deals",
-   "region": "AU",
-   "topic": "全澳優惠",
-   "title": "KitchenAid KSM195 4.8L Artisan Stand Mixer Empire Red $483.12 + Free Delivery / C&C @ Bing Lee",
-   "url": "https://www.ozbargain.com.au/node/990662",
-   "date": "2026-12-26",
-   "snippet": "+13% Shopback cashback Kitchenaid KSM50 Feather Pink on special order $711.92. I do not think I have seen it cheaper for the newer model. Approx $619 with …",
-   "first_seen": "2026-12-26",
-   "last_seen": "2026-12-27"
-  },
-  {
-   "for": "A",
-   "feed": "ozb-deals",
-   "region": "AU",
-   "topic": "全澳優惠",
-   "title": "DJI Osmo Pocket 3 Creator Combo, Vlogging Camera with 1'' CMOS &… $618 ($543.84 at checkout with promo) Delivered @ Bing Lee",
-   "url": "https://www.ozbargain.com.au/node/990661",
-   "date": "2026-12-26",
-   "snippet": "Good price for Australia stock. I can't change the store, so here's the bing lee link: https://www.binglee.com.au/products/dji-osmo-pocket-3-creato… There is the newer 4 but for the …",
-   "first_seen": "2026-12-26",
-   "last_seen": "2026-12-27"
   }
  ]
 }
