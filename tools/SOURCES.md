@@ -374,3 +374,4 @@
 - 2026-12-29｜活動 WA｜SailGP 官方售票（Perth）｜https://tickets.sailgp.com/perth｜Australia Sail Grand Prix | Perth 2027 賽程、場地與票種價格（Bathers Bay, Fremantle）
 - 2026-12-29｜活動 NSW｜Cambridge Markets（主辦單位）｜https://cambridgemarkets.com.au/kia-friday-night-racing-at-canterbury-park｜Canterbury Park 週五夜市主辦單位的 2026–27 市集日期與時段一覽
 - 2026-12-29｜活動（VIC）｜Portarlington Mussel Festival 官網｜https://portmusselfestival.com/｜Portarlington 淡菜節官網，2027 年 1 月 9 日日期、票價與預售資訊
+- 2026-12-30｜活動（SA）｜City of Unley – Twilight Tunes｜https://www.unley.sa.gov.au/twilight｜Unley 市政府夏季免費音樂會 2027 年活動總頁（Soutar Park，每週五晚間）；活動目錄頁為 unley.sa.gov.au/Events-directory
