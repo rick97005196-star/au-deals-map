@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-30 08:42",
+ "updated": "2026-12-30 08:51",
  "note": "自動蒐集的線索（RSS），只是線索，每一筆都要到官方頁面查證。",
- "failed": [],
+ "failed": [
+  "news-2（HTTP 429）",
+  "news-5（HTTP 429）",
+  "news-6（HTTP 429）"
+ ],
  "leads": [
   {
    "for": "C",
@@ -485,6 +489,18 @@
    "feed": "ozb-deals",
    "region": "AU",
    "topic": "全澳優惠",
+   "title": "Husqvarna 120 Mark II Chainsaw $264, 130 Chainsaw $403 + Delivery @ Hampton Mower Centre",
+   "url": "https://www.ozbargain.com.au/node/991055",
+   "date": "2026-12-30",
+   "snippet": "Husqvarna Boxing Day Offer. It ends Sun 3 Jan 2027, 11:59pm Melbourne time. • 120 Mark II chainsaw: $264 (Husqvarna RRP $399) • 130 chainsaw: $403 (Husqvarna RRP $569) Limited stock. Delivery …",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30"
+  },
+  {
+   "for": "A",
+   "feed": "ozb-deals",
+   "region": "AU",
+   "topic": "全澳優惠",
    "title": "Dungeon Crawler Carl (Book 1) Kindle $1.49, Audible $3.69 @ Amazon AU",
    "url": "https://www.ozbargain.com.au/node/991042",
    "date": "2026-12-29",
@@ -897,6 +913,30 @@
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVUNKeGRvanVoRU1ucWRDOHB4UkNrUURXa296RHFhZUQzNFJCZ2FiOTNSRDAzNFRvdFlqZm5UZ29KV0lEbzl0emRMUHlLSC1RWjl2MUtZdENMWFVSUFlUN3FmQldfZmJPY24wVnZRdmxsOUVnT2FrTmFXRC1fNzUzdDMya3hmeWZlQkUyV1ByMnhLRUhNWEpqRGlfakhpNm5oVFVhNThsRGFTYnZnZnc?oc=5",
    "date": "2026-12-29",
    "snippet": "John Summit to play on as extreme heat cancels Aussie festival myTalk 107.1",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30"
+  },
+  {
+   "for": "A",
+   "feed": "news-19",
+   "region": "AU",
+   "topic": "新聞：(HOYTS OR \"Event Cinemas\" OR \"Village Cinemas\" OR museum) (cheap OR free OR deal) Australia",
+   "title": "Free ice rink and sculptures at the Petit Palais: top picks from January 1 to 3 - Sortir à Paris",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdzlqRWtlM09qUm9XQzAwa2Ztc3VlU01wQTd0WENjRFlvM1RKZ01qdnVjYy1lakJlMFdnckdSUy1lNEx4T1dKSUJWWkw4Z25Qc29mNFdDUzFrRF8zLVRHUEswXzlkZTBrZ1p3X3RrRi1fam54MlVhckM1bmljLS1tWTJSYkRqVV9FRE1lalVzN01MREJfVk16NnZHTDE4T1kzT1lfWDl4bkIxZlM4dF85UnkzbkVqcTNrbDFuU204OWdPRTQwelV6ZA?oc=5",
+   "date": "2026-12-29",
+   "snippet": "Free ice rink and sculptures at the Petit Palais: top picks from January 1 to 3 Sortir à Paris",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30"
+  },
+  {
+   "for": "A",
+   "feed": "news-19",
+   "region": "AU",
+   "topic": "新聞：(HOYTS OR \"Event Cinemas\" OR \"Village Cinemas\" OR museum) (cheap OR free OR deal) Australia",
+   "title": "What to do in Paris with the kids this weekend, Friday, January 1, Saturday, January 2, and Sunday, January 3, 2027? - Sortir à Paris",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQTFdUM2FReTZ2RHZFdFBZR0tTTnRlb181YVlnVVp5MTBHQjFDVF9UbkRuTXo3Z2NBWW1BeGNCejlvXzI5QXc5aGtubnNlbEY1Y3V1ei13YTBQZDE4QkdIck0zWjVSakVOMTJHb2V1ZUZyZ0diclpFc2d4Y0FKYmpobUNrbGVHOTRiWEVrQUlmUXNrM2M3bHlMLUNXeHNLS2FuTFBfMmNHbGpoV0ZVUFpMcU1BR0xhbjllaGVQa0ROMHl1eGJLQWM1YVFJNDhlclVsdjVlWDQ0Sjg0UHloWUNjcTc4cHA2T2Rk?oc=5",
+   "date": "2026-12-28",
+   "snippet": "What to do in Paris with the kids this weekend, Friday, January 1, Saturday, January 2, and Sunday, January 3, 2027? Sortir à Paris",
    "first_seen": "2026-12-30",
    "last_seen": "2026-12-30"
   },
@@ -1630,10 +1670,10 @@
    "last_seen": "2026-12-30"
   },
   {
-   "for": "A",
-   "feed": "ozb-deals",
+   "for": "D",
+   "feed": "ozb-dining",
    "region": "AU",
-   "topic": "全澳優惠",
+   "topic": "餐飲與外送",
    "title": "30 Chicken Nuggets for $10 Pickup @ KFC (Online/App Order Required)",
    "url": "https://www.ozbargain.com.au/node/991016",
    "date": "2026-12-29",
@@ -9021,42 +9061,6 @@
    "snippet": "Good price for Australia stock. I can't change the store, so here's the bing lee link: https://www.binglee.com.au/products/dji-osmo-pocket-3-creato… There is the newer 4 but for the …",
    "first_seen": "2026-12-26",
    "last_seen": "2026-12-27"
-  },
-  {
-   "for": "A",
-   "feed": "ozb-freebies",
-   "region": "AU",
-   "topic": "免費",
-   "title": "Free Hungry Jack's Cheeseburger (In-Store or via Drive-Thru) or with $1 Minimum Spend Online (NBL27 Round 14) @Hungry Jack's App",
-   "url": "https://www.ozbargain.com.au/node/990660",
-   "date": "2026-12-26",
-   "snippet": "Big shout-out to all Hungry Jack's staff for their excellent customer service with all these free cheeseburgers, and for tonight's codeword, which is FEARLESS . BUT… why jump through …",
-   "first_seen": "2026-12-26",
-   "last_seen": "2026-12-28"
-  },
-  {
-   "for": "A",
-   "feed": "ozb-deals",
-   "region": "AU",
-   "topic": "全澳優惠",
-   "title": "Joola Perseus 3S Dual 16mm Pickleball Paddle $99.95 (RRP $339.95) + Delivery @ Joola Australia",
-   "url": "https://www.ozbargain.com.au/node/990658",
-   "date": "2026-12-26",
-   "snippet": "Was looking to upgrade from my basic Amazon pickleball paddle and noticed Joola Australia has the JOOLA Perseus 3S Dual heavily discounted at 70% off RRP ($99.95 down from $339.95 - save $240) Both …",
-   "first_seen": "2026-12-26",
-   "last_seen": "2026-12-26"
-  },
-  {
-   "for": "A",
-   "feed": "ozb-deals",
-   "region": "AU",
-   "topic": "全澳優惠",
-   "title": "DJI Neo 2 Fly More Combo with RC-N3 Controller $554.04 @ Anaconda Stores",
-   "url": "https://www.ozbargain.com.au/node/990651",
-   "date": "2026-12-26",
-   "snippet": "Pretty decent deal on the DJI Neo 2 Fly More Combo with the RC-N3 controller, three batteries and charging hub. Potentially even cheaper if you can get Anaconda to beat the price by another …",
-   "first_seen": "2026-12-26",
-   "last_seen": "2026-12-26"
   }
  ]
 }
