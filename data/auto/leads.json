@@ -1,7 +1,10 @@
 {
- "updated": "2026-12-30 09:29",
+ "updated": "2026-12-30 09:47",
  "note": "自動蒐集的線索（RSS），只是線索，每一筆都要到官方頁面查證。",
- "failed": [],
+ "failed": [
+  "soperth（HTTP 415）",
+  "news-2（HTTP 429）"
+ ],
  "leads": [
   {
    "for": "C",
@@ -218,7 +221,7 @@
    "feed": "ozb-deals",
    "region": "AU",
    "topic": "全澳優惠",
-   "title": "Optimum Nutrition Protein Bars, 60g 12-Pack $28.02 or $25.22 S/S + Delivery ($0 with Prime/ $59 Spend) @ Amazon AU",
+   "title": "Optimum Nutrition Protein Bars, 60g 12-Pack $28.02 ($25.22 Sub & Save) + Delivery ($0 with Prime/ $59 Spend) @ Amazon AU",
    "url": "https://www.ozbargain.com.au/node/991043",
    "date": "2026-12-30",
    "snippet": "Not sure what they taste like but i've bought one box to try",
@@ -509,7 +512,7 @@
    "feed": "ozb-deals",
    "region": "AU",
    "topic": "全澳優惠",
-   "title": "JISULIFE Neck Fan 5, 100 Speed, Wearable clip $49.99 (RRP $69.99) +Delivery ($0 Prime/$59 Spend) @ JISULIFE-AU Amazon",
+   "title": "JISULIFE Neck Fan 5, 100 Speed, Wearable clip $49.99 (RRP $69.99) + Delivery ($0 Prime/$59 Spend) @ JISULIFE-AU Amazon",
    "url": "https://www.ozbargain.com.au/node/991059",
    "date": "2026-12-30",
    "snippet": "Just got this and tested on 40 degree heat. It generates a pretty strong breeze. Decent battery life but a bit noisy. Best selling point is that it clips onto your belt, allowing it to generate a …",
@@ -585,6 +588,42 @@
    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5kYXpHaFg5dnltYVRqUGJFT3NDREFWbExUUUpjaVVMRGowSzFUb0FBVlhaazFBZDB0Mzc4LWxMQ1JpT0NOZkgwUXNzcS05dGd3WmN4WVgtN2pHbnRORzJ6NU5jODBXRmp3U2hsajZrOWM1ZEpi?oc=5",
    "date": "2026-12-30",
    "snippet": "Perth Design Week 2027: March 11 to 18 in Western Australia, District Festival of Studios, Galleries and Local Materials stupidDOPE",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30"
+  },
+  {
+   "for": "A",
+   "feed": "ozb-deals",
+   "region": "AU",
+   "topic": "全澳優惠",
+   "title": "Up to Extra 20% Off Sale items @Billabong",
+   "url": "https://www.ozbargain.com.au/node/991062",
+   "date": "2026-12-30",
+   "snippet": "Billabong has a sale on their already reduced items. Includes mens, women's and kids wetsuits, swimmers, clothing, shoe and accessories. If you sign up you get free shipping on orders over …",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30"
+  },
+  {
+   "for": "A",
+   "feed": "ozb-deals",
+   "region": "AU",
+   "topic": "全澳優惠",
+   "title": "DJI Osmo Pocket 4p Vlog Combo $946.79 @ DJI Store on eBay Australia (eBay plus)",
+   "url": "https://www.ozbargain.com.au/node/991061",
+   "date": "2026-12-30",
+   "snippet": "Cheaper than the last $950 centercom deal. $100 coupon for eBay plus required.",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30"
+  },
+  {
+   "for": "E",
+   "feed": "news-16",
+   "region": "AU",
+   "topic": "新聞：(\"free public transport\" OR \"free travel\" OR \"fare\") (Queensland OR NSW OR Victoria OR Perth OR Adelaide OR Tasmania OR Canberra OR Darwin)",
+   "title": "Myki loophole allows thousands of Victorians to lock in half price travel for 2027 - The Guardian",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPLWRwTHV5aW1xa0NlQ2VIODRDQ29pdXN2UTYzRFd4emltMVgyS3pkTTFTQnFYQWtmbEtOLVlvanNLUTN3emxjVHBMTjJxVjU2dGFyZENVOEstZWxfZ2luelY0eHlOdk9pNkl0d0JQanJCU2xJWVFKNjZ4UjFza01DUXJkTHY5LWs4bFMyOHVPX1VMeG8ydmFkc3JyTGRVTHJmdmUwYVN2SHBDRGJaSmJrZU1lY1JHazJZOUZjWldXRjNtMlZfZjFSMGVrR2lpX2pPY0I4?oc=5",
+   "date": "2026-12-30",
+   "snippet": "Myki loophole allows thousands of Victorians to lock in half price travel for 2027 The Guardian",
    "first_seen": "2026-12-30",
    "last_seen": "2026-12-30"
   },
@@ -1041,6 +1080,18 @@
    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQTFdUM2FReTZ2RHZFdFBZR0tTTnRlb181YVlnVVp5MTBHQjFDVF9UbkRuTXo3Z2NBWW1BeGNCejlvXzI5QXc5aGtubnNlbEY1Y3V1ei13YTBQZDE4QkdIck0zWjVSakVOMTJHb2V1ZUZyZ0diclpFc2d4Y0FKYmpobUNrbGVHOTRiWEVrQUlmUXNrM2M3bHlMLUNXeHNLS2FuTFBfMmNHbGpoV0ZVUFpMcU1BR0xhbjllaGVQa0ROMHl1eGJLQWM1YVFJNDhlclVsdjVlWDQ0Sjg0UHloWUNjcTc4cHA2T2Rk?oc=5",
    "date": "2026-12-28",
    "snippet": "What to do in Paris with the kids this weekend, Friday, January 1, Saturday, January 2, and Sunday, January 3, 2027? Sortir à Paris",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30"
+  },
+  {
+   "for": "C",
+   "feed": "news-5",
+   "region": "VIC",
+   "topic": "新聞：Melbourne (\"free event\" OR festival OR \"things to do\")",
+   "title": "IPL Club 'Highly Likely' to Acquire Melbourne Renegades Amid BBL Sale Momentum - Lokmat Times",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOYVBscVdmMms4ZEx6YXhUZEJXZ012dy1tTFBkZ0tRdUtGaUluN1J0NmZmN2dLdjlsRzJFcEQ1ZUN3OVdYdnpfYUxRVFZXZEl1eVJWMEFtTVFNNi1EOE1VMHNRT3lFTWNvS21xUzhrNXBjckpfeVZPVmhjX3B2a3l5WUlqZElXa0pLRUwwTW1JUktKWEZDUFVxS1RJTjJ3WXM3ekFiRE5OenZUUlRKYjQzdnlOTHBrTEt1ZFJKMzBtdk9KMy1PQWfSAcsBQVVfeXFMT256azlQZ2dxSUstdnotU0U1RlgzZnhRa0paWmNsSU40emdtNFN1R3oxeWRfWDBWUHdvR0tqZkV6eThEcXJrRXpoSV90cGU4Ui1oaGRWSW5Rbjg5ZXdTOUlQeHRHeGNnR0k0X01VQUhPb2hZX3FGT1BNLXVZdzZ4YWg2QXdOX2dlRktiZ053Skkya3NuT1JEYWZuOEI5cEFDSlZCRDVlbmswd25GMzNHVF92SWVvQkxPZzVSYlZDaUdLdGpzS00xYk5zY0E?oc=5",
+   "date": "2026-12-28",
+   "snippet": "IPL Club 'Highly Likely' to Acquire Melbourne Renegades Amid BBL Sale Momentum Lokmat Times",
    "first_seen": "2026-12-30",
    "last_seen": "2026-12-30"
   },
@@ -2773,6 +2824,18 @@
    "last_seen": "2026-12-30"
   },
   {
+   "for": "C",
+   "feed": "news-10",
+   "region": "ACT",
+   "topic": "新聞：Canberra (festival OR event OR \"things to do\")",
+   "title": "Fireworks, free rides and a night by the lake: Your guide to New Year's Eve in Canberra - Region Canberra",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNVpyT29nNE9RRm5QbnhiVGxoTFgwZ2NTdXdPWjlTbGtxVF9ibnpWU1FIbFZWTll5RDJUZklJcVlWMWZRZ1VNTWtGdjRKTEhzME8wSG1yRU03NkV6LTNjdVhSc0FSQ0VmWEYwdmhxWnk0VUNiSWtOZVFacWhtX0pNNnlpWEF4VW5rOHJXcHhyQ21CQ19PbUpmVjdCWnFnQzhOa0dObUhuM3pGOWNJWk9POXFaZVJ0dw?oc=5",
+   "date": "2026-12-30",
+   "snippet": "Fireworks, free rides and a night by the lake: Your guide to New Year's Eve in Canberra Region Canberra",
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-30"
+  },
+  {
    "for": "E",
    "feed": "news-17",
    "region": "AU",
@@ -2781,18 +2844,6 @@
    "url": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxPNk9JNXF5Zi1CQmlBN1JsVk5XSy1GYUVkY0ttaHZVVEEwZGN5ZldWS28xcHdhQzdEV3kxaWJlV0lmWWlBVlBtRUFDdkZNNFNlMDg2NkJsMm9vTjhuWENTeUFEb29PRml1OFF3el9tLUdUSDV3RlVpdW05TWFULXc5NjJOajRvWExqTEMyajh2Tk1XbkFpOUNQQkJzRHBJeVVaZE5xb1lDbkpOYnIzYlhpVk9DWDA0aTFmZkY1RnJwTUZyNV81aVhwQWNDaDN4VC0wanNGZFdDX3JNSVg2NEVjWDZuWS00YnRFS0k4VVZoQW5wWUdONjctUkhIQjBWNWF2d2UyQzBvWnhMcmEzUllOS1VKQXYydGF5VEVIemxaREktczA4M3lpakVVdWgxZ2lsYllTeThZOGcwUF9yY3A2aExnM3RkNVJ6dTlWT0lRc1dHcF9kcDA1NXVORk5zaHRGenBHLUdhQmNGZ9IB7wJBVV95cUxOYlhDdFBhcFk2ajRmU1lzQkY2RTlEMGdpUEQ1WDhfcEZ3WFM5QWtVcWF5VWY3TmNUWXk2V0FzYi0ySXJ0Tm8xVlBuQy0tOHgxcTZnaUFVYS1QdGlzTkF6dEN6SUtKVWJDaDNRMWI5b0ZxM1NNNDBmLXpIU2ZIVW5ZNk16RDM3bGp1d1IzNmJxRFFLWVI1aFdRRzhfbjhpNkdXVF9zd2dHanp5RzNwMEFCVTh3dktjUjdTMUh5dzBWOW41VEJuajRYejROVVZRSTd2MXVBM09POFJtUEtOUkpUSW8zXy1mc2g0amEyQ1Rac3NhWkk3ZXpEamc0VDZBdmRSMDE2aGFjSmhUejFnWVFmcGlfdkJhZU5VVzMtTlBZdlQ4MWVPZVYzXzZQWUNGTDY3QTRDcnRzdWs5RVRKaUZYa2VzcWU3Y2x0WmdnY1B3ekNObEMya0hpbV80aTRkOVdtZ01hM2hKanFWMGNicWlr?oc=5",
    "date": "2026-12-29",
    "snippet": "George Clooney used this sprawling 22-hectare Gold Coast estate as his home base while filming ‘Ticket to The Times of India",
-   "first_seen": "2026-12-28",
-   "last_seen": "2026-12-30"
-  },
-  {
-   "for": "C",
-   "feed": "news-10",
-   "region": "ACT",
-   "topic": "新聞：Canberra (festival OR event OR \"things to do\")",
-   "title": "Fireworks, free rides and a night by the lake: Your guide to New Year's Eve in Canberra - Region Canberra",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNVpyT29nNE9RRm5QbnhiVGxoTFgwZ2NTdXdPWjlTbGtxVF9ibnpWU1FIbFZWTll5RDJUZklJcVlWMWZRZ1VNTWtGdjRKTEhzME8wSG1yRU03NkV6LTNjdVhSc0FSQ0VmWEYwdmhxWnk0VUNiSWtOZVFacWhtX0pNNnlpWEF4VW5rOHJXcHhyQ21CQ19PbUpmVjdCWnFnQzhOa0dObUhuM3pGOWNJWk9POXFaZVJ0dw?oc=5",
-   "date": "2026-12-29",
-   "snippet": "Fireworks, free rides and a night by the lake: Your guide to New Year's Eve in Canberra Region Canberra",
    "first_seen": "2026-12-28",
    "last_seen": "2026-12-30"
   },
@@ -8263,10 +8314,10 @@
    "last_seen": "2026-12-30"
   },
   {
-   "for": "B",
-   "feed": "news-2",
-   "region": "QLD",
-   "topic": "新聞：(\"Gold Coast\" OR \"Sunshine Coast\") (festival OR event OR \"things to do\")",
+   "for": "C",
+   "feed": "news-5",
+   "region": "VIC",
+   "topic": "新聞：Melbourne (\"free event\" OR festival OR \"things to do\")",
    "title": "The Rose Street Artists’ Market – Fitzroy - Urban List",
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPa0UxaVFUV0g0dktyM25hMzZURUlOblpaakt3Q2cycmFnMzc3SmlWVlgzenAyWFl4MmJFanloMGVfTWdlSnRjWEJ1NlpuNlQxZTNicXY0OEhOWTNGSVI2NTF1NnFuckRvUXFNeHRSWWdvRF9RNnd5UkFzTlptbnUxNGVjX2xPT2M3TjdFNFl4UnM?oc=5",
    "date": "2026-12-29",
@@ -9007,54 +9058,6 @@
    "url": "https://www.ozbargain.com.au/node/990510",
    "date": "2026-12-26",
    "snippet": "Tom from EscapeSIM here, hoping the leftover ham is holding up 🎄 Boxing Day: the Test is on at the MCG, the shops are heaving and half the country is eyeing a flight out before school goes back. …",
-   "first_seen": "2026-12-26",
-   "last_seen": "2026-12-26"
-  },
-  {
-   "for": "A",
-   "feed": "ozb-deals",
-   "region": "AU",
-   "topic": "全澳優惠",
-   "title": "Panasonic Lumix GH5II (Body Only) $880 Delivered @ digiDirect",
-   "url": "https://www.ozbargain.com.au/node/990509",
-   "date": "2026-12-26",
-   "snippet": "The GH5 II is on sale for $880 at digiDirect for their Boxing Day sale. Seems like a good price, the next cheapest retailer seems to be $1,308.15 at Georges Cameras.",
-   "first_seen": "2026-12-26",
-   "last_seen": "2026-12-26"
-  },
-  {
-   "for": "A",
-   "feed": "ozb-deals",
-   "region": "AU",
-   "topic": "全澳優惠",
-   "title": "Golden Circle Golden Pash Fruit Drink 6 pack $3.39 (RRP $5.75) + Delivery ($0 Prime/$59 Spend) @ Amazon AU",
-   "url": "https://www.ozbargain.com.au/node/990508",
-   "date": "2026-12-26",
-   "snippet": "All varieties available. S&S 10% off Features: No artificial colours No artificial flavours No preservatives A good source of vitamin C Fruit drink with a delicious …",
-   "first_seen": "2026-12-26",
-   "last_seen": "2026-12-26"
-  },
-  {
-   "for": "A",
-   "feed": "ozb-deals",
-   "region": "AU",
-   "topic": "全澳優惠",
-   "title": "[PS5] Marvel's Wolverine $59 ($49 after Newsletter Voucher) + $8 Delivery ($0 with OnePass/ C&C/ in-Store/ $60 Order) @ Target",
-   "url": "https://www.ozbargain.com.au/node/990507",
-   "date": "2026-12-26",
-   "snippet": "Lowest price so far from what I've seen. $10 cheaper than Amazon ($20 with newsletter discount). Can probably price match at JB-Hi-Fi if Target is out of stock. Some other decent PS5 game deals …",
-   "first_seen": "2026-12-26",
-   "last_seen": "2026-12-26"
-  },
-  {
-   "for": "A",
-   "feed": "ozb-deals",
-   "region": "AU",
-   "topic": "全澳優惠",
-   "title": "Apple Online - 8.5% Cashback (Uncapped, Exclusions Apply) @ShopBack",
-   "url": "https://www.ozbargain.com.au/node/990506",
-   "date": "2026-12-26",
-   "snippet": "Upsized cashback for a limited time. New MacBook Pro (M5), MacBook Air (M5), MacBook Pro (M6), MacBook Pro PROLED XDR Display, new iPad Air (M4), watch bands, iPhone 17, iPhone 17e, HomePod mini 2, …",
    "first_seen": "2026-12-26",
    "last_seen": "2026-12-26"
   }
