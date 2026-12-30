@@ -1,12 +1,7 @@
 {
- "updated": "2026-12-31 09:32",
+ "updated": "2026-12-31 09:47",
  "note": "自動蒐集的線索（RSS），只是線索，每一筆都要到官方頁面查證。",
- "failed": [
-  "news-4（HTTP 429）",
-  "news-7（HTTP 429）",
-  "news-9（HTTP 429）",
-  "news-15（HTTP 429）"
- ],
+ "failed": [],
  "leads": [
   {
    "for": "B",
@@ -858,6 +853,18 @@
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPalRTbU9RZThCQkhkankzNHRZMlh0Vy1GY2VNVjdRUDNfcnBsUnZkR3J2V21ReWR6eFJ6T1dXSlJadWVSem9Bb2NZNGdpUFRMNW42dTBnR0plTkpEU3FUVDRGZFI2Z1lGUmxxTzJqbnNkUnowbjVfYjM1ZHRLUDU0N2JCMnVBbUV0NWVET3lEZmlNUFk5U2tFT0JhXzlldk5JSl9JdHpMSGxyTHpxRmpxaFI4N2tib2c?oc=5",
    "date": "2026-12-31",
    "snippet": "Woolworths reveals $1 billion hit as online shoppers switch to Coles Yahoo Finance Australia",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31"
+  },
+  {
+   "for": "A",
+   "feed": "ozb-deals",
+   "region": "AU",
+   "topic": "全澳優惠",
+   "title": "High Street TV Drew & Cole Breakfast Electric Sandwich Maker - G… $55.03 (RRP $68.84) +Delivery ($0 Prime/$59 Spend) @ Amazon UK",
+   "url": "https://www.ozbargain.com.au/node/991177",
+   "date": "2026-12-31",
+   "snippet": "This looks like a neat appliance, you can make sure own McMuffin at home in only 5-10min easy. Now it’s 240v power shipped from the UK so you will need a uk to Aus plug I assume. It’s got decent …",
    "first_seen": "2026-12-31",
    "last_seen": "2026-12-31"
   },
@@ -2303,6 +2310,21 @@
   },
   {
    "for": "C",
+   "feed": "ef-melbourne",
+   "region": "VIC",
+   "topic": "墨爾本活動",
+   "title": "The 2026 Australian Nativity Scene (ANS)",
+   "url": "https://www.eventfinda.com.au/2026/the-2026-australian-nativity-scene-ans/melbourne/dandenong-north",
+   "date": "2027-01-02",
+   "snippet": "Event Display: Monday, 7 December 2026 to Friday, 8 January 2027 (10:30 AM to 8:00 PM*) Note: Closed on Christmas Day, Boxing Day, and New Year's Day Where: St. Elizabeth’s Parish, 107 Baker Rd, Dandenong North, VIC ... ",
+   "when": "Monday, 7 December 2026 - Friday, 8 January 2027",
+   "time": "Monday 7th Dec, 10.30am – Friday 8th Jan, 4.00pm",
+   "venue": "Australian Nativity Scene",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-31"
+  },
+  {
+   "for": "C",
    "feed": "ef-sydney",
    "region": "NSW",
    "topic": "雪梨活動",
@@ -2448,21 +2470,6 @@
    "when": "Thursday, 31 December 2026",
    "time": "Thursday 31st Dec, 6.00pm – 1.00am",
    "venue": "Prestige Harbour Cruises",
-   "first_seen": "2026-12-30",
-   "last_seen": "2026-12-31"
-  },
-  {
-   "for": "C",
-   "feed": "ef-melbourne",
-   "region": "VIC",
-   "topic": "墨爾本活動",
-   "title": "The 2026 Australian Nativity Scene (ANS)",
-   "url": "https://www.eventfinda.com.au/2026/the-2026-australian-nativity-scene-ans/melbourne/dandenong-north",
-   "date": "2026-12-31",
-   "snippet": "Event Display: Monday, 7 December 2026 to Friday, 8 January 2027 (10:30 AM to 8:00 PM*) Note: Closed on Christmas Day, Boxing Day, and New Year's Day Where: St. Elizabeth’s Parish, 107 Baker Rd, Dandenong North, VIC ... ",
-   "when": "Monday, 7 December 2026 - Friday, 8 January 2027",
-   "time": "Monday 7th Dec, 10.30am – Friday 8th Jan, 4.00pm",
-   "venue": "Australian Nativity Scene",
    "first_seen": "2026-12-30",
    "last_seen": "2026-12-31"
   },
@@ -2833,10 +2840,10 @@
    "last_seen": "2026-12-31"
   },
   {
-   "for": "C",
-   "feed": "news-8",
-   "region": "SA",
-   "topic": "新聞：Adelaide (\"free event\" OR festival OR \"things to do\")",
+   "for": "E",
+   "feed": "news-16",
+   "region": "AU",
+   "topic": "新聞：(\"free public transport\" OR \"free travel\" OR \"fare\") (Queensland OR NSW OR Victoria OR Perth OR Adelaide OR Tasmania OR Canberra OR Darwin)",
    "title": "No tickets needed for Adelaide’s much-loved New Year’s Eve party on the Torrens Riverbank - Glam Adelaide",
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORzRoT1NjXzVXMXltMHl3ei13ZXA1YnJzN1M3ajEta3FzS0tPeEhtaGh4RVlfdkdpWGhMNmY3VmYzbElWMVN5Q3N0a19jYU1qSVFpWGpMc2JaeVNBTFQtZDU1N1NhSmhheTFESGNabFY0S0NhWkZiS1R2YlNaV25neG4tdlVMYXYyVGNSaVFQQktXTFAyQXJjdDcyZ2NsMTVUUEZVMERBa0VqOW1DWEFEbFFtVzJ0cVE?oc=5",
    "date": "2026-12-30",
@@ -3686,9 +3693,9 @@
   },
   {
    "for": "E",
-   "feed": "news-16",
-   "region": "AU",
-   "topic": "新聞：(\"free public transport\" OR \"free travel\" OR \"fare\") (Queensland OR NSW OR Victoria OR Perth OR Adelaide OR Tasmania OR Canberra OR Darwin)",
+   "feed": "news-7",
+   "region": "WA",
+   "topic": "新聞：(Transperth OR Transwa) (fare OR \"free travel\" OR \"free public transport\" OR SmartRider)",
    "title": "Transwa confirms a 2.5% fare rise from Friday 1 January 2027, regional coach and rail tickets cost more, but luggage fees stay unchanged - Secret Perth",
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8xcVpiemxDNDRidHRyQ3Fnbjk5aks4Umg1TXNVVlF6Ykt5UG1qQ3NZeUpZQmIwNlMyWjJoaWdUcFlSY1lXOUw3NDgxSnBmaVNBdUluaUFIV2d1RGRvb1dF?oc=5",
    "date": "2026-12-29",
@@ -5015,9 +5022,9 @@
   },
   {
    "for": "E",
-   "feed": "news-16",
-   "region": "AU",
-   "topic": "新聞：(\"free public transport\" OR \"free travel\" OR \"fare\") (Queensland OR NSW OR Victoria OR Perth OR Adelaide OR Tasmania OR Canberra OR Darwin)",
+   "feed": "news-7",
+   "region": "WA",
+   "topic": "新聞：(Transperth OR Transwa) (fare OR \"free travel\" OR \"free public transport\" OR SmartRider)",
    "title": "Public Transport Is Free Across Perth After Midnight On New Year’s Eve - So Perth",
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPU3JHXzRPWktKajdTOHY5RGdQZnlLdDZEYVV6SXl3aV9Yblp5QnZPOWVTNlc0TzVndnNjOV9nWEpWNVJiMnVJZjJVMUozbHdiRW1PSThKR09YTDNzRnJoNktXWVNIamIwSzZLbUFISW1NOS1BT2cxTzd1MUZqeDFkaFFQVmtvWFpUVDZpVGxZSQ?oc=5",
    "date": "2026-12-29",
@@ -9182,18 +9189,6 @@
    "snippet": "Next freebie from Epic games. As usual, available from 2am AEST. Checkout https://store.epicgames.com/purchase?offers=1-3d959ae706fd45…",
    "first_seen": "2026-12-27",
    "last_seen": "2026-12-28"
-  },
-  {
-   "for": "A",
-   "feed": "ozb-deals",
-   "region": "AU",
-   "topic": "全澳優惠",
-   "title": "FiiO K17 Desktop DAC and Headphone Amplifier (Colour: Silver) $1,199 + Delivery @ Addicted To Audio",
-   "url": "https://www.ozbargain.com.au/node/990698",
-   "date": "2026-12-27",
-   "snippet": "The Fiio KA17 R2R DAC is not on sale, priced at $1499. However, the non-R2R version, ie. the Fiio KA17 DAC (Colour: Silver) is currently on sale, at $1199 (which is $400 off its retail price of …",
-   "first_seen": "2026-12-27",
-   "last_seen": "2026-12-27"
   }
  ]
 }
