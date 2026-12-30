@@ -1,7 +1,12 @@
 {
- "updated": "2026-12-31 08:57",
+ "updated": "2026-12-31 09:32",
  "note": "自動蒐集的線索（RSS），只是線索，每一筆都要到官方頁面查證。",
- "failed": [],
+ "failed": [
+  "news-4（HTTP 429）",
+  "news-7（HTTP 429）",
+  "news-9（HTTP 429）",
+  "news-15（HTTP 429）"
+ ],
  "leads": [
   {
    "for": "B",
@@ -573,10 +578,10 @@
    "feed": "ozb-deals",
    "region": "AU",
    "topic": "全澳優惠",
-   "title": "All-access Digital $90/year - Expires at Midnight @ The Guardian",
+   "title": "All-Access Digital $90/Year @ The Guardian",
    "url": "https://www.ozbargain.com.au/node/991173",
    "date": "2026-12-31",
-   "snippet": "All-access digital $90/year $90/year for the first year, then $250/year* Far fewer asks for support Ad-free reading on all your devices Unlimited access to the premium Guardian app Exclusive …",
+   "snippet": "All-access digital $90/year $90/year for the first year, then $250/year* Far fewer asks for support Ad-free reading on all your devices Unlimited access to the premium Guardian app …",
    "first_seen": "2026-12-31",
    "last_seen": "2026-12-31"
   },
@@ -600,7 +605,7 @@
    "title": "JBL PartyBox 130, Amp up the Energy with JBL Legendary Sound $345 (RRP $599.95) Delivered @ Amazon AU",
    "url": "https://www.ozbargain.com.au/node/991166",
    "date": "2026-12-31",
-   "snippet": "The JBL PartyBox 130 is the newer model, while the JBL PartyBox Club 120 is the previous generation model Feature JBL PartyBox Club 120 JBL PartyBox 130 Audio output 160W RMS 200W …",
+   "snippet": "Options: same price at GG and Use Payless button for $335 - tnx @Harsh Deep $329 at costco membership required - tnx @martyroz The JBL PartyBox 130 is the newer model, while the JBL PartyBox Club …",
    "first_seen": "2026-12-31",
    "last_seen": "2026-12-31"
   },
@@ -793,6 +798,66 @@
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVDYwYUNJdWdHZ2JZc2VnMzQzb3pUTXpnQ1pkRnFMdVZxUnF0QmF3M2RiTE9obEdXTDNvSUI5TXBlNnFUYmpCVWwxYXRCQ1RtYzdFMVBFdzV1bEw2VjlIa0pBRFd0M1I0MVNaaDktZ0Z6RE5MWXpsUEV4VWdhcGVBazBQU19PWWZPTDFuOUhpWEdmdGNOVVpISE9xbnZlamlENTA5dEpuMGg4VGk4Tk45ZnFBNTJVZw?oc=5",
    "date": "2026-12-31",
    "snippet": "Sony WH-1000XM4 Wireless Noise-Canceling Over-Ear Headphones Bundle drops to $199.99 Technobezz",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31"
+  },
+  {
+   "for": "A",
+   "feed": "ozb-deals",
+   "region": "AU",
+   "topic": "全澳優惠",
+   "title": "1 Qantas Point Per A$1 on Your Eligible Balances of Deposits with Webull (up to 25,000 Bonus Qantas Points) - Min $10,000",
+   "url": "https://www.ozbargain.com.au/node/991176",
+   "date": "2026-12-31",
+   "snippet": "Earn up to 25,000 bonus Qantas Points: Deposit and transfer existing shares from external brokers OR make additional cash deposits of A$10,000 or more to earn 1 Qantas Point per A$1 on eligible …",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31"
+  },
+  {
+   "for": "A",
+   "feed": "ozb-deals",
+   "region": "AU",
+   "topic": "全澳優惠",
+   "title": "30% off First Year Business Email on Your Own Domain: from US$6.30 (~A$9.70) per Mailbox per Year @ Limitless Inbox",
+   "url": "https://www.ozbargain.com.au/node/991175",
+   "date": "2026-12-31",
+   "snippet": "Your own email address at your own domain, and we make moving painless. Mail, calendar, contacts, apps for your devices, and Claude/ChatGPT built in. 30% off your first year on every plan with code …",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31"
+  },
+  {
+   "for": "A",
+   "feed": "ozb-deals",
+   "region": "AU",
+   "topic": "全澳優惠",
+   "title": "100PCS Automotive Blade Fuse Kit 2A–35A – $7.50 + Shipping @ WJ Wholesale",
+   "url": "https://www.ozbargain.com.au/node/991174",
+   "date": "2026-12-31",
+   "snippet": "Title: 100PCS Automotive Blade Fuse Kit 2A–35A – $7.50 + Shipping @ WJ Wholesale Description: Keep spare fuses organised and ready for automotive repairs with this 100-piece standard blade fuse …",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31"
+  },
+  {
+   "for": "D",
+   "feed": "news-12",
+   "region": "AU",
+   "topic": "新聞：(Woolworths OR Coles OR ALDI OR IGA) (specials OR \"half price\" OR catalogue)",
+   "title": "Woolworths Group Discloses ~$1.0 Billion Sales Impact from December Cyber Incidents - Kalkine",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOeXVjcHZ2ZHgyNzgwUUREbUpEVDJXdzNOOG40SFhjUENXeVVoLTVkWm1BcGQ1UFd3S0NKR2kzblpxQTI0Y2hFRzVreVN5d0R2Z2FDdEUyR0RFZTF4d1V1bHF4UjY5VERyTVBGQWdPR3hpTXFTdzZUUVJjU0RFMnVEd250UTNqVzBMZVJsRkswQlB3OTlhN19ZU194RmFwTkducEkxNFpyTEtPWHpTR05YYnpnTkpuVDNMLUNjeUlwWQ?oc=5",
+   "date": "2026-12-31",
+   "snippet": "Woolworths Group Discloses ~$1.0 Billion Sales Impact from December Cyber Incidents Kalkine",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31"
+  },
+  {
+   "for": "A",
+   "feed": "news-18",
+   "region": "AU",
+   "topic": "新聞：(Kmart OR \"Big W\" OR \"Target Australia\" OR \"JB Hi-Fi\" OR Myer) sale",
+   "title": "Woolworths reveals $1 billion hit as online shoppers switch to Coles - Yahoo Finance Australia",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPalRTbU9RZThCQkhkankzNHRZMlh0Vy1GY2VNVjdRUDNfcnBsUnZkR3J2V21ReWR6eFJ6T1dXSlJadWVSem9Bb2NZNGdpUFRMNW42dTBnR0plTkpEU3FUVDRGZFI2Z1lGUmxxTzJqbnNkUnowbjVfYjM1ZHRLUDU0N2JCMnVBbUV0NWVET3lEZmlNUFk5U2tFT0JhXzlldk5JSl9JdHpMSGxyTHpxRmpxaFI4N2tib2c?oc=5",
+   "date": "2026-12-31",
+   "snippet": "Woolworths reveals $1 billion hit as online shoppers switch to Coles Yahoo Finance Australia",
    "first_seen": "2026-12-31",
    "last_seen": "2026-12-31"
   },
@@ -1050,9 +1115,9 @@
   },
   {
    "for": "A",
-   "feed": "ozb-deals",
+   "feed": "ozb-freebies",
    "region": "AU",
-   "topic": "全澳優惠",
+   "topic": "免費",
    "title": "[iOS] Free: Cookie Keep Tower Defense Full Game (Was $4.99) @ Apple App Store",
    "url": "https://www.ozbargain.com.au/node/991116",
    "date": "2026-12-30",
@@ -3621,9 +3686,9 @@
   },
   {
    "for": "E",
-   "feed": "news-7",
-   "region": "WA",
-   "topic": "新聞：(Transperth OR Transwa) (fare OR \"free travel\" OR \"free public transport\" OR SmartRider)",
+   "feed": "news-16",
+   "region": "AU",
+   "topic": "新聞：(\"free public transport\" OR \"free travel\" OR \"fare\") (Queensland OR NSW OR Victoria OR Perth OR Adelaide OR Tasmania OR Canberra OR Darwin)",
    "title": "Transwa confirms a 2.5% fare rise from Friday 1 January 2027, regional coach and rail tickets cost more, but luggage fees stay unchanged - Secret Perth",
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8xcVpiemxDNDRidHRyQ3Fnbjk5aks4Umg1TXNVVlF6Ykt5UG1qQ3NZeUpZQmIwNlMyWjJoaWdUcFlSY1lXOUw3NDgxSnBmaVNBdUluaUFIV2d1RGRvb1dF?oc=5",
    "date": "2026-12-29",
@@ -4950,9 +5015,9 @@
   },
   {
    "for": "E",
-   "feed": "news-7",
-   "region": "WA",
-   "topic": "新聞：(Transperth OR Transwa) (fare OR \"free travel\" OR \"free public transport\" OR SmartRider)",
+   "feed": "news-16",
+   "region": "AU",
+   "topic": "新聞：(\"free public transport\" OR \"free travel\" OR \"fare\") (Queensland OR NSW OR Victoria OR Perth OR Adelaide OR Tasmania OR Canberra OR Darwin)",
    "title": "Public Transport Is Free Across Perth After Midnight On New Year’s Eve - So Perth",
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPU3JHXzRPWktKajdTOHY5RGdQZnlLdDZEYVV6SXl3aV9Yblp5QnZPOWVTNlc0TzVndnNjOV9nWEpWNVJiMnVJZjJVMUozbHdiRW1PSThKR09YTDNzRnJoNktXWVNIamIwSzZLbUFISW1NOS1BT2cxTzd1MUZqeDFkaFFQVmtvWFpUVDZpVGxZSQ?oc=5",
    "date": "2026-12-29",
@@ -5572,6 +5637,18 @@
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5BU1FCMExKRkIwazRJWkNLb2RPU2VSaFJnaWpucE85d25BTjktcC1nVjYwaVpBNVJkdnJhTHE2VkxEdXhqSURqb2JTLWFJOHJBS1JfZUdvdXVTV1VIU3hNRjVYbTF4QW1rQTQwUHlZZnQ5UQ?oc=5",
    "date": "2026-12-30",
    "snippet": "OMNI International AI Film Festival Region Canberra",
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-31"
+  },
+  {
+   "for": "C",
+   "feed": "news-8",
+   "region": "SA",
+   "topic": "新聞：Adelaide (\"free event\" OR festival OR \"things to do\")",
+   "title": "AGATA THE WRITER STARRING MIA WASIKOWSKA TO PREMIERE AT VENICE FILM FESTIVAL - FilmInk",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWFNlSDBQVFlJVUd6aUUtQ0pKMHcwSFV2bmNLd1dla1ljWGVYRFJMV3FwLXAwLTVWRmJ2QjNOUGowNXFWVE9UZlBvVEZXUEl4NmlIb1VIcG96a1ZCNVFoenhiRHBfeHNZQ0QxQTZpbDlsclRsNUFxZjRJU3ZZenNOb3RHN3l6OXZrSkxDVnByWlpLTnpjOVdLT3FCZ0cyLUJuU3d3Q1VJVHBPZ0FQeVdRcFd1cjJXQmlkY1E?oc=5",
+   "date": "2026-12-30",
+   "snippet": "AGATA THE WRITER STARRING MIA WASIKOWSKA TO PREMIERE AT VENICE FILM FESTIVAL FilmInk",
    "first_seen": "2026-12-28",
    "last_seen": "2026-12-31"
   },
@@ -6762,18 +6839,6 @@
    "snippet": "Shock announcement from Aussie festival News.com.au",
    "first_seen": "2026-12-28",
    "last_seen": "2026-12-29"
-  },
-  {
-   "for": "C",
-   "feed": "news-8",
-   "region": "SA",
-   "topic": "新聞：Adelaide (\"free event\" OR festival OR \"things to do\")",
-   "title": "AGATA THE WRITER STARRING MIA WASIKOWSKA TO PREMIERE AT VENICE FILM FESTIVAL - FilmInk",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWFNlSDBQVFlJVUd6aUUtQ0pKMHcwSFV2bmNLd1dla1ljWGVYRFJMV3FwLXAwLTVWRmJ2QjNOUGowNXFWVE9UZlBvVEZXUEl4NmlIb1VIcG96a1ZCNVFoenhiRHBfeHNZQ0QxQTZpbDlsclRsNUFxZjRJU3ZZenNOb3RHN3l6OXZrSkxDVnByWlpLTnpjOVdLT3FCZ0cyLUJuU3d3Q1VJVHBPZ0FQeVdRcFd1cjJXQmlkY1E?oc=5",
-   "date": "2026-12-27",
-   "snippet": "AGATA THE WRITER STARRING MIA WASIKOWSKA TO PREMIERE AT VENICE FILM FESTIVAL FilmInk",
-   "first_seen": "2026-12-28",
-   "last_seen": "2026-12-28"
   },
   {
    "for": "C",
@@ -9127,66 +9192,6 @@
    "url": "https://www.ozbargain.com.au/node/990698",
    "date": "2026-12-27",
    "snippet": "The Fiio KA17 R2R DAC is not on sale, priced at $1499. However, the non-R2R version, ie. the Fiio KA17 DAC (Colour: Silver) is currently on sale, at $1199 (which is $400 off its retail price of …",
-   "first_seen": "2026-12-27",
-   "last_seen": "2026-12-27"
-  },
-  {
-   "for": "A",
-   "feed": "ozb-deals",
-   "region": "AU",
-   "topic": "全澳優惠",
-   "title": "Take 10% off a Range of Products When You Spend $500 or More (Exclusions Apply) @ Retravision",
-   "url": "https://www.ozbargain.com.au/node/990696",
-   "date": "2026-12-27",
-   "snippet": "Shop in-store or online at Retravision. Min. $500 spend on applicable products in a single transaction, excluding delivery, installation and Back Up Plans. Discount applies at check out. Exclusions …",
-   "first_seen": "2026-12-27",
-   "last_seen": "2026-12-27"
-  },
-  {
-   "for": "A",
-   "feed": "ozb-deals",
-   "region": "AU",
-   "topic": "全澳優惠",
-   "title": "G.SKILL Trident Z 2x16GB DDR4-3200 CL16 Memory $299 + Free Delivery @ Centre Com",
-   "url": "https://www.ozbargain.com.au/node/990695",
-   "date": "2026-12-27",
-   "snippet": "Credit to u/bro4klyn_syz for the deal on Reddit Good, pretty kit from a reputable company and retailer, solid price Free delivery to most places.",
-   "first_seen": "2026-12-27",
-   "last_seen": "2026-12-27"
-  },
-  {
-   "for": "E",
-   "feed": "news-16",
-   "region": "AU",
-   "topic": "新聞：(\"free public transport\" OR \"free travel\" OR \"fare\") (Queensland OR NSW OR Victoria OR Perth OR Adelaide OR Tasmania OR Canberra OR Darwin)",
-   "title": "Last stop for discounted fares as premier pulls the pin - Times News Group",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTEM4VFEzOVd0ZzFXRDZoN3JuZVFza0x3dFVzbkZtX1BKQVoyTjI4V2NlN2VxNURwd2IxWnM0T1BnbVo1enEtZnViS0ZHSE5CSTRrSDVqYllvT3MwTTMzZ1ZJVF83WU4tYWlRTDMxaUFIOWJGVVVkWTZDRm42eHREWTVkSG40OXJVLUQ1OG01S1NEQnVVTnlFVl9WcEtJa0htV0E?oc=5",
-   "date": "2026-12-27",
-   "snippet": "Last stop for discounted fares as premier pulls the pin Times News Group",
-   "first_seen": "2026-12-27",
-   "last_seen": "2026-12-28"
-  },
-  {
-   "for": "A",
-   "feed": "ozb-deals",
-   "region": "AU",
-   "topic": "全澳優惠",
-   "title": "Samsung 495L French Door Refrigerator $879.30, Westinghouse 624L Side by Side $863.10 (via Payless & Code) @ The Good Guys",
-   "url": "https://www.ozbargain.com.au/node/990704",
-   "date": "2026-12-27",
-   "snippet": "2 decent Frdge deals using payless and code Samsung 495l French Door Refrigerator $879.30, Westinghouse 624l Side by Side $863.10 Original Coupon Deal",
-   "first_seen": "2026-12-27",
-   "last_seen": "2026-12-27"
-  },
-  {
-   "for": "A",
-   "feed": "ozb-deals",
-   "region": "AU",
-   "topic": "全澳優惠",
-   "title": "[RAC] Bambu Lab P2S Combo $898.20, A1 $349.20, X2D Combo $1,168.20, H2D $2,113.20, AMS 2 Pro $358.20 + Delivery @ Retravision",
-   "url": "https://www.ozbargain.com.au/node/990703",
-   "date": "2026-12-27",
-   "snippet": "Repeat of previous 10% over $500 spend offer. Don't forget to look for your membership card for the extra 5% Can't wait until we have some stores listing P3C & H3C! 3D Printers – …",
    "first_seen": "2026-12-27",
    "last_seen": "2026-12-27"
   }
