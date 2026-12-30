@@ -375,3 +375,5 @@
 - 2026-12-29｜活動 NSW｜Cambridge Markets（主辦單位）｜https://cambridgemarkets.com.au/kia-friday-night-racing-at-canterbury-park｜Canterbury Park 週五夜市主辦單位的 2026–27 市集日期與時段一覽
 - 2026-12-29｜活動（VIC）｜Portarlington Mussel Festival 官網｜https://portmusselfestival.com/｜Portarlington 淡菜節官網，2027 年 1 月 9 日日期、票價與預售資訊
 - 2026-12-30｜活動（SA）｜City of Unley – Twilight Tunes｜https://www.unley.sa.gov.au/twilight｜Unley 市政府夏季免費音樂會 2027 年活動總頁（Soutar Park，每週五晚間）；活動目錄頁為 unley.sa.gov.au/Events-directory
+- 2026-12-31｜行程交通 WA｜Public Transport Authority WA – 媒體聲明｜https://pta.wa.gov.au/news/media-statements｜西澳公共運輸局媒體聲明頁，跨年夜免費搭乘與公告（2026-12-28 發布 2027 年跨年公告）
+- 2026-12-31｜活動｜Noosa Festival of Surfing｜https://www.noosafestivalofsurfing.com/faqs/｜諾薩衝浪節官方常見問答，列有 2027 年海灘酒吧營業日期與售票說明

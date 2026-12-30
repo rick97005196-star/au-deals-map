@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "items": [
   {
    "id": "hoyts-cheap-tuesday-uber-one",
@@ -2027,7 +2027,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-30"
+    "checked": "2026-12-31"
    },
    "added": "2026-11-03"
   },
@@ -3229,8 +3229,9 @@
     }
    ],
    "verified": {
-    "status": "verified",
-    "checked": "2026-12-30"
+    "status": "partial",
+    "checked": "2026-12-31",
+    "unconfirmed_zh": "官方頁面未列出票價。"
    },
    "added": "2026-11-08"
   },
@@ -3446,7 +3447,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-30"
+    "checked": "2026-12-31"
    },
    "added": "2026-11-12"
   },
@@ -3518,7 +3519,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-30"
+    "checked": "2026-12-31"
    },
    "added": "2026-11-12"
   },
@@ -3656,7 +3657,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-30"
+    "checked": "2026-12-31"
    },
    "added": "2026-11-13"
   },
@@ -3865,7 +3866,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-30"
+    "checked": "2026-12-31"
    },
    "added": "2026-11-14"
   },
@@ -3937,7 +3938,7 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-12-30",
+    "checked": "2026-12-31",
     "unconfirmed_zh": "官方頁面未列出入場費用。"
    },
    "added": "2026-11-14",
@@ -4280,12 +4281,18 @@
    "start": "2027-01-04",
    "end": "2027-01-08",
    "schedule_zh": null,
-   "price_zh": "請見官網（票價尚未公布）",
+   "price_zh": "請見官網（Ticketmaster 售票）",
    "free": false,
    "highlight": "年度粉紅測試賽",
    "summary_zh": "澳洲對紐西蘭板球測試賽，為 2026–27 澳紐 Trans-Tasman Trophy 系列的第四場也是最後一場，官方指定為年度粉紅測試賽（Pink Test）。適合喜愛板球、於雪梨停留的旅客。",
-   "tip_zh": "官方尚未開放購票；可於 cricket.com.au 註冊 Cricket Plus 取得優先預購資格，並僅向官方或可信任的票務平台購票。",
+   "tip_zh": "官方活動頁提供 Ticketmaster 購票連結；也可於 cricket.com.au 註冊 Cricket Plus 取得優先預購資格，並僅向官方或可信任的票務平台購票。",
    "sources": [
+    {
+     "kind": "official",
+     "platform": "官方網站",
+     "label": "Sydney Cricket Ground – New Year's Pink Test: Australia v New Zealand",
+     "url": "https://www.sydneycricketground.com.au/events/n2027_new_year_s_test__australia_v_new_zealand"
+    },
     {
      "kind": "official",
      "platform": "官方網站",
@@ -4301,8 +4308,8 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-12-29",
-    "unconfirmed_zh": "官方頁面表示票務資訊稍後公布。"
+    "checked": "2026-12-31",
+    "unconfirmed_zh": "官方頁面未列出票價。"
    },
    "added": "2026-11-19"
   },
@@ -4371,7 +4378,7 @@
    "hot": true,
    "verified": {
     "status": "partial",
-    "checked": "2026-12-30",
+    "checked": "2026-12-31",
     "unconfirmed_zh": "官方頁面未列出煙火時間與雷射表演細節。"
    },
    "added": "2026-11-20"
@@ -5165,7 +5172,7 @@
    "start": "2026-12-31",
    "end": "2026-12-31",
    "price_zh": "請見官網（官網未標示入場費用）",
-   "free": true,
+   "free": false,
    "highlight": "除夕煙火",
    "summary_zh": "曼德拉市政府於 2026 年 12 月 31 日除夕舉辦煙火活動，活動自下午 6 時起在 Eastern Foreshore 及市中心進行，煙火分別於晚上 9 時與午夜施放。",
    "tip_zh": "活動自下午 6 時起，現場有餐車、現場音樂與家庭活動，煙火於晚上 9 時與午夜施放。",
@@ -5179,7 +5186,7 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-12-30",
+    "checked": "2026-12-31",
     "unconfirmed_zh": "官網未明確標示是否免費入場。"
    },
    "added": "2026-12-05"
@@ -5346,7 +5353,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-30"
+    "checked": "2026-12-31"
    },
    "added": "2026-12-08"
   },
@@ -5378,7 +5385,7 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-12-30",
+    "checked": "2026-12-31",
     "unconfirmed_zh": "官網未列開始時間與入場費用。"
    },
    "added": "2026-12-09"
@@ -5619,7 +5626,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-30"
+    "checked": "2026-12-31"
    },
    "added": "2026-12-13"
   },
@@ -5652,7 +5659,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-30"
+    "checked": "2026-12-31"
    },
    "added": "2026-12-14"
   },
@@ -5791,7 +5798,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-30"
+    "checked": "2026-12-31"
    },
    "added": "2026-12-15"
   },
@@ -5956,7 +5963,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-30"
+    "checked": "2026-12-31"
    },
    "added": "2026-12-18"
   },
@@ -6393,40 +6400,6 @@
    "added": "2026-12-23"
   },
   {
-   "id": "bonds-40-off-storewide-2026",
-   "type": "deal",
-   "title": "Bonds 40% Off Storewide",
-   "title_zh": "Bonds 全店 6 折",
-   "category": "shopping",
-   "region": "AU",
-   "city": null,
-   "venue": null,
-   "lat": null,
-   "lng": null,
-   "area_zh": "全澳洲（線上、Bonds 門市與 Outlet）",
-   "start": "2026-12-22",
-   "end": "2026-12-30",
-   "price_zh": "全店 40% 折扣（以 RRP 計算）",
-   "free": false,
-   "highlight": "全店 40% 折扣",
-   "summary_zh": "Bonds 官網標示全店 40% 折扣，適用於線上、Bonds 門市與 Outlet，不與其他優惠併用，不含禮品卡，適合採買內衣與基本款服飾。",
-   "tip_zh": "電郵專屬優惠不適用於 Bonds Clearance 門市與獨立零售商；官網只標示結束時間，開始日以官網為準。",
-   "sources": [
-    {
-     "kind": "official",
-     "platform": "官方網站",
-     "label": "Bonds 官網首頁（40% Off Storewide）",
-     "url": "https://www.bonds.com.au/"
-    }
-   ],
-   "verified": {
-    "status": "partial",
-    "checked": "2026-12-29",
-    "unconfirmed_zh": "官網只標示結束時間（2026/12/30 08:00 AEDT），未列開始日。"
-   },
-   "added": "2026-12-23"
-  },
-  {
    "id": "ngv-plant-life-2026",
    "type": "event",
    "title": "Plant Life: The Nature of Design",
@@ -6661,7 +6634,7 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-12-30",
+    "checked": "2026-12-31",
     "unconfirmed_zh": "官網未列入場費，且假期異動日期未標示年份，僅能依星期推算。"
    },
    "added": "2026-12-29"
@@ -6967,6 +6940,126 @@
     "checked": "2026-12-30"
    },
    "added": "2026-12-30"
+  },
+  {
+   "id": "transperth-nye-free-travel-2026-27",
+   "type": "deal",
+   "title": "Transperth Free Travel After Midnight, New Year's Eve 2026",
+   "title_zh": "伯斯跨年夜過午夜免費搭乘",
+   "category": "tickets",
+   "region": "WA",
+   "city": "Perth",
+   "venue": "Transperth 全網（火車、公車、渡輪）",
+   "lat": -31.9512,
+   "lng": 115.8601,
+   "start": "2027-01-01",
+   "end": "2027-01-01",
+   "schedule_zh": "2027 年 1 月 1 日 00:00–06:00",
+   "price_zh": "免費搭乘（無須車票或 SmartRider）",
+   "free": true,
+   "highlight": "跨年夜免費搭乘",
+   "summary_zh": "伯斯 Transperth 於 2027 年 1 月 1 日午夜至早上 6 時，火車、公車與渡輪全面免費搭乘，並加開部分班次，方便跨年後返回住處。",
+   "tip_zh": "免費時段內無須 tap on／tap off，現金乘客亦適用；渡輪於 3:00 及 3:15 前後有末班離站，請先查看 Transperth 行車資訊。",
+   "sources": [
+    {
+     "kind": "official",
+     "platform": "官方網站",
+     "label": "Public Transport Authority WA – Ring in 2027 with free public transport after midnight（2026-12-28）",
+     "url": "https://pta.wa.gov.au/news/media-statements/ring-in-2027-with-free-public-transport-after-midnight"
+    },
+    {
+     "kind": "official",
+     "platform": "官方網站",
+     "label": "Transperth – New Year's Eve services 2026-27",
+     "url": "https://www.transperth.wa.gov.au/Journey-Planner/Events/new-years-eve-services-2026-27"
+    }
+   ],
+   "verified": {
+    "status": "verified",
+    "checked": "2026-12-31"
+   },
+   "area_zh": "伯斯都會區",
+   "added": "2026-12-31"
+  },
+  {
+   "id": "sydney-australia-day-2027",
+   "type": "event",
+   "title": "Australia Day in Sydney",
+   "title_zh": "雪梨澳洲國慶日港灣活動",
+   "category": "festival",
+   "region": "NSW",
+   "city": "Sydney",
+   "venue": "Circular Quay、The Rocks 與海港一帶",
+   "lat": -33.8608,
+   "lng": 151.2103,
+   "area_zh": null,
+   "start": "2027-01-26",
+   "end": "2027-01-26",
+   "price_zh": "港灣活動與煙火表演免費觀賞；Australia Day Live 音樂會需購票",
+   "free": true,
+   "highlight": "國慶日・港灣免費活動",
+   "summary_zh": "2027 年 1 月 26 日在環形碼頭與雪梨海港舉行，包括 Harbourfest（上午 8 時 30 分至下午 4 時，環形碼頭與 The Rocks）、Ferrython（中午 12 時 10 分至 12 時 30 分）與海上煙火表演。適合想體驗澳洲國慶日的旅客。",
+   "tip_zh": "公共交通當天不免費，需使用 Opal 卡或感應式信用卡搭乘，建議先儲值以免排隊。",
+   "hot": true,
+   "sources": [
+    {
+     "kind": "official",
+     "platform": "官方網站",
+     "label": "Transport for NSW – Australia Day in Sydney（2027 年 1 月 26 日）",
+     "url": "https://transportnsw.info/events/2027/01/australia-day-in-sydney"
+    },
+    {
+     "kind": "official",
+     "platform": "官方網站",
+     "label": "Australia Day – Ferrython（2027 年 1 月 26 日，免費觀賞）",
+     "url": "https://www.australiaday.com.au/whats-on/ferrython"
+    }
+   ],
+   "verified": {
+    "status": "verified",
+    "checked": "2026-12-31"
+   },
+   "added": "2026-12-31"
+  },
+  {
+   "id": "noosa-festival-of-surfing-2027",
+   "type": "event",
+   "title": "Noosa Festival of Surfing",
+   "title_zh": "諾薩衝浪節 2027",
+   "category": "sport",
+   "region": "QLD",
+   "city": "Noosa",
+   "venue": "Noosa Heads",
+   "lat": -26.3961,
+   "lng": 153.0928,
+   "area_zh": null,
+   "start": "2027-02-26",
+   "end": "2027-03-07",
+   "price_zh": "部分活動免費，部分需購票（2027 年票價尚未公布）",
+   "free": false,
+   "highlight": "長板衝浪賽事・部分免費",
+   "summary_zh": "諾薩衝浪節是以長板衝浪為主的年度賽事，2027 年於 2 月 26 日至 3 月 7 日在 Noosa Heads 舉行，並設有海灘酒吧與音樂活動。部分活動免費，部分需購票，適合喜愛衝浪與海灘文化的旅客。",
+   "tip_zh": "2027 年收費場次、票價與售票方式尚未公布，請留意官方網站公告。",
+   "sources": [
+    {
+     "kind": "official",
+     "platform": "官方網站",
+     "label": "Noosa Festival of Surfing – 首頁（2027 年 2 月 26 日至 3 月 7 日）",
+     "url": "https://www.noosafestivalofsurfing.com/"
+    },
+    {
+     "kind": "official",
+     "platform": "官方網站",
+     "label": "Noosa Festival of Surfing – 常見問答（2027 年 Beach Bar 日期）",
+     "url": "https://www.noosafestivalofsurfing.com/faqs/"
+    }
+   ],
+   "verified": {
+    "status": "partial",
+    "checked": "2026-12-31",
+    "unconfirmed_zh": "官方尚未公布 2027 年各場次票價與售票方式，哪些場次收費也尚未完全確定。"
+   },
+   "added": "2026-12-31"
   }
  ]
 }
