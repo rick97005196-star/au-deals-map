@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "items": [
   {
    "id": "hoyts-cheap-tuesday-uber-one",
@@ -85,7 +85,7 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-12-29",
+    "checked": "2027-01-01",
     "unconfirmed_zh": "官網頁面未列出入場票價。"
    },
    "schedule_zh": "燈光秀每日 17:30–22:30（最後入場 21:30）；12/25 休園"
@@ -261,8 +261,8 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-12-29",
-    "unconfirmed_zh": "官方頁面無法直接開啟（403），電車免費區間的確切邊界與服務時間未能逐項確認。"
+    "checked": "2027-01-01",
+    "unconfirmed_zh": "官方頁面無法直接開啟（403），內容依官方網站搜尋摘要確認，免費區間邊界請以官網地圖為準。"
    },
    "area_zh": "阿德雷德市區"
   },
@@ -384,8 +384,8 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-12-29",
-    "unconfirmed_zh": "官網未列入場費，也未列出 2026 年各場次的具體日期。"
+    "checked": "2027-01-01",
+    "unconfirmed_zh": "官網未標示 2026 年市集日期，也未列入場費。"
    },
    "schedule_zh": "每週六 8:30–12:30"
   },
@@ -474,8 +474,8 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-12-29",
-    "unconfirmed_zh": "官網未列入場費，也未列出 2026 年的特定日程。"
+    "checked": "2027-01-01",
+    "unconfirmed_zh": "官網未標示 2026 年市集日期，也未列入場費。"
    },
    "schedule_zh": "每週日 9:30–14:30",
    "hot": true
@@ -558,10 +558,10 @@
    "lng": 115.8601,
    "start": "2026-01-01",
    "end": null,
-   "price_zh": "週日免費（需用 SmartRider 或感應付款）；週一至週六 Go Anywhere 單一票價現金 A$3.50",
+   "price_zh": "週日免費（需用 SmartRider 或感應付款）；Go Anywhere 單一票價 A$3.50（現金或感應付款）",
    "free": true,
    "highlight": "週日免費搭乘",
-   "summary_zh": "伯斯 Transperth 公車、火車、渡輪每逢週日自首班至末班車對 SmartRider 與感應付款乘客全面免費；週一至週六實施 Go Anywhere 單一票價，3 小時內可任意轉乘。",
+   "summary_zh": "伯斯 Transperth 公車、火車、渡輪每逢週日自首班至末班車對 SmartRider 與感應付款乘客全面免費；Go Anywhere 單一票價自 2027 年 1 月 1 日起實施，現金與感應付款為 A$3.50，3 小時內可任意搭乘各項 Transperth 服務。",
    "tip_zh": "週日仍須照常 tap on / tap off，SmartRider 餘額不得為負數；週六深夜過午夜後的班次不適用免費。",
    "sources": [
     {
@@ -590,9 +590,8 @@
     }
    ],
    "verified": {
-    "status": "partial",
-    "checked": "2026-12-29",
-    "unconfirmed_zh": "官網未載明週日免費的起始日。"
+    "status": "verified",
+    "checked": "2027-01-01"
    },
    "area_zh": "伯斯都會區",
    "hot": true
@@ -1289,8 +1288,8 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-12-29",
-    "unconfirmed_zh": "官方頁面無法開啟（403），免費區範圍依官方網站搜尋結果確認。"
+    "checked": "2027-01-01",
+    "unconfirmed_zh": "官方頁面無法直接開啟（403），內容依官方網站搜尋摘要確認。"
    },
    "added": "2026-10-13",
    "hot": true
@@ -1329,9 +1328,8 @@
     }
    ],
    "verified": {
-    "status": "partial",
-    "checked": "2026-12-29",
-    "unconfirmed_zh": "官方頁面確認免費區與 CAT 免費，但起始日期未能確認。"
+    "status": "verified",
+    "checked": "2027-01-01"
    },
    "added": "2026-10-13"
   },
@@ -1441,9 +1439,8 @@
     }
    ],
    "verified": {
-    "status": "partial",
-    "checked": "2026-12-29",
-    "unconfirmed_zh": "QPAC 官網頁面本文未列演期起訖日；搜尋結果顯示為 2026 年 11 月 15 日至 2027 年 3 月 7 日。"
+    "status": "verified",
+    "checked": "2027-01-01"
    },
    "added": "2026-10-18"
   },
@@ -1511,38 +1508,6 @@
     "checked": "2026-12-29"
    },
    "added": "2026-10-24"
-  },
-  {
-   "id": "spotify-premium-individual-free-month-au",
-   "type": "deal",
-   "title": "Spotify Premium Individual – 3 months free for new Premium users (Australia)",
-   "title_zh": "Spotify Premium 新用戶前 3 個月免費",
-   "category": "shopping",
-   "region": "AU",
-   "city": null,
-   "venue": null,
-   "lat": null,
-   "lng": null,
-   "start": "2026-10-28",
-   "end": "2026-12-31",
-   "price_zh": "前 3 個月免費，之後 A$15.99／月",
-   "free": false,
-   "highlight": "3 個月免費",
-   "summary_zh": "Spotify 澳洲官網列出對未試用過 Premium 的使用者前 3 個月免費，之後個人方案每月 A$15.99。另有 Duo 方案 A$22.99／月。",
-   "tip_zh": "僅限未曾試用 Premium 的帳號；官網標示優惠於 2026/12/31 截止。",
-   "sources": [
-    {
-     "kind": "official",
-     "platform": "官方網站",
-     "label": "Spotify – Premium plans (Australia)",
-     "url": "https://www.spotify.com/au/premium/"
-    }
-   ],
-   "verified": {
-    "status": "verified",
-    "checked": "2026-12-29"
-   },
-   "added": "2026-10-28"
   },
   {
    "id": "npws-fitzroy-falls-nature-tour-2026-27",
@@ -1900,7 +1865,7 @@
    "free": false,
    "highlight": "首期 A$13・預付",
    "summary_zh": "amaysim 官網列出 28 天效期 95GB 預付方案，首次續約 A$13，之後 A$45，三次續約合計 125GB，附 Number Link。官網標示多數優惠僅限新申辦的線上服務。",
-   "tip_zh": "優惠僅限線上新申辦，官網標示各項優惠於 2027 年 1 月至 3 月間截止，實際條款請以官網方案頁為準。",
+   "tip_zh": "優惠僅限線上新申辦，各方案優惠截止日不同，實際條款請以官網方案頁為準。",
    "sources": [
     {
      "kind": "official",
@@ -1911,8 +1876,8 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-12-29",
-    "unconfirmed_zh": "官網首頁未明確列出本方案的結束日期，僅標示各優惠於 2027 年 1 月至 3 月截止。"
+    "checked": "2027-01-01",
+    "unconfirmed_zh": "官網未明確列出此方案優惠的截止日，2027 年 1 月 6 日的結束日未能確認。"
    },
    "added": "2026-11-03"
   },
@@ -2006,11 +1971,11 @@
    "lng": 153.0381,
    "start": "2027-01-01",
    "end": "2027-01-17",
-   "price_zh": "成人 A$29 起（Ticketek）",
+   "price_zh": "成人 A$29 起",
    "free": false,
    "highlight": "Gabba 主場賽事",
    "summary_zh": "Big Bash League 第 16 季，Brisbane Heat 在 The Gabba 尚有 3 場主場：1 月 1 日對 Hobart Hurricanes、1 月 8 日對 Perth Scorchers、1 月 17 日對 Sydney Thunder。",
-   "tip_zh": "經 Ticketek 購票；開賽時間請見官網，可搭火車或巴士到 Woolloongabba。",
+   "tip_zh": "請由官網購票；開賽時間請見官網，可搭火車或巴士到 Woolloongabba。",
    "sources": [
     {
      "kind": "official",
@@ -2027,7 +1992,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-31"
+    "checked": "2027-01-01"
    },
    "added": "2026-11-03"
   },
@@ -2720,8 +2685,8 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-12-29",
-    "unconfirmed_zh": "City of Sydney 活動頁無法開啟，燈光秀時段與結束日期僅由官方新聞稿的搜尋摘要確認。"
+    "checked": "2027-01-01",
+    "unconfirmed_zh": "官方活動頁無法直接開啟（403），日期與時段依 City of Sydney 官方搜尋摘要確認。"
    },
    "added": "2026-11-05"
   },
@@ -3203,39 +3168,6 @@
    "added": "2026-11-08"
   },
   {
-   "id": "wildlands-brisbane-nye-2026",
-   "type": "event",
-   "title": "Wildlands Brisbane 2026",
-   "title_zh": "Wildlands 布里斯本跨年電音節",
-   "category": "music",
-   "region": "QLD",
-   "city": "Brisbane",
-   "venue": "Brisbane Showgrounds",
-   "lat": -27.4486,
-   "lng": 153.0357,
-   "start": "2026-12-31",
-   "end": "2026-12-31",
-   "price_zh": "請見官網（DICE 售票）",
-   "free": false,
-   "highlight": "跨年音樂節",
-   "summary_zh": "Wildlands 於 2026 年 12 月 31 日在 Brisbane Showgrounds 舉行，陣容包括 Overmono、John Summit、Nia Archives 等，限 18 歲以上。",
-   "tip_zh": "限 18 歲以上入場，票券經 DICE 販售。",
-   "sources": [
-    {
-     "kind": "official",
-     "platform": "Wildlands",
-     "label": "Wildlands – Brisbane",
-     "url": "https://www.wildlandsfestival.com.au/qld/landing"
-    }
-   ],
-   "verified": {
-    "status": "partial",
-    "checked": "2026-12-31",
-    "unconfirmed_zh": "官方頁面未列出票價。"
-   },
-   "added": "2026-11-08"
-  },
-  {
    "id": "melville-summer-music-2026-27",
    "type": "event",
    "title": "Melville Summer Music 2026-27",
@@ -3281,7 +3213,7 @@
    "lng": 144.3586,
    "start": "2027-01-09",
    "end": null,
-   "schedule_zh": "每週六 9:00–14:00（2026 年 12 月 26 日休市）",
+   "schedule_zh": "每週六 9:00–14:00",
    "price_zh": "免費入場",
    "free": true,
    "highlight": "免費・週六市集",
@@ -3302,9 +3234,8 @@
     }
    ],
    "verified": {
-    "status": "partial",
-    "checked": "2026-12-29",
-    "unconfirmed_zh": "官方頁面未列出營業時間（9:00–14:00）與 12 月 26 日休市資訊。"
+    "status": "verified",
+    "checked": "2027-01-01"
    },
    "added": "2026-11-08"
   },
@@ -3407,51 +3338,6 @@
    "added": "2026-11-12"
   },
   {
-   "id": "sydney-nye-fireworks-2026",
-   "type": "event",
-   "title": "Sydney New Year's Eve 2026",
-   "title_zh": "雪梨跨年煙火",
-   "category": "festival",
-   "region": "NSW",
-   "city": "Sydney",
-   "venue": "Sydney Harbour（多處免費觀賞點）",
-   "lat": -33.8611,
-   "lng": 151.2108,
-   "start": "2026-12-31",
-   "end": "2026-12-31",
-   "price_zh": "免費（部分觀賞點需門票或抽籤）",
-   "free": true,
-   "hot": true,
-   "highlight": "年度盛事・免費觀賞",
-   "summary_zh": "雪梨港於 12 月 31 日晚間 9 點與午夜施放煙火。官方列出 49 個觀賞點，其中 34 處可免費進入，另有需門票或抽籤的場地。",
-   "tip_zh": "部分免費觀賞點禁止攜帶酒類；當日交通管制多，Circular Quay 下午 3 點起不停靠火車，請使用 Opal 或感應式信用卡並提早出發。",
-   "sources": [
-    {
-     "kind": "official",
-     "platform": "官方網站",
-     "label": "Sydney New Year's Eve（City of Sydney）",
-     "url": "https://www.sydneynewyearseve.com/"
-    },
-    {
-     "kind": "official",
-     "platform": "官方網站",
-     "label": "Sydney NYE vantage points",
-     "url": "https://www.sydneynewyearseve.com/vantage-points"
-    },
-    {
-     "kind": "official",
-     "platform": "官方網站",
-     "label": "Transport for NSW – Sydney New Year's Eve 2026",
-     "url": "https://transportnsw.info/events/2026/12/sydney-new-years-eve-2026"
-    }
-   ],
-   "verified": {
-    "status": "verified",
-    "checked": "2026-12-31"
-   },
-   "added": "2026-11-12"
-  },
-  {
    "id": "npws-perisher-discovery-guided-walk-2026-27",
    "type": "event",
    "title": "Perisher discovery guided walk",
@@ -3486,40 +3372,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-29"
-   },
-   "added": "2026-11-12"
-  },
-  {
-   "id": "npws-rockpool-ramble-shelly-beach-2026-12-31",
-   "type": "event",
-   "title": "Rockpool ramble: Shelly Beach",
-   "title_zh": "Sea Acres 潮池導覽（跨年日早晨）",
-   "category": "travel",
-   "region": "NSW",
-   "city": "Port Macquarie",
-   "venue": "Shelly Beach picnic area, Sea Acres National Park",
-   "lat": -31.4247,
-   "lng": 152.919,
-   "start": "2026-12-31",
-   "end": "2026-12-31",
-   "schedule_zh": "8:30–10:00",
-   "price_zh": "成人 A$15",
-   "free": false,
-   "highlight": "潮池生態導覽",
-   "summary_zh": "NSW 國家公園管理處在 Sea Acres 國家公園 Shelly Beach 舉辦的潮池導覽，難度輕鬆，適合在 Port Macquarie 一帶停留時安排。",
-   "tip_zh": "需事先預約（線上或 1300 072 757）；請自備飲水、帽子與防滑鞋，4 人以上享 9 折。",
-   "sources": [
-    {
-     "kind": "official",
-     "platform": "官方網站",
-     "label": "NSW National Parks – Rockpool ramble: Shelly Beach",
-     "url": "https://www.nationalparks.nsw.gov.au/things-to-do/guided-tours/rockpool-ramble-shelly-beach"
-    }
-   ],
-   "verified": {
-    "status": "verified",
-    "checked": "2026-12-31"
+    "checked": "2027-01-01"
    },
    "added": "2026-11-12"
   },
@@ -3609,7 +3462,7 @@
    "end": "2027-01-05",
    "price_zh": "免費參觀",
    "free": true,
-   "highlight": "免費・長期展出",
+   "highlight": "免費・聖誕櫥窗",
    "summary_zh": "Myer 第 71 屆聖誕櫥窗，與迪士尼及皮克斯合作，以《Merry Christmas Woody》繪本打造六個主題櫥窗。",
    "tip_zh": "免費且不需預約。",
    "sources": [
@@ -3621,9 +3474,8 @@
     }
    ],
    "verified": {
-    "status": "partial",
-    "checked": "2026-12-29",
-    "unconfirmed_zh": "官方頁面僅列出 12 月 29 日起的時段，開始日期 12 月 19 日無法確認。"
+    "status": "verified",
+    "checked": "2027-01-01"
    },
    "added": "2026-11-13",
    "schedule_zh": "每日 7:00–次日 1:00"
@@ -3657,39 +3509,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-31"
-   },
-   "added": "2026-11-13"
-  },
-  {
-   "id": "christmas-district-docklands-2026",
-   "type": "event",
-   "title": "Christmas at The District Docklands",
-   "title_zh": "Docklands 聖誕小熊步道",
-   "category": "festival",
-   "region": "VIC",
-   "city": "Melbourne",
-   "venue": "The District Docklands, 440 Docklands Dr",
-   "lat": -37.8148,
-   "lng": 144.9461,
-   "start": "2026-12-10",
-   "end": "2026-12-31",
-   "price_zh": "免費入場",
-   "free": true,
-   "highlight": "免費・Gummy Bears 裝置",
-   "summary_zh": "Gummy Bears 大型裝置沿 District Docklands 巷弄展出，12 月 14 日起 District After Dark 開放 20 多間娛樂場所與 40 多種餐飲。",
-   "tip_zh": "免費且不需預約。",
-   "sources": [
-    {
-     "kind": "official",
-     "platform": "官方網站",
-     "label": "City of Melbourne – Christmas at The District Docklands",
-     "url": "https://whatson.melbourne.vic.gov.au/things-to-do/christmas-at-the-district-docklands"
-    }
-   ],
-   "verified": {
-    "status": "verified",
-    "checked": "2026-12-29"
+    "checked": "2027-01-01"
    },
    "added": "2026-11-13"
   },
@@ -3704,7 +3524,7 @@
    "venue": null,
    "lat": null,
    "lng": null,
-   "start": "2026-09-20",
+   "start": "2026-09-19",
    "end": null,
    "price_zh": "免費起司漢堡（App 線上訂單須最低消費 A$1）",
    "free": true,
@@ -3727,8 +3547,8 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-12-29",
-    "unconfirmed_zh": "官方頁面未列出賽季起訖日，9 月 20 日開始日無法確認。"
+    "checked": "2027-01-01",
+    "unconfirmed_zh": "官網未列出賽季結束日與完整條款。"
    },
    "added": "2026-11-13"
   },
@@ -3832,41 +3652,8 @@
     }
    ],
    "verified": {
-    "status": "partial",
-    "checked": "2026-12-29",
-    "unconfirmed_zh": "官方頁面未列出優惠開始日期。"
-   },
-   "added": "2026-11-14"
-  },
-  {
-   "id": "sunshine-coast-nye-fireworks-2026",
-   "type": "event",
-   "title": "Sunshine Coast New Year's Eve 2026",
-   "title_zh": "陽光海岸跨年煙火（Mooloolaba、Caloundra、Coolum）",
-   "category": "festival",
-   "region": "QLD",
-   "city": "Sunshine Coast",
-   "venue": "Mooloolaba 海灘周邊、Kings Beach Amphitheatre（Caloundra）、Tickle Park（Coolum）",
-   "lat": -26.6808,
-   "lng": 153.1196,
-   "start": "2026-12-31",
-   "end": "2026-12-31",
-   "price_zh": "免費觀賞",
-   "free": true,
-   "highlight": "免費・跨年煙火",
-   "summary_zh": "陽光海岸議會支持的跨年煙火：Mooloolaba 離岸施放，20:30 與午夜各一場；Caloundra 21:30；Coolum 20:30，免費觀賞，現場禁止玻璃容器與酒精。",
-   "tip_zh": "官方活動頁日期欄寫「30 Dec」，但道路封閉時間為 12 月 31 日，出發前請再向議會確認；煙火除極端天候外照常施放，現場禁止玻璃容器與酒精。",
-   "sources": [
-    {
-     "kind": "official",
-     "platform": "官方網站",
-     "label": "Sunshine Coast Council – New Year's Eve 2026",
-     "url": "https://www.sunshinecoast.qld.gov.au/events/sunshine-coast-new-year-s-eve-2026"
-    }
-   ],
-   "verified": {
     "status": "verified",
-    "checked": "2026-12-31"
+    "checked": "2027-01-01"
    },
    "added": "2026-11-14"
   },
@@ -3905,44 +3692,10 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-12-29",
+    "checked": "2027-01-01",
     "unconfirmed_zh": "官方頁面未列出入場費用。"
    },
    "added": "2026-11-14"
-  },
-  {
-   "id": "darwin-nye-waterfront-2026",
-   "type": "event",
-   "title": "New Year's Eve at Darwin Waterfront 2026",
-   "title_zh": "達爾文海濱跨年煙火",
-   "category": "festival",
-   "region": "NT",
-   "city": "Darwin",
-   "venue": "Darwin Waterfront",
-   "lat": -12.4707,
-   "lng": 130.8468,
-   "start": "2026-12-31",
-   "end": "2026-12-31",
-   "price_zh": "請見官網",
-   "free": false,
-   "highlight": "跨年演出・兩場煙火",
-   "summary_zh": "Darwin Waterfront 12 月 31 日跨年活動，主舞台演出者包括 Birds of Tokyo 與 Cyril，另有多組本地藝人，21:00 與午夜各有一場煙火。",
-   "tip_zh": "活動時間為 17:00 至 23:59；入場費用官方頁面未列，行前請查海濱官網。",
-   "sources": [
-    {
-     "kind": "official",
-     "platform": "Top End 官方活動頁",
-     "label": "New Year's Eve - Darwin Waterfront",
-     "url": "https://www.visittopend.com.au/events/event/87395-new-years-eve-darwin-waterfront"
-    }
-   ],
-   "verified": {
-    "status": "partial",
-    "checked": "2026-12-31",
-    "unconfirmed_zh": "官方頁面未列出入場費用。"
-   },
-   "added": "2026-11-14",
-   "schedule_zh": "17:00–23:59"
   },
   {
    "id": "sydney-ai-weiwei-mushrooms-mca-2026",
@@ -3960,8 +3713,8 @@
    "price_zh": "免費",
    "free": true,
    "highlight": "免費・大型公共藝術",
-   "summary_zh": "MCA 前草坪的公共藝術，由 500 個鑄鐵戰鬥頭盔複製品組成，長 40 公尺，可沿中央步道走入欣賞，每日開放。",
-   "tip_zh": "位於 The Rocks 的 MCA 前草坪，每日開放，可沿中央步道走入欣賞。",
+   "summary_zh": "MCA 前草坪（Tallawoladah Lawn）的公共藝術，由 500 個鑄鐵戰鬥頭盔複製品組成，免費參觀。",
+   "tip_zh": "位於 The Rocks 的 MCA 前草坪，屬戶外公共空間，免費參觀。",
    "sources": [
     {
      "kind": "official",
@@ -3972,8 +3725,8 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-12-29",
-    "unconfirmed_zh": "官方頁面無法開啟，展期結束日（約 2027 年 4 月）僅見媒體報導，未經官方確認。"
+    "checked": "2027-01-01",
+    "unconfirmed_zh": "官方頁面無法直接開啟（403），展期結束日（2027 年 4 月 1 日）未能在官方頁面確認。"
    },
    "added": "2026-11-14"
   },
@@ -3994,7 +3747,7 @@
    "free": true,
    "highlight": "免費常設展",
    "summary_zh": "國立澳洲博物館官方資料列為免費一般入場，適合想認識澳洲歷史與社會發展的旅客。特展 Terracotta Warriors 於 2026 年 12 月起展出，採時段入場。",
-   "tip_zh": "特展 Terracotta Warriors 展期至 2027 年 5 月 2 日，採時段入場並需另行購票（成人票 A$30）；時段請於官網確認。",
+   "tip_zh": "特展 Terracotta Warriors 展期至 2027 年 5 月 2 日，採時段入場並需另行購票；時段與票價請於官網確認。",
    "sources": [
     {
      "kind": "official",
@@ -4005,8 +3758,8 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-12-29",
-    "unconfirmed_zh": "官方網站無法直接開啟，特展開始日官方頁面（12 月 11 日）與新聞稿（12 月 9 日）不一致。"
+    "checked": "2027-01-01",
+    "unconfirmed_zh": "官方頁面無法直接開啟（403），一般入場免費與特展票價未能在頁面確認。"
    },
    "hot": true,
    "schedule_zh": null,
@@ -4086,49 +3839,9 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-12-29",
-    "unconfirmed_zh": "官方頁面未列出票價與每日營業時間。"
+    "checked": "2027-01-01",
+    "unconfirmed_zh": "官網頁面未列出票價。"
    },
-   "added": "2026-11-18"
-  },
-  {
-   "id": "launceston-beerfest-nye-2026",
-   "type": "event",
-   "title": "Launceston BeerFest NYE",
-   "title_zh": "Launceston 跨年啤酒節 2026",
-   "category": "food",
-   "region": "TAS",
-   "city": "Launceston",
-   "venue": "Royal Park",
-   "lat": -41.437,
-   "lng": 147.135,
-   "start": "2026-12-30",
-   "end": "2026-12-31",
-   "price_zh": "請見官網（需購票）",
-   "free": false,
-   "highlight": "跨年美食活動・兩日",
-   "summary_zh": "Launceston Royal Park 舉辦的兩日跨年啤酒節，12 月 30 至 31 日設有現場音樂，Eskimo Joe（30 日）與 Rogue Traders（31 日）為壓軸演出，12 月 31 日 21:30 與午夜各施放煙火。",
-   "tip_zh": "需購票入場，分為一般入場與 VIP；官方頁面僅說明 VIP 專屬帳篷限 18 歲以上，票價請見售票頁。",
-   "sources": [
-    {
-     "kind": "official",
-     "platform": "Eventbrite",
-     "label": "Launceston BeerFest NYE – 30–31 December 2026",
-     "url": "https://www.eventbrite.com.au/e/launceston-beerfest-nye-30-31-december-tickets-1999969747352?aff=ebdssbcitybrowse"
-    },
-    {
-     "kind": "official",
-     "platform": "官方網站",
-     "label": "Discover Tasmania – Tasmania's top food and festivals this summer",
-     "url": "https://www.discovertasmania.com.au/experiences/stories/tasmanian-food-festivals-summer/"
-    }
-   ],
-   "verified": {
-    "status": "partial",
-    "checked": "2026-12-30",
-    "unconfirmed_zh": "官方頁面未列出票價。"
-   },
-   "schedule_zh": "12 月 30 日 16:00–22:00；12 月 31 日 16:00–00:30（21:30 家庭煙火、午夜煙火）",
    "added": "2026-11-18"
   },
   {
@@ -4193,8 +3906,8 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-12-29",
-    "unconfirmed_zh": "官方新聞稿未列出確切起訖日，2026 年 6 月 23 日公布日期亦未在頁面確認。"
+    "checked": "2027-01-01",
+    "unconfirmed_zh": "官方新聞稿未列明 Opal 車資凍結的確切起訖日。"
    },
    "added": "2026-11-18"
   },
@@ -4207,8 +3920,8 @@
    "region": "TAS",
    "city": "Kettering",
    "venue": "Kettering Terminal",
-   "lat": -43.1276,
-   "lng": 147.256,
+   "lat": -43.152,
+   "lng": 147.2475,
    "area_zh": null,
    "start": "2026-09-28",
    "end": null,
@@ -4216,7 +3929,7 @@
    "price_zh": "步行乘客免費；單車來回 A$8.10（官網表列）",
    "free": false,
    "highlight": "步行乘客免費",
-   "summary_zh": "SeaLink 經營的布魯尼島渡輪，官網說明步行乘客免費搭乘，單車來回 A$8.10。2026 年 9 月 28 日起，訪客車輛票價改為 Regular 與 Saver 兩種。",
+   "summary_zh": "布魯尼島渡輪官網說明步行乘客免費搭乘，單車來回 A$8.10。2026 年 9 月 28 日起，訪客車輛票價改為 Regular 與 Saver 兩種。",
    "tip_zh": "票價與班次以官網為準；Saver 票價僅適用指定班次。",
    "sources": [
     {
@@ -4227,9 +3940,8 @@
     }
    ],
    "verified": {
-    "status": "partial",
-    "checked": "2026-12-29",
-    "unconfirmed_zh": "官方票價頁未提及 Kettering 碼頭。"
+    "status": "verified",
+    "checked": "2027-01-01"
    },
    "added": "2026-11-18"
   },
@@ -4262,8 +3974,8 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-12-29",
-    "unconfirmed_zh": "官方頁面未列出票價。"
+    "checked": "2027-01-01",
+    "unconfirmed_zh": "該頁面未列出票價與購票資訊。"
    },
    "added": "2026-11-19"
   },
@@ -4285,7 +3997,7 @@
    "free": false,
    "highlight": "年度粉紅測試賽",
    "summary_zh": "澳洲對紐西蘭板球測試賽，為 2026–27 澳紐 Trans-Tasman Trophy 系列的第四場也是最後一場，官方指定為年度粉紅測試賽（Pink Test）。適合喜愛板球、於雪梨停留的旅客。",
-   "tip_zh": "官方活動頁提供 Ticketmaster 購票連結；也可於 cricket.com.au 註冊 Cricket Plus 取得優先預購資格，並僅向官方或可信任的票務平台購票。",
+   "tip_zh": "官方活動頁提供 Ticketmaster 購票連結；請僅向官方或可信任的票務平台購票。",
    "sources": [
     {
      "kind": "official",
@@ -4307,9 +4019,8 @@
     }
    ],
    "verified": {
-    "status": "partial",
-    "checked": "2026-12-31",
-    "unconfirmed_zh": "官方頁面未列出票價。"
+    "status": "verified",
+    "checked": "2027-01-01"
    },
    "added": "2026-11-19"
   },
@@ -4341,45 +4052,8 @@
     }
    ],
    "verified": {
-    "status": "partial",
-    "checked": "2026-12-29",
-    "unconfirmed_zh": "官方頁面未顯示 2026 年日期，開始日無法確認。"
-   },
-   "added": "2026-11-20"
-  },
-  {
-   "id": "melbourne-new-years-eve-2026",
-   "type": "event",
-   "title": "Melbourne New Year's Eve 2026",
-   "title_zh": "墨爾本 2026 跨年煙火與免費慶祝區",
-   "category": "festival",
-   "region": "VIC",
-   "city": "Melbourne",
-   "venue": null,
-   "lat": -37.8136,
-   "lng": 144.9631,
-   "area_zh": null,
-   "start": "2026-12-31",
-   "end": "2026-12-31",
-   "schedule_zh": null,
-   "price_zh": "免費慶祝區（煙火與雷射表演）；部分場地活動需另行購票",
-   "free": true,
-   "highlight": "免費・跨年煙火",
-   "summary_zh": "墨爾本官方活動網站列出 2026 跨年的免費 Celebration Zones，可觀賞兩場煙火與雷射表演，適合想在市區迎接新年的旅客。",
-   "tip_zh": "維多利亞州大眾運輸於 12 月 31 日 18:00 起免費；官方頁面尚未列出煙火時間，請於跨年前查閱官網，部分酒吧與餐廳場次需另行購票。",
-   "sources": [
-    {
-     "kind": "official",
-     "platform": "官方網站",
-     "label": "What's On Melbourne – New Year's Eve",
-     "url": "https://whatson.melbourne.vic.gov.au/things-to-do/new-years-eve"
-    }
-   ],
-   "hot": true,
-   "verified": {
-    "status": "partial",
-    "checked": "2026-12-31",
-    "unconfirmed_zh": "官方頁面未列出煙火時間與雷射表演細節。"
+    "status": "verified",
+    "checked": "2027-01-01"
    },
    "added": "2026-11-20"
   },
@@ -4446,9 +4120,8 @@
     }
    ],
    "verified": {
-    "status": "partial",
-    "checked": "2026-12-29",
-    "unconfirmed_zh": "官方頁面未列出票價。"
+    "status": "verified",
+    "checked": "2027-01-01"
    },
    "added": "2026-11-22"
   },
@@ -4515,8 +4188,8 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-12-29",
-    "unconfirmed_zh": "官方頁面未列出結束日期與門市營業時間。"
+    "checked": "2027-01-01",
+    "unconfirmed_zh": "官網未列出特賣結束日。"
    },
    "added": "2026-11-23"
   },
@@ -4549,8 +4222,8 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-12-29",
-    "unconfirmed_zh": "官方頁面僅列出 12 月 29 日起的時段，開始日 12 月 20 日無法確認。"
+    "checked": "2027-01-01",
+    "unconfirmed_zh": "官網僅標示展期「至 6 月 30 日」，未寫明年份與開始日期。"
    },
    "added": "2026-11-24"
   },
@@ -4587,9 +4260,8 @@
     }
    ],
    "verified": {
-    "status": "partial",
-    "checked": "2026-12-29",
-    "unconfirmed_zh": "官方頁面未列出票價。"
+    "status": "verified",
+    "checked": "2027-01-01"
    },
    "added": "2026-11-25"
   },
@@ -4652,9 +4324,8 @@
     }
    ],
    "verified": {
-    "status": "partial",
-    "checked": "2026-12-29",
-    "unconfirmed_zh": "官網首頁未明列 1 月 25 日閉幕日。"
+    "status": "verified",
+    "checked": "2027-01-01"
    },
    "added": "2026-11-28"
   },
@@ -4685,9 +4356,8 @@
     }
    ],
    "verified": {
-    "status": "partial",
-    "checked": "2026-12-29",
-    "unconfirmed_zh": "官方頁面未列出每日開放時段與入場費。"
+    "status": "verified",
+    "checked": "2027-01-01"
    },
    "added": "2026-11-28"
   },
@@ -4708,7 +4378,7 @@
    "price_zh": "請見官網（各期價格不同）",
    "free": false,
    "highlight": "每週三、六上架",
-   "summary_zh": "ALDI 每週三與週六上架的 Special Buys 特價商品，近期各期類別包含汽車用品、露營、BBQ、保健食品與開學用品等，實際品項依門市而異。",
+   "summary_zh": "ALDI 每週三與週六上架 Special Buys 特價商品，近期各期類別包含 BBQ、健康食品、嬰兒用品與開學用品等，實際品項與庫存依門市而異。",
    "tip_zh": "官網列有各期上架日期與主題；價格與庫存依門市而異。",
    "sources": [
     {
@@ -4719,9 +4389,8 @@
     }
    ],
    "verified": {
-    "status": "partial",
-    "checked": "2026-12-29",
-    "unconfirmed_zh": "官方頁面未列出個別商品與價格。"
+    "status": "verified",
+    "checked": "2027-01-01"
    },
    "added": "2026-11-28"
   },
@@ -4808,7 +4477,7 @@
    "free": true,
    "highlight": "一般展區免費",
    "summary_zh": "昆士蘭博物館 Kurilpa 一般展區免費入場，每日 9:30 至 17:00 開放，適合想以低成本認識昆州自然與文化的旅客。",
-   "tip_zh": "SparkLab 與部分特展需於官網線上購票；一般入場無需預約。12 月 25 日與 26 日休館。",
+   "tip_zh": "SparkLab 與部分特展需於官網線上購票；一般入場無需預約。",
    "sources": [
     {
      "kind": "official",
@@ -4818,9 +4487,8 @@
     }
    ],
    "verified": {
-    "status": "partial",
-    "checked": "2026-12-29",
-    "unconfirmed_zh": "官方頁面未列出優惠開始日期。"
+    "status": "verified",
+    "checked": "2027-01-01"
    },
    "added": "2026-12-01"
   },
@@ -4924,8 +4592,8 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-12-29",
-    "unconfirmed_zh": "官方頁面未列出開放時間，且起始年份未明載。"
+    "checked": "2027-01-01",
+    "unconfirmed_zh": "官網僅標示展期自 6 月 26 日至 2027 年 3 月 21 日，未寫明開始年份。"
    },
    "added": "2026-12-02"
   },
@@ -5020,9 +4688,8 @@
     }
    ],
    "verified": {
-    "status": "partial",
-    "checked": "2026-12-29",
-    "unconfirmed_zh": "官方頁面未列出票價。"
+    "status": "verified",
+    "checked": "2027-01-01"
    },
    "added": "2026-12-03"
   },
@@ -5087,9 +4754,8 @@
     }
    ],
    "verified": {
-    "status": "partial",
-    "checked": "2026-12-29",
-    "unconfirmed_zh": "官方頁面未列出開始日期。"
+    "status": "verified",
+    "checked": "2027-01-01"
    },
    "added": "2026-12-04"
   },
@@ -5104,12 +4770,12 @@
    "venue": "Adelaide Oval",
    "lat": -34.9155,
    "lng": 138.596,
-   "start": "2026-12-23",
+   "start": "2027-01-06",
    "end": "2027-01-16",
    "price_zh": "請見官網",
    "free": false,
-   "highlight": "除夕主場賽",
-   "summary_zh": "Adelaide Strikers 在 BBL|16 賽季於阿德雷德橢圓球場的五場主場，包括 12 月 23 日對 Sydney Thunder，以及 12 月 31 日除夕對 Melbourne Stars。官方公告除夕賽後有煙火表演。",
+   "highlight": "BBL 阿德雷德主場賽",
+   "summary_zh": "Adelaide Strikers 在 BBL|16 賽季於阿德雷德橢圓球場的主場賽事，剩餘場次為 2027 年 1 月 6 日對 Melbourne Renegades、1 月 12 日對 Hobart Hurricanes 與 1 月 16 日對 Perth Scorchers。",
    "tip_zh": "各場次剩餘票券與票價請至官網查詢。",
    "sources": [
     {
@@ -5120,9 +4786,8 @@
     }
    ],
    "verified": {
-    "status": "partial",
-    "checked": "2026-12-29",
-    "unconfirmed_zh": "官方頁面未列票價。"
+    "status": "verified",
+    "checked": "2027-01-01"
    },
    "added": "2026-12-05"
   },
@@ -5159,39 +4824,6 @@
    "added": "2026-12-05"
   },
   {
-   "id": "mandurah-nye-fireworks-2026",
-   "type": "event",
-   "title": "Mandurah New Year's Eve Fireworks",
-   "title_zh": "曼德拉除夕煙火秀",
-   "category": "festival",
-   "region": "WA",
-   "city": "Mandurah",
-   "venue": "Eastern Foreshore 及 City Centre",
-   "lat": -32.5269,
-   "lng": 115.7217,
-   "start": "2026-12-31",
-   "end": "2026-12-31",
-   "price_zh": "請見官網（官網未標示入場費用）",
-   "free": false,
-   "highlight": "除夕煙火",
-   "summary_zh": "曼德拉市政府於 2026 年 12 月 31 日除夕舉辦煙火活動，活動自下午 6 時起在 Eastern Foreshore 及市中心進行，煙火分別於晚上 9 時與午夜施放。",
-   "tip_zh": "活動自下午 6 時起，現場有餐車、現場音樂與家庭活動，煙火於晚上 9 時與午夜施放。",
-   "sources": [
-    {
-     "kind": "official",
-     "platform": "官方網站",
-     "label": "City of Mandurah – Mandurah Christmas 活動頁",
-     "url": "https://mandurah.wa.gov.au/christmas"
-    }
-   ],
-   "verified": {
-    "status": "partial",
-    "checked": "2026-12-31",
-    "unconfirmed_zh": "官網未明確標示是否免費入場。"
-   },
-   "added": "2026-12-05"
-  },
-  {
    "id": "emma-pham-earth-plaza-2026",
    "type": "event",
    "title": "Emma Pham Earth Plaza",
@@ -5218,9 +4850,8 @@
     }
    ],
    "verified": {
-    "status": "partial",
-    "checked": "2026-12-29",
-    "unconfirmed_zh": "官網未列明確開幕日。"
+    "status": "verified",
+    "checked": "2027-01-01"
    },
    "added": "2026-12-06"
   },
@@ -5228,7 +4859,7 @@
    "id": "tape-it-museum-of-brisbane-2026",
    "type": "event",
    "title": "Tape It!",
-   "title_zh": "布里斯本市立博物館《Tape It!》展",
+   "title_zh": "布里斯本市立博物館《Tape It!》膠帶創作展",
    "category": "entertainment",
    "region": "QLD",
    "city": "Brisbane",
@@ -5240,8 +4871,8 @@
    "price_zh": "免費入場",
    "free": true,
    "highlight": "免費入場・展覽",
-   "summary_zh": "布里斯本市立博物館展覽，2026 年 12 月 12 日至 2027 年 4 月 11 日展出。博物館標示免費入場。",
-   "tip_zh": "展覽細節與開放時間請以博物館官網為準。",
+   "summary_zh": "布里斯本市立博物館的參與式繪畫展，駐館藝術家 Briony Barr 邀請參觀者以膠帶在牆面與地板共同創作，展期自 2026 年 12 月 12 日至 2027 年 4 月 11 日，免費入場。",
+   "tip_zh": "展覽位於 Brisbane City Hall 3 樓，每日 10:00–17:00 開放；1 月 1 日休館。",
    "sources": [
     {
      "kind": "official",
@@ -5251,9 +4882,8 @@
     }
    ],
    "verified": {
-    "status": "partial",
-    "checked": "2026-12-29",
-    "unconfirmed_zh": "免費入場為博物館整體標示，未單獨列出本展。"
+    "status": "verified",
+    "checked": "2027-01-01"
    },
    "added": "2026-12-06"
   },
@@ -5284,9 +4914,8 @@
     }
    ],
    "verified": {
-    "status": "partial",
-    "checked": "2026-12-29",
-    "unconfirmed_zh": "官網未列優惠起始日。"
+    "status": "verified",
+    "checked": "2027-01-01"
    },
    "added": "2026-12-06"
   },
@@ -5324,73 +4953,6 @@
    "added": "2026-12-08"
   },
   {
-   "id": "new-years-eve-broadbeach-2026",
-   "type": "event",
-   "title": "New Year's Eve in Broadbeach",
-   "title_zh": "Broadbeach 跨年煙火（黃金海岸）",
-   "category": "festival",
-   "region": "QLD",
-   "city": "Gold Coast",
-   "venue": "Kurrawa Beach",
-   "lat": -28.0262,
-   "lng": 153.4318,
-   "area_zh": null,
-   "start": "2026-12-31",
-   "end": "2026-12-31",
-   "schedule_zh": "20:00 起，煙火於 20:00 與午夜施放（活動窗口至 2027 年 1 月 1 日 00:15）",
-   "price_zh": "免費入場",
-   "free": true,
-   "highlight": "免費・跨年煙火",
-   "summary_zh": "黃金海岸市政府主辦的跨年活動，於 Kurrawa Beach 舉行 20:00 與午夜兩場煙火，適合在海邊迎接 2027 年。",
-   "tip_zh": "免費入場，建議依官網所列時間提早前往。",
-   "sources": [
-    {
-     "kind": "official",
-     "platform": "官方網站",
-     "label": "What's On Gold Coast – New Year's Eve in Broadbeach",
-     "url": "https://www.whatsongoldcoast.au/All-events/New-Years-Eve-in-Broadbeach"
-    }
-   ],
-   "verified": {
-    "status": "verified",
-    "checked": "2026-12-31"
-   },
-   "added": "2026-12-08"
-  },
-  {
-   "id": "canberra-nye-fireworks-2026",
-   "type": "event",
-   "title": "New Year's Eve Fireworks at Lake Burley Griffin",
-   "title_zh": "坎培拉跨年煙火",
-   "category": "festival",
-   "region": "ACT",
-   "city": "Canberra",
-   "venue": "Lake Burley Griffin",
-   "lat": -35.293,
-   "lng": 149.129,
-   "start": "2026-12-31",
-   "end": "2026-12-31",
-   "price_zh": "請見官網",
-   "free": false,
-   "highlight": "跨年煙火",
-   "summary_zh": "坎培拉於 2026 年 12 月 31 日在 Lake Burley Griffin 沿岸舉辦跨年煙火，列於官方活動行事曆。適合在當地跨年的遊客與打工度假者。",
-   "tip_zh": "開始時間與入場方式請見官網，前往湖岸前建議先查看交通安排。",
-   "sources": [
-    {
-     "kind": "official",
-     "platform": "官方網站",
-     "label": "Visit Canberra – 2026 Major Events（New Year's Eve）",
-     "url": "https://events.canberra.com.au/whats-on/major-events-2026"
-    }
-   ],
-   "verified": {
-    "status": "partial",
-    "checked": "2026-12-31",
-    "unconfirmed_zh": "官網未列開始時間與入場費用。"
-   },
-   "added": "2026-12-09"
-  },
-  {
    "id": "adelaide-central-market-free-grocery-storage-2026",
    "type": "deal",
    "title": "Adelaide Central Market – Free Grocery Storage",
@@ -5419,9 +4981,8 @@
     }
    ],
    "verified": {
-    "status": "partial",
-    "checked": "2026-12-29",
-    "unconfirmed_zh": "官網未列使用規定細節。"
+    "status": "verified",
+    "checked": "2027-01-01"
    },
    "added": "2026-12-09"
   },
@@ -5534,70 +5095,6 @@
    "added": "2026-12-11"
   },
   {
-   "id": "nandos-canberra-centre-free-side-2026",
-   "type": "deal",
-   "title": "Nando's Canberra Centre Free Side",
-   "title_zh": "Nando's 坎培拉門市免費配餐",
-   "category": "dining",
-   "region": "ACT",
-   "city": "Canberra",
-   "venue": "Nando's Canberra Centre",
-   "lat": -35.2802,
-   "lng": 149.1307,
-   "start": "2026-10-12",
-   "end": "2026-12-31",
-   "price_zh": "免費加配 regular side（價值 A$5.95，主餐需 A$15.90 以上）",
-   "free": false,
-   "highlight": "限時優惠・門市限定",
-   "summary_zh": "Nando's 於 Canberra Centre 門市提供的限時優惠，購買指定主餐即可免費加配一份 regular side。",
-   "tip_zh": "線上點餐需輸入代碼 CANBERRASIDE；僅適用 Canberra Centre 門市，外送與外燴訂單不適用，每位顧客限用一次。",
-   "sources": [
-    {
-     "kind": "official",
-     "platform": "官方網站",
-     "label": "Nando's Australia – Offers Terms and Conditions",
-     "url": "https://www.nandos.com.au/offers-terms"
-    }
-   ],
-   "verified": {
-    "status": "verified",
-    "checked": "2026-12-29"
-   },
-   "added": "2026-12-12"
-  },
-  {
-   "id": "nandos-woden-free-bottomless-2026",
-   "type": "deal",
-   "title": "Nando's Woden Free Bottomless",
-   "title_zh": "Nando's Woden 免費續杯",
-   "category": "dining",
-   "region": "ACT",
-   "city": "Canberra",
-   "venue": "Nando's Woden",
-   "lat": -35.3437,
-   "lng": 149.0873,
-   "start": "2026-10-12",
-   "end": "2026-12-31",
-   "price_zh": "免費無限續杯（價值 A$4.95，主餐需 A$14.90 以上）",
-   "free": false,
-   "highlight": "限時優惠・門市限定",
-   "summary_zh": "Nando's Woden 門市於限定期間內，購買指定主餐即可享免費飲料續杯。適合在店內用餐、希望節省飲料費用的旅客。",
-   "tip_zh": "線上點餐需於 App 或官網輸入代碼 BOTTOMLESSWODEN；僅限店內用餐，且僅適用 Woden 門市。",
-   "sources": [
-    {
-     "kind": "official",
-     "platform": "官方網站",
-     "label": "Nando's Australia – Offers Terms and Conditions",
-     "url": "https://www.nandos.com.au/offers-terms"
-    }
-   ],
-   "verified": {
-    "status": "verified",
-    "checked": "2026-12-29"
-   },
-   "added": "2026-12-12"
-  },
-  {
    "id": "brisbane-lord-mayors-nye-fireworks-2026",
    "type": "event",
    "title": "Lord Mayor's New Year's Eve Fireworks",
@@ -5659,7 +5156,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-31"
+    "checked": "2027-01-01"
    },
    "added": "2026-12-14"
   },
@@ -5674,7 +5171,7 @@
    "venue": "Haig Park, Girrahween Street, Braddon",
    "lat": -35.2735,
    "lng": 149.1355,
-   "start": "2025-01-12",
+   "start": "2027-01-17",
    "end": "2028-02-27",
    "schedule_zh": "每週日 8:00–14:00",
    "price_zh": "免費入場",
@@ -5691,9 +5188,8 @@
     }
    ],
    "verified": {
-    "status": "partial",
-    "checked": "2026-12-29",
-    "unconfirmed_zh": "官網僅列 2027 年 1 月 17 日 8:00–14:00，未列一般每週時段與假期安排。"
+    "status": "verified",
+    "checked": "2027-01-01"
    },
    "added": "2026-12-14"
   },
@@ -5853,7 +5349,7 @@
    "free": false,
    "highlight": "大型個展",
    "summary_zh": "Justene Williams 的大型個展，匯集近二十年的錄像表演、雕塑、聲音與裝置作品，並包含新作，適合對當代藝術有興趣的旅客。",
-   "tip_zh": "展出於 QAGOMA；Visit Brisbane 列出 10:00–17:00 開放，出發前請至 QAGOMA 官網確認。",
+   "tip_zh": "展出於 QAGOMA；Visit Brisbane 列出 2027 年 1 月 2 日至 2 月 20 日的週六 10:00–17:00 場次，其餘開放時間與票價請至 QAGOMA 官網確認。",
    "sources": [
     {
      "kind": "official",
@@ -5864,8 +5360,8 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-12-29",
-    "unconfirmed_zh": "官方頁面未列入場費用，免費入場未能確認。"
+    "checked": "2027-01-01",
+    "unconfirmed_zh": "QAGOMA 官網無法開啟，票價與一般開放時間未能確認。"
    },
    "added": "2026-12-17"
   },
@@ -5928,9 +5424,8 @@
     }
    ],
    "verified": {
-    "status": "partial",
-    "checked": "2026-12-29",
-    "unconfirmed_zh": "官網未列優惠起始日。"
+    "status": "verified",
+    "checked": "2027-01-01"
    },
    "added": "2026-12-18"
   },
@@ -6227,8 +5722,8 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-12-29",
-    "unconfirmed_zh": "官網未列出各項優惠的有效期限，使用前請於 App 內確認。"
+    "checked": "2027-01-01",
+    "unconfirmed_zh": "官網未標示優惠的起訖日期。"
    },
    "added": "2026-12-20"
   },
@@ -6260,9 +5755,8 @@
     }
    ],
    "verified": {
-    "status": "partial",
-    "checked": "2026-12-29",
-    "unconfirmed_zh": "官方頁面未列出具體票價、場地與各場節目細節。"
+    "status": "verified",
+    "checked": "2027-01-01"
    },
    "added": "2026-12-22"
   },
@@ -6284,7 +5778,7 @@
    "free": true,
    "highlight": "免費露天音樂",
    "summary_zh": "南岸 Rainforest Green 的夏季露天電子舞曲系列，於 2027 年 1 月至 2 月的指定日期舉行，邀請國際與澳洲 DJ 及本地舞曲藝人演出，標示為免費入場。",
-   "tip_zh": "官網設有 Book Now 連結，入場是否需要預約請以官網說明為準。",
+   "tip_zh": "官網標示須至 southwave.live/events 預約，出發前請先確認。",
    "sources": [
     {
      "kind": "official",
@@ -6294,9 +5788,8 @@
     }
    ],
    "verified": {
-    "status": "partial",
-    "checked": "2026-12-29",
-    "unconfirmed_zh": "官網未說明是否需要預約與年齡限制。"
+    "status": "verified",
+    "checked": "2027-01-01"
    },
    "added": "2026-12-22"
   },
@@ -6529,8 +6022,8 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-12-29",
-    "unconfirmed_zh": "官網未列 2027 年票價、免費節目與各場地點。"
+    "checked": "2027-01-01",
+    "unconfirmed_zh": "官網節目頁未公布 2027 年票價與 Fringey Offers 內容。"
    },
    "added": "2026-12-23"
   },
@@ -6563,9 +6056,8 @@
     }
    ],
    "verified": {
-    "status": "partial",
-    "checked": "2026-12-29",
-    "unconfirmed_zh": "官網未列入場費。"
+    "status": "verified",
+    "checked": "2027-01-01"
    },
    "added": "2026-12-29"
   },
@@ -6598,9 +6090,8 @@
     }
    ],
    "verified": {
-    "status": "partial",
-    "checked": "2026-12-29",
-    "unconfirmed_zh": "官網未列入場費；12 月 19 日為年內最後一場是依恢復日期推算，官網未明寫。"
+    "status": "verified",
+    "checked": "2027-01-01"
    },
    "added": "2026-12-29"
   },
@@ -6634,8 +6125,8 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-12-31",
-    "unconfirmed_zh": "官網未列入場費，且假期異動日期未標示年份，僅能依星期推算。"
+    "checked": "2027-01-01",
+    "unconfirmed_zh": "官網未標示休市與復市日期的年份。"
    },
    "added": "2026-12-29"
   },
@@ -6668,9 +6159,8 @@
     }
    ],
    "verified": {
-    "status": "partial",
-    "checked": "2026-12-29",
-    "unconfirmed_zh": "官網日期未標示年份，2027 年為依星期推算；僅 1 月 15 日列有時間。"
+    "status": "verified",
+    "checked": "2027-01-01"
    },
    "added": "2026-12-29"
   },
@@ -6761,8 +6251,8 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-12-29",
-    "unconfirmed_zh": "官網未列入場費；主辦單位頁面的 1 月 1 日時段（13:30–19:00）與 NSW 政府頁面（17:00–21:30）不一致。"
+    "checked": "2027-01-01",
+    "unconfirmed_zh": "1 月 1 日場次時間在 NSW 政府頁面（17:00–21:30）與主辦單位頁面（13:30–19:00）不一致，且未列入場費。"
    },
    "added": "2026-12-29"
   },
@@ -6958,8 +6448,8 @@
    "price_zh": "免費搭乘（無須車票或 SmartRider）",
    "free": true,
    "highlight": "跨年夜免費搭乘",
-   "summary_zh": "伯斯 Transperth 於 2027 年 1 月 1 日午夜至早上 6 時，火車、公車與渡輪全面免費搭乘，並加開部分班次，方便跨年後返回住處。",
-   "tip_zh": "免費時段內無須 tap on／tap off，現金乘客亦適用；渡輪於 3:00 及 3:15 前後有末班離站，請先查看 Transperth 行車資訊。",
+   "summary_zh": "伯斯 Transperth 於 2027 年 1 月 1 日午夜至早上 6 時全網免費搭乘，火車通宵行駛並加開班次；Perth CAT 與 Joondalup CAT 於午夜後不營運。",
+   "tip_zh": "免費時段內無須 tap on／tap off，現金乘客亦適用；渡輪末班約為 Elizabeth Quay 3:00、Mends Street 3:15，出發前請先查看 Transperth 行車資訊。",
    "sources": [
     {
      "kind": "official",
@@ -6976,7 +6466,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-31"
+    "checked": "2027-01-01"
    },
    "area_zh": "伯斯都會區",
    "added": "2026-12-31"
@@ -7060,6 +6550,358 @@
     "unconfirmed_zh": "官方尚未公布 2027 年各場次票價與售票方式，哪些場次收費也尚未完全確定。"
    },
    "added": "2026-12-31"
+  },
+  {
+   "id": "melbourne-comedy-club-early-bird-comedy-2027",
+   "type": "event",
+   "title": "Early Bird Comedy",
+   "title_zh": "墨爾本喜劇俱樂部 早鳥喜劇（免費）",
+   "category": "entertainment",
+   "region": "VIC",
+   "city": "Melbourne",
+   "venue": "Melbourne Comedy Club（313 Flinders Ln）",
+   "lat": -37.817,
+   "lng": 144.964,
+   "area_zh": null,
+   "start": "2027-01-04",
+   "end": "2027-02-22",
+   "schedule_zh": "週一 18:00（官網列出 1 月 4、11、25 日與 2 月 15、22 日）",
+   "price_zh": "免費入場",
+   "free": true,
+   "highlight": "免費・週一早鳥場",
+   "summary_zh": "墨爾本喜劇俱樂部週一晚間的早鳥場次，官網標示免費入場，地點在 Flinders Lane 的 Miranda Bar，適合想以低成本體驗現場單口喜劇的旅客。",
+   "tip_zh": "官網列出的日期為 1 月 4、11、25 日與 2 月 15、22 日，1 月 18 日未列出；出發前請至官網確認當週場次。",
+   "sources": [
+    {
+     "kind": "official",
+     "platform": "官方網站",
+     "label": "Melbourne Comedy Club – 首頁場次表（Early Bird Comedy）",
+     "url": "https://www.melbournecomedyclub.com.au/"
+    }
+   ],
+   "verified": {
+    "status": "partial",
+    "checked": "2027-01-01",
+    "unconfirmed_zh": "官網只列出 5 個場次且未標示年份（依星期與月曆推算為 2027 年），可能另有更多場次。"
+   },
+   "added": "2027-01-01"
+  },
+  {
+   "id": "hard-dance-summer-sessions-2027",
+   "type": "event",
+   "title": "Hard Dance Summer Sessions 2027",
+   "title_zh": "Hard Dance 夏季派對 2027（布里斯本）",
+   "category": "music",
+   "region": "QLD",
+   "city": "Brisbane",
+   "venue": "The Brightside",
+   "lat": -27.458,
+   "lng": 153.0355,
+   "area_zh": null,
+   "start": "2027-01-02",
+   "end": "2027-01-02",
+   "schedule_zh": "2027 年 1 月 2 日 17:30 開場",
+   "price_zh": "A$90.80（全票同價）",
+   "free": false,
+   "highlight": "18 歲以上・單日",
+   "summary_zh": "Fortitude Valley The Brightside 舉辦的 Hard House、Hard Dance 與 Hard Trance 單日派對，演出陣容包含 Amber D、Robbie Muir、Brisk 與 Akajic。",
+   "tip_zh": "限 18 歲以上，入場須攜帶附照片的身分證件。",
+   "sources": [
+    {
+     "kind": "official",
+     "platform": "官方網站",
+     "label": "Visit Brisbane – Hard Dance Summer Sessions",
+     "url": "https://visit.brisbane.qld.au/whats-on/inner-city/live-performances/hard-dance-summer-sessions-17d2"
+    }
+   ],
+   "verified": {
+    "status": "verified",
+    "checked": "2027-01-01"
+   },
+   "added": "2027-01-01"
+  },
+  {
+   "id": "cirque-empire-qpac-2027",
+   "type": "event",
+   "title": "Cirque Empire",
+   "title_zh": "Cirque Empire 馬戲劇場秀（QPAC）",
+   "category": "arts",
+   "region": "QLD",
+   "city": "Brisbane",
+   "venue": "QPAC Glasshouse Theatre",
+   "lat": -27.4732,
+   "lng": 153.018,
+   "area_zh": null,
+   "start": "2027-02-05",
+   "end": "2027-02-14",
+   "schedule_zh": "2027 年 2 月 5 日至 14 日，全程約 2 小時（含中場休息）",
+   "price_zh": "A$69 起（另加手續費 A$7.90）",
+   "free": false,
+   "highlight": "2027 年 2 月演出季",
+   "summary_zh": "以 1920 年代紐約地下酒吧為背景的馬戲與劇場演出，於 QPAC Glasshouse Theatre 上演，內容包含空中特技、雜技與小丑表演。",
+   "tip_zh": "2 月 6、7、13 日 Rob Mills 不演出，官方表示替補人選將另行公布，且不接受因此退票或換票；另有 4 人以上團體票價。",
+   "sources": [
+    {
+     "kind": "official",
+     "platform": "官方網站",
+     "label": "QPAC – Cirque Empire 2027",
+     "url": "https://www.qpac.com.au/whats-on/2027/cirque-empire"
+    }
+   ],
+   "verified": {
+    "status": "verified",
+    "checked": "2027-01-01"
+   },
+   "added": "2027-01-01"
+  },
+  {
+   "id": "united-cup-perth-2027",
+   "type": "event",
+   "title": "United Cup 2027",
+   "title_zh": "United Cup 2027 伯斯站",
+   "category": "sport",
+   "region": "WA",
+   "city": "Perth",
+   "venue": "RAC Arena",
+   "lat": -31.9505,
+   "lng": 115.8605,
+   "start": "2027-01-01",
+   "end": "2027-01-06",
+   "schedule_zh": "小組賽 1 月 1 日至 5 日；8 強賽 1 月 6 日",
+   "price_zh": "票價請見官網",
+   "free": false,
+   "highlight": "國際網球團體賽",
+   "summary_zh": "國際網球團體賽 United Cup 2027 的伯斯場次，於 RAC Arena 舉行，伯斯由 9 支隊伍分成 3 個小組進行循環賽，每場次包含男單、女單與混雙。",
+   "tip_zh": "官網列有 Session Tickets 與 Premium Experience 兩種票種，皆透過 Ticketek 購買。",
+   "sources": [
+    {
+     "kind": "official",
+     "platform": "官方網站",
+     "label": "United Cup 官網 – 伯斯站日期與場地",
+     "url": "https://www.unitedcup.com/en/about/overview"
+    },
+    {
+     "kind": "official",
+     "platform": "官方網站",
+     "label": "United Cup 官網 – 票務頁（RAC Arena）",
+     "url": "https://www.unitedcup.com/en/tickets/tickets-finals"
+    },
+    {
+     "kind": "official",
+     "platform": "新聞",
+     "label": "西澳州政府新聞稿 – 2027 United Cup 售票",
+     "url": "https://www.wa.gov.au/government/media-statements/Cook%20Labor%20Government/Perth-aces-2027-tennis-line-up-as-United-Cup-tickets-go-on-sale-20261101"
+    }
+   ],
+   "verified": {
+    "status": "partial",
+    "checked": "2027-01-01",
+    "unconfirmed_zh": "官方頁面未列出票價與各場次時間，請以售票頁為準。"
+   },
+   "hot": true,
+   "added": "2027-01-01"
+  },
+  {
+   "id": "wildlands-festival-perth-2027",
+   "type": "event",
+   "title": "Wildlands Festival",
+   "title_zh": "Wildlands 音樂節 伯斯站",
+   "category": "festival",
+   "region": "WA",
+   "city": "Perth",
+   "venue": "Arena Joondalup",
+   "lat": -31.7456,
+   "lng": 115.7702,
+   "start": "2027-01-02",
+   "end": "2027-01-02",
+   "price_zh": "第四波 A$234.99 起（另加 booking fee）；前三波已售完",
+   "free": false,
+   "highlight": "單日音樂節",
+   "summary_zh": "Wildlands 音樂節的伯斯場次，2027 年 1 月 2 日（週六）於 Arena Joondalup 舉行，官網另提供 Fast Pass、VIP 加購與合作飯店住宿套票。",
+   "tip_zh": "一般票僅剩第四波，Fast Pass 為 A$45（須與一般票同購）；前三波已售完，官方轉售平台為 Tixel，且主辦方採不退款政策。",
+   "sources": [
+    {
+     "kind": "official",
+     "platform": "官方網站",
+     "label": "Wildlands Festival 官網 – 伯斯票務頁",
+     "url": "https://www.wildlandsfestival.com.au/wa/tickets"
+    }
+   ],
+   "verified": {
+    "status": "partial",
+    "checked": "2027-01-01",
+    "unconfirmed_zh": "官方頁面未標示 booking fee 金額。"
+   },
+   "added": "2027-01-01"
+  },
+  {
+   "id": "woolworths-weekly-catalogue-nsw-2027-01",
+   "type": "deal",
+   "title": "Woolworths Weekly Catalogue NSW",
+   "title_zh": "Woolworths 每週型錄（NSW）",
+   "category": "grocery",
+   "region": "NSW",
+   "city": "Sydney",
+   "venue": null,
+   "lat": -33.8688,
+   "lng": 151.2093,
+   "start": "2026-12-30",
+   "end": "2027-01-05",
+   "price_zh": "型錄標示價，例如牛肉 Porterhouse 牛排 400g A$16.00（省 A$2.00）、CC's 玉米片 175g 半價 A$2.50",
+   "free": false,
+   "highlight": "每週型錄・NSW",
+   "summary_zh": "Woolworths NSW 每週型錄，2026 年 12 月 30 日至 2027 年 1 月 5 日有效，列有澳洲牛肉、零食等門市特價商品。",
+   "tip_zh": "此為 NSW 版本型錄，其他州的商品與價格可能不同；請至門市購買。",
+   "sources": [
+    {
+     "kind": "official",
+     "platform": "SaleFinder（官方型錄）",
+     "label": "Woolworths Weekly Catalogue NSW",
+     "url": "https://www.salefinder.com.au/woolworths-catalogue"
+    }
+   ],
+   "verified": {
+    "status": "partial",
+    "checked": "2027-01-01",
+    "unconfirmed_zh": "僅在第三方型錄平台 SaleFinder 確認，Woolworths 官網型錄頁無法開啟（403）。"
+   },
+   "added": "2027-01-01"
+  },
+  {
+   "id": "qvm-summer-night-market-2027",
+   "type": "event",
+   "title": "Queen Victoria Market Summer Night Market",
+   "title_zh": "維多利亞女王市場夏季夜市",
+   "category": "food",
+   "region": "VIC",
+   "city": "Melbourne",
+   "venue": "Queen Victoria Market",
+   "lat": -37.8076,
+   "lng": 144.9568,
+   "start": "2027-01-06",
+   "end": "2027-02-24",
+   "schedule_zh": "每週三 17:00–22:00",
+   "price_zh": "免費入場",
+   "free": true,
+   "highlight": "免費・每週三夜市",
+   "summary_zh": "維多利亞女王市場夏季每週三晚間的夜市，主題為嘉年華，設有遊樂設施、經典跑車展示、各國街頭小吃、夏季調酒與現場表演，入場免費，不需預約。",
+   "tip_zh": "可搭乘電車 19、57、59 路至 Elizabeth St，或步行約 5 分鐘自 Flagstaff 或 Melbourne Central 車站前往。",
+   "sources": [
+    {
+     "kind": "official",
+     "platform": "官方網站",
+     "label": "Queen Victoria Market – Summer Night Market",
+     "url": "https://qvm.com.au/whats-on/the-summer-night-market/"
+    }
+   ],
+   "verified": {
+    "status": "partial",
+    "checked": "2027-01-01",
+    "unconfirmed_zh": "官網標示專屬網站即將上線，節目內容可能再調整。"
+   },
+   "hot": true,
+   "added": "2027-01-01"
+  },
+  {
+   "id": "geeveston-feast-2027-01",
+   "type": "event",
+   "title": "Geeveston FEAST",
+   "title_zh": "Geeveston 美食夜市",
+   "category": "food",
+   "region": "TAS",
+   "city": "Geeveston",
+   "venue": "Geeveston Town Hall",
+   "lat": -43.1626,
+   "lng": 146.9226,
+   "start": "2027-01-07",
+   "end": "2027-01-07",
+   "schedule_zh": "每月第一個週四 17:00–20:00",
+   "price_zh": "免費入場",
+   "free": true,
+   "highlight": "免費・食物車夜市",
+   "summary_zh": "Geeveston 鎮公所每月第一個週四舉辦的食物車夜市，現場有在地食物車與攤位，並設有供應在地葡萄酒、啤酒與蘋果酒的吧台，入場免費。",
+   "tip_zh": null,
+   "sources": [
+    {
+     "kind": "official",
+     "platform": "官方網站",
+     "label": "Discover Tasmania – Geeveston Twilight Feast",
+     "url": "https://www.discovertasmania.com.au/things-to-do/festivals-and-events/geeveston-twilight-feast/"
+    }
+   ],
+   "verified": {
+    "status": "verified",
+    "checked": "2027-01-01"
+   },
+   "added": "2027-01-01"
+  },
+  {
+   "id": "docklands-waterfront-farmers-market-2027",
+   "type": "event",
+   "title": "Docklands Waterfront Farmers' Market",
+   "title_zh": "Docklands 海濱農夫市集",
+   "category": "market",
+   "region": "VIC",
+   "city": "Melbourne",
+   "venue": "Harbour Esplanade, Docklands",
+   "lat": -37.815,
+   "lng": 144.944,
+   "start": "2027-01-17",
+   "end": "2027-04-18",
+   "schedule_zh": "週日 09:30–14:00（官網僅列 1 月 17 日、2 月 21 日、4 月 18 日）",
+   "price_zh": "免費入場",
+   "free": true,
+   "highlight": "免費・農夫市集",
+   "summary_zh": "Docklands 海濱農夫市集，有 50 個以上攤位販售維多利亞州農產、特色商品、即食料理與咖啡，入場免費，不需預約。官網列出的場次為 1 月 17 日、2 月 21 日與 4 月 18 日。",
+   "tip_zh": "官網僅列出三個週日場次，前往前請先確認當日是否舉辦。",
+   "sources": [
+    {
+     "kind": "official",
+     "platform": "官方網站",
+     "label": "City of Melbourne What's On – Docklands Waterfront Farmers' Market",
+     "url": "https://whatson.melbourne.vic.gov.au/things-to-do/docklands-waterfront-farmers-market"
+    }
+   ],
+   "verified": {
+    "status": "partial",
+    "checked": "2027-01-01",
+    "unconfirmed_zh": "官網只列出三個日期且未標示年份（依星期推算為 2027 年），其餘場次是否舉辦未確認。"
+   },
+   "added": "2027-01-01"
+  },
+  {
+   "id": "arts-centre-summer-on-the-forecourt-2027",
+   "type": "event",
+   "title": "Summer on the Forecourt",
+   "title_zh": "藝術中心夏季戶外廣場",
+   "category": "food",
+   "region": "VIC",
+   "city": "Melbourne",
+   "venue": "Arts Centre Melbourne",
+   "lat": -37.8226,
+   "lng": 144.9686,
+   "start": "2027-01-01",
+   "end": "2027-03-17",
+   "schedule_zh": "每日 10:00–19:30（週日至 19:00）",
+   "price_zh": "免費入場",
+   "free": true,
+   "highlight": "免費・夏季戶外餐飲",
+   "summary_zh": "墨爾本藝術中心（Arts Centre Melbourne）的夏季戶外廣場，設有快閃酒吧、咖啡館與冰淇淋店，週六有現場 DJ 演出，入場免費，不需預約。",
+   "tip_zh": "餐飲與飲品需現場另付，官網未標示價格。",
+   "sources": [
+    {
+     "kind": "official",
+     "platform": "官方網站",
+     "label": "City of Melbourne What's On – Summer on the Forecourt",
+     "url": "https://whatson.melbourne.vic.gov.au/things-to-do/summer-on-the-forecourt"
+    }
+   ],
+   "verified": {
+    "status": "partial",
+    "checked": "2027-01-01",
+    "unconfirmed_zh": "官網只標示日期與星期，未標示年份（依星期推算為 2027 年）；餐飲價格未公布。"
+   },
+   "added": "2027-01-01"
   }
  ]
 }

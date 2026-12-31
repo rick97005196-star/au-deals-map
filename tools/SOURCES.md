@@ -377,3 +377,8 @@
 - 2026-12-30｜活動（SA）｜City of Unley – Twilight Tunes｜https://www.unley.sa.gov.au/twilight｜Unley 市政府夏季免費音樂會 2027 年活動總頁（Soutar Park，每週五晚間）；活動目錄頁為 unley.sa.gov.au/Events-directory
 - 2026-12-31｜行程交通 WA｜Public Transport Authority WA – 媒體聲明｜https://pta.wa.gov.au/news/media-statements｜西澳公共運輸局媒體聲明頁，跨年夜免費搭乘與公告（2026-12-28 發布 2027 年跨年公告）
 - 2026-12-31｜活動｜Noosa Festival of Surfing｜https://www.noosafestivalofsurfing.com/faqs/｜諾薩衝浪節官方常見問答，列有 2027 年海灘酒吧營業日期與售票說明
+- 2027-01-01｜活動 VIC｜Melbourne Comedy Club｜https://www.melbournecomedyclub.com.au/｜墨爾本喜劇俱樂部官網，場次表含每週免費早鳥喜劇與低價場次（Flinders Lane）
+- 2027-01-01｜活動 WA｜Wildlands Festival｜https://www.wildlandsfestival.com.au/｜Wildlands 官網，2027 年 1 月 2 日伯斯 Arena Joondalup 場次與票務頁
+- 2027-01-01｜活動 WA｜United Cup｜https://www.unitedcup.com/en/about/overview｜United Cup 官網，2027 年伯斯 RAC Arena 小組賽與 8 強賽日期
+- 2027-01-01｜活動 QLD｜Laneway Festival｜https://lanewayfestival.com/｜Laneway 官網，2027 年各城市頁（首頁與城市頁未列具體日期，需追蹤）
+- 2027-01-01｜活動 NT｜fabALICE Festival｜https://fabalice.com/｜Alice Springs 節慶官網，2027 年 4 月 1 至 4 日，免費與售票活動並列
