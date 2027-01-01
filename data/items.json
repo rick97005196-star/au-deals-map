@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "items": [
   {
    "id": "hoyts-cheap-tuesday-uber-one",
@@ -996,14 +996,14 @@
    "venue": "The Esplanade, Surfers Paradise",
    "lat": -28.0022,
    "lng": 153.4312,
-   "start": "2026-12-30",
+   "start": "2027-01-02",
    "end": "2027-04-03",
    "schedule_zh": "每週三、五、六 16:00–21:00",
    "price_zh": "免費入場",
    "free": true,
    "highlight": "免費・海濱夜市",
-   "summary_zh": "Surfers Paradise 海濱步道的傍晚市集，有 100 多個攤位與在地工藝師，並有現場音樂，入場免費。",
-   "tip_zh": "僅週三、五、六傍晚營業，市集設於 The Esplanade 沿海步道，可順道沿海濱散步。",
+   "summary_zh": "Surfers Paradise 海濱步道 The Esplanade 的傍晚市集，每週三、五、六 16:00 至 21:00 營業，入場免費。",
+   "tip_zh": "僅週三、五、六傍晚營業，市集設於 The Esplanade 沿線。",
    "sources": [
     {
      "kind": "official",
@@ -1013,54 +1013,8 @@
     }
    ],
    "verified": {
-    "status": "partial",
-    "checked": "2026-12-30",
-    "unconfirmed_zh": "活動頁列有 2026 年 12 月 30 日至 2027 年 4 月 3 日場次，但同頁也混有 2025 年日期，建議出發前向主辦單位確認。"
-   },
-   "added": "2026-10-12"
-  },
-  {
-   "id": "vic-public-transport-half-price-2026",
-   "type": "deal",
-   "title": "Public transport now half price for everyone",
-   "title_zh": "維州大眾運輸全面半價",
-   "category": "tickets",
-   "region": "VIC",
-   "city": null,
-   "venue": null,
-   "lat": null,
-   "lng": null,
-   "area_zh": "維州全境",
-   "start": "2026-06-01",
-   "end": "2027-01-01",
-   "price_zh": "全票每日上限 A$5.70（原 A$11.40）",
-   "free": false,
-   "highlight": "車資半價",
-   "summary_zh": "維州政府自 2026 年 6 月 1 日起至 2027 年 1 月 1 日，所有乘客搭乘火車、電車、公車及區域火車、長途巴士均以半價計費；全票每日上限由 A$11.40 降為 A$5.70，優待票由 A$5.70 降為 A$2.85。未滿 18 歲持 Youth myki 免費搭乘，持維州 Seniors Card 的長者週末免費。",
-   "tip_zh": "照常以 myki 刷卡即自動以半價計費；SkyBus、渡輪與非補助的區域巴士不適用。",
-   "sources": [
-    {
-     "kind": "official",
-     "platform": "官方網站",
-     "label": "Victorian Government – Half price travel",
-     "url": "https://www.vic.gov.au/half-price-travel"
-    },
-    {
-     "kind": "official",
-     "platform": "官方網站",
-     "label": "V/Line – Free public transport across Victoria",
-     "url": "https://www.vline.com.au/News-Alerts/News-Articles/2026/March/Free-public-transport-across-Victoria"
-    },
-    {
-     "kind": "official",
-     "platform": "官方網站",
-     "label": "Seniors Online Victoria – Seniors Card public transport benefits",
-     "url": "https://www.seniorsonline.vic.gov.au/seniors-card/public-transport-benefits"
-    }
-   ],
-   "verified": {
     "status": "verified",
-    "checked": "2026-12-29"
+    "checked": "2027-01-02"
    },
    "added": "2026-10-12"
   },
@@ -3372,7 +3326,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2027-01-01"
+    "checked": "2027-01-02"
    },
    "added": "2026-11-12"
   },
@@ -3509,7 +3463,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2027-01-01"
+    "checked": "2027-01-02"
    },
    "added": "2026-11-13"
   },
@@ -3996,7 +3950,7 @@
    "price_zh": "請見官網（Ticketmaster 售票）",
    "free": false,
    "highlight": "年度粉紅測試賽",
-   "summary_zh": "澳洲對紐西蘭板球測試賽，為 2026–27 澳紐 Trans-Tasman Trophy 系列的第四場也是最後一場，官方指定為年度粉紅測試賽（Pink Test）。適合喜愛板球、於雪梨停留的旅客。",
+   "summary_zh": "澳洲對紐西蘭板球測試賽，為四場測試賽系列的第四場也是最後一場，官方稱為 New Year's Pink Test（粉紅測試賽），並支持 McGrath Foundation。適合喜愛板球、於雪梨停留的旅客。",
    "tip_zh": "官方活動頁提供 Ticketmaster 購票連結；請僅向官方或可信任的票務平台購票。",
    "sources": [
     {
@@ -4020,7 +3974,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2027-01-01"
+    "checked": "2027-01-02"
    },
    "added": "2026-11-19"
   },
@@ -4787,7 +4741,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2027-01-01"
+    "checked": "2027-01-02"
    },
    "added": "2026-12-05"
   },
@@ -4918,39 +4872,6 @@
     "checked": "2027-01-01"
    },
    "added": "2026-12-06"
-  },
-  {
-   "id": "brisbane-city-christmas-tree-2026",
-   "type": "event",
-   "title": "Brisbane City Christmas Tree",
-   "title_zh": "布里斯本市中心聖誕樹（國王廣場）",
-   "category": "festival",
-   "region": "QLD",
-   "city": "Brisbane",
-   "venue": "King George Square",
-   "lat": -27.4688,
-   "lng": 153.0234,
-   "area_zh": null,
-   "start": "2026-11-27",
-   "end": "2027-01-01",
-   "price_zh": "免費入場",
-   "free": true,
-   "highlight": "免費・市中心聖誕樹",
-   "summary_zh": "國王廣場設有高約 22 公尺的聖誕樹，展期自 2026 年 11 月 27 日至 2027 年 1 月 1 日，免費入場，適合在聖誕與新年假期期間順路參觀拍照。",
-   "tip_zh": "位於市中心 King George Square，可搭乘大眾運輸前往。",
-   "sources": [
-    {
-     "kind": "official",
-     "platform": "官方網站",
-     "label": "Visit Brisbane – Brisbane City Christmas Tree 2026",
-     "url": "https://visit.brisbane.qld.au/whats-on/the-city/festivals-and-celebrations/brisbane-city-christmas-tree-2026"
-    }
-   ],
-   "verified": {
-    "status": "verified",
-    "checked": "2026-12-29"
-   },
-   "added": "2026-12-08"
   },
   {
    "id": "adelaide-central-market-free-grocery-storage-2026",
@@ -5095,39 +5016,6 @@
    "added": "2026-12-11"
   },
   {
-   "id": "brisbane-lord-mayors-nye-fireworks-2026",
-   "type": "event",
-   "title": "Lord Mayor's New Year's Eve Fireworks",
-   "title_zh": "布里斯本市長跨年煙火（南岸）",
-   "category": "festival",
-   "region": "QLD",
-   "city": "Brisbane",
-   "venue": "South Bank（南岸公園，含 Queen's Wharf、Howard Smith Wharves、Riverside Centre 同步施放區域）",
-   "lat": -27.4758,
-   "lng": 153.0231,
-   "start": "2026-12-31",
-   "end": "2027-01-01",
-   "schedule_zh": "晚間 19:45 家庭場；午夜 00:00 壓軸場",
-   "price_zh": "免費入場",
-   "free": true,
-   "highlight": "免費・跨年煙火",
-   "summary_zh": "布里斯本市議會主辦的跨年煙火，由南岸及周邊四個區域同步施放，觀賞者無需購票。",
-   "tip_zh": "免預約，可直接前往；官網未列交通資訊，出發前請查閱 Translink 與市議會公告。",
-   "sources": [
-    {
-     "kind": "official",
-     "platform": "官方網站",
-     "label": "Brisbane City Council – Lord Mayor's New Year's Eve Fireworks",
-     "url": "https://www.brisbane.qld.gov.au/events/the-lord-mayor-s-new-year-s-eve-fireworks/214973816"
-    }
-   ],
-   "verified": {
-    "status": "verified",
-    "checked": "2026-12-31"
-   },
-   "added": "2026-12-13"
-  },
-  {
    "id": "chinatown-market-haymarket-2027",
    "type": "event",
    "title": "Chinatown Market",
@@ -5266,39 +5154,6 @@
    "added": "2026-12-15"
   },
   {
-   "id": "hobart-nye-fireworks-2026",
-   "type": "event",
-   "title": "Hobart New Year's Eve Fireworks 2026",
-   "title_zh": "霍巴特跨年煙火 2026",
-   "category": "festival",
-   "region": "TAS",
-   "city": "Hobart",
-   "venue": "Hobart Waterfront（Mawson Place）及 Regatta Grounds",
-   "lat": -42.8821,
-   "lng": 147.3272,
-   "start": "2026-12-31",
-   "end": "2027-01-01",
-   "schedule_zh": "2026-12-31 18:00 至 2027-01-01 06:00；煙火於 21:30 與午夜各施放一場，約 8 分鐘",
-   "price_zh": "免費入場",
-   "free": true,
-   "highlight": "免費・跨年煙火",
-   "summary_zh": "霍巴特市政府主辦的跨年活動，煙火由德文特河（River Derwent）上的駁船施放，於 21:30（家庭場次）與午夜各一場，每場約 8 分鐘。",
-   "tip_zh": "31 日下午 3 點起濱水區周邊部分道路封閉，1 日凌晨 1 點起逐步開放；Regatta Grounds 提供免費停車，並有免費接駁巴士往返 Elizabeth Street 巴士站（15:00–01:00）。",
-   "sources": [
-    {
-     "kind": "official",
-     "platform": "官方網站",
-     "label": "Hobart City Council – New Year's Eve",
-     "url": "https://www.hobartcity.com.au/Things-To-Do/Upcoming-events/New-Years-Eve"
-    }
-   ],
-   "verified": {
-    "status": "verified",
-    "checked": "2026-12-31"
-   },
-   "added": "2026-12-15"
-  },
-  {
    "id": "yabun-festival-2027",
    "type": "event",
    "title": "Yabun Festival",
@@ -5430,39 +5285,6 @@
    "added": "2026-12-18"
   },
   {
-   "id": "perth-new-years-eve-2026",
-   "type": "event",
-   "title": "Perth New Year's Eve 2026",
-   "title_zh": "珀斯 2026 跨年活動與煙火",
-   "category": "festival",
-   "region": "WA",
-   "city": "Perth",
-   "venue": "Elizabeth Quay、Supreme Court Gardens、Langley Park 等市區場地",
-   "lat": -31.9575,
-   "lng": 115.8565,
-   "start": "2026-12-31",
-   "end": "2027-01-01",
-   "schedule_zh": "17:00–翌日 00:00；20:30 及午夜煙火",
-   "price_zh": "免費入場（無需票券）",
-   "free": true,
-   "highlight": "跨年煙火・免費",
-   "summary_zh": "珀斯市區的跨年活動，內容包括現場樂團表演、靜音舞會、美食車，以及 20:30 與午夜兩場煙火，適合在市中心一起迎接新年。",
-   "tip_zh": "無需票券；煙火分為 20:30 與午夜兩場，請提早前往場地。",
-   "sources": [
-    {
-     "kind": "official",
-     "platform": "官方網站",
-     "label": "Visit Perth – New Year's Eve",
-     "url": "https://www.visitperth.com/events/new-years-eve/"
-    }
-   ],
-   "verified": {
-    "status": "verified",
-    "checked": "2026-12-31"
-   },
-   "added": "2026-12-18"
-  },
-  {
    "id": "tamworth-country-music-festival-2027",
    "type": "event",
    "title": "Toyota Tamworth Country Music Festival 2027",
@@ -5522,7 +5344,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2026-12-29"
+    "checked": "2027-01-02"
    },
    "added": "2026-12-18"
   },
@@ -6125,7 +5947,7 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2027-01-01",
+    "checked": "2027-01-02",
     "unconfirmed_zh": "官網未標示休市與復市日期的年份。"
    },
    "added": "2026-12-29"
@@ -6351,7 +6173,7 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-12-30",
+    "checked": "2027-01-02",
     "unconfirmed_zh": "官網只寫「Sale ends 18 Jan」，未標示年份與優惠開始日；2027 年為依啟用截止日推定。"
    },
    "added": "2026-12-30"
@@ -6386,8 +6208,8 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2026-12-30",
-    "unconfirmed_zh": "官網沒有單一的特賣起訖日，各品牌檔期不同（例如 Country Road 至 2027 年 1 月 10 日、Peter Alexander 至 1 月 24 日、Zara 至 1 月 31 日）；結束日以主要品牌推定。"
+    "checked": "2027-01-02",
+    "unconfirmed_zh": "官網沒有單一的特賣起訖日，各品牌檔期不同；結束日以 Peter Alexander 的 2027 年 1 月 24 日推定。"
    },
    "added": "2026-12-30"
   },
@@ -6430,46 +6252,6 @@
     "checked": "2026-12-30"
    },
    "added": "2026-12-30"
-  },
-  {
-   "id": "transperth-nye-free-travel-2026-27",
-   "type": "deal",
-   "title": "Transperth Free Travel After Midnight, New Year's Eve 2026",
-   "title_zh": "伯斯跨年夜過午夜免費搭乘",
-   "category": "tickets",
-   "region": "WA",
-   "city": "Perth",
-   "venue": "Transperth 全網（火車、公車、渡輪）",
-   "lat": -31.9512,
-   "lng": 115.8601,
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "schedule_zh": "2027 年 1 月 1 日 00:00–06:00",
-   "price_zh": "免費搭乘（無須車票或 SmartRider）",
-   "free": true,
-   "highlight": "跨年夜免費搭乘",
-   "summary_zh": "伯斯 Transperth 於 2027 年 1 月 1 日午夜至早上 6 時全網免費搭乘，火車通宵行駛並加開班次；Perth CAT 與 Joondalup CAT 於午夜後不營運。",
-   "tip_zh": "免費時段內無須 tap on／tap off，現金乘客亦適用；渡輪末班約為 Elizabeth Quay 3:00、Mends Street 3:15，出發前請先查看 Transperth 行車資訊。",
-   "sources": [
-    {
-     "kind": "official",
-     "platform": "官方網站",
-     "label": "Public Transport Authority WA – Ring in 2027 with free public transport after midnight（2026-12-28）",
-     "url": "https://pta.wa.gov.au/news/media-statements/ring-in-2027-with-free-public-transport-after-midnight"
-    },
-    {
-     "kind": "official",
-     "platform": "官方網站",
-     "label": "Transperth – New Year's Eve services 2026-27",
-     "url": "https://www.transperth.wa.gov.au/Journey-Planner/Events/new-years-eve-services-2026-27"
-    }
-   ],
-   "verified": {
-    "status": "verified",
-    "checked": "2027-01-01"
-   },
-   "area_zh": "伯斯都會區",
-   "added": "2026-12-31"
   },
   {
    "id": "sydney-australia-day-2027",
@@ -6581,8 +6363,8 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2027-01-01",
-    "unconfirmed_zh": "官網只列出 5 個場次且未標示年份（依星期與月曆推算為 2027 年），可能另有更多場次。"
+    "checked": "2027-01-02",
+    "unconfirmed_zh": "官網只列出 5 個場次，可能另有更多場次。"
    },
    "added": "2027-01-01"
   },
@@ -6616,7 +6398,7 @@
    ],
    "verified": {
     "status": "verified",
-    "checked": "2027-01-01"
+    "checked": "2027-01-02"
    },
    "added": "2027-01-01"
   },
@@ -6729,7 +6511,7 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2027-01-01",
+    "checked": "2027-01-02",
     "unconfirmed_zh": "官方頁面未標示 booking fee 金額。"
    },
    "added": "2027-01-01"
@@ -6796,7 +6578,7 @@
    ],
    "verified": {
     "status": "partial",
-    "checked": "2027-01-01",
+    "checked": "2027-01-02",
     "unconfirmed_zh": "官網標示專屬網站即將上線，節目內容可能再調整。"
    },
    "hot": true,
@@ -6902,6 +6684,222 @@
     "unconfirmed_zh": "官網只標示日期與星期，未標示年份（依星期推算為 2027 年）；餐飲價格未公布。"
    },
    "added": "2027-01-01"
+  },
+  {
+   "id": "hobart-sunset-blues-2027",
+   "type": "event",
+   "title": "Sunset Blues",
+   "title_zh": "霍巴特 Sunset Blues 夕陽藍調音樂會",
+   "category": "music",
+   "region": "TAS",
+   "city": "Hobart",
+   "venue": "Legacy Park, Queens Domain",
+   "lat": -42.8655,
+   "lng": 147.3255,
+   "start": "2027-01-24",
+   "end": "2027-01-24",
+   "schedule_zh": "2027 年 1 月 24 日（週日）17:00–20:30",
+   "price_zh": "免費入場",
+   "free": true,
+   "highlight": "免費・戶外音樂會",
+   "summary_zh": "霍巴特市議會官網列出 2027 年 1 月 24 日傍晚於 Queens Domain 的 Legacy Park 舉辦免費 Sunset Blues 戶外演出，現場設有木柴披薩烤爐，可自備披薩食材烹調。",
+   "tip_zh": "現場設有咖啡車與酒吧，可自行購買餐飲；自備披薩食材可使用現場木柴烤爐。",
+   "sources": [
+    {
+     "kind": "official",
+     "platform": "官方網站",
+     "label": "City of Hobart – Sunset Blues",
+     "url": "https://www.hobartcity.com.au/Things-To-Do/Upcoming-events/Sunset-Blues"
+    }
+   ],
+   "verified": {
+    "status": "verified",
+    "checked": "2027-01-02"
+   },
+   "added": "2027-01-02"
+  },
+  {
+   "id": "npws-bonnie-vale-guided-nature-walk-2027",
+   "type": "event",
+   "title": "Guided Nature Walk – Bonnie Vale",
+   "title_zh": "Bonnie Vale 國家公園導覽步道",
+   "category": "outdoors",
+   "region": "NSW",
+   "city": "Sydney",
+   "venue": "Bonnie Vale picnic area, Royal National Park",
+   "lat": -34.0785,
+   "lng": 151.1515,
+   "area_zh": null,
+   "start": "2027-01-02",
+   "end": "2027-01-23",
+   "schedule_zh": "2027 年 1 月 2、9、16、23 日（週六）10:00–11:30",
+   "price_zh": "成人 A$15、優待 A$13、兒童 A$11（每人）",
+   "free": false,
+   "highlight": "國家公園導覽・需預約",
+   "summary_zh": "由國家公園管理處安排的導覽健行，於皇家國家公園（Royal National Park）的 Bonnie Vale 一帶進行，適合想認識雪梨南部自然環境的旅客。",
+   "tip_zh": "需事先線上或電話（1300 072 757）預約；請於開始前 10 分鐘抵達 Bonnie Vale 野餐區。",
+   "sources": [
+    {
+     "kind": "official",
+     "platform": "官方網站",
+     "label": "NSW National Parks – Guided nature walk Bonnie Vale",
+     "url": "https://www.nationalparks.nsw.gov.au/things-to-do/guided-tours/guided-nature-walk-bonnie-vale"
+    }
+   ],
+   "verified": {
+    "status": "verified",
+    "checked": "2027-01-02"
+   },
+   "added": "2027-01-02"
+  },
+  {
+   "id": "npws-bongil-bongil-birds-guided-tour-2027",
+   "type": "event",
+   "title": "Bongil Bongil Birds Guided Tour",
+   "title_zh": "Bongil Bongil 賞鳥導覽",
+   "category": "outdoors",
+   "region": "NSW",
+   "city": "Coffs Harbour",
+   "venue": "Bongil picnic area, Bongil Bongil National Park",
+   "lat": -30.36,
+   "lng": 153.093,
+   "area_zh": null,
+   "start": "2027-01-04",
+   "end": "2027-01-19",
+   "schedule_zh": "2027 年 1 月 4、5、11、12、18、19 日 09:00–11:00",
+   "price_zh": "成人 A$25、優待 A$21、兒童 A$18（每人）",
+   "free": false,
+   "highlight": "國家公園導覽・需預約",
+   "summary_zh": "國家公園管理處的賞鳥導覽，於 Bongil Bongil 國家公園的 Bongil 野餐區進行，約 2 小時，適合對海岸鳥類與自然環境有興趣的旅客。",
+   "tip_zh": "需事先線上或電話（1300 072 757）預約；集合地點為 Bongil 野餐區。",
+   "sources": [
+    {
+     "kind": "official",
+     "platform": "官方網站",
+     "label": "NSW National Parks – Bongil Bongil birds guided tour",
+     "url": "https://www.nationalparks.nsw.gov.au/things-to-do/guided-tours/bongil-bongil-birds-guided-tour"
+    }
+   ],
+   "verified": {
+    "status": "verified",
+    "checked": "2027-01-02"
+   },
+   "added": "2027-01-02"
+  },
+  {
+   "id": "iga-weekly-catalogue-2027-01-05",
+   "type": "deal",
+   "title": "IGA Weekly Catalogue",
+   "title_zh": "IGA 每週型錄特價（至 1/5）",
+   "category": "grocery",
+   "region": "AU",
+   "city": null,
+   "venue": null,
+   "lat": null,
+   "lng": null,
+   "area_zh": null,
+   "start": "2026-12-30",
+   "end": "2027-01-05",
+   "schedule_zh": null,
+   "price_zh": "依門市型錄為準，例：牛排 T-Bone A$33/公斤、Schweppes 1.1L A$1.65（NSW 型錄）",
+   "free": false,
+   "highlight": "門市每週型錄特價",
+   "summary_zh": "IGA 各門市的每週型錄特價，涵蓋肉品、飲料與日常食品，僅限門市實體購買。型錄依州與門市而異，以實際公告為準。",
+   "tip_zh": "型錄依地區不同，出發前可至 SaleFinder 的 IGA 官方型錄頁查看所在地區的版本。",
+   "sources": [
+    {
+     "kind": "official",
+     "platform": "官方網站",
+     "label": "IGA catalogue – SaleFinder",
+     "url": "https://www.salefinder.com.au/iga-catalogue"
+    }
+   ],
+   "verified": {
+    "status": "partial",
+    "checked": "2027-01-02",
+    "unconfirmed_zh": "僅核對 NSW 版型錄的日期與價格，其他州的型錄未確認。"
+   },
+   "added": "2027-01-02"
+  },
+  {
+   "id": "tdu-race-day-1-henley-beach-2027",
+   "type": "event",
+   "title": "Santos Tour Down Under – Race Day 1 Henley Beach Start",
+   "title_zh": "Tour Down Under 第一賽日 Henley Beach 起跑",
+   "category": "sport",
+   "region": "SA",
+   "city": "Henley Beach",
+   "venue": "Seaview Road, Henley Beach",
+   "lat": -34.9165,
+   "lng": 138.49,
+   "start": "2027-01-19",
+   "end": "2027-01-19",
+   "schedule_zh": "10:40 起跑",
+   "price_zh": "免費",
+   "free": true,
+   "highlight": "免費觀賽・賽事起跑",
+   "summary_zh": "Santos Tour Down Under 2027 第一賽日於 1 月 19 日 10:40 自 Henley Beach 的 Seaview Road 起跑，官方頁面列為免費。適合想在海邊現場觀看職業公路自行車賽的旅客。",
+   "tip_zh": "Henley Beach 起跑區的 Start Line Festival 時段與內容尚未公布，出發前請查 tourdownunder.com.au。",
+   "sources": [
+    {
+     "kind": "official",
+     "platform": "官方網站",
+     "label": "Santos Tour Down Under – Race Day 1 Henley Beach to Gumeracha（2027）",
+     "url": "https://tourdownunder.com.au/products/events/2027/race-day-1-henley-beach-to-gumeracha"
+    },
+    {
+     "kind": "official",
+     "platform": "官方網站",
+     "label": "Santos Tour Down Under – Henley Beach Start Line Festival",
+     "url": "https://southaustralia.com/products/adelaide/event/santos-tour-down-under-henley-beach-start-line-festival"
+    }
+   ],
+   "verified": {
+    "status": "partial",
+    "checked": "2027-01-02",
+    "unconfirmed_zh": "Start Line Festival 的日期與開放時段官方頁面未列出。"
+   },
+   "added": "2027-01-02"
+  },
+  {
+   "id": "road-national-championships-perth-2027",
+   "type": "event",
+   "title": "AusCycling Road National Championships – Perth 2027",
+   "title_zh": "2027 全國公路自行車錦標賽（伯斯）",
+   "category": "sport",
+   "region": "WA",
+   "city": "Perth",
+   "venue": "Kings Park 與珀斯 CBD",
+   "lat": -31.9657,
+   "lng": 115.8358,
+   "start": "2027-01-06",
+   "end": "2027-01-10",
+   "schedule_zh": "1/6–1/7 計時賽（Perth High Performance Centre）；1/8 Northbridge 場地賽；1/9–1/10 公路賽與 Gran Fondo（Kings Park 與珀斯 CBD）",
+   "price_zh": "請見官網",
+   "free": false,
+   "highlight": "全國級自行車賽事",
+   "summary_zh": "澳洲全國公路自行車錦標賽 2027 年於珀斯舉行，公路賽與 Gran Fondo 於 Kings Park 及珀斯市中心進行。適合喜歡現場觀賽的旅客。",
+   "tip_zh": "觀眾入場費與免費觀賽區請查官網的 Spectator Guide；VIP 套票另計。",
+   "sources": [
+    {
+     "kind": "official",
+     "platform": "官方網站",
+     "label": "Road National Championships – 2027 Perth dates and venues",
+     "url": "https://roadnationals.org.au/news/2027-westbridge-funds-road-national-championships-dates-locked-in"
+    },
+    {
+     "kind": "official",
+     "platform": "官方網站",
+     "label": "Road National Championships – VIP tickets",
+     "url": "https://roadnationals.org.au/the-event/vip-tickets"
+    }
+   ],
+   "verified": {
+    "status": "partial",
+    "checked": "2027-01-02",
+    "unconfirmed_zh": "一般觀眾入場費與免費區域官方頁面未列出，本頁僅能確認日期與場地。"
+   },
+   "added": "2027-01-02"
   }
  ]
 }

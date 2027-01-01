@@ -382,3 +382,5 @@
 - 2027-01-01｜活動 WA｜United Cup｜https://www.unitedcup.com/en/about/overview｜United Cup 官網，2027 年伯斯 RAC Arena 小組賽與 8 強賽日期
 - 2027-01-01｜活動 QLD｜Laneway Festival｜https://lanewayfestival.com/｜Laneway 官網，2027 年各城市頁（首頁與城市頁未列具體日期，需追蹤）
 - 2027-01-01｜活動 NT｜fabALICE Festival｜https://fabalice.com/｜Alice Springs 節慶官網，2027 年 4 月 1 至 4 日，免費與售票活動並列
+- 2027-01-02｜活動 TAS｜Festivale（Launceston 官網）｜https://festivale.com.au/｜Festivale 官網，2027 年 1 月 29–31 日、City Park 場地；官網未列票價（票價見 Discover Tasmania 頁）
+- 2027-01-02｜活動（WA）｜AusCycling Road National Championships – 2027 Perth dates and venues｜https://roadnationals.org.au/news/2027-westbridge-funds-road-national-championships-dates-locked-in｜2027 年 1/6–1/10 珀斯，計時賽、場地賽與公路賽場地
