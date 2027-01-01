@@ -1,7 +1,9 @@
 {
- "updated": "2027-01-02 08:42",
+ "updated": "2027-01-02 08:53",
  "note": "自動蒐集的線索（RSS），只是線索，每一筆都要到官方頁面查證。",
- "failed": [],
+ "failed": [
+  "soperth（HTTP 415）"
+ ],
  "leads": [
   {
    "for": "A",
@@ -4613,7 +4615,7 @@
    "date": "2027-01-01",
    "snippet": "Gold Coast's first-ever New Year's Eve Drone Show | What’s On Gold Coast - Events, Festivals & Local Fun Inside Gold Coast",
    "first_seen": "2026-12-31",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "for": "A",
